@@ -150,7 +150,7 @@
     {
       "titel": "Por quanto tempo os dados ficam",
       "absaetze": [
-        "Seus registros ficam no aparelho até você excluí-los ou excluir casos inteiros. “Excluir todos os dados” nos ajustes remove tudo de uma vez. Só permanece a indicação de que o seu caso gratuito já foi usado. Relatórios concluídos ficam até você excluir o caso. Se você remover o app, o aparelho também exclui os dados dele. No iPhone, permanece apenas a indicação de que o seu caso gratuito já foi usado. Ela fica nas Chaves do aparelho e pode continuar lá mesmo depois que o app for apagado. Não contém informações sobre você nem sobre seus casos, e o app não a envia a lugar nenhum.",
+        "Seus registros ficam no aparelho até você excluí-los ou excluir casos inteiros. “Excluir todos os dados” nos ajustes remove tudo de uma vez. Só permanece a indicação de que o seu caso gratuito já foi usado. Relatórios concluídos ficam até você excluir o caso. Se você remover o app, o aparelho também exclui os dados dele. No iPhone, permanece apenas a indicação de que o seu caso gratuito já foi usado. Ela fica nas Chaves do aparelho e pode continuar lá mesmo depois que o app for apagado. Não contém informações sobre você nem sobre seus casos, e o app não a envia a lugar nenhum. No Android, a mesma indicação fica no Google Play Services do seu aparelho. Ela só permanece depois que o app é removido se você tiver ativado o backup do Google. O app não faz backup dela na nuvem.",
         "Arquivos que você compartilhou ou salvou como backup e backups do aparelho não são afetados."
       ]
     },

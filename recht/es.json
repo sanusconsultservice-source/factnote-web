@@ -150,7 +150,7 @@
     {
       "titel": "Cuánto tiempo se conservan los datos",
       "absaetze": [
-        "Tus anotaciones permanecen en el dispositivo hasta que las elimines o elimines casos enteros. «Eliminar todos los datos» en los ajustes lo borra todo de una vez. Solo se conserva la nota de que tu caso gratuito está usado. Los informes cerrados permanecen hasta que elimines el caso. Si quitas la app, tu dispositivo elimina también sus datos. En el iPhone solo queda una nota de que tu caso gratuito está usado. Se guarda en el llavero de tu dispositivo y puede permanecer aunque elimines la app. No contiene datos sobre ti ni sobre tus casos, y la app no la envía a ningún sitio.",
+        "Tus anotaciones permanecen en el dispositivo hasta que las elimines o elimines casos enteros. «Eliminar todos los datos» en los ajustes lo borra todo de una vez. Solo se conserva la nota de que tu caso gratuito está usado. Los informes cerrados permanecen hasta que elimines el caso. Si quitas la app, tu dispositivo elimina también sus datos. En el iPhone solo queda una nota de que tu caso gratuito está usado. Se guarda en el llavero de tu dispositivo y puede permanecer aunque elimines la app. No contiene datos sobre ti ni sobre tus casos, y la app no la envía a ningún sitio. En Android, los Servicios de Google Play guardan la misma nota en tu dispositivo. Solo permanece tras eliminar la app si tienes activada la copia de seguridad de Google. La app no permite que se copie en la nube.",
         "No se ven afectados los archivos que hayas compartido o guardado como copia ni las copias de seguridad del dispositivo."
       ]
     },

@@ -150,7 +150,7 @@
     {
       "titel": "How long the data is kept",
       "absaetze": [
-        "Your entries stay on the device until you delete them or whole cases. “Delete all data” in the settings removes everything at once. Only the note that your free case has been used is kept. Completed reports stay until you delete the case. If you remove the app, your device also deletes its data. On an iPhone, only a note that your free case has been used remains. It is stored in your device’s keychain and can outlast deleting the app. It contains no information about you or your cases, and the app does not send it anywhere.",
+        "Your entries stay on the device until you delete them or whole cases. “Delete all data” in the settings removes everything at once. Only the note that your free case has been used is kept. Completed reports stay until you delete the case. If you remove the app, your device also deletes its data. On an iPhone, only a note that your free case has been used remains. It is stored in your device’s keychain and can outlast deleting the app. It contains no information about you or your cases, and the app does not send it anywhere. On Android, the same note is held by Google Play services on your device. It outlasts deleting the app only if you have turned on Google backup there. The app does not have it backed up to the cloud.",
         "Files you have shared or backed up and device backups are not affected."
       ]
     },

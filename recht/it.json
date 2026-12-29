@@ -150,7 +150,7 @@
     {
       "titel": "Per quanto tempo restano i dati",
       "absaetze": [
-        "I tuoi dati restano sul dispositivo finché non elimini i singoli dati o intere pratiche. «Elimina tutti i dati» nelle impostazioni cancella tutto in una volta. Resta solo l’annotazione che la tua pratica gratuita è stata usata. I rapporti conclusi restano finché non elimini la pratica. Se rimuovi l’app, il dispositivo elimina anche i suoi dati. Su iPhone resta solo un’annotazione che la tua pratica gratuita è stata usata. Si trova nel portachiavi del dispositivo e può rimanere anche dopo l’eliminazione dell’app. Non contiene informazioni su di te o sulle tue pratiche e l’app non la invia da nessuna parte.",
+        "I tuoi dati restano sul dispositivo finché non elimini i singoli dati o intere pratiche. «Elimina tutti i dati» nelle impostazioni cancella tutto in una volta. Resta solo l’annotazione che la tua pratica gratuita è stata usata. I rapporti conclusi restano finché non elimini la pratica. Se rimuovi l’app, il dispositivo elimina anche i suoi dati. Su iPhone resta solo un’annotazione che la tua pratica gratuita è stata usata. Si trova nel portachiavi del dispositivo e può rimanere anche dopo l’eliminazione dell’app. Non contiene informazioni su di te o sulle tue pratiche e l’app non la invia da nessuna parte. Su Android la stessa annotazione è conservata da Google Play Services sul tuo dispositivo. Resta dopo l’eliminazione dell’app solo se hai attivato il backup di Google. L’app non la fa salvare nel cloud.",
         "Non riguarda i file che hai condiviso o salvato come backup e i backup del dispositivo."
       ]
     },

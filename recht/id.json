@@ -150,7 +150,7 @@
     {
       "titel": "Berapa lama data disimpan",
       "absaetze": [
-        "Isian Anda tetap di perangkat sampai Anda menghapusnya atau menghapus seluruh kasus. “Hapus semua data” di pengaturan menghapus semuanya sekaligus. Hanya catatan bahwa kasus gratis Anda sudah terpakai yang tetap disimpan. Laporan yang sudah selesai tetap ada sampai Anda menghapus kasusnya. Jika Anda menghapus aplikasi, perangkat juga menghapus datanya. Di iPhone hanya tersisa catatan bahwa kasus gratis Anda sudah terpakai. Catatan itu disimpan di Rantai Kunci perangkat Anda dan dapat tetap ada setelah aplikasi dihapus. Catatan itu tidak berisi informasi tentang Anda atau kasus Anda, dan aplikasi tidak mengirimkannya ke mana pun.",
+        "Isian Anda tetap di perangkat sampai Anda menghapusnya atau menghapus seluruh kasus. “Hapus semua data” di pengaturan menghapus semuanya sekaligus. Hanya catatan bahwa kasus gratis Anda sudah terpakai yang tetap disimpan. Laporan yang sudah selesai tetap ada sampai Anda menghapus kasusnya. Jika Anda menghapus aplikasi, perangkat juga menghapus datanya. Di iPhone hanya tersisa catatan bahwa kasus gratis Anda sudah terpakai. Catatan itu disimpan di Rantai Kunci perangkat Anda dan dapat tetap ada setelah aplikasi dihapus. Catatan itu tidak berisi informasi tentang Anda atau kasus Anda, dan aplikasi tidak mengirimkannya ke mana pun. Di Android, catatan yang sama disimpan oleh layanan Google Play di perangkat Anda. Catatan itu tetap ada setelah aplikasi dihapus hanya jika Anda mengaktifkan pencadangan Google. Aplikasi tidak mencadangkannya ke cloud.",
         "File yang sudah Anda bagikan atau cadangkan dan cadangan perangkat tidak terpengaruh."
       ]
     },

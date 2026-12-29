@@ -150,7 +150,7 @@
     {
       "titel": "Hoe lang de gegevens blijven",
       "absaetze": [
-        "Je gegevens blijven op het apparaat tot je ze of hele dossiers verwijdert. ‘Alle gegevens verwijderen’ in de instellingen wist alles in één keer. Alleen de aantekening dat je gratis dossier is gebruikt, blijft daarbij bewaard. Afgeronde rapporten blijven tot je het dossier verwijdert. Verwijder je de app, dan wist je apparaat ook haar gegevens. Op de iPhone blijft alleen een aantekening over dat je gratis dossier is gebruikt. Die staat in de sleutelhanger van je apparaat en kan het verwijderen van de app overleven. Er staan geen gegevens over jou of je dossiers in en de app stuurt de aantekening nergens naartoe.",
+        "Je gegevens blijven op het apparaat tot je ze of hele dossiers verwijdert. ‘Alle gegevens verwijderen’ in de instellingen wist alles in één keer. Alleen de aantekening dat je gratis dossier is gebruikt, blijft daarbij bewaard. Afgeronde rapporten blijven tot je het dossier verwijdert. Verwijder je de app, dan wist je apparaat ook haar gegevens. Op de iPhone blijft alleen een aantekening over dat je gratis dossier is gebruikt. Die staat in de sleutelhanger van je apparaat en kan het verwijderen van de app overleven. Er staan geen gegevens over jou of je dossiers in en de app stuurt de aantekening nergens naartoe. Op Android bewaren de Google Play-services dezelfde aantekening op je apparaat. Ze blijft na het verwijderen van de app alleen bestaan als je daar de Google-back-up hebt ingeschakeld. De app laat geen back-up ervan in de cloud maken.",
         "Bestanden die je hebt gedeeld of als back-up hebt opgeslagen en back-ups van het apparaat vallen hier niet onder."
       ]
     },
