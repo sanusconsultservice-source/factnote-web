@@ -150,7 +150,7 @@
     {
       "titel": "Por quanto tempo os dados ficam",
       "absaetze": [
-        "Seus registros ficam no aparelho até você excluí-los ou excluir casos inteiros. “Excluir todos os dados” nos ajustes remove tudo de uma vez. Só permanece a indicação de que o seu caso gratuito já foi usado. Relatórios concluídos ficam até você excluir o caso. Se você remover o app, o aparelho também exclui os dados dele.",
+        "Seus registros ficam no aparelho até você excluí-los ou excluir casos inteiros. “Excluir todos os dados” nos ajustes remove tudo de uma vez. Só permanece a indicação de que o seu caso gratuito já foi usado. Relatórios concluídos ficam até você excluir o caso. Se você remover o app, o aparelho também exclui os dados dele. No iPhone, permanece apenas a indicação de que o seu caso gratuito já foi usado. Ela fica nas Chaves do aparelho e pode continuar lá mesmo depois que o app for apagado. Não contém informações sobre você nem sobre seus casos, e o app não a envia a lugar nenhum.",
         "Arquivos que você compartilhou ou salvou como backup e backups do aparelho não são afetados."
       ]
     },
@@ -239,7 +239,7 @@
       "absaetze": [
         "Você pode testar um caso completo de graça, da criação ao PDF assinado. As tarefas dele e as correções como nova versão estão incluídas. Você pode descartar o rascunho e começar de novo. O caso gratuito só é usado quando você conclui o primeiro relatório e ele fica salvo. Se excluir o caso depois disso, ele continua contando como usado.",
         "Para cada caso adicional você precisa da versão completa. Isso vale também para uma devolução ou uma verificação posterior, porque é um caso novo com relatório próprio. Você a compra uma única vez no app; não é assinatura. A loja mostra o preço antes da compra. Pagamento e fatura ficam com a Apple ou o Google.",
-        "O que já existe você sempre pode ver, editar, concluir, compartilhar, salvar em backup, restaurar e excluir sem comprar nada.",
+        "O que já existe você sempre pode ver, editar, compartilhar, salvar em backup, restaurar e excluir sem comprar nada. Depois que o caso gratuito foi usado, você também precisa da versão completa para concluir outro rascunho, por exemplo um vindo de um backup. Um relatório concluído você sempre pode corrigir.",
         "Em um aparelho novo, a compra vale com a mesma conta da loja. Ela não pode ser transferida entre Apple e Google. Se você receber o dinheiro de volta, a versão completa pode ser bloqueada de novo. Seus casos existentes continuam disponíveis.",
         "Se você compra como consumidor na UE, em princípio pode desistir da compra em até 14 dias sem dar motivo. Esse direito pode terminar antes se você concordar expressamente com o download imediato e confirmar que com isso o perde. A loja mostra se é o caso da sua compra.",
         "Você desiste de uma compra no lugar onde a fez: na Apple, no histórico de compras da sua conta; no Google, pela ajuda do Google Play. Lá você também pede o reembolso. Se não conseguir, escreva para nós."

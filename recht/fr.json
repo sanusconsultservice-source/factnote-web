@@ -150,7 +150,7 @@
     {
       "titel": "Durée de conservation des données",
       "absaetze": [
-        "Vos saisies restent sur l’appareil jusqu’à ce que vous les supprimiez ou supprimiez des dossiers entiers. « Supprimer toutes les données » dans les réglages efface tout en une fois. Seule la mention indiquant que votre dossier gratuit est utilisé est conservée. Les rapports finalisés restent jusqu’à la suppression du dossier. Si vous retirez l’app, votre appareil supprime aussi ses données.",
+        "Vos saisies restent sur l’appareil jusqu’à ce que vous les supprimiez ou supprimiez des dossiers entiers. « Supprimer toutes les données » dans les réglages efface tout en une fois. Seule la mention indiquant que votre dossier gratuit est utilisé est conservée. Les rapports finalisés restent jusqu’à la suppression du dossier. Si vous retirez l’app, votre appareil supprime aussi ses données. Sur l’iPhone, il ne reste qu’une mention indiquant que votre dossier gratuit est utilisé. Elle se trouve dans le trousseau de votre appareil et peut subsister après la suppression de l’app. Elle ne contient aucune information sur vous ni sur vos dossiers, et l’app ne l’envoie nulle part.",
         "Les fichiers que vous avez partagés ou sauvegardés et les sauvegardes de l’appareil ne sont pas concernés."
       ]
     },
@@ -239,7 +239,7 @@
       "absaetze": [
         "Vous pouvez essayer gratuitement un dossier complet, de sa création au PDF signé. Ses tâches et les corrections sous forme de nouvelle version sont comprises. Vous pouvez abandonner le brouillon et recommencer. Le dossier gratuit n’est utilisé que lorsque vous finalisez le premier rapport et qu’il est enregistré. Si vous supprimez ensuite le dossier, il reste utilisé.",
         "Pour chaque dossier supplémentaire, il vous faut la version complète. Cela vaut aussi pour une restitution ou un contrôle de suivi, car il s’agit d’un nouveau dossier avec son propre rapport. Vous l’achetez une seule fois dans l’app, ce n’est pas un abonnement. Le store affiche le prix avant l’achat. Apple ou Google s’occupe du paiement et de la facture.",
-        "Vous pouvez toujours consulter, modifier, finaliser, partager, sauvegarder, restaurer et supprimer ce qui existe déjà, sans rien acheter.",
+        "Vous pouvez toujours consulter, modifier, partager, sauvegarder, restaurer et supprimer ce qui existe déjà, sans rien acheter. Une fois le dossier gratuit utilisé, la version complète est aussi nécessaire pour finaliser un autre brouillon, par exemple issu d’une sauvegarde. Vous pouvez toujours corriger un rapport finalisé.",
         "Sur un nouvel appareil, l’achat est valable avec le même compte du store. Il ne peut pas être transféré entre Apple et Google. Si vous êtes remboursé, la version complète peut être de nouveau verrouillée. Vos dossiers existants restent utilisables.",
         "Si vous achetez en tant que consommateur dans l’UE, vous pouvez en principe vous rétracter dans les 14 jours sans donner de motif. Ce droit peut prendre fin plus tôt si vous acceptez expressément le téléchargement immédiat et confirmez que vous le perdez de ce fait. Le store vous indique si c’est le cas pour votre achat.",
         "Vous vous rétractez d’un achat là où vous l’avez effectué : chez Apple dans l’historique des achats de votre compte, chez Google via l’aide de Google Play. C’est aussi là que vous demandez un remboursement. Si vous n’y arrivez pas, écrivez-nous."

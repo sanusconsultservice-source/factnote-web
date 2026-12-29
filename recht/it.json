@@ -150,7 +150,7 @@
     {
       "titel": "Per quanto tempo restano i dati",
       "absaetze": [
-        "I tuoi dati restano sul dispositivo finché non elimini i singoli dati o intere pratiche. «Elimina tutti i dati» nelle impostazioni cancella tutto in una volta. Resta solo l’annotazione che la tua pratica gratuita è stata usata. I rapporti conclusi restano finché non elimini la pratica. Se rimuovi l’app, il dispositivo elimina anche i suoi dati.",
+        "I tuoi dati restano sul dispositivo finché non elimini i singoli dati o intere pratiche. «Elimina tutti i dati» nelle impostazioni cancella tutto in una volta. Resta solo l’annotazione che la tua pratica gratuita è stata usata. I rapporti conclusi restano finché non elimini la pratica. Se rimuovi l’app, il dispositivo elimina anche i suoi dati. Su iPhone resta solo un’annotazione che la tua pratica gratuita è stata usata. Si trova nel portachiavi del dispositivo e può rimanere anche dopo l’eliminazione dell’app. Non contiene informazioni su di te o sulle tue pratiche e l’app non la invia da nessuna parte.",
         "Non riguarda i file che hai condiviso o salvato come backup e i backup del dispositivo."
       ]
     },
@@ -239,7 +239,7 @@
       "absaetze": [
         "Puoi provare gratis una pratica completa, dalla creazione al PDF firmato. Sono comprese le sue attività e le correzioni come nuova versione. Puoi scartare la bozza e ricominciare. La pratica gratuita è utilizzata solo quando concludi il primo rapporto e questo viene salvato. Se poi elimini la pratica, resta utilizzata.",
         "Per ogni altra pratica ti serve la versione completa. Vale anche per una riconsegna o un controllo successivo, perché è una nuova pratica con un proprio rapporto. La acquisti una sola volta nell’app, non è un abbonamento. Lo store ti mostra il prezzo prima dell’acquisto. Di pagamento e fattura si occupano Apple o Google.",
-        "Ciò che esiste già puoi sempre vederlo, modificarlo, concluderlo, condividerlo, salvarlo in un backup, ripristinarlo ed eliminarlo senza acquistare nulla.",
+        "Ciò che esiste già puoi sempre vederlo, modificarlo, condividerlo, salvarlo in un backup, ripristinarlo ed eliminarlo senza acquistare nulla. Una volta usata la pratica gratuita, la versione completa serve anche per concludere un’altra bozza, ad esempio una proveniente da un backup. Un rapporto concluso puoi sempre correggerlo.",
         "Su un nuovo dispositivo l’acquisto vale con lo stesso account dello store. Non si può trasferire tra Apple e Google. Se ricevi un rimborso, la versione completa può essere di nuovo bloccata. Le pratiche esistenti restano utilizzabili.",
         "Se acquisti come consumatore nell’UE, in linea di principio puoi recedere da un acquisto entro 14 giorni senza indicare un motivo. Questo diritto può terminare prima se accetti espressamente il download immediato e confermi che così lo perdi. Lo store ti mostra se vale per il tuo acquisto.",
         "Recedi da un acquisto dove lo hai fatto: con Apple nella cronologia acquisti del tuo account, con Google tramite l’assistenza di Google Play. Lì chiedi anche un rimborso. Se non riesci, scrivici."

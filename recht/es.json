@@ -150,7 +150,7 @@
     {
       "titel": "Cuánto tiempo se conservan los datos",
       "absaetze": [
-        "Tus anotaciones permanecen en el dispositivo hasta que las elimines o elimines casos enteros. «Eliminar todos los datos» en los ajustes lo borra todo de una vez. Solo se conserva la nota de que tu caso gratuito está usado. Los informes cerrados permanecen hasta que elimines el caso. Si quitas la app, tu dispositivo elimina también sus datos.",
+        "Tus anotaciones permanecen en el dispositivo hasta que las elimines o elimines casos enteros. «Eliminar todos los datos» en los ajustes lo borra todo de una vez. Solo se conserva la nota de que tu caso gratuito está usado. Los informes cerrados permanecen hasta que elimines el caso. Si quitas la app, tu dispositivo elimina también sus datos. En el iPhone solo queda una nota de que tu caso gratuito está usado. Se guarda en el llavero de tu dispositivo y puede permanecer aunque elimines la app. No contiene datos sobre ti ni sobre tus casos, y la app no la envía a ningún sitio.",
         "No se ven afectados los archivos que hayas compartido o guardado como copia ni las copias de seguridad del dispositivo."
       ]
     },
@@ -239,7 +239,7 @@
       "absaetze": [
         "Puedes probar gratis un caso completo, desde crearlo hasta el PDF firmado. Incluye sus tareas y las correcciones como versión nueva. Puedes descartar el borrador y empezar de nuevo. El caso gratuito solo se consume cuando cierras el primer informe y queda guardado. Si después eliminas el caso, sigue consumido.",
         "Para cada caso adicional necesitas la versión completa. Esto vale también para una devolución o una revisión posterior, porque es un caso nuevo con su propio informe. La compras una sola vez en la app; no es una suscripción. La tienda te muestra el precio antes de comprar. Del pago y la factura se encargan Apple o Google.",
-        "Lo que ya tienes puedes verlo, editarlo, cerrarlo, compartirlo, guardarlo en una copia de seguridad, restaurarlo y eliminarlo siempre sin comprar nada.",
+        "Lo que ya tienes puedes verlo, editarlo, compartirlo, guardarlo en una copia de seguridad, restaurarlo y eliminarlo siempre sin comprar nada. Cuando el caso gratuito está usado, también necesitas la versión completa para cerrar otro borrador, por ejemplo uno de una copia de seguridad. Un informe cerrado siempre puedes corregirlo.",
         "En un dispositivo nuevo, la compra vale con la misma cuenta de la tienda. No se puede transferir entre Apple y Google. Si te devuelven el dinero, la versión completa puede volver a bloquearse. Tus casos existentes siguen disponibles.",
         "Si compras como consumidor en la UE, en principio puedes desistir de una compra en un plazo de 14 días sin dar motivos. Este derecho puede terminar antes si aceptas expresamente la descarga inmediata y confirmas que con ello lo pierdes. La tienda te indica si es así en tu compra.",
         "Desistes de una compra en el lugar donde la hiciste: con Apple en el historial de compras de tu cuenta, con Google a través de la ayuda de Google Play. Allí también solicitas un reembolso. Si no avanzas, escríbenos."

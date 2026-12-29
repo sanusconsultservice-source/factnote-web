@@ -150,7 +150,7 @@
     {
       "titel": "How long the data is kept",
       "absaetze": [
-        "Your entries stay on the device until you delete them or whole cases. “Delete all data” in the settings removes everything at once. Only the note that your free case has been used is kept. Completed reports stay until you delete the case. If you remove the app, your device also deletes its data.",
+        "Your entries stay on the device until you delete them or whole cases. “Delete all data” in the settings removes everything at once. Only the note that your free case has been used is kept. Completed reports stay until you delete the case. If you remove the app, your device also deletes its data. On an iPhone, only a note that your free case has been used remains. It is stored in your device’s keychain and can outlast deleting the app. It contains no information about you or your cases, and the app does not send it anywhere.",
         "Files you have shared or backed up and device backups are not affected."
       ]
     },
@@ -239,7 +239,7 @@
       "absaetze": [
         "You can try one complete case free of charge, from creating it to the signed PDF. Its tasks and corrections as a new version are included. You may discard the draft and start again. The free case is used up only once you complete the first report and it is saved. If you delete the case after that, it remains used up.",
         "You need the full version for every further case. This also applies to a return or a follow-up inspection, because that is a new case with its own report. You buy it once in the app. It is not a subscription. The store shows you the price before you buy. Payment and invoicing are handled by Apple or Google.",
-        "You can always view, edit, complete, share, back up, restore and delete what is already there without buying anything.",
+        "You can always view, edit, share, back up, restore and delete what is already there without buying anything. Once the free case has been used, you also need the full version to complete another draft, for example one from a backup. You can always correct a completed report.",
         "On a new device, the purchase is valid with the same store account. It cannot be transferred between Apple and Google. If you get your money back, the full version may be locked again. Your existing cases remain usable.",
         "If you buy as a consumer in the EU, you can generally withdraw from a purchase within 14 days without giving a reason. This right can end early if you expressly agree to the immediate download and confirm that you lose the right as a result. The store shows you whether this applies to your purchase.",
         "You withdraw from a purchase where you made it: with Apple in the purchase history of your account, with Google through Google Play help. You also request a refund there. If you get stuck, write to us."
