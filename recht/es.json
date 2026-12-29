@@ -72,7 +72,7 @@
         "La app guarda lo que escribes, fotografías o eliges. Además asigna números de caso y registra cuándo se creó, modificó o firmó algo.",
         "Casos: lugar o vehículo, fecha, puntos de control, lecturas de contadores, llaves, observaciones, etiquetas y tareas con persona de contacto, plazo y recordatorio. La página «Citas» solo muestra lo que ya está en tus casos.",
         "Personas implicadas: nombre, función, declaraciones y firma con su hora.",
-        "Fotos con texto y hora de la toma, y los informes terminados. Además, tus propias plantillas y ajustes, como idioma, aspecto y formato de papel. Además, una nota de si tu caso gratuito está usado y si la versión completa está comprada."
+        "Fotos con texto y hora de la toma, y los informes terminados. Además, tus propias plantillas y ajustes, como idioma, aspecto y formato de papel. Además, una nota de si tu caso gratuito está usado y si la versión completa está comprada. La app recuerda una entrada empezada hasta que la guardes o la descartes."
       ]
     },
     {
@@ -96,7 +96,7 @@
       "absaetze": [
         "Una foto solo entra en la app si tú la haces o la eliges. La app no revisa tus fotos.",
         "La app conserva el original. Puede contener el lugar y datos de la cámara si tu dispositivo los escribe en el archivo. Para mostrar, crear informes y compartir, la app usa copias redibujadas sin esos datos. Del original solo lee la hora en que se tomó.",
-        "Si eliminas una foto, la app elimina también el original y las copias. Si la foto pertenece a un informe cerrado, se conserva para él hasta que elimines el caso. Si a partir del caso creaste una devolución o una revisión posterior, esta conserva los datos y fotos que tomó de él. Las imágenes de tu fototeca no se ven afectadas."
+        "Si eliminas una foto, la app elimina también el original y las copias. Los archivos desaparecen poco después, para que puedas deshacer la eliminación en el momento. Si la foto pertenece a un informe cerrado, se conserva para él hasta que elimines el caso. Si a partir del caso creaste una devolución o una revisión posterior, esta conserva los datos y fotos que tomó de él. Las imágenes de tu fototeca no se ven afectadas."
       ]
     },
     {
@@ -111,7 +111,7 @@
       "titel": "Cuando compartes algo",
       "absaetze": [
         "Al compartir, la app entrega el informe, el extracto o las fotos a la app que elijas, por ejemplo un programa de correo. A partir de ese momento se aplican las condiciones de ese proveedor y del destinatario.",
-        "El informe completo contiene nombres, declaraciones y firmas. El extracto para la reparación y la selección de fotos contienen solo lo que tú autorizas.",
+        "El informe completo contiene nombres, declaraciones y firmas. El extracto para la reparación y la selección de fotos contienen solo lo que tú autorizas. Un informe de tareas contiene los nombres de los campos de contacto y la dirección solo si los activas. Lo que hayas escrito en descripciones y observaciones aparece en él.",
         "Para compartir, la app deja una copia en su memoria temporal. Se sustituye la próxima vez que compartas. Si tiene más de un día, la app la elimina en el siguiente inicio. «Eliminar todos los datos» también la borra."
       ]
     },

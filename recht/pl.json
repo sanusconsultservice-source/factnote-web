@@ -72,7 +72,7 @@
         "Aplikacja zapisuje to, co wpisujesz, fotografujesz lub wybierasz. Nadaje też numery spraw i zapisuje, kiedy coś utworzono, zmieniono lub podpisano.",
         "Sprawy: miejsce lub pojazd, data, punkty kontroli, stany liczników, klucze, obserwacje, etykiety oraz zadania z osobą kontaktową, terminem i przypomnieniem. Strona „Terminy” pokazuje tylko to, co już jest w twoich sprawach.",
         "Uczestnicy: imię i nazwisko, rola, wypowiedzi i podpis z godziną.",
-        "Zdjęcia z podpisem i czasem wykonania oraz gotowe raporty. Ponadto twoje własne szablony i ustawienia, na przykład język, wygląd i format papieru. Do tego informacja, czy twoja bezpłatna sprawa została wykorzystana i czy kupiono pełną wersję."
+        "Zdjęcia z podpisem i czasem wykonania oraz gotowe raporty. Ponadto twoje własne szablony i ustawienia, na przykład język, wygląd i format papieru. Do tego informacja, czy twoja bezpłatna sprawa została wykorzystana i czy kupiono pełną wersję. Rozpoczęty wpis aplikacja pamięta, dopóki go nie zapiszesz lub nie odrzucisz."
       ]
     },
     {
@@ -96,7 +96,7 @@
       "absaetze": [
         "Zdjęcie trafia do aplikacji tylko wtedy, gdy samodzielnie je zrobisz lub wybierzesz. Aplikacja nie przeszukuje twoich zdjęć.",
         "Aplikacja przechowuje oryginał. Może on zawierać miejsce wykonania i dane aparatu, jeśli zapisuje je twoje urządzenie. Do wyświetlania, raportu i udostępniania aplikacja używa narysowanych na nowo kopii bez tych danych. Z oryginału odczytuje tylko czas wykonania.",
-        "Gdy usuniesz zdjęcie, aplikacja usuwa też oryginał i kopie. Jeśli zdjęcie należy do zakończonego raportu, pozostaje dla niego zapisane, dopóki nie usuniesz sprawy. Jeśli na podstawie sprawy powstał zwrot lub kontrola następcza, zachowują one przejęte informacje i zdjęcia. Obrazy w twojej galerii pozostają bez zmian."
+        "Gdy usuniesz zdjęcie, aplikacja usuwa też oryginał i kopie. Pliki znikają chwilę później, aby można było od razu cofnąć usunięcie. Jeśli zdjęcie należy do zakończonego raportu, pozostaje dla niego zapisane, dopóki nie usuniesz sprawy. Jeśli na podstawie sprawy powstał zwrot lub kontrola następcza, zachowują one przejęte informacje i zdjęcia. Obrazy w twojej galerii pozostają bez zmian."
       ]
     },
     {
@@ -111,7 +111,7 @@
       "titel": "Gdy coś udostępniasz",
       "absaetze": [
         "Przy udostępnianiu aplikacja przekazuje raport, wyciąg lub zdjęcia wybranej przez ciebie aplikacji, na przykład programowi pocztowemu. Od tej chwili obowiązują warunki tego dostawcy i odbiorcy.",
-        "Pełny raport zawiera nazwiska, wypowiedzi i podpisy. Wyciąg do naprawy i wybór zdjęć zawierają tylko to, na co pozwolisz.",
+        "Pełny raport zawiera nazwiska, wypowiedzi i podpisy. Wyciąg do naprawy i wybór zdjęć zawierają tylko to, na co pozwolisz. Raport o zadaniach zawiera nazwiska z pól kontaktowych i adres tylko wtedy, gdy je włączysz. To, co wpiszesz w opisach i uwagach, znajdzie się w nim.",
         "Aby coś udostępnić, aplikacja umieszcza kopię w pamięci tymczasowej. Przy następnym udostępnieniu zostaje ona zastąpiona. Jeśli ma więcej niż dzień, aplikacja usuwa ją przy kolejnym uruchomieniu. Usuwa ją też „Usuń wszystkie dane”."
       ]
     },

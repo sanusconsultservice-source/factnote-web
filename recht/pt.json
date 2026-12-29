@@ -72,7 +72,7 @@
         "O app guarda o que você digita, fotografa ou escolhe. Ele também atribui números aos casos e registra quando algo foi criado, alterado ou assinado.",
         "Casos: local ou veículo, data, itens de verificação, leituras de medidores, chaves, observações, etiquetas e tarefas com pessoa de contato, prazo e lembrete. A página “Datas” mostra apenas o que já está nos seus casos.",
         "Pessoas envolvidas: nome, função, declarações e assinatura com o horário.",
-        "Fotos com legenda e horário, além dos relatórios concluídos. Também seus próprios modelos e ajustes, como idioma, aparência e formato do papel. Há também um registro que indica se o seu caso gratuito já foi usado e se a versão completa foi comprada."
+        "Fotos com legenda e horário, além dos relatórios concluídos. Também seus próprios modelos e ajustes, como idioma, aparência e formato do papel. Há também um registro que indica se o seu caso gratuito já foi usado e se a versão completa foi comprada. O app guarda um preenchimento iniciado até você salvá-lo ou descartá-lo."
       ]
     },
     {
@@ -96,7 +96,7 @@
       "absaetze": [
         "Uma foto só entra no app se você mesmo a tirar ou escolher. O app não vasculha as suas fotos.",
         "O app guarda o original. Ele pode conter o local e dados da câmera, se o aparelho os gravar no arquivo. Para exibir, criar relatórios e compartilhar, o app usa cópias redesenhadas sem esses dados. Do original ele lê apenas o horário em que a foto foi tirada.",
-        "Se você excluir uma foto, o app também exclui o original e as cópias. Se a foto pertence a um relatório concluído, ela é mantida para ele até você excluir o caso. Se você criou uma devolução ou uma verificação posterior a partir do caso, ela mantém os dados e as fotos que recebeu. As imagens da sua galeria não são afetadas."
+        "Se você excluir uma foto, o app também exclui o original e as cópias. Os arquivos desaparecem pouco depois, para que você ainda possa desfazer a exclusão na hora. Se a foto pertence a um relatório concluído, ela é mantida para ele até você excluir o caso. Se você criou uma devolução ou uma verificação posterior a partir do caso, ela mantém os dados e as fotos que recebeu. As imagens da sua galeria não são afetadas."
       ]
     },
     {
@@ -111,7 +111,7 @@
       "titel": "Quando você compartilha algo",
       "absaetze": [
         "Ao compartilhar, o app entrega o relatório, o extrato ou as fotos ao app que você escolher, por exemplo um programa de e-mail. A partir daí valem as condições desse fornecedor e do destinatário.",
-        "O relatório completo contém nomes, declarações e assinaturas. O extrato para reparo e a seleção de fotos contêm apenas o que você libera para isso.",
+        "O relatório completo contém nomes, declarações e assinaturas. O extrato para reparo e a seleção de fotos contêm apenas o que você libera para isso. Um relatório de tarefas contém os nomes dos campos de contato e o endereço apenas se você os ativar. O que você escreveu em descrições e observações aparece nele.",
         "Para compartilhar, o app coloca uma cópia na memória temporária. Ela é substituída no próximo compartilhamento. Se tiver mais de um dia, o app a exclui na próxima abertura. “Excluir todos os dados” também a remove."
       ]
     },

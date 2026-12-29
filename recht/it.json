@@ -72,7 +72,7 @@
         "L’app salva ciò che inserisci, fotografi o scegli. Inoltre assegna i numeri delle pratiche e annota quando qualcosa è stato creato, modificato o firmato.",
         "Pratiche: luogo o veicolo, data, punti di controllo, letture dei contatori, chiavi, osservazioni, etichette e attività con persona di contatto, scadenza e promemoria. La pagina «Date» mostra solo ciò che è già nelle tue pratiche.",
         "Persone coinvolte: nome, ruolo, dichiarazioni e firma con l’orario.",
-        "Foto con didascalia e ora dello scatto, e i rapporti conclusi. Inoltre i tuoi modelli e le impostazioni, come lingua, aspetto e formato della carta. Inoltre un’annotazione che indica se la tua pratica gratuita è stata usata e se la versione completa è stata acquistata."
+        "Foto con didascalia e ora dello scatto, e i rapporti conclusi. Inoltre i tuoi modelli e le impostazioni, come lingua, aspetto e formato della carta. Inoltre un’annotazione che indica se la tua pratica gratuita è stata usata e se la versione completa è stata acquistata. L’app ricorda un inserimento iniziato finché non lo salvi o lo scarti."
       ]
     },
     {
@@ -96,7 +96,7 @@
       "absaetze": [
         "Una foto entra nell’app solo se la scatti o la scegli tu. L’app non esamina le tue foto.",
         "L’app conserva l’originale. Può contenere il luogo dello scatto e dati della fotocamera, se il dispositivo li scrive nel file. Per visualizzare, creare rapporti e condividere, l’app usa copie ridisegnate senza questi dati. Dall’originale legge solo l’ora dello scatto.",
-        "Se elimini una foto, l’app elimina anche l’originale e le copie. Se la foto appartiene a un rapporto concluso, resta per quel rapporto finché non elimini la pratica. Se dalla pratica hai creato una riconsegna o un controllo successivo, questi conservano i dati e le foto ripresi. Le immagini nella tua raccolta foto non sono interessate."
+        "Se elimini una foto, l’app elimina anche l’originale e le copie. I file spariscono poco dopo, così puoi ancora annullare subito l’eliminazione. Se la foto appartiene a un rapporto concluso, resta per quel rapporto finché non elimini la pratica. Se dalla pratica hai creato una riconsegna o un controllo successivo, questi conservano i dati e le foto ripresi. Le immagini nella tua raccolta foto non sono interessate."
       ]
     },
     {
@@ -111,7 +111,7 @@
       "titel": "Quando condividi qualcosa",
       "absaetze": [
         "Quando condividi, l’app consegna il rapporto, l’estratto o le foto all’app che scegli, per esempio un programma di posta. Da quel momento valgono le condizioni di quel fornitore e del destinatario.",
-        "Il rapporto completo contiene nomi, dichiarazioni e firme. L’estratto per la riparazione e la selezione di foto contengono solo ciò che autorizzi.",
+        "Il rapporto completo contiene nomi, dichiarazioni e firme. L’estratto per la riparazione e la selezione di foto contengono solo ciò che autorizzi. Un rapporto sulle attività contiene i nomi dei campi di contatto e l’indirizzo solo se li attivi. Ciò che hai scritto in descrizioni e note vi compare.",
         "Per condividere, l’app mette una copia nella memoria temporanea. Viene sostituita alla condivisione successiva. Se ha più di un giorno, l’app la elimina al prossimo avvio. Anche «Elimina tutti i dati» la rimuove."
       ]
     },

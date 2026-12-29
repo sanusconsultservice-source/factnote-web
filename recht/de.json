@@ -72,7 +72,7 @@
         "Die App speichert, was du einträgst, aufnimmst oder auswählst. Dazu vergibt sie Fallnummern und hält fest, wann etwas angelegt, geändert oder unterschrieben wurde.",
         "Fälle: Ort oder Fahrzeug, Datum, Prüfpunkte, Zählerstände, Schlüssel, Beobachtungen, Schlagwörter und Aufgaben mit Ansprechperson, Frist und Erinnerung. Die Seite „Termine“ zeigt nur, was schon in deinen Fällen steht.",
         "Beteiligte: Name, Rolle, Aussagen und Unterschrift mit Zeitpunkt.",
-        "Fotos mit Bildtext und Aufnahmezeit, dazu die fertigen Berichte. Außerdem deine eigenen Vorlagen und Einstellungen, etwa Sprache, Darstellung und Papierformat. Dazu ein Vermerk, ob dein kostenloser Fall verbraucht und ob die Vollversion gekauft ist."
+        "Fotos mit Bildtext und Aufnahmezeit, dazu die fertigen Berichte. Außerdem deine eigenen Vorlagen und Einstellungen, etwa Sprache, Darstellung und Papierformat. Dazu ein Vermerk, ob dein kostenloser Fall verbraucht und ob die Vollversion gekauft ist. Eine angefangene Eingabe merkt sich die App, bis du sie speicherst oder verwirfst."
       ]
     },
     {
@@ -96,7 +96,7 @@
       "absaetze": [
         "Ein Foto kommt nur in die App, wenn du es selbst aufnimmst oder auswählst. Die App durchsucht deine Fotos nicht.",
         "Die App bewahrt das Original auf. Es kann den Aufnahmeort und Angaben zur Kamera enthalten, wenn dein Gerät sie hineinschreibt. Für Anzeige, Bericht und Weitergabe nutzt die App neu gezeichnete Kopien ohne diese Angaben. Aus dem Original liest sie nur die Aufnahmezeit.",
-        "Löschst du ein Foto, löscht die App auch das Original und die Kopien. Gehört das Foto zu einem abgeschlossenen Bericht, bleibt es dafür gespeichert, bis du den Fall löschst. Hast du aus dem Fall eine Rückgabe oder Nachkontrolle angelegt, behält diese die übernommenen Angaben und Fotos. Bilder in deiner Fotosammlung bleiben davon unberührt."
+        "Löschst du ein Foto, löscht die App auch das Original und die Kopien. Die Dateien verschwinden kurz danach, damit du das Löschen gleich noch zurücknehmen kannst. Gehört das Foto zu einem abgeschlossenen Bericht, bleibt es dafür gespeichert, bis du den Fall löschst. Hast du aus dem Fall eine Rückgabe oder Nachkontrolle angelegt, behält diese die übernommenen Angaben und Fotos. Bilder in deiner Fotosammlung bleiben davon unberührt."
       ]
     },
     {
@@ -111,7 +111,7 @@
       "titel": "Wenn du etwas teilst",
       "absaetze": [
         "Beim Teilen übergibt die App den Bericht, den Auszug oder die Fotos an die App, die du auswählst, zum Beispiel ein E-Mail-Programm. Ab dann gelten die Bestimmungen dieses Anbieters und des Empfängers.",
-        "Der vollständige Bericht enthält Namen, Aussagen und Unterschriften. Der Auszug für die Reparatur und die Fotoauswahl enthalten nur, was du dafür freigibst.",
+        "Der vollständige Bericht enthält Namen, Aussagen und Unterschriften. Der Auszug für die Reparatur und die Fotoauswahl enthalten nur, was du dafür freigibst. Ein Bericht zu Aufgaben enthält Namen aus den Kontaktfeldern und die Anschrift nur, wenn du sie einschaltest. Was du in Beschreibungen und Bemerkungen geschrieben hast, steht darin.",
         "Zum Teilen legt die App eine Kopie in ihren Zwischenspeicher. Sie wird beim nächsten Teilen ersetzt. Ist sie älter als ein Tag, löscht die App sie beim nächsten Start. Auch „Alle Daten löschen“ entfernt sie."
       ]
     },

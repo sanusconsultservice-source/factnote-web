@@ -72,7 +72,7 @@
         "Aplikasi menyimpan apa yang Anda isi, foto, atau pilih. Aplikasi juga memberi nomor kasus dan mencatat kapan sesuatu dibuat, diubah, atau ditandatangani.",
         "Kasus: tempat atau kendaraan, tanggal, butir pemeriksaan, angka meter, kunci, pengamatan, label, dan tugas beserta narahubung, tenggat, dan pengingatnya. Halaman “Jadwal” hanya menampilkan apa yang sudah ada di kasus Anda.",
         "Pihak terkait: nama, peran, pernyataan, dan tanda tangan beserta waktunya.",
-        "Foto dengan keterangan dan waktu pengambilan, serta laporan yang sudah selesai. Juga templat buatan Anda dan pengaturan, seperti bahasa, tampilan, dan ukuran kertas. Selain itu, catatan apakah kasus gratis Anda sudah terpakai dan apakah versi lengkap sudah dibeli."
+        "Foto dengan keterangan dan waktu pengambilan, serta laporan yang sudah selesai. Juga templat buatan Anda dan pengaturan, seperti bahasa, tampilan, dan ukuran kertas. Selain itu, catatan apakah kasus gratis Anda sudah terpakai dan apakah versi lengkap sudah dibeli. Aplikasi mengingat isian yang sudah dimulai sampai Anda menyimpan atau membuangnya."
       ]
     },
     {
@@ -96,7 +96,7 @@
       "absaetze": [
         "Foto hanya masuk ke aplikasi jika Anda sendiri yang mengambil atau memilihnya. Aplikasi tidak menelusuri foto Anda.",
         "Aplikasi menyimpan foto asli. Foto itu dapat memuat lokasi pengambilan dan data kamera jika perangkat Anda menuliskannya. Untuk tampilan, laporan, dan berbagi, aplikasi memakai salinan yang digambar ulang tanpa data tersebut. Dari foto asli, aplikasi hanya membaca waktu pengambilannya.",
-        "Jika Anda menghapus foto, aplikasi juga menghapus foto asli dan salinannya. Jika foto itu bagian dari laporan yang sudah selesai, foto tetap disimpan untuk laporan itu sampai Anda menghapus kasusnya. Jika dari kasus itu Anda membuat pengembalian atau pemeriksaan lanjutan, keterangan dan foto yang diambil alih tetap ada di sana. Gambar di galeri foto Anda tidak terpengaruh."
+        "Jika Anda menghapus foto, aplikasi juga menghapus foto asli dan salinannya. Berkasnya hilang sesaat kemudian, agar penghapusan masih bisa langsung diurungkan. Jika foto itu bagian dari laporan yang sudah selesai, foto tetap disimpan untuk laporan itu sampai Anda menghapus kasusnya. Jika dari kasus itu Anda membuat pengembalian atau pemeriksaan lanjutan, keterangan dan foto yang diambil alih tetap ada di sana. Gambar di galeri foto Anda tidak terpengaruh."
       ]
     },
     {
@@ -111,7 +111,7 @@
       "titel": "Saat Anda membagikan sesuatu",
       "absaetze": [
         "Saat berbagi, aplikasi menyerahkan laporan, ringkasan, atau foto kepada aplikasi yang Anda pilih, misalnya program email. Sejak itu berlaku ketentuan penyedia tersebut dan penerimanya.",
-        "Laporan lengkap memuat nama, pernyataan, dan tanda tangan. Ringkasan untuk perbaikan dan pilihan foto hanya memuat apa yang Anda izinkan.",
+        "Laporan lengkap memuat nama, pernyataan, dan tanda tangan. Ringkasan untuk perbaikan dan pilihan foto hanya memuat apa yang Anda izinkan. Laporan tugas memuat nama dari kolom kontak dan alamat hanya jika Anda mengaktifkannya. Apa yang Anda tulis di deskripsi dan catatan ikut tercantum.",
         "Untuk berbagi, aplikasi menaruh salinan di penyimpanan sementara. Salinan itu diganti saat Anda berbagi lagi. Jika umurnya lebih dari sehari, aplikasi menghapusnya saat dibuka berikutnya. “Hapus semua data” juga menghapusnya."
       ]
     },

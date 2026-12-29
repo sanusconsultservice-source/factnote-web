@@ -72,7 +72,7 @@
         "The app stores what you enter, photograph or choose. It also assigns case numbers and records when something was created, changed or signed.",
         "Cases: place or vehicle, date, check items, meter readings, keys, observations, tags, and tasks with contact person, due date and reminder. The “Dates” page only shows what is already in your cases.",
         "People involved: name, role, statements and signature with its time.",
-        "Photos with caption and time taken, and the finished reports. Also your own templates and settings, such as language, appearance and paper size. There is also a note of whether your free case has been used and whether the full version has been purchased."
+        "Photos with caption and time taken, and the finished reports. Also your own templates and settings, such as language, appearance and paper size. There is also a note of whether your free case has been used and whether the full version has been purchased. The app remembers an entry you have started until you save or discard it."
       ]
     },
     {
@@ -96,7 +96,7 @@
       "absaetze": [
         "A photo gets into the app only if you take or choose it yourself. The app does not search your photos.",
         "The app keeps the original. It may contain the location and camera details if your device writes them into the file. For display, reports and sharing, the app uses redrawn copies without these details. From the original it reads only the time taken.",
-        "If you delete a photo, the app also deletes the original and the copies. If the photo belongs to a completed report, it is kept for that report until you delete the case. If you created a return or a follow-up inspection from the case, that one keeps the details and photos it took over. Pictures in your photo library are not affected."
+        "If you delete a photo, the app also deletes the original and the copies. The files disappear shortly afterwards, so that you can still undo the deletion right away. If the photo belongs to a completed report, it is kept for that report until you delete the case. If you created a return or a follow-up inspection from the case, that one keeps the details and photos it took over. Pictures in your photo library are not affected."
       ]
     },
     {
@@ -111,7 +111,7 @@
       "titel": "When you share something",
       "absaetze": [
         "When you share, the app hands the report, the extract or the photos to the app you choose, for example an email program. From then on, the terms of that provider and of the recipient apply.",
-        "The full report contains names, statements and signatures. The extract for repairs and the photo selection contain only what you release for them.",
+        "The full report contains names, statements and signatures. The extract for repairs and the photo selection contain only what you release for them. A task report contains names from the contact fields and the address only if you switch them on. What you wrote in descriptions and remarks is included.",
         "To share, the app puts a copy into its cache. It is replaced the next time you share. If it is more than a day old, the app deletes it at the next start. “Delete all data” removes it too."
       ]
     },
