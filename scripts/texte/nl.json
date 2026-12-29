@@ -94,7 +94,8 @@
           [
             "Van aanmaken tot ondertekende pdf",
             "Met foto’s, taken en correcties",
-            "Wat er al is, kun je altijd blijven gebruiken"
+            "Wat er al is, kun je altijd blijven gebruiken",
+            "Telt pas bij het eerste afgeronde rapport"
           ]
         ],
         [
@@ -108,7 +109,8 @@
         ]
       ],
       "hinweis": "In andere landen en valuta’s kan de prijs afwijken. De prijs die de store vóór de aankoop toont, geldt."
-    }
+    },
+    "preisOrt": "In andere landen geldt de prijs die de store toont."
   },
   "support": {
     "titel": "Support voor FactNote",
@@ -199,7 +201,7 @@
         [
           [
             "Wat kost FactNote?",
-            "Je kunt één compleet dossier gratis uitproberen, van aanmaken tot ondertekende pdf. Voor meer dossiers koop je één keer de volledige versie voor € 9,99, het is geen abonnement. In andere landen en valuta’s kan de prijs afwijken. De prijs die de store vóór de aankoop toont, geldt. Wat er al is, kun je altijd zonder aankoop blijven gebruiken."
+            "Je kunt één compleet dossier gratis uitproberen, van aanmaken tot ondertekende pdf. Je mag het concept weggooien en opnieuw beginnen. Het gratis dossier is pas verbruikt met het eerste afgeronde rapport. Voor meer dossiers koop je één keer de volledige versie voor € 9,99, het is geen abonnement. In andere landen en valuta’s kan de prijs afwijken. De prijs die de store vóór de aankoop toont, geldt. Wat er al is, kun je altijd zonder aankoop blijven gebruiken."
           ],
           [
             "Heb ik voor een teruggave de volledige versie nodig?",
@@ -215,7 +217,13 @@
           ]
         ]
       ]
-    ]
+    ],
+    "sprung": {
+      "titel": "Hulp bij",
+      "kauf": "Aankoop",
+      "sicherung": "Back-up",
+      "kontakt": "Contact"
+    }
   },
   "ort": "nl_NL",
   "zumInhalt": "Naar de inhoud",

@@ -94,7 +94,8 @@
           [
             "Desde crearlo hasta el PDF firmado",
             "Con fotos, tareas y correcciones",
-            "Lo que ya tienes puedes seguir usándolo siempre"
+            "Lo que ya tienes puedes seguir usándolo siempre",
+            "Solo cuenta con el primer informe terminado"
           ]
         ],
         [
@@ -108,7 +109,8 @@
         ]
       ],
       "hinweis": "En otros países y monedas el precio puede variar. Vale el precio que te muestra la tienda antes de comprar."
-    }
+    },
+    "preisOrt": "En otros países vale el precio que te muestra la tienda."
   },
   "support": {
     "titel": "Soporte de FactNote",
@@ -199,7 +201,7 @@
         [
           [
             "¿Cuánto cuesta FactNote?",
-            "Puedes probar gratis un caso completo, desde crearlo hasta el PDF firmado. Para más casos compras una sola vez la versión completa por 9,99 €; no es una suscripción. En otros países y monedas el precio puede variar. Vale el precio que te muestra la tienda antes de comprar. Lo que ya tienes puedes seguir usándolo siempre sin comprar nada."
+            "Puedes probar gratis un caso completo, desde crearlo hasta el PDF firmado. Puedes descartar el borrador y empezar de nuevo. El caso gratuito solo se consume con el primer informe terminado. Para más casos compras una sola vez la versión completa por 9,99 €; no es una suscripción. En otros países y monedas el precio puede variar. Vale el precio que te muestra la tienda antes de comprar. Lo que ya tienes puedes seguir usándolo siempre sin comprar nada."
           ],
           [
             "¿Necesito la versión completa para una devolución?",
@@ -215,7 +217,13 @@
           ]
         ]
       ]
-    ]
+    ],
+    "sprung": {
+      "titel": "Ayuda sobre",
+      "kauf": "Compra",
+      "sicherung": "Copia de seguridad",
+      "kontakt": "Contacto"
+    }
   },
   "ort": "es_ES",
   "zumInhalt": "Ir al contenido",

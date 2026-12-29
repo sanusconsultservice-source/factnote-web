@@ -94,7 +94,8 @@
           [
             "De sa création au PDF signé",
             "Avec photos, tâches et corrections",
-            "Vous pouvez toujours continuer à utiliser ce qui existe"
+            "Vous pouvez toujours continuer à utiliser ce qui existe",
+            "Ne compte qu’avec le premier rapport finalisé"
           ]
         ],
         [
@@ -108,7 +109,8 @@
         ]
       ],
       "hinweis": "Le prix peut varier dans d’autres pays et devises. Le prix affiché par le store avant l’achat fait foi."
-    }
+    },
+    "preisOrt": "Dans les autres pays, le prix affiché par le store fait foi."
   },
   "support": {
     "titel": "Assistance FactNote",
@@ -199,7 +201,7 @@
         [
           [
             "Combien coûte FactNote ?",
-            "Vous pouvez essayer gratuitement un dossier complet, de sa création au PDF signé. Pour d’autres dossiers, vous achetez une seule fois la version complète à 9,99 €, ce n’est pas un abonnement. Le prix peut varier dans d’autres pays et devises. Le prix affiché par le store avant l’achat fait foi. Vous pouvez toujours continuer à utiliser ce qui existe déjà, sans rien acheter."
+            "Vous pouvez essayer gratuitement un dossier complet, de sa création au PDF signé. Vous pouvez abandonner le brouillon et recommencer. Le dossier gratuit n’est utilisé qu’avec le premier rapport finalisé. Pour d’autres dossiers, vous achetez une seule fois la version complète à 9,99 €, ce n’est pas un abonnement. Le prix peut varier dans d’autres pays et devises. Le prix affiché par le store avant l’achat fait foi. Vous pouvez toujours continuer à utiliser ce qui existe déjà, sans rien acheter."
           ],
           [
             "Ai-je besoin de la version complète pour une restitution ?",
@@ -215,7 +217,13 @@
           ]
         ]
       ]
-    ]
+    ],
+    "sprung": {
+      "titel": "Aide sur",
+      "kauf": "Achat",
+      "sicherung": "Sauvegarde",
+      "kontakt": "Contact"
+    }
   },
   "ort": "fr_FR",
   "zumInhalt": "Aller au contenu",

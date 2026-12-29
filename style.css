@@ -82,6 +82,7 @@ main > section { padding-block: 88px; }
 .stores { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; }
 .stores a { padding: 12px 18px; border-radius: 12px; background: #fff; color: #17365d; font-weight: 600; text-decoration: none; }
 .preiszeile { margin: -12px 0 26px; font-weight: 600; }
+.preiszeile span { display: block; margin-top: 4px; font-size: 15px; font-weight: 400; color: var(--marine-leise); }
 .preise { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 24px; margin: 36px 0 22px; }
 .preise > div { padding: 28px; border: 1px solid var(--linie); border-radius: 20px; }
 .preise > div:last-child { border: 2px solid var(--akzent); }
@@ -125,6 +126,9 @@ main > .vergleich { padding-block: 0; }
 .schmal h1 { font-size: clamp(30px, 5vw, 42px); }
 .schmal h2 { font-size: 23px; margin: 42px 0 10px; }
 .schmal h3 { margin: 28px 0 4px; }
+.hilfe { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 24px; }
+.hilfe span { font-weight: 600; margin-inline-end: 4px; }
+.hilfe a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--akzent); border-radius: 12px; font-weight: 600; text-decoration: none; }
 .schmal .gruender { grid-template-columns: 150px 1fr; gap: 26px; align-items: start; margin: 0 0 18px; padding: 24px; background: var(--flaeche); border-radius: 18px; }
 .schmal .gruender blockquote { font-size: 17px; margin-bottom: 16px; }
 .schmal .gruender .name { font-size: 22px; }

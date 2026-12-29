@@ -94,7 +94,8 @@
           [
             "Dari pembuatan sampai PDF yang ditandatangani",
             "Dengan foto, tugas, dan koreksi",
-            "Yang sudah ada selalu dapat terus Anda pakai"
+            "Yang sudah ada selalu dapat terus Anda pakai",
+            "Baru dihitung dengan laporan pertama yang selesai"
           ]
         ],
         [
@@ -108,7 +109,8 @@
         ]
       ],
       "hinweis": "Di negara dan mata uang lain harganya bisa berbeda. Yang berlaku adalah harga yang ditunjukkan toko sebelum Anda membeli."
-    }
+    },
+    "preisOrt": "Di negara lain, yang berlaku adalah harga yang ditunjukkan toko."
   },
   "support": {
     "titel": "Dukungan FactNote",
@@ -199,7 +201,7 @@
         [
           [
             "Berapa harga FactNote?",
-            "Anda dapat mencoba satu kasus lengkap secara gratis, dari pembuatan sampai PDF yang ditandatangani. Untuk kasus berikutnya Anda membeli versi lengkap satu kali seharga €9,99, bukan langganan. Di negara dan mata uang lain harganya bisa berbeda. Yang berlaku adalah harga yang ditunjukkan toko sebelum Anda membeli. Yang sudah ada selalu dapat terus Anda pakai tanpa membeli."
+            "Anda dapat mencoba satu kasus lengkap secara gratis, dari pembuatan sampai PDF yang ditandatangani. Anda boleh membuang draf dan memulai lagi. Kasus gratis baru terpakai dengan laporan pertama yang selesai. Untuk kasus berikutnya Anda membeli versi lengkap satu kali seharga €9,99, bukan langganan. Di negara dan mata uang lain harganya bisa berbeda. Yang berlaku adalah harga yang ditunjukkan toko sebelum Anda membeli. Yang sudah ada selalu dapat terus Anda pakai tanpa membeli."
           ],
           [
             "Apakah saya perlu versi lengkap untuk pengembalian?",
@@ -215,7 +217,13 @@
           ]
         ]
       ]
-    ]
+    ],
+    "sprung": {
+      "titel": "Bantuan",
+      "kauf": "Pembelian",
+      "sicherung": "Cadangan",
+      "kontakt": "Kontak"
+    }
   },
   "ort": "id_ID",
   "zumInhalt": "Ke isi halaman",

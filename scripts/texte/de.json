@@ -94,7 +94,8 @@
           [
             "Vom Anlegen bis zum unterschriebenen PDF",
             "Mit Fotos, Aufgaben und Korrekturen",
-            "Was da ist, kannst du immer weiter nutzen"
+            "Was da ist, kannst du immer weiter nutzen",
+            "Zählt erst mit dem ersten fertigen Bericht"
           ]
         ],
         [
@@ -108,7 +109,8 @@
         ]
       ],
       "hinweis": "In anderen Ländern und Währungen kann der Preis abweichen. Es gilt der Preis, den dir der Store vor dem Kauf zeigt."
-    }
+    },
+    "preisOrt": "In anderen Ländern gilt der Preis, den dir der Store dort zeigt."
   },
   "support": {
     "titel": "Support für FactNote",
@@ -199,7 +201,7 @@
         [
           [
             "Was kostet FactNote?",
-            "Einen kompletten Fall kannst du kostenlos ausprobieren, vom Anlegen bis zum unterschriebenen PDF. Für weitere Fälle kaufst du einmal die Vollversion für 9,99 €, es ist kein Abo. In anderen Ländern und Währungen kann der Preis abweichen. Es gilt der Preis, den dir der Store vor dem Kauf zeigt. Was schon da ist, kannst du immer ohne Kauf weiter nutzen."
+            "Einen kompletten Fall kannst du kostenlos ausprobieren, vom Anlegen bis zum unterschriebenen PDF. Den Entwurf darfst du verwerfen und neu beginnen. Verbraucht ist der kostenlose Fall erst mit dem ersten fertigen Bericht. Für weitere Fälle kaufst du einmal die Vollversion für 9,99 €, es ist kein Abo. In anderen Ländern und Währungen kann der Preis abweichen. Es gilt der Preis, den dir der Store vor dem Kauf zeigt. Was schon da ist, kannst du immer ohne Kauf weiter nutzen."
           ],
           [
             "Brauche ich für die Rückgabe die Vollversion?",
@@ -215,7 +217,13 @@
           ]
         ]
       ]
-    ]
+    ],
+    "sprung": {
+      "titel": "Hilfe zu",
+      "kauf": "Kauf",
+      "sicherung": "Sicherung",
+      "kontakt": "Kontakt"
+    }
   },
   "ort": "de_DE",
   "zumInhalt": "Zum Inhalt",

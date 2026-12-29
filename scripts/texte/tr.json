@@ -94,7 +94,8 @@
           [
             "Oluşturmadan imzalı PDF’ye kadar",
             "Fotoğraflar, görevler ve düzeltmelerle",
-            "Mevcut olanı her zaman kullanmaya devam edebilirsiniz"
+            "Mevcut olanı her zaman kullanmaya devam edebilirsiniz",
+            "Ancak ilk tamamlanan raporla sayılır"
           ]
         ],
         [
@@ -108,7 +109,8 @@
         ]
       ],
       "hinweis": "Diğer ülkelerde ve para birimlerinde fiyat farklı olabilir. Mağazanın satın almadan önce gösterdiği fiyat geçerlidir."
-    }
+    },
+    "preisOrt": "Diğer ülkelerde mağazanın gösterdiği fiyat geçerlidir."
   },
   "support": {
     "titel": "FactNote destek",
@@ -199,7 +201,7 @@
         [
           [
             "FactNote ne kadar?",
-            "Bir dosyanın tamamını, oluşturmadan imzalı PDF’ye kadar ücretsiz deneyebilirsiniz. Sonraki dosyalar için tam sürümü bir kez 9,99 € karşılığında satın alırsınız, abonelik değildir. Diğer ülkelerde ve para birimlerinde fiyat farklı olabilir. Mağazanın satın almadan önce gösterdiği fiyat geçerlidir. Mevcut olan her şeyi satın alma yapmadan her zaman kullanmaya devam edebilirsiniz."
+            "Bir dosyanın tamamını, oluşturmadan imzalı PDF’ye kadar ücretsiz deneyebilirsiniz. Taslağı silip yeniden başlayabilirsiniz. Ücretsiz dosya ancak ilk tamamlanan raporla kullanılmış sayılır. Sonraki dosyalar için tam sürümü bir kez 9,99 € karşılığında satın alırsınız, abonelik değildir. Diğer ülkelerde ve para birimlerinde fiyat farklı olabilir. Mağazanın satın almadan önce gösterdiği fiyat geçerlidir. Mevcut olan her şeyi satın alma yapmadan her zaman kullanmaya devam edebilirsiniz."
           ],
           [
             "İade için tam sürüm gerekli mi?",
@@ -215,7 +217,13 @@
           ]
         ]
       ]
-    ]
+    ],
+    "sprung": {
+      "titel": "Yardım",
+      "kauf": "Satın alma",
+      "sicherung": "Yedek",
+      "kontakt": "İletişim"
+    }
   },
   "ort": "tr_TR",
   "zumInhalt": "İçeriğe geç",

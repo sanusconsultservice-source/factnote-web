@@ -129,7 +129,7 @@ const start = (t, w, link, sprache) => {
     <div class="ansage">
       <h1>${s.h1}</h1>
       <p class="lead">${s.lead}</p>
-      <p class="preiszeile">${s.preisZeile}</p>
+      <p class="preiszeile">${s.preisZeile} <span>${s.preisOrt}</span></p>
       ${stores(t)}
     </div>
     <div class="buehne">
@@ -194,17 +194,21 @@ const start = (t, w, link, sprache) => {
 </section>`;
 };
 
+/** Ziele der Sprunglinks oben auf der Support-Seite, nach Gruppe und Frage. Diese Fragen sind schon geöffnet. */
+const ZIELE = { '1,1': 'sicherung', '3,0': 'kauf' };
+
 const support = (t, w) => {
   const s = t.support;
   const kontakt = `
-    <p>${s.email}: ${verlinkt(ANBIETER.email)}<br>${s.telefon}: ${verlinkt(ANBIETER.telefon)}</p>
+    <p id="kontakt">${s.email}: ${verlinkt(ANBIETER.email)}<br>${s.telefon}: ${verlinkt(ANBIETER.telefon)}</p>
     <address><bdi dir="ltr">${ANBIETER.strasse}, ${ANBIETER.ort}</bdi><br>${s.land}</address>`;
   return `<h1>${s.h1}</h1>
 <p class="lead">${s.lead}</p>
+<p class="hilfe"><span>${s.sprung.titel}</span>${['kauf', 'sicherung', 'kontakt'].map((x) => `<a href="#${x}">${s.sprung[x]}</a>`).join(' ')}</p>
 ${gruender(t, w, kontakt)}
 <p class="klein">${s.hinweis}</p>
 <h2>${s.faqTitel}</h2>
-${s.faq.map(([gruppe, fragen], g) => `<h3>${gruppe}</h3>\n<div class="fragen">${fragen.map(([f, a], i) => `<details${g + i === 0 ? ' open' : ''}><summary>${f}</summary><p>${h(a)}</p></details>`).join('\n')}</div>`).join('\n')}`;
+${s.faq.map(([gruppe, fragen], g) => `<h3>${gruppe}</h3>\n<div class="fragen">${fragen.map(([f, a], i) => `<details${ZIELE[[g, i]] ? ` id="${ZIELE[[g, i]]}" open` : g + i === 0 ? ' open' : ''}><summary>${f}</summary><p>${h(a)}</p></details>`).join('\n')}</div>`).join('\n')}`;
 };
 
 const einsetzen = (s) => s.replace(/\{(\w+)\}/g, (ganz, k) => ({ app: APP_NAME, name: APP_NAME, ...ANBIETER })[k] ?? ganz);

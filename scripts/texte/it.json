@@ -94,7 +94,8 @@
           [
             "Dalla creazione al PDF firmato",
             "Con foto, attività e correzioni",
-            "Ciò che esiste già puoi sempre continuare a usarlo"
+            "Ciò che esiste già puoi sempre continuare a usarlo",
+            "Conta solo dal primo rapporto concluso"
           ]
         ],
         [
@@ -108,7 +109,8 @@
         ]
       ],
       "hinweis": "In altri Paesi e valute il prezzo può essere diverso. Vale il prezzo che lo store ti mostra prima dell’acquisto."
-    }
+    },
+    "preisOrt": "Negli altri Paesi vale il prezzo che ti mostra lo store."
   },
   "support": {
     "titel": "Assistenza FactNote",
@@ -199,7 +201,7 @@
         [
           [
             "Quanto costa FactNote?",
-            "Puoi provare gratis una pratica completa, dalla creazione al PDF firmato. Per altre pratiche acquisti una sola volta la versione completa a 9,99 €, non è un abbonamento. In altri Paesi e valute il prezzo può essere diverso. Vale il prezzo che lo store ti mostra prima dell’acquisto. Ciò che esiste già puoi sempre continuare a usarlo senza acquistare nulla."
+            "Puoi provare gratis una pratica completa, dalla creazione al PDF firmato. Puoi scartare la bozza e ricominciare. La pratica gratuita è utilizzata solo con il primo rapporto concluso. Per altre pratiche acquisti una sola volta la versione completa a 9,99 €, non è un abbonamento. In altri Paesi e valute il prezzo può essere diverso. Vale il prezzo che lo store ti mostra prima dell’acquisto. Ciò che esiste già puoi sempre continuare a usarlo senza acquistare nulla."
           ],
           [
             "Mi serve la versione completa per una riconsegna?",
@@ -215,7 +217,13 @@
           ]
         ]
       ]
-    ]
+    ],
+    "sprung": {
+      "titel": "Aiuto su",
+      "kauf": "Acquisto",
+      "sicherung": "Backup",
+      "kontakt": "Contatti"
+    }
   },
   "ort": "it_IT",
   "zumInhalt": "Vai al contenuto",

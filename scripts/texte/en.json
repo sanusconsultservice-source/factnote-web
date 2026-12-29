@@ -94,7 +94,8 @@
           [
             "From creating it to the signed PDF",
             "With photos, tasks and corrections",
-            "You can always keep using what is there"
+            "You can always keep using what is there",
+            "Only counts once the first report is completed"
           ]
         ],
         [
@@ -108,7 +109,8 @@
         ]
       ],
       "hinweis": "The price may differ in other countries and currencies. The price the store shows you before you buy applies."
-    }
+    },
+    "preisOrt": "In other countries, the price shown in your store applies."
   },
   "support": {
     "titel": "FactNote support",
@@ -199,7 +201,7 @@
         [
           [
             "What does FactNote cost?",
-            "You can try one complete case free of charge, from creating it to the signed PDF. For further cases, you buy the full version once for €9.99. It is not a subscription. The price may differ in other countries and currencies. The price the store shows you before you buy applies. You can always keep using what is already there without buying anything."
+            "You can try one complete case free of charge, from creating it to the signed PDF. You can discard the draft and start again. The free case is used up only with the first completed report. For further cases, you buy the full version once for €9.99. It is not a subscription. The price may differ in other countries and currencies. The price the store shows you before you buy applies. You can always keep using what is already there without buying anything."
           ],
           [
             "Do I need the full version for a return?",
@@ -215,7 +217,13 @@
           ]
         ]
       ]
-    ]
+    ],
+    "sprung": {
+      "titel": "Help with",
+      "kauf": "Purchase",
+      "sicherung": "Backup",
+      "kontakt": "Contact"
+    }
   },
   "ort": "en_GB",
   "zumInhalt": "Skip to content",
