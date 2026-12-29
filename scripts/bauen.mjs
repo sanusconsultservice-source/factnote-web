@@ -105,7 +105,7 @@ ${inhalt(t, w, link, sprache)}
 
 const stores = (t) => {
   const { apple, google } = STORES;
-  if (!apple && !google) return `<p class="bald"><strong>${t.start.bald}</strong><span>${t.start.baldText}</span></p>`;
+  if (!apple && !google) return `<p class="geraete">${t.start.geraete}</p>`;
   return `<p class="stores">${apple && `<a href="${apple}" rel="noopener">${t.storeApple}</a>`}${google && `<a href="${google}" rel="noopener">${t.storeGoogle}</a>`}</p>`;
 };
 

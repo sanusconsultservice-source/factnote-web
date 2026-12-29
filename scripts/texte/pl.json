@@ -6,8 +6,7 @@
     "beschreibung": "Udokumentuj lokal, pojazd lub szkodę punkt po punkcie ze zdjęciami, podpisz na telefonie i przekaż jako PDF. Bez konta, dane zostają na Twoim urządzeniu.",
     "h1": "Zapisz, jak wszystko wyglądało przy przekazaniu",
     "lead": "Obejdź z telefonem lokal lub pojazd, sfotografuj to, co zwraca uwagę, i zbierz podpisy. Na koniec masz gotowy raport PDF.",
-    "bald": "Wkrótce na iPhone’a i Androida",
-    "baldText": "Jeszcze niedostępna. Gdy się pojawi, znajdziesz tu linki do App Store i Google Play.",
+    "geraete": "Na iPhone’a i Androida",
     "bilder": {
       "punkt": "Punkt „Podłoga” w aplikacji, oznaczony jako usterka, z obserwacją i dwoma zdjęciami",
       "seite": "Strona raportu PDF z tymi samymi zdjęciami",
@@ -170,10 +169,6 @@
       [
         "Aplikacja",
         [
-          [
-            "Kiedy pojawi się FactNote?",
-            "FactNote pojawi się wkrótce na iPhone’a i Androida. Gdy aplikacja będzie dostępna, linki do sklepów znajdziesz na stronie głównej."
-          ],
           [
             "Na jakich urządzeniach działa FactNote?",
             "Na iPhonie i iPadzie od iOS 16 oraz na urządzeniach z Androidem od wersji 8. Sprawy nie są automatycznie synchronizowane między urządzeniami."

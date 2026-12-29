@@ -6,8 +6,7 @@
     "beschreibung": "Registre um imóvel, um veículo ou um dano item por item com fotos, assine no celular e compartilhe em PDF. Sem conta, seus dados ficam no seu aparelho.",
     "h1": "Registre como tudo estava na entrega",
     "lead": "Percorra o imóvel ou o veículo com o celular, fotografe o que chama a atenção e peça a assinatura de todos. No final, o relatório em PDF está pronto.",
-    "bald": "Em preparação para iPhone e Android",
-    "baldText": "Ainda não disponível. Assim que estiver, os links para a App Store e o Google Play aparecerão aqui.",
+    "geraete": "Para iPhone e Android",
     "bilder": {
       "punkt": "Item “Piso” no aplicativo, marcado com irregularidade, com uma observação e duas fotos",
       "seite": "Página do relatório em PDF com as mesmas fotos",
@@ -170,10 +169,6 @@
       [
         "Aplicativo",
         [
-          [
-            "Quando o FactNote será lançado?",
-            "O FactNote está em preparação para iPhone e Android. Assim que o app estiver disponível, você encontrará os links para as lojas na página inicial."
-          ],
           [
             "Em quais aparelhos o FactNote funciona?",
             "No iPhone e iPad com iOS 16 ou posterior e em aparelhos Android com Android 8 ou posterior. Seus casos não são sincronizados automaticamente entre aparelhos."

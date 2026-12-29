@@ -6,8 +6,7 @@
     "beschreibung": "Wohnung, Fahrzeug oder Schaden Punkt für Punkt mit Fotos festhalten, auf dem Handy unterschreiben und als PDF weitergeben. Ohne Konto, die Daten bleiben auf deinem Gerät.",
     "h1": "Halte fest, wie es bei der Übergabe aussah",
     "lead": "Geh mit dem Handy durch Wohnung oder Fahrzeug, fotografiere, was auffällt, und lass alle unterschreiben. Am Ende hast du einen fertigen PDF-Bericht.",
-    "bald": "In Vorbereitung für iPhone und Android",
-    "baldText": "Noch nicht erhältlich. Sobald es so weit ist, stehen hier die Links zum App Store und zu Google Play.",
+    "geraete": "Für iPhone und Android",
     "bilder": {
       "punkt": "Prüfpunkt Boden in der App, als auffällig markiert, mit Beobachtung und zwei Fotos",
       "seite": "Seite aus dem PDF-Bericht mit denselben Fotos",
@@ -170,10 +169,6 @@
       [
         "App",
         [
-          [
-            "Wann erscheint FactNote?",
-            "FactNote ist in Vorbereitung für iPhone und Android. Sobald die App erhältlich ist, findest du die Links zu den Stores auf der Startseite."
-          ],
           [
             "Auf welchen Geräten läuft FactNote?",
             "Auf iPhone und iPad ab iOS 16 und auf Android-Geräten ab Android 8. Deine Fälle werden nicht automatisch zwischen Geräten abgeglichen."

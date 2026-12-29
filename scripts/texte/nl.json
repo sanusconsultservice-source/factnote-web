@@ -6,8 +6,7 @@
     "beschreibung": "Leg een woning, voertuig of schade punt voor punt vast met foto’s, onderteken op je telefoon en deel het als pdf. Zonder account, je gegevens blijven op je apparaat.",
     "h1": "Leg vast hoe het er bij de overdracht uitzag",
     "lead": "Loop met je telefoon door de woning of om het voertuig, fotografeer wat opvalt en laat iedereen tekenen. Daarna heb je een kant-en-klaar pdf-rapport.",
-    "bald": "Binnenkort voor iPhone en Android",
-    "baldText": "Nog niet verkrijgbaar. Zodra het zover is, vind je hier de links naar de App Store en Google Play.",
+    "geraete": "Voor iPhone en Android",
     "bilder": {
       "punkt": "Controlepunt Vloer in de app, gemarkeerd met een gebrek, met een waarneming en twee foto’s",
       "seite": "Pagina uit het pdf-rapport met dezelfde foto’s",
@@ -170,10 +169,6 @@
       [
         "App",
         [
-          [
-            "Wanneer verschijnt FactNote?",
-            "FactNote komt binnenkort naar iPhone en Android. Zodra de app verkrijgbaar is, vind je de links naar de stores op de startpagina."
-          ],
           [
             "Op welke apparaten werkt FactNote?",
             "Op iPhone en iPad vanaf iOS 16 en op Android-apparaten vanaf Android 8. Je dossiers worden niet automatisch tussen apparaten gesynchroniseerd."

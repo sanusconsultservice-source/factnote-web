@@ -6,8 +6,7 @@
     "beschreibung": "Documenta una vivienda, un vehículo o un daño punto por punto con fotos, firma en el móvil y compártelo en PDF. Sin cuenta, tus datos se quedan en tu dispositivo.",
     "h1": "Deja constancia de cómo estaba todo en la entrega",
     "lead": "Recorre la vivienda o el vehículo con el móvil, fotografía lo que llame la atención y pide a todos que firmen. Al final tienes un informe PDF listo.",
-    "bald": "En preparación para iPhone y Android",
-    "baldText": "Aún no está disponible. Cuando lo esté, aquí encontrarás los enlaces al App Store y a Google Play.",
+    "geraete": "Para iPhone y Android",
     "bilder": {
       "punkt": "Punto «Suelo» en la aplicación, marcado con incidencia, con una observación y dos fotos",
       "seite": "Página del informe PDF con las mismas fotos",
@@ -170,10 +169,6 @@
       [
         "Aplicación",
         [
-          [
-            "¿Cuándo sale FactNote?",
-            "FactNote está en preparación para iPhone y Android. Cuando la app esté disponible, encontrarás los enlaces a las tiendas en la página de inicio."
-          ],
           [
             "¿En qué dispositivos funciona FactNote?",
             "En iPhone y iPad con iOS 16 o posterior y en dispositivos Android con Android 8 o posterior. Tus casos no se sincronizan automáticamente entre dispositivos."

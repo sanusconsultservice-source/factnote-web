@@ -6,8 +6,7 @@
     "beschreibung": "Konutu, aracı veya hasarı madde madde fotoğraflarla kaydedin, telefonda imzalayın ve PDF olarak paylaşın. Hesap yok, verileriniz cihazınızda kalır.",
     "h1": "Teslimde her şeyin nasıl göründüğünü kaydedin",
     "lead": "Telefonunuzla konutu veya aracı dolaşın, dikkat çekenlerin fotoğrafını çekin ve herkese imzalatın. Sonunda hazır bir PDF raporunuz olur.",
-    "bald": "iPhone ve Android için hazırlanıyor",
-    "baldText": "Henüz mevcut değil. Hazır olduğunda App Store ve Google Play bağlantılarını burada bulacaksınız.",
+    "geraete": "iPhone ve Android için",
     "bilder": {
       "punkt": "Uygulamada sorun var olarak işaretlenmiş Zemin maddesi, bir gözlem ve iki fotoğrafla",
       "seite": "PDF raporundan aynı fotoğrafların bulunduğu sayfa",
@@ -170,10 +169,6 @@
       [
         "Uygulama",
         [
-          [
-            "FactNote ne zaman çıkacak?",
-            "FactNote, iPhone ve Android için hazırlanıyor. Uygulama hazır olduğunda mağaza bağlantılarını ana sayfada bulacaksınız."
-          ],
           [
             "FactNote hangi cihazlarda çalışır?",
             "iOS 16 ve üzeri iPhone ve iPad’lerde, Android 8 ve üzeri Android cihazlarda çalışır. Dosyalarınız cihazlar arasında otomatik olarak eşitlenmez."

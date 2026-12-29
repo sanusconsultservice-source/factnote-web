@@ -6,8 +6,7 @@
     "beschreibung": "Record a home, a vehicle or damage point by point with photos, sign on your phone and share it as a PDF. No account, your data stays on your device.",
     "h1": "Record what it looked like at the handover",
     "lead": "Walk through a home or around a vehicle with your phone, photograph what stands out and have everyone sign. You end up with a finished PDF report.",
-    "bald": "Coming to iPhone and Android",
-    "baldText": "Not available yet. As soon as it is, you will find the links to the App Store and Google Play here.",
+    "geraete": "For iPhone and Android",
     "bilder": {
       "punkt": "The Floor item in the app, marked as an issue, with an observation and two photos",
       "seite": "Page from the PDF report with the same photos",
@@ -170,10 +169,6 @@
       [
         "App",
         [
-          [
-            "When will FactNote be released?",
-            "FactNote is coming to iPhone and Android. As soon as the app is available, you will find the links to the stores on the home page."
-          ],
           [
             "Which devices does FactNote run on?",
             "On iPhone and iPad with iOS 16 or later and on Android devices with Android 8 or later. Your cases are not synced automatically between devices."

@@ -76,9 +76,7 @@ main > section { padding-block: 88px; }
 .ansage { padding-block: 72px 80px; align-self: center; }
 .lead { font-size: clamp(18px, 2vw, 20px); color: var(--leise); margin: 20px 0 30px; max-width: 32em; }
 .auftakt .lead { color: var(--marine-leise); }
-.bald { margin: 0; padding-top: 18px; border-top: 1px solid #ffffff40; }
-.bald strong { display: block; color: var(--hellblau); }
-.bald span { font-size: 15px; color: var(--marine-leise); }
+.geraete { margin: 0; padding-top: 18px; border-top: 1px solid #ffffff40; font-weight: 600; color: var(--hellblau); }
 .stores { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; }
 .stores a { padding: 12px 18px; border-radius: 12px; background: #fff; color: #17365d; font-weight: 600; text-decoration: none; }
 .preiszeile { margin: -12px 0 26px; font-weight: 600; }

@@ -6,8 +6,7 @@
     "beschreibung": "Consignez un logement, un véhicule ou un dommage point par point avec photos, signez sur le téléphone et partagez le PDF. Sans compte, vos données restent sur votre appareil.",
     "h1": "Gardez une trace de l’état des lieux",
     "lead": "Parcourez le logement ou le véhicule avec votre téléphone, photographiez ce qui se remarque et faites signer tout le monde. À la fin, votre rapport PDF est prêt.",
-    "bald": "En préparation pour iPhone et Android",
-    "baldText": "Pas encore disponible. Dès que ce sera le cas, vous trouverez ici les liens vers l’App Store et Google Play.",
+    "geraete": "Pour iPhone et Android",
     "bilder": {
       "punkt": "Point « Sol » dans l’application, marqué comme anomalie, avec une observation et deux photos",
       "seite": "Page du rapport PDF avec les mêmes photos",
@@ -170,10 +169,6 @@
       [
         "Application",
         [
-          [
-            "Quand FactNote sortira-t-elle ?",
-            "FactNote est en préparation pour iPhone et Android. Dès que l’app sera disponible, vous trouverez les liens vers les stores sur la page d’accueil."
-          ],
           [
             "Sur quels appareils FactNote fonctionne-t-elle ?",
             "Sur iPhone et iPad à partir d’iOS 16 et sur les appareils Android à partir d’Android 8. Vos dossiers ne sont pas synchronisés automatiquement entre les appareils."

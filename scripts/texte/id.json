@@ -6,8 +6,7 @@
     "beschreibung": "Catat hunian, kendaraan, atau kerusakan butir demi butir dengan foto, tanda tangani di ponsel, dan bagikan sebagai PDF. Tanpa akun, data Anda tetap di perangkat Anda.",
     "h1": "Catat bagaimana keadaannya saat serah terima",
     "lead": "Telusuri hunian atau kendaraan dengan ponsel, potret yang perlu diperhatikan, dan minta semua pihak menandatangani. Hasilnya laporan PDF yang siap pakai.",
-    "bald": "Segera hadir untuk iPhone dan Android",
-    "baldText": "Belum tersedia. Begitu tersedia, tautan App Store dan Google Play akan ada di sini.",
+    "geraete": "Untuk iPhone dan Android",
     "bilder": {
       "punkt": "Butir Lantai di aplikasi, ditandai ada masalah, dengan satu pengamatan dan dua foto",
       "seite": "Halaman laporan PDF dengan foto yang sama",
@@ -170,10 +169,6 @@
       [
         "Aplikasi",
         [
-          [
-            "Kapan FactNote terbit?",
-            "FactNote segera hadir untuk iPhone dan Android. Begitu aplikasi tersedia, tautan ke toko ada di halaman awal."
-          ],
           [
             "FactNote berjalan di perangkat apa saja?",
             "Di iPhone dan iPad dengan iOS 16 atau lebih baru, dan di perangkat Android dengan Android 8 atau lebih baru. Kasus Anda tidak disinkronkan otomatis antarperangkat."

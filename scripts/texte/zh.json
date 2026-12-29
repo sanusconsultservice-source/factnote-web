@@ -6,8 +6,7 @@
     "beschreibung": "逐项拍照记录房屋、车辆或损坏，在手机上签名，并以 PDF 分享。无需账户，数据保留在你的设备上。",
     "h1": "记录交接时的状况",
     "lead": "带着手机查看房屋或车辆，拍下有异常的地方，请各方签名。最后你会得到一份完整的 PDF 报告。",
-    "bald": "即将登陆 iPhone 和 Android",
-    "baldText": "目前尚未上架。上架后，这里会提供 App Store 和 Google Play 的链接。",
+    "geraete": "适用于 iPhone 和 Android",
     "bilder": {
       "punkt": "应用中的检查项“地面”，标记为有异常，附有观察记录和两张照片",
       "seite": "PDF 报告中的一页，包含相同的照片",
@@ -170,10 +169,6 @@
       [
         "应用",
         [
-          [
-            "FactNote 什么时候上架？",
-            "FactNote 即将登陆 iPhone 和 Android。应用上架后，首页会提供商店链接。"
-          ],
           [
             "FactNote 支持哪些设备？",
             "支持 iOS 16 或更高版本的 iPhone 和 iPad，以及 Android 8 或更高版本的 Android 设备。案件不会在设备之间自动同步。"
