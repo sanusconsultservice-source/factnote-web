@@ -1,0 +1,270 @@
+{
+  "name": "Türkçe",
+  "untertitel": "PDF olarak teslim ve hasar",
+  "start": {
+    "titel": "FactNote: teslimleri ve hasarları fotoğraflarla kaydedin",
+    "beschreibung": "Konutu, aracı veya hasarı madde madde fotoğraflarla kaydedin, telefonda imzalayın ve PDF olarak paylaşın. Hesap yok, verileriniz cihazınızda kalır.",
+    "h1": "Teslimde her şeyin nasıl göründüğünü kaydedin",
+    "lead": "Telefonunuzla konutu veya aracı dolaşın, dikkat çekenlerin fotoğrafını çekin ve herkese imzalatın. Sonunda hazır bir PDF raporunuz olur.",
+    "bald": "iPhone ve Android için hazırlanıyor",
+    "baldText": "Henüz mevcut değil. Hazır olduğunda App Store ve Google Play bağlantılarını burada bulacaksınız.",
+    "bilder": {
+      "punkt": "Uygulamada sorun var olarak işaretlenmiş Zemin maddesi, bir gözlem ve iki fotoğrafla",
+      "seite": "PDF raporundan aynı fotoğrafların bulunduğu sayfa",
+      "unterschrift": "Uygulamada parmakla imza",
+      "bericht": "Uygulamada tamamlanmış rapor",
+      "vergleich": "Uygulamada iade: önceki çatlak, bugün değişmemiş olarak kaydedilmiş",
+      "raum": "Uygulamada mutfağın kontrol maddeleri, zemin sorun var olarak işaretli"
+    },
+    "bilderHinweis": "Görüntüler uygulamadandır. Tüm adlar, yerler ve fotoğraflar kurgudur.",
+    "wegTitel": "Gezintiden rapora",
+    "weg": [
+      [
+        "Kaydedin",
+        "Odalar, kontrol maddeleri, sayaçlar ve anahtarlar hazırdır. Sorunsuz olanlara dokunur, dikkat çekenlerin fotoğrafını çekersiniz."
+      ],
+      [
+        "İmzalayın",
+        "Herkes parmakla imzalamadan önce raporu görür. Sonrasında bu sürüm değişmez."
+      ],
+      [
+        "Paylaşın",
+        "PDF’yi e-posta veya mesajla gönderin. Düzeltme yeni bir sürüm olur, eskisi saklanır."
+      ]
+    ],
+    "vorlagenTitel": "Kullanıma hazır üç şablon",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Konut",
+        "Oda oda, sayaç değerleri ve anahtarlarla. Giriş, çıkış ve mülk yönetimi için."
+      ],
+      [
+        "fahrzeug",
+        "Araç",
+        "Dış, iç, kilometre, depo veya batarya ve aksesuarlar. Kiralama, satış ve şirket araçları için."
+      ],
+      [
+        "schaden",
+        "Hasar",
+        "Ne görülüyordu, kim ne diyor, ne yapıldı? Her kaydın kendi saati ve kendi fotoğrafları vardır."
+      ]
+    ],
+    "vergleichTitel": "İadede önceki ve bugünkü durumu görün",
+    "vergleichText": "İadeyi ilk teslimden başlatın. FactNote her maddede o zaman ne kaydedildiğini fotoğraflarla birlikte gösterir. Siz neyin aynı kaldığını ve neyin değiştiğini kaydedersiniz, rapor ikisini yan yana koyar.",
+    "kannTitel": "Başka neler var",
+    "kann": [
+      [
+        "Onarım özeti",
+        "Onarımı yapacak kişiye yalnızca gerekli yerleri ve fotoğrafları imzasız olarak verirsiniz."
+      ],
+      [
+        "Görevler ve randevular",
+        "İlgili kişi ve tarih içeren görevler oluşturun ve daha sonra yeniden kontrol edin. İsterseniz telefonunuz size hatırlatır."
+      ],
+      [
+        "Kendi şablonlarınız",
+        "Sık kullandığınız odaları ve kontrol noktalarını bir sonraki dosya için şablon olarak kaydedin."
+      ],
+      [
+        "Yedek ve uygulama kilidi",
+        "Dosyalarınızı parolanızla şifrelenen bir yedeğe kaydedin ve uygulamayı yüzünüz, parmak iziniz veya cihaz şifrenizle kilitleyin."
+      ],
+      [
+        "15 dil",
+        "Uygulama ve rapor farklı dillerde olabilir. Böylece karşı taraf okuyabileceği bir rapor alır."
+      ],
+      [
+        "Tarafsız ifade",
+        "FactNote görüneni ve kimin ne dediğini kaydeder. Uygulama neden, kusur veya sorumluluk hakkında değerlendirme yapmaz."
+      ]
+    ],
+    "datenTitel": "Dosyalarınız cihazınızda kalır",
+    "datenText": "Hesap yok, bize ait sunucu yok, reklam yok, izleme yok. Girdiklerinizi göremeyiz. Uygulama yalnızca sizin paylaştığınızı veya yedeklediğinizi dışarı aktarır.",
+    "datenLink": "Gizlilik politikasını okuyun",
+    "gruenderTitel": "Arkasında kim var",
+    "mehr": "Sık sorulan sorular ve iletişim",
+    "preisZeile": "İlk dosya ücretsiz. Tam sürüm bir kez 9,99 €, abonelik yok.",
+    "preis": {
+      "titel": "Önce deneyin, sonra bir kez satın alın",
+      "karten": [
+        [
+          "İlk dosya",
+          "ücretsiz",
+          [
+            "Oluşturmadan imzalı PDF’ye kadar",
+            "Fotoğraflar, görevler ve düzeltmelerle",
+            "Mevcut olanı her zaman kullanmaya devam edebilirsiniz"
+          ]
+        ],
+        [
+          "Tam sürüm",
+          "bir kez 9,99 €",
+          [
+            "İstediğiniz kadar yeni dosya",
+            "Karşılaştırmalı iade ve sonraki kontroller dahil",
+            "Abonelik yok"
+          ]
+        ]
+      ],
+      "hinweis": "Diğer ülkelerde ve para birimlerinde fiyat farklı olabilir. Mağazanın satın almadan önce gösterdiği fiyat geçerlidir."
+    }
+  },
+  "support": {
+    "titel": "FactNote destek",
+    "beschreibung": "FactNote yardımı: sık sorulan sorular ve iletişim.",
+    "h1": "Destek",
+    "lead": "Sık sorulan soruların yanıtlarını burada bulabilirsiniz. Sorunuz burada yoksa bize yazın.",
+    "rolle": "Kurucu · Sanus Consult",
+    "motivation": "Teslimleri kolaylaştırmak istiyorum: durumu birlikte görmek, fotoğraflarla kaydetmek, hemen yerinde imzalamak ve PDF olarak iletmek. Böylece iki taraf da sonradan nasıl olduğuna bakabilir. En baştan adil.",
+    "email": "E-posta",
+    "telefon": "Telefon",
+    "land": "Almanya",
+    "hinweis": "Bir hata olduğunda cihaz modeliniz, işletim sisteminin sürümü ve hatanın ne zaman ortaya çıktığına dair kısa bir açıklama bize yardımcı olur. Lütfen bize dosyalarınızdan rapor veya fotoğraf göndermeyin.",
+    "faqTitel": "Sık sorulan sorular",
+    "faq": [
+      [
+        "Rapor ve imza",
+        [
+          [
+            "İmzalanmış bir raporu değiştirebilir miyim?",
+            "İmzalanan sürüm olduğu gibi kalır. “Düzelt” ile herkesin yeniden imzalayacağı yeni bir sürüm oluşturursunuz. Önceki sürümü açmaya devam edebilirsiniz."
+          ],
+          [
+            "Biri imzalamak istemezse ne olur?",
+            "Raporu yine de tamamlayabilirsiniz. Uygulama önce kimin imzasının eksik olduğunu gösterir."
+          ],
+          [
+            "Rapor kanıt sayılır mı?",
+            "Bunun sözünü veremeyiz. FactNote bilgileri ve fotoğrafları kaydeder, hukuki danışmanlığın veya bilirkişi raporunun yerini tutmaz. Ekrandaki imza nitelikli elektronik imza değildir."
+          ]
+        ]
+      ],
+      [
+        "Veriler",
+        [
+          [
+            "Dosyalarım nerede saklanıyor?",
+            "Cihazınızda. Hesap ve bize ait sunucu yoktur. iPhone’da cihazınızın iCloud yedeği uygulamanın verilerini içerebilir."
+          ],
+          [
+            "Telefonumu kaybedersem ne olur?",
+            "Bir yedekle dosyalarınızı yeni bir cihaza taşırsınız. “Ayarlar” bölümünde düzenli olarak yedek oluşturun ve telefonunuzun dışında, örneğin bilgisayarda saklayın. Yedek yoksa dosyalarınız kaybolabilir."
+          ],
+          [
+            "Yedeğin parolasını unutursam ne olur?",
+            "O zaman yedek bir daha açılamaz. Uygulama parolayı saklamaz, biz de sıfırlayamayız. Dosyalarınız hâlâ telefondaysa yeni bir yedek oluşturun."
+          ],
+          [
+            "Uygulama kilidi neyi korur?",
+            "Telefonunuzun kilidi açıkken bile başkalarının FactNote’u açmasını engeller. Verilerinizi şifrelemez. Bu nedenle telefonunuzu da bir şifreyle koruyun."
+          ],
+          [
+            "Fotoğraflarda çekim yeri var mı?",
+            "Paylaştıklarınızda yoktur. Rapor, özet ve fotoğraf seçimi bu bilgiyi içermeyen, yeniden çizilmiş kopyalar içerir. Cihazınızdaki özgün fotoğraf bu bilgiyi içerebilir."
+          ]
+        ]
+      ],
+      [
+        "Uygulama",
+        [
+          [
+            "FactNote ne zaman çıkacak?",
+            "FactNote, iPhone ve Android için hazırlanıyor. Uygulama hazır olduğunda mağaza bağlantılarını ana sayfada bulacaksınız."
+          ],
+          [
+            "FactNote hangi cihazlarda çalışır?",
+            "iOS 16 ve üzeri iPhone ve iPad’lerde, Android 8 ve üzeri Android cihazlarda çalışır. Dosyalarınız cihazlar arasında otomatik olarak eşitlenmez."
+          ],
+          [
+            "Diğer kişinin de uygulamaya ihtiyacı var mı?",
+            "Hayır. Sizin telefonunuzda imzalar ve raporu PDF olarak alır, örneğin e-postayla."
+          ],
+          [
+            "FactNote’u iş için kullanabilir miyim?",
+            "Evet, örneğin kiralama, mülk yönetimi veya araç kiralama için. Mesleki kullanımda veri koruma hukukundan doğan yükümlülükleri de yerine getirmeniz gerekir."
+          ],
+          [
+            "İnternet gerekli mi?",
+            "Hayır. Kaydetme, imzalama ve rapor oluşturma çevrimdışı çalışır. Göndermek ve tam sürümü satın almak için bağlantı gerekir."
+          ],
+          [
+            "Hangi diller var?",
+            "Türkçe, Almanca, İngilizce, İspanyolca, Fransızca, Portekizce, İtalyanca, Felemenkçe, Lehçe, Rusça, Endonezce, Çince, Japonca, Hintçe ve Arapça."
+          ]
+        ]
+      ],
+      [
+        "Ücretsiz deneme ve tam sürüm",
+        [
+          [
+            "FactNote ne kadar?",
+            "Bir dosyanın tamamını, oluşturmadan imzalı PDF’ye kadar ücretsiz deneyebilirsiniz. Sonraki dosyalar için tam sürümü bir kez 9,99 € karşılığında satın alırsınız, abonelik değildir. Diğer ülkelerde ve para birimlerinde fiyat farklı olabilir. Mağazanın satın almadan önce gösterdiği fiyat geçerlidir. Mevcut olan her şeyi satın alma yapmadan her zaman kullanmaya devam edebilirsiniz."
+          ],
+          [
+            "İade için tam sürüm gerekli mi?",
+            "Evet. İade veya sonraki kontrol, kendi raporu olan yeni bir dosyadır. Tam sürüm olmadan da ilk dosyanızı görüntüleyebilir, düzeltebilir ve paylaşabilirsiniz."
+          ],
+          [
+            "Satın alma yeni bir telefonda da geçerli mi?",
+            "Evet, aynı Apple veya Google hesabıyla. Apple’dan Google’a veya tersine aktarılamaz. Dosyalarınızı yeni telefona bir yedekle taşırsınız. Tam sürüm orada görünmüyorsa “Satın almayı geri yükle” seçeneğine dokunun."
+          ],
+          [
+            "Paramı geri alabilir miyim?",
+            "Bunun için satın aldığınız mağazaya başvurun. Orada sonuç alamazsanız bize yazın. Para iadesinden sonra tam sürüm yeniden kilitlenebilir, mevcut dosyalarınız kullanılabilir kalır. Satın almadaki haklarınız kullanım koşullarında yazar."
+          ]
+        ]
+      ]
+    ]
+  },
+  "ort": "tr_TR",
+  "zumInhalt": "İçeriğe geç",
+  "sprache": "Dil",
+  "menue": "Sayfalar",
+  "nav": {
+    "start": "Ana sayfa",
+    "support": "Destek",
+    "datenschutz": "Gizlilik",
+    "impressum": "Yasal bilgiler",
+    "nutzung": "Koşullar"
+  },
+  "datenschutz": {
+    "titel": "FactNote gizlilik politikası",
+    "beschreibung": "FactNote uygulaması ve bu web sitesi için gizlilik politikası.",
+    "h1": "Gizlilik politikası",
+    "lead": "FactNote uygulaması ve bu web sitesi için geçerlidir."
+  },
+  "impressum": {
+    "titel": "FactNote yasal bilgileri",
+    "beschreibung": "FactNote uygulamasının ve bu web sitesinin yasal bilgileri.",
+    "h1": "Yasal bilgiler",
+    "lead": "FactNote uygulaması ve bu web sitesi için geçerlidir."
+  },
+  "webDatenschutz": {
+    "titel": "Bu web sitesi",
+    "absaetze": [
+      "Web sitesi, GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA şirketinin hizmeti olan GitHub Pages üzerinde barındırılır. Bir sayfa açtığınızda GitHub, günlüklerde teknik olarak gerekli verileri işler; bunlar arasında IP adresiniz, zaman, açılan sayfa, tarayıcı ve işletim sistemi bulunur.",
+      "Bu, web sitesini göstermek ve güvenli biçimde işletmek için gereklidir. Hukuki dayanak, bu konudaki meşru menfaatimizdir (GDPR md. 6 f. 1 bent f). Günlüklerin kapsamı ve saklama süresi üzerinde etkimiz yoktur. Bu sırada veriler ABD’ye aktarılabilir. Ayrıntılar GitHub’ın gizlilik bildiriminde yer alır (docs.github.com/site-policy). GitHub, AB-ABD Veri Gizliliği Çerçevesi (Data Privacy Framework) kapsamında sertifikalıdır; bunun için AB Komisyonunun bir yeterlilik kararı vardır (GDPR m. 45).",
+      "Web sitesi çerez kullanmaz, ziyaretleri ölçmez ve başka sağlayıcılardan yazı tipi, görsel veya betik yüklemez. Ancak başka bir siteye giden bir bağlantıya dokunduğunuzda o sitenin koşulları geçerli olur."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Bağlantılar",
+    "absaetze": [
+      "Bu web sitesi, başka sağlayıcıların sayfalarına bağlantılar içerir. İçeriklerinden bu sağlayıcılar sorumludur. Bağlantıları koyduğumuzda herhangi bir hukuka aykırılık görünmüyordu. Bir ihlal öğrenirsek bağlantıyı kaldırırız."
+    ]
+  },
+  "fehlt": {
+    "titel": "Sayfa bulunamadı",
+    "text": "Bu sayfa yok (veya artık yok).",
+    "link": "Ana sayfaya git"
+  },
+  "storeApple": "FactNote’u App Store’dan indirin",
+  "storeGoogle": "FactNote’u Google Play’den indirin",
+  "nutzung": {
+    "titel": "FactNote kullanım koşulları",
+    "beschreibung": "FactNote uygulamasının kullanım koşulları.",
+    "h1": "Kullanım koşulları",
+    "lead": "FactNote uygulaması için geçerlidir."
+  }
+}

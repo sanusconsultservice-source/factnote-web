@@ -1,0 +1,270 @@
+{
+  "name": "Français",
+  "untertitel": "Remises et dommages en PDF",
+  "start": {
+    "titel": "FactNote : remises et dommages en photos",
+    "beschreibung": "Consignez un logement, un véhicule ou un dommage point par point avec photos, signez sur le téléphone et partagez le PDF. Sans compte, vos données restent sur votre appareil.",
+    "h1": "Gardez une trace de l’état des lieux",
+    "lead": "Parcourez le logement ou le véhicule avec votre téléphone, photographiez ce qui se remarque et faites signer tout le monde. À la fin, votre rapport PDF est prêt.",
+    "bald": "En préparation pour iPhone et Android",
+    "baldText": "Pas encore disponible. Dès que ce sera le cas, vous trouverez ici les liens vers l’App Store et Google Play.",
+    "bilder": {
+      "punkt": "Point « Sol » dans l’application, marqué comme anomalie, avec une observation et deux photos",
+      "seite": "Page du rapport PDF avec les mêmes photos",
+      "unterschrift": "Signature au doigt dans l’application",
+      "bericht": "Rapport terminé dans l’application",
+      "vergleich": "Restitution dans l’application : l’ancienne fissure, notée aujourd’hui comme inchangée",
+      "raum": "Points à vérifier de la cuisine dans l’application, le sol est marqué comme anomalie"
+    },
+    "bilderHinweis": "Images de l’application. Tous les noms, lieux et photos sont fictifs.",
+    "wegTitel": "De la visite au rapport",
+    "weg": [
+      [
+        "Consigner",
+        "Pièces, points à vérifier, compteurs et clés sont déjà prévus. Vous touchez ce qui est en ordre et photographiez ce qui se remarque."
+      ],
+      [
+        "Signer",
+        "Chacun voit le rapport avant de signer au doigt. Ensuite, cette version ne change plus."
+      ],
+      [
+        "Transmettre",
+        "Envoyez le PDF par e-mail ou messagerie. Une correction devient une nouvelle version, l’ancienne est conservée."
+      ]
+    ],
+    "vorlagenTitel": "Trois modèles prêts à l’emploi",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Logement",
+        "Pièce par pièce, avec relevés de compteurs et clés. Pour l’entrée, la sortie et la gestion locative."
+      ],
+      [
+        "fahrzeug",
+        "Véhicule",
+        "Extérieur, intérieur, kilométrage, carburant ou batterie et accessoires. Pour la location, la vente et les véhicules de société."
+      ],
+      [
+        "schaden",
+        "Dommage",
+        "Que voyait-on, qui dit quoi, qu’a-t-on fait ? Chaque entrée a sa propre heure et ses propres photos."
+      ]
+    ],
+    "vergleichTitel": "À la restitution, voyez avant et aujourd’hui",
+    "vergleichText": "Lancez la restitution à partir de la remise d’origine. Pour chaque point, FactNote vous montre ce qui avait été noté, photos comprises. Vous consignez ce qui n’a pas changé et ce qui a changé, et le rapport met les deux en regard.",
+    "kannTitel": "Et aussi",
+    "kann": [
+      [
+        "Extrait pour la réparation",
+        "Ne donnez au réparateur que les endroits et les photos utiles, sans signatures."
+      ],
+      [
+        "Tâches et rendez-vous",
+        "Créez des tâches avec un contact et une échéance, puis contrôlez plus tard. Votre téléphone peut vous les rappeler."
+      ],
+      [
+        "Modèles personnels",
+        "Enregistrez comme modèle les pièces et points de contrôle dont vous avez souvent besoin, pour le prochain dossier."
+      ],
+      [
+        "Sauvegarde et verrouillage",
+        "Sauvegardez vos dossiers dans un fichier chiffré avec votre mot de passe et verrouillez l’application avec votre visage, votre empreinte ou le code de l’appareil."
+      ],
+      [
+        "15 langues",
+        "L’application et le rapport peuvent être dans des langues différentes. Votre interlocuteur reçoit ainsi un rapport qu’il peut lire."
+      ],
+      [
+        "Formulation neutre",
+        "FactNote consigne ce qui est visible et qui dit quoi. L’application ne juge ni la cause, ni la faute, ni la responsabilité."
+      ]
+    ],
+    "datenTitel": "Vos dossiers restent sur votre appareil",
+    "datenText": "Pas de compte, pas de serveur de notre part, pas de publicité, pas de suivi. Nous ne pouvons pas voir vos saisies. L’application ne transmet que ce que vous partagez ou sauvegardez vous-même.",
+    "datenLink": "Lire la politique de confidentialité",
+    "gruenderTitel": "Qui est derrière FactNote",
+    "mehr": "Questions fréquentes et contact",
+    "preisZeile": "Le premier dossier est gratuit. Version complète à 9,99 € en une fois, sans abonnement.",
+    "preis": {
+      "titel": "Essayer d’abord, acheter une seule fois",
+      "karten": [
+        [
+          "Premier dossier",
+          "gratuit",
+          [
+            "De sa création au PDF signé",
+            "Avec photos, tâches et corrections",
+            "Vous pouvez toujours continuer à utiliser ce qui existe"
+          ]
+        ],
+        [
+          "Version complète",
+          "9,99 € en une fois",
+          [
+            "Autant de dossiers supplémentaires que vous voulez",
+            "Y compris les restitutions et contrôles de suivi avec comparaison",
+            "Sans abonnement"
+          ]
+        ]
+      ],
+      "hinweis": "Le prix peut varier dans d’autres pays et devises. Le prix affiché par le store avant l’achat fait foi."
+    }
+  },
+  "support": {
+    "titel": "Assistance FactNote",
+    "beschreibung": "Aide pour FactNote : questions fréquentes et contact.",
+    "h1": "Aide",
+    "lead": "Vous trouverez ici les réponses aux questions fréquentes. Si la vôtre n’y figure pas, écrivez-nous.",
+    "rolle": "Fondateur · Sanus Consult",
+    "motivation": "Je veux simplifier les remises : regarder l’état ensemble, le consigner en photos, signer sur place et transmettre le tout en PDF. Ainsi, les deux parties peuvent vérifier plus tard comment c’était. L’équité dès le départ.",
+    "email": "E-mail",
+    "telefon": "Téléphone",
+    "land": "Allemagne",
+    "hinweis": "En cas d’erreur, indiquez-nous le modèle de votre appareil, la version du système d’exploitation et, en quelques mots, quand elle se produit. Merci de ne pas nous envoyer de rapports ni de photos de vos dossiers.",
+    "faqTitel": "Questions fréquentes",
+    "faq": [
+      [
+        "Rapport et signature",
+        [
+          [
+            "Puis-je encore modifier un rapport signé ?",
+            "La version signée reste telle quelle. Avec « Corriger », vous créez une nouvelle version que tout le monde signe à nouveau. Vous pouvez toujours ouvrir l’ancienne."
+          ],
+          [
+            "Et si quelqu’un ne veut pas signer ?",
+            "Vous pouvez quand même finaliser le rapport. L’application vous montre d’abord quelle signature manque."
+          ],
+          [
+            "Le rapport a-t-il valeur de preuve ?",
+            "Nous ne pouvons pas le garantir. FactNote consigne des informations et des photos et ne remplace ni un conseil juridique ni une expertise. La signature à l’écran n’est pas une signature électronique qualifiée."
+          ]
+        ]
+      ],
+      [
+        "Données",
+        [
+          [
+            "Où sont enregistrés mes dossiers ?",
+            "Sur votre appareil. Il n’y a ni compte ni serveur de notre part. Sur iPhone, la sauvegarde iCloud de votre appareil peut contenir les données de l’application."
+          ],
+          [
+            "Que se passe-t-il si je perds mon téléphone ?",
+            "Une sauvegarde vous permet de transférer vos dossiers sur un nouvel appareil. Créez-en une régulièrement dans « Réglages » et conservez le fichier ailleurs que sur votre téléphone, par exemple sur un ordinateur. Sans sauvegarde, vos dossiers peuvent être perdus."
+          ],
+          [
+            "Et si j’oublie le mot de passe de la sauvegarde ?",
+            "Le fichier ne peut alors plus être ouvert. L’application n’enregistre pas le mot de passe et nous ne pouvons pas le réinitialiser. Si vos dossiers sont encore sur le téléphone, créez une nouvelle sauvegarde."
+          ],
+          [
+            "Que protège le verrouillage de l’application ?",
+            "Il empêche d’autres personnes d’ouvrir FactNote, même si votre téléphone est déverrouillé. Il ne chiffre pas vos données. Protégez donc aussi votre téléphone avec un code."
+          ],
+          [
+            "Les photos contiennent-elles le lieu de prise de vue ?",
+            "Pas dans ce que vous partagez. Le rapport, l’extrait et le choix de photos contiennent des copies redessinées sans cette indication. L’original sur votre appareil peut la contenir."
+          ]
+        ]
+      ],
+      [
+        "Application",
+        [
+          [
+            "Quand FactNote sortira-t-elle ?",
+            "FactNote est en préparation pour iPhone et Android. Dès que l’app sera disponible, vous trouverez les liens vers les stores sur la page d’accueil."
+          ],
+          [
+            "Sur quels appareils FactNote fonctionne-t-elle ?",
+            "Sur iPhone et iPad à partir d’iOS 16 et sur les appareils Android à partir d’Android 8. Vos dossiers ne sont pas synchronisés automatiquement entre les appareils."
+          ],
+          [
+            "L’autre personne a-t-elle aussi besoin de l’app ?",
+            "Non. Elle signe sur votre téléphone et reçoit le rapport en PDF, par exemple par e-mail."
+          ],
+          [
+            "Puis-je utiliser FactNote à titre professionnel ?",
+            "Oui, par exemple pour la location, la gestion immobilière ou la location de véhicules. En cas d’usage professionnel, vous devez aussi respecter les obligations de protection des données."
+          ],
+          [
+            "Ai-je besoin d’Internet ?",
+            "Non. Consigner, signer et créer le rapport fonctionne hors ligne. Il faut une connexion pour l’envoyer et pour acheter la version complète."
+          ],
+          [
+            "Quelles langues sont disponibles ?",
+            "Français, allemand, anglais, espagnol, portugais, italien, néerlandais, polonais, turc, russe, indonésien, chinois, japonais, hindi et arabe."
+          ]
+        ]
+      ],
+      [
+        "Essai gratuit et version complète",
+        [
+          [
+            "Combien coûte FactNote ?",
+            "Vous pouvez essayer gratuitement un dossier complet, de sa création au PDF signé. Pour d’autres dossiers, vous achetez une seule fois la version complète à 9,99 €, ce n’est pas un abonnement. Le prix peut varier dans d’autres pays et devises. Le prix affiché par le store avant l’achat fait foi. Vous pouvez toujours continuer à utiliser ce qui existe déjà, sans rien acheter."
+          ],
+          [
+            "Ai-je besoin de la version complète pour une restitution ?",
+            "Oui. Une restitution ou un contrôle de suivi est un nouveau dossier avec son propre rapport. Sans la version complète, vous pouvez toujours consulter, corriger et partager votre premier dossier."
+          ],
+          [
+            "L’achat est-il valable sur un nouveau téléphone ?",
+            "Oui, avec le même compte Apple ou Google. Il ne peut pas être transféré d’Apple à Google ou inversement. Une sauvegarde vous permet de transférer vos dossiers sur le nouveau téléphone. Si la version complète n’y apparaît pas, touchez « Restaurer l’achat »."
+          ],
+          [
+            "Puis-je être remboursé ?",
+            "Adressez-vous au store où vous avez acheté. Si vous n’y arrivez pas, écrivez-nous. Après un remboursement, la version complète peut être de nouveau verrouillée, mais vos dossiers existants restent utilisables. Vos droits lors de l’achat figurent dans les conditions d’utilisation."
+          ]
+        ]
+      ]
+    ]
+  },
+  "ort": "fr_FR",
+  "zumInhalt": "Aller au contenu",
+  "sprache": "Langue",
+  "menue": "Pages",
+  "nav": {
+    "start": "Accueil",
+    "support": "Aide",
+    "datenschutz": "Confidentialité",
+    "impressum": "Mentions légales",
+    "nutzung": "Conditions"
+  },
+  "datenschutz": {
+    "titel": "Politique de confidentialité de FactNote",
+    "beschreibung": "Politique de confidentialité de l’app FactNote et de ce site web.",
+    "h1": "Politique de confidentialité",
+    "lead": "Elle s’applique à l’app FactNote et à ce site web."
+  },
+  "impressum": {
+    "titel": "Mentions légales de FactNote",
+    "beschreibung": "Mentions légales de l’app FactNote et de ce site web.",
+    "h1": "Mentions légales",
+    "lead": "Elles s’appliquent à l’app FactNote et à ce site web."
+  },
+  "webDatenschutz": {
+    "titel": "Ce site web",
+    "absaetze": [
+      "Le site est hébergé par GitHub Pages, un service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Lorsque vous ouvrez une page, GitHub traite dans des journaux les données techniquement nécessaires, notamment votre adresse IP, l’heure, la page consultée, le navigateur et le système d’exploitation.",
+      "Cela est nécessaire pour afficher le site et l’exploiter en toute sécurité. La base juridique est notre intérêt légitime à cet égard (art. 6, par. 1, point f) RGPD). Nous n’avons aucune influence sur l’étendue des journaux ni sur leur durée de conservation. Des données peuvent alors être transférées aux États-Unis. Vous trouverez plus de détails dans la politique de confidentialité de GitHub (docs.github.com/site-policy). GitHub est certifié selon le cadre de protection des données UE-États-Unis (Data Privacy Framework), qui fait l’objet d’une décision d’adéquation de la Commission européenne (art. 45 RGPD).",
+      "Le site ne dépose aucun cookie, ne mesure pas les visites et ne charge ni polices, ni images, ni scripts d’autres fournisseurs. Ce n’est que lorsque vous touchez un lien vers un site tiers que les conditions de celui-ci s’appliquent."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Liens",
+    "absaetze": [
+      "Ce site contient des liens vers des pages d’autres fournisseurs. Ceux-ci sont responsables de leur contenu. Lorsque nous avons placé ces liens, aucune infraction n’était décelable. Si nous avons connaissance d’une infraction, nous supprimons le lien."
+    ]
+  },
+  "fehlt": {
+    "titel": "Page introuvable",
+    "text": "Cette page n’existe pas ou plus.",
+    "link": "Aller à la page d’accueil"
+  },
+  "storeApple": "Télécharger FactNote dans l’App Store",
+  "storeGoogle": "Télécharger FactNote sur Google Play",
+  "nutzung": {
+    "titel": "Conditions d’utilisation de FactNote",
+    "beschreibung": "Conditions d’utilisation de l’app FactNote.",
+    "h1": "Conditions d’utilisation",
+    "lead": "Elles s’appliquent à l’app FactNote."
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Informations selon le § 5 DDG (loi allemande sur les services numériques)",
+      "absaetze": [
+        "{firma}\nPropriétaire : {inhaber}\n{strasse}\n{ort}\nAllemagne"
+      ]
+    },
+    {
+      "titel": "Contact",
+      "absaetze": [
+        "Téléphone : {telefon}\nE-mail : {email}"
+      ]
+    },
+    {
+      "titel": "TVA",
+      "absaetze": [
+        "Numéro d’identification à la TVA selon le § 27 a de la loi allemande sur la TVA : {ustId}"
+      ]
+    },
+    {
+      "titel": "Responsable du contenu selon le § 18, al. 2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Règlement des litiges de consommation",
+      "absaetze": [
+        "Nous ne sommes pas tenus de participer à une procédure de règlement des litiges devant un organisme de médiation de la consommation et n’y participons pas."
+      ]
+    },
+    {
+      "titel": "Ce que l’app ne fait pas",
+      "absaetze": [
+        "{app} consigne ce que vous saisissez et photographiez. L’app ne vérifie pas vos informations et n’évalue ni les dommages, ni leur cause, ni la responsabilité. Elle ne remplace ni un conseil juridique ni une expertise. Nous ne pouvons pas garantir qu’un rapport sera reconnu comme preuve.",
+        "Les conditions d’utilisation précisent ce dont nous répondons."
+      ]
+    },
+    {
+      "titel": "Droit d’auteur",
+      "absaetze": [
+        "Les textes, images et éléments de programme de l’app sont protégés par le droit d’auteur. Toute utilisation allant au-delà de ce que la loi autorise requiert notre accord. Les composants tiers fournis avec l’app sont soumis à leurs propres licences.",
+        "Nous n’acquérons aucun droit sur vos rapports et vos photos. En les transmettant, respectez les droits des autres, par exemple sur les photos et les informations personnelles."
+      ]
+    },
+    {
+      "titel": "Dernière mise à jour",
+      "absaetze": [
+        "Décembre 2026. En cas de divergence entre les versions linguistiques, la version allemande prévaut, sauf disposition légale impérative contraire."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "En bref",
+      "absaetze": [
+        "{app} enregistre vos dossiers, photos et rapports sur votre appareil. Il n’y a ni compte ni serveur de notre part. Nous ne pouvons pas voir vos données.",
+        "L’app ne transmet que ce que vous partagez ou sauvegardez vous-même. L’app ne contient ni publicité ni service d’analyse."
+      ]
+    },
+    {
+      "titel": "Responsable du traitement",
+      "absaetze": [
+        "{firma}\nPropriétaire : {inhaber}\n{strasse}\n{ort}\nAllemagne\nTéléphone : {telefon}\nE-mail : {email}",
+        "Nous sommes responsables du traitement que nous effectuons nous-mêmes, par exemple lorsque vous nous écrivez un e-mail. Les saisies dans l’app sont uniquement entre vos mains."
+      ]
+    },
+    {
+      "titel": "Quelles données contient l’app",
+      "absaetze": [
+        "L’app enregistre ce que vous saisissez, photographiez ou choisissez. Elle attribue aussi des numéros de dossier et note quand un élément a été créé, modifié ou signé.",
+        "Dossiers : lieu ou véhicule, date, points de contrôle, relevés de compteurs, clés, observations, mots-clés et tâches avec contact, échéance et rappel. La page « Rendez-vous » montre seulement ce qui figure déjà dans vos dossiers.",
+        "Personnes concernées : nom, rôle, déclarations et signature avec son heure.",
+        "Photos avec légende et heure de prise de vue, ainsi que les rapports terminés. S’y ajoutent vos modèles personnels et vos réglages, comme la langue, l’apparence et le format de papier. S’y ajoute une mention indiquant si votre dossier gratuit est utilisé et si la version complète est achetée."
+      ]
+    },
+    {
+      "titel": "Enregistrement sur l’appareil",
+      "absaetze": [
+        "Tout se trouve dans l’espace protégé de l’app. L’app n’en transmet rien, ni à nous ni à des tiers, et fonctionne sans internet. L’accès à cet espace est nécessaire pour que l’app fasse ce que vous attendez d’elle (§ 25, al. 2, n° 2 TDDDG, loi allemande).",
+        "Sur iPhone, la sauvegarde iCloud de votre appareil peut contenir les données de l’app. Vous décidez dans les réglages de l’appareil si elle est active, et les conditions d’Apple s’appliquent. Sur Android, l’app est exclue de la sauvegarde du compte Google.",
+        "Dans « Réglages », vous pouvez sauvegarder dans un fichier vos dossiers avec photos et rapports, ainsi que vos modèles personnels, puis les restaurer. Vos réglages et les dossiers endommagés n’y figurent pas. Ce n’est pas nous qui recevons le fichier, mais l’app ou l’emplacement que vous choisissez. Il contient aussi les photos originales, avec le lieu de prise de vue s’il y est inscrit.",
+        "Le fichier est chiffré avec votre mot de passe. L’app ne l’enregistre pas et nous ne le connaissons pas. Si vous l’oubliez, le fichier ne peut plus être ouvert, même par nous. Sans sauvegarde utilisable, la perte de l’appareil peut entraîner celle de vos dossiers.",
+        "Vous pouvez verrouiller l’app dans les réglages avec Face ID, Touch ID, l’empreinte ou le code de votre appareil. C’est le système d’exploitation qui vérifie. L’app apprend seulement si la vérification a réussi. Le verrouillage empêche d’autres personnes d’ouvrir l’app. Il ne chiffre pas vos données. Si votre appareil n’a plus de code, l’app reste verrouillée jusqu’à ce que vous en définissiez un nouveau. Vos dossiers sont conservés."
+      ]
+    },
+    {
+      "titel": "Signatures",
+      "absaetze": [
+        "Les signatures sont enregistrées sous forme de lignes dessinées afin d’apparaître dans le rapport. L’app n’enregistre ni la pression ni la vitesse d’écriture. Elle ne compare pas les signatures et n’identifie personne par ce moyen. Chacune appartient à une seule version d’un rapport."
+      ]
+    },
+    {
+      "titel": "Appareil photo et photos",
+      "absaetze": [
+        "Une photo n’entre dans l’app que si vous la prenez ou la choisissez vous-même. L’app ne parcourt pas vos photos.",
+        "L’app conserve l’original. Il peut contenir le lieu de prise de vue et des données de l’appareil photo si votre appareil les y inscrit. Pour l’affichage, le rapport et le partage, l’app utilise des copies redessinées sans ces données. Dans l’original, elle ne lit que l’heure de prise de vue.",
+        "Si vous supprimez une photo, l’app supprime aussi l’original et les copies. Si la photo appartient à un rapport finalisé, elle est conservée pour celui-ci jusqu’à ce que vous supprimiez le dossier. Si vous avez créé une restitution ou un contrôle de suivi à partir du dossier, les informations et photos reprises y restent. Les images de votre photothèque ne sont pas concernées."
+      ]
+    },
+    {
+      "titel": "Informations sur d’autres personnes",
+      "absaetze": [
+        "Un dossier peut contenir des informations sur d’autres personnes, comme des noms, des déclarations, des signatures et des photos de leur logement ou de leur véhicule. Ne saisissez que ce qui est nécessaire au dossier. C’est vous qui décidez de ces informations, pas nous.",
+        "Si vous utilisez l’app à titre professionnel, vous ou votre entreprise en êtes responsables au sens du RGPD. Cela comprend l’information des personnes concernées et le respect de leurs droits.",
+        "Ne photographiez personne sans son accord, ni rien de confidentiel qui soit étranger au dossier."
+      ]
+    },
+    {
+      "titel": "Lorsque vous partagez",
+      "absaetze": [
+        "Lors du partage, l’app remet le rapport, l’extrait ou les photos à l’app que vous choisissez, par exemple une messagerie. Dès lors, les conditions de ce fournisseur et du destinataire s’appliquent.",
+        "Le rapport complet contient des noms, des déclarations et des signatures. L’extrait pour la réparation et le choix de photos ne contiennent que ce que vous autorisez.",
+        "Pour partager, l’app place une copie dans sa mémoire temporaire. Elle est remplacée au partage suivant. Si elle a plus d’un jour, l’app la supprime au prochain démarrage. « Supprimer toutes les données » l’efface également."
+      ]
+    },
+    {
+      "titel": "Autorisations et notifications",
+      "absaetze": [
+        "L’app n’utilise l’appareil photo et les photos que lorsque vous ajoutez une photo. Elle n’accède ni à la position, ni au micro, ni aux contacts.",
+        "L’app ne demande l’autorisation d’envoyer des notifications que lorsque vous activez un rappel. Votre appareil le programme lui-même, sans serveur. La notification indique seulement qu’une tâche arrive à échéance."
+      ]
+    },
+    {
+      "titel": "Pas de publicité, pas de suivi",
+      "absaetze": [
+        "L’app ne contient ni publicité, ni service d’analyse, ni identifiant permettant de vous reconnaître. Nous n’établissons pas de profils et ne prenons aucune décision automatisée."
+      ]
+    },
+    {
+      "titel": "App Store et Google Play",
+      "absaetze": [
+        "Vous obtenez l’app via l’App Store d’Apple ou Google Play. Lors du téléchargement, du paiement et de la mise à jour, l’exploitant concerné traite des données comme votre compte client, vos données de paiement et l’heure. Il en est lui-même responsable. Les politiques de confidentialité d’Apple (apple.com/legal/privacy) et de Google (policies.google.com/privacy) s’appliquent.",
+        "Vous achetez la version complète dans l’app, via Apple ou Google. Au démarrage, lors de l’achat et lorsque vous restaurez un achat, l’app demande au store si elle est achetée. Tant qu’elle est ouverte, l’app reçoit aussi les messages du store à ce sujet, par exemple lorsqu’un paiement aboutit ou est remboursé. Sur l’appareil, elle retient seulement oui ou non, et si le dossier gratuit est utilisé. Nous ne recevons ni votre nom ni vos données de paiement, et vos saisies ne sont pas envoyées au store. Sans internet, la dernière réponse s’applique. Cette vérification est nécessaire pour que vous puissiez utiliser ce que vous avez acheté (§ 25, al. 2, n° 2 TDDDG, art. 6, par. 1, point b) RGPD).",
+        "Apple et Google nous fournissent des statistiques sur le nombre de téléchargements, d’achats et de remboursements de l’app, par exemple par pays et par période. Votre nom n’y figure pas. Si vous publiez un avis, nous le voyons avec le nom sous lequel vous le publiez et pouvons y répondre. La base juridique est notre intérêt légitime à établir les comptes de l’app et à l’améliorer (art. 6, par. 1, point f) RGPD) et, lorsque la loi nous impose de conserver des documents, l’art. 6, par. 1, point c) RGPD.",
+        "Au bout d’un certain temps, l’app peut vous demander un avis. La fenêtre correspondante vient d’Apple ou de Google. L’app ne sait pas si vous avez laissé un avis. Elle retient seulement sur l’appareil quand elle l’a demandé.",
+        "Si vous avez autorisé sur votre appareil le partage de données de diagnostic avec les développeurs d’apps, Apple et Google nous fournissent des rapports de plantage. Ils contiennent des informations techniques comme le modèle de l’appareil et la version du système d’exploitation, mais aucun dossier. La base juridique est notre intérêt légitime à proposer une app sans erreurs (art. 6, par. 1, point f) RGPD). Vous pouvez désactiver ce partage à tout moment dans les réglages de votre appareil."
+      ]
+    },
+    {
+      "titel": "Si vous nous écrivez ou nous appelez",
+      "absaetze": [
+        "Si vous nous écrivez ou nous appelez, nous traitons vos coordonnées et votre demande pour vous répondre. La base juridique est l’art. 6, par. 1, point b) RGPD s’il s’agit d’un contrat avec vous, sinon l’art. 6, par. 1, point f) RGPD. Notre intérêt légitime est de répondre aux demandes et d’améliorer l’app. Vous n’êtes pas tenu de nous communiquer quoi que ce soit, mais sans coordonnées nous ne pouvons pas vous répondre.",
+        "La fonction d’avis et de suggestions dans les réglages ouvre votre application de messagerie avec notre adresse. Seuls la version de l’app, le système de votre appareil et la langue sont déjà indiqués. Vous les voyez avant l’envoi et pouvez les supprimer. Les dossiers et les photos ne sont pas joints.",
+        "Notre messagerie est hébergée par Google (Gmail). Des données peuvent être transférées aux États-Unis. Google est certifié selon le cadre de protection des données UE-États-Unis (Data Privacy Framework), qui fait l’objet d’une décision d’adéquation de la Commission européenne (art. 45 RGPD). Vous en saurez plus dans les règles de confidentialité de Google (policies.google.com/privacy).",
+        "Nous supprimons les messages dès que nous n’en avons plus besoin et qu’aucune durée légale de conservation ne s’y oppose. Merci de ne pas nous envoyer de rapports ou de photos de vos dossiers."
+      ]
+    },
+    {
+      "titel": "Durée de conservation des données",
+      "absaetze": [
+        "Vos saisies restent sur l’appareil jusqu’à ce que vous les supprimiez ou supprimiez des dossiers entiers. « Supprimer toutes les données » dans les réglages efface tout en une fois. Seule la mention indiquant que votre dossier gratuit est utilisé est conservée. Les rapports finalisés restent jusqu’à la suppression du dossier. Si vous retirez l’app, votre appareil supprime aussi ses données.",
+        "Les fichiers que vous avez partagés ou sauvegardés et les sauvegardes de l’appareil ne sont pas concernés."
+      ]
+    },
+    {
+      "titel": "Vos droits",
+      "absaetze": [
+        "Vous avez le droit d’accès (art. 15 RGPD), de rectification (art. 16), d’effacement (art. 17), de limitation du traitement (art. 18) et à la portabilité des données (art. 20).",
+        "Vous consultez, modifiez et supprimez vous-même vos saisies sur votre appareil. Nous ne les avons pas. Si vous figurez dans le rapport d’une autre personne, adressez-vous à elle. Pour tout le reste, un simple message à {email} suffit."
+      ]
+    },
+    {
+      "titel": "Droit d’opposition",
+      "absaetze": [
+        "Si nous traitons des données sur la base d’un intérêt légitime (art. 6, par. 1, point f) RGPD), vous pouvez vous y opposer à tout moment pour des raisons tenant à votre situation particulière (art. 21 RGPD). Un simple message à {email} suffit."
+      ]
+    },
+    {
+      "titel": "Droit de réclamation",
+      "absaetze": [
+        "Vous pouvez introduire une réclamation auprès d’une autorité de protection des données, par exemple là où vous vivez ou travaillez. L’autorité compétente pour nous est le commissaire à la protection des données et à la liberté d’information du Land de Rhénanie-Palatinat (Allemagne)."
+      ]
+    },
+    {
+      "titel": "Modifications",
+      "absaetze": [
+        "Nous adaptons cette déclaration lorsque l’app ou la loi change. Vous trouvez la version actuelle ici.",
+        "Dernière mise à jour : décembre 2026. En cas de divergence entre les versions linguistiques, la version allemande prévaut, sauf disposition légale impérative contraire."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "De quoi il s’agit",
+      "absaetze": [
+        "Ces conditions s’appliquent entre vous et nous pour l’app {app}, que vous l’utilisiez à titre privé ou professionnel.",
+        "{firma}\nPropriétaire : {inhaber}\n{strasse}\n{ort}\nAllemagne\nTéléphone : {telefon}\nE-mail : {email}",
+        "En tant que consommateur, vous conservez tous les droits que la loi vous accorde impérativement. Rien dans ces conditions ne les limite.",
+        "Si vous n’êtes pas encore majeur, il vous faut l’accord de vos parents ou représentants légaux pour un achat."
+      ]
+    },
+    {
+      "titel": "Ce que fait l’app",
+      "absaetze": [
+        "Avec {app}, vous consignez des remises et des dommages avec des informations, des photos et des signatures, et vous les transmettez en PDF. Vous pouvez comparer avec des états antérieurs, créer des tâches et recevoir des rappels.",
+        "Tout se trouve sur votre appareil. Il n’y a ni compte ni serveur de notre part. Vous pouvez travailler sans internet, mais il en faut pour télécharger l’app, acheter la version complète et envoyer des rapports."
+      ]
+    },
+    {
+      "titel": "Ce que l’app ne fait pas",
+      "absaetze": [
+        "L’app ne vérifie pas si les informations sont exactes. Elle n’évalue ni les dommages, ni leur cause, ni la faute, ni les coûts, ni la responsabilité. Elle ne remplace ni un conseil juridique ni une expertise.",
+        "C’est au tribunal, à l’assurance ou à l’autre partie de décider s’ils reconnaissent un rapport. Nous ne pouvons pas le garantir.",
+        "La signature à l’écran n’est pas une signature électronique qualifiée. Si la loi exige la forme écrite, elle ne suffit pas. L’app ne vérifie pas non plus qui signe.",
+        "Les heures proviennent de votre appareil ou du fichier image. Si elles y sont fausses, elles le sont aussi dans le rapport.",
+        "Les rappels sont une aide. Votre appareil peut les retarder ou les bloquer. Ne vous fiez pas à eux seuls pour des échéances importantes.",
+        "Le rapport existe en plusieurs langues. Seuls les textes fixes de l’app sont traduits, pas ce que vous saisissez vous-même."
+      ]
+    },
+    {
+      "titel": "Ce que vous faites",
+      "absaetze": [
+        "Vous décidez du contenu d’un dossier. Vérifiez les informations avant de faire signer un rapport, de le finaliser ou de le transmettre.",
+        "Montrez le rapport à tous avant la signature. Chaque personne signe elle-même et librement.",
+        "Ne saisissez sur d’autres personnes que ce qui est nécessaire au dossier et respectez leurs droits, par exemple en photographiant et en transmettant. Si vous utilisez l’app à titre professionnel, vous devez aussi remplir les obligations liées à la protection des données.",
+        "N’utilisez pas l’app pour tromper d’autres personnes, par exemple avec de fausses informations ou la signature d’autrui."
+      ]
+    },
+    {
+      "titel": "Sauvegarder vos données",
+      "absaetze": [
+        "Nous n’avons aucune copie de vos dossiers et ne pouvons pas les récupérer. Si votre appareil est perdu ou en panne, ou si vous retirez l’app, ils peuvent disparaître.",
+        "Créez donc régulièrement une sauvegarde dans « Réglages » et conservez-la ailleurs que sur votre appareil. Vérifiez que le fichier y est bien arrivé. Sans le mot de passe, il ne peut pas être ouvert, même par nous.",
+        "Le verrouillage empêche d’autres personnes d’ouvrir l’app. Il ne chiffre pas vos données. Protégez donc votre appareil avec un code."
+      ]
+    },
+    {
+      "titel": "Ce que vous pouvez faire avec l’app",
+      "absaetze": [
+        "Vous pouvez utiliser l’app dans le monde entier et sans limite de durée, à titre privé et professionnel, sur tous les appareils pour lesquels votre store l’autorise. Ce droit n’est pas exclusif : nous l’accordons aussi à d’autres.",
+        "Vous ne pouvez ni vendre ni louer l’app, ni la diffuser sous une forme modifiée. Ce que la loi vous permet reste permis. Les composants tiers fournis avec l’app sont soumis à leurs propres licences.",
+        "Nous n’acquérons aucun droit sur vos rapports et vos photos. Vous pouvez continuer à les utiliser même si vous n’utilisez plus l’app."
+      ]
+    },
+    {
+      "titel": "Prix, achat et rétractation",
+      "absaetze": [
+        "Vous pouvez essayer gratuitement un dossier complet, de sa création au PDF signé. Ses tâches et les corrections sous forme de nouvelle version sont comprises. Si vous le supprimez, il compte quand même dès lors que vous y aviez contrôlé, photographié ou finalisé quelque chose.",
+        "Pour chaque dossier supplémentaire, il vous faut la version complète. Cela vaut aussi pour une restitution ou un contrôle de suivi, car il s’agit d’un nouveau dossier avec son propre rapport. Vous l’achetez une seule fois dans l’app, ce n’est pas un abonnement. Le store affiche le prix avant l’achat. Apple ou Google s’occupe du paiement et de la facture.",
+        "Vous pouvez toujours consulter, modifier, finaliser, partager, sauvegarder, restaurer et supprimer ce qui existe déjà, sans rien acheter.",
+        "Sur un nouvel appareil, l’achat est valable avec le même compte du store. Il ne peut pas être transféré entre Apple et Google. Si vous êtes remboursé, la version complète peut être de nouveau verrouillée. Vos dossiers existants restent utilisables.",
+        "Si vous achetez en tant que consommateur dans l’UE, vous pouvez en principe vous rétracter dans les 14 jours sans donner de motif. Ce droit peut prendre fin plus tôt si vous acceptez expressément le téléchargement immédiat et confirmez que vous le perdez de ce fait. Le store vous indique si c’est le cas pour votre achat.",
+        "Vous vous rétractez d’un achat là où vous l’avez effectué : chez Apple dans l’historique des achats de votre compte, chez Google via l’aide de Google Play. C’est aussi là que vous demandez un remboursement. Si vous n’y arrivez pas, écrivez-nous."
+      ]
+    },
+    {
+      "titel": "Si quelque chose ne fonctionne pas",
+      "absaetze": [
+        "Écrivez-nous ce qui s’est passé, avec quel appareil et quelle version. Nous nous en occupons.",
+        "Si la version complète achetée présente un défaut, vous disposez en tant que consommateur des droits prévus par la loi : nous corrigeons d’abord le défaut gratuitement et dans un délai raisonnable. Si cela échoue, la loi vous permet de réduire le prix ou de mettre fin au contrat et d’être remboursé. Des dommages-intérêts peuvent s’y ajouter ; la section « Ce dont nous répondons » s’y applique.",
+        "En règle générale, ces droits ne se prescrivent pas avant deux ans après que vous avez reçu la version complète. Si le défaut apparaît la première année, il est en principe présumé avoir existé dès le début.",
+        "Si vous avez trouvé une faille de sécurité, signalez-la-nous immédiatement à {email}."
+      ]
+    },
+    {
+      "titel": "Mises à jour et modifications de l’app",
+      "absaetze": [
+        "Vous recevez les mises à jour, y compris de sécurité, par le store. Installez-les rapidement. Dans les conditions prévues par la loi, nous ne répondons pas des défauts dus uniquement à l’absence d’une mise à jour proposée.",
+        "De nouvelles versions peuvent modifier des fonctions, par exemple pour la sécurité, de nouveaux systèmes d’exploitation, de nouvelles lois ou une utilisation plus simple. Cela ne vous coûte rien. Si une modification dégrade nettement l’app pour vous, vous disposez de vos droits légaux."
+      ]
+    },
+    {
+      "titel": "Si vous ou nous arrêtons",
+      "absaetze": [
+        "Vous pouvez retirer l’app à tout moment. Avant cela, partagez les rapports dont vous avez encore besoin ou créez une sauvegarde. Vous ne perdez pas pour autant la version complète achetée.",
+        "Si un jour nous ne proposons plus l’app, nous ne supprimons rien sur votre appareil. Vous pouvez l’utiliser tant qu’elle y fonctionne. De nouveaux systèmes d’exploitation peuvent y mettre fin ; partagez donc à temps les rapports importants en PDF. Vos droits légaux demeurent."
+      ]
+    },
+    {
+      "titel": "Ce dont nous répondons",
+      "absaetze": [
+        "Nous répondons sans limite des dommages que nous causons intentionnellement ou par négligence grave, ainsi que des atteintes à la vie, au corps ou à la santé. Il en va de même selon la loi allemande sur la responsabilité du fait des produits, si nous dissimulons un défaut de manière dolosive et dans la mesure où nous donnons une garantie.",
+        "En cas de négligence simple, nous ne répondons sinon que si nous manquons à une obligation essentielle du contrat. C’est une obligation sans laquelle vous ne pourriez pas utiliser l’app comme convenu et sur laquelle vous pouvez donc compter. Nous réparons alors le dommage typique et prévisible pour un tel contrat. Au-delà, nous ne répondons pas de la négligence simple.",
+        "Si des données sont perdues dans un cas visé au paragraphe précédent, le dommage typique est en règle générale l’effort nécessaire pour les restaurer à partir d’une sauvegarde à jour.",
+        "Tout cela vaut aussi lorsque quelqu’un agit pour nous, et pour sa propre responsabilité. La charge de la preuve n’en est pas modifiée.",
+        "Ces limites ne concernent ni la correction des défauts, ni la réduction du prix, ni la fin du contrat, ni votre droit de rétractation."
+      ]
+    },
+    {
+      "titel": "Si vous téléchargez l’app chez Apple",
+      "absaetze": [
+        "Ce contrat est conclu entre vous et nous, pas avec Apple. Nous sommes responsables de l’app, de son contenu, de sa maintenance et de l’assistance. Apple n’a rien à fournir à ce titre.",
+        "Vous pouvez utiliser l’app sur les appareils Apple que vous possédez ou contrôlez, comme le permettent les règles d’utilisation d’Apple, y compris avec le partage familial. Ce droit n’est pas transmissible.",
+        "Si l’app ne respecte pas une garantie, vous pouvez vous adresser à Apple. Apple rembourse alors le prix d’achat payé. Apple n’a pas d’autre obligation à cet égard, dans la mesure où la loi le permet.",
+        "Adressez-nous vos réclamations concernant l’app, par exemple en matière de responsabilité du fait des produits, de protection des consommateurs, de protection des données ou d’atteinte aux droits d’autrui.",
+        "Vous confirmez que vous ne vous trouvez pas dans un pays soumis à un embargo des États-Unis ou désigné par eux comme soutenant le terrorisme, et que vous ne figurez sur aucune liste américaine de personnes soumises à restrictions.",
+        "Respectez aussi vos contrats avec d’autres, par exemple avec votre opérateur mobile. Apple et ses filiales peuvent faire valoir elles-mêmes ces conditions à votre égard."
+      ]
+    },
+    {
+      "titel": "Si vous téléchargez l’app sur Google Play",
+      "absaetze": [
+        "Les conditions d’utilisation de Google Play s’appliquent en plus au téléchargement et à l’achat. Dans l’UE, le vendeur est Google. Nous nous occupons de l’app, de son contenu et de l’assistance.",
+        "Si des règles de Google Play sur votre droit d’utilisation priment sur ces conditions, ce sont elles qui s’appliquent."
+      ]
+    },
+    {
+      "titel": "Droit applicable et litiges",
+      "absaetze": [
+        "Le droit allemand s’applique. Si vous vivez dans un autre pays, vous conservez en plus la protection que vous y accordent les règles impératives de protection des consommateurs.",
+        "En cas de problème, écrivez-nous d’abord. Nous ne participons pas aux procédures devant un organisme de médiation de la consommation et n’y sommes pas tenus. Vous pouvez toujours saisir la justice."
+      ]
+    },
+    {
+      "titel": "Modifications de ces conditions",
+      "absaetze": [
+        "La version que vous avez acceptée s’applique à vous. Une nouvelle version ne s’applique que si vous l’acceptez.",
+        "Si une phrase de ce texte n’est pas valable, la loi s’applique à sa place. Le reste demeure valable.",
+        "Dernière mise à jour : décembre 2026. En cas de divergence entre les versions linguistiques, la version allemande prévaut, sauf disposition légale impérative contraire."
+      ]
+    }
+  ]
+}

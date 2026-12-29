@@ -1,0 +1,270 @@
+{
+  "name": "Português",
+  "untertitel": "Entregas e danos em PDF",
+  "start": {
+    "titel": "FactNote: registrar entregas e danos com fotos",
+    "beschreibung": "Registre um imóvel, um veículo ou um dano item por item com fotos, assine no celular e compartilhe em PDF. Sem conta, seus dados ficam no seu aparelho.",
+    "h1": "Registre como tudo estava na entrega",
+    "lead": "Percorra o imóvel ou o veículo com o celular, fotografe o que chama a atenção e peça a assinatura de todos. No final, o relatório em PDF está pronto.",
+    "bald": "Em preparação para iPhone e Android",
+    "baldText": "Ainda não disponível. Assim que estiver, os links para a App Store e o Google Play aparecerão aqui.",
+    "bilder": {
+      "punkt": "Item “Piso” no aplicativo, marcado com irregularidade, com uma observação e duas fotos",
+      "seite": "Página do relatório em PDF com as mesmas fotos",
+      "unterschrift": "Assinatura com o dedo no aplicativo",
+      "bericht": "Relatório concluído no aplicativo",
+      "vergleich": "Devolução no aplicativo: a rachadura anterior, registrada hoje como inalterada",
+      "raum": "Itens da cozinha no aplicativo, com o piso marcado com irregularidade"
+    },
+    "bilderHinweis": "Imagens do aplicativo. Todos os nomes, lugares e fotos são fictícios.",
+    "wegTitel": "Da vistoria ao relatório",
+    "weg": [
+      [
+        "Registrar",
+        "Cômodos, itens, medidores e chaves já estão prontos. Você toca no que está em ordem e fotografa o que chama a atenção."
+      ],
+      [
+        "Assinar",
+        "Todos veem o relatório antes de assinar com o dedo. Depois disso, essa versão não muda mais."
+      ],
+      [
+        "Compartilhar",
+        "Envie o PDF por e-mail ou mensagem. Uma correção vira uma nova versão, e a anterior é mantida."
+      ]
+    ],
+    "vorlagenTitel": "Três modelos prontos para usar",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Imóvel",
+        "Cômodo por cômodo, com leituras dos medidores e chaves. Para entrada, saída e administração de imóveis."
+      ],
+      [
+        "fahrzeug",
+        "Veículo",
+        "Exterior, interior, quilometragem, tanque ou bateria e acessórios. Para locação, venda e carros de empresa."
+      ],
+      [
+        "schaden",
+        "Dano",
+        "O que se via, quem diz o quê, o que foi feito? Cada registro tem sua própria hora e suas próprias fotos."
+      ]
+    ],
+    "vergleichTitel": "Na devolução, você vê antes e hoje",
+    "vergleichText": "Inicie a devolução a partir da entrega original. Em cada item, o FactNote mostra o que foi registrado na época, inclusive as fotos. Você anota o que continua igual e o que mudou, e o relatório coloca os dois lado a lado.",
+    "kannTitel": "O que mais está incluído",
+    "kann": [
+      [
+        "Extrato para reparo",
+        "Você passa à oficina ou ao técnico só os pontos e as fotos necessários, sem assinaturas."
+      ],
+      [
+        "Tarefas e datas",
+        "Crie tarefas com pessoa de contato e prazo e faça depois uma nova verificação. Se quiser, seu celular lembra você."
+      ],
+      [
+        "Modelos próprios",
+        "Salve como modelo os cômodos e itens de verificação que você usa com frequência, para o próximo caso."
+      ],
+      [
+        "Backup e bloqueio",
+        "Salve seus casos em um arquivo criptografado com a sua senha e bloqueie o aplicativo com o rosto, a impressão digital ou o código do aparelho."
+      ],
+      [
+        "15 idiomas",
+        "O aplicativo e o relatório podem estar em idiomas diferentes. Assim, a outra pessoa recebe um relatório que consegue ler."
+      ],
+      [
+        "Redação neutra",
+        "O FactNote registra o que se vê e quem diz o quê. O aplicativo não avalia causa, culpa nem responsabilidade."
+      ]
+    ],
+    "datenTitel": "Seus casos ficam no seu aparelho",
+    "datenText": "Sem conta, sem servidor nosso, sem publicidade, sem rastreamento. Não podemos ver o que você registra. O aplicativo só repassa o que você mesmo compartilha ou salva em um backup.",
+    "datenLink": "Ler a política de privacidade",
+    "gruenderTitel": "Quem está por trás",
+    "mehr": "Perguntas frequentes e contato",
+    "preisZeile": "O primeiro caso é grátis. Versão completa por € 9,99 em pagamento único, sem assinatura.",
+    "preis": {
+      "titel": "Primeiro teste, depois compre uma única vez",
+      "karten": [
+        [
+          "Primeiro caso",
+          "grátis",
+          [
+            "Da criação ao PDF assinado",
+            "Com fotos, tarefas e correções",
+            "O que já existe você sempre pode continuar usando"
+          ]
+        ],
+        [
+          "Versão completa",
+          "€ 9,99 uma única vez",
+          [
+            "Quantos casos adicionais você quiser",
+            "Também devoluções e verificações posteriores com comparação",
+            "Sem assinatura"
+          ]
+        ]
+      ],
+      "hinweis": "Em outros países e moedas, o preço pode ser diferente. Vale o preço que a loja mostra antes da compra."
+    }
+  },
+  "support": {
+    "titel": "Suporte do FactNote",
+    "beschreibung": "Ajuda para o FactNote: perguntas frequentes e contato.",
+    "h1": "Suporte",
+    "lead": "Aqui você encontra respostas para as perguntas frequentes. Se a sua não estiver aqui, escreva para nós.",
+    "rolle": "Fundador · Sanus Consult",
+    "motivation": "Quero tornar as entregas mais simples: ver juntos o estado, registrar com fotos, assinar na hora e enviar em PDF. Assim, os dois lados podem consultar depois como tudo estava. Justiça desde o início.",
+    "email": "E-mail",
+    "telefon": "Telefone",
+    "land": "Alemanha",
+    "hinweis": "Em caso de erro, ajuda saber o modelo do seu aparelho, a versão do sistema operacional e uma breve descrição de quando ele acontece. Por favor, não nos envie relatórios nem fotos dos seus casos.",
+    "faqTitel": "Perguntas frequentes",
+    "faq": [
+      [
+        "Relatório e assinatura",
+        [
+          [
+            "Posso alterar um relatório já assinado?",
+            "A versão assinada fica como está. Em “Corrigir”, você cria uma nova versão, que todos assinam de novo. A versão anterior continua disponível."
+          ],
+          [
+            "E se alguém não quiser assinar?",
+            "Você pode concluir o relatório mesmo assim. Antes, o aplicativo mostra qual assinatura está faltando."
+          ],
+          [
+            "O relatório vale como prova?",
+            "Não podemos garantir isso. O FactNote registra informações e fotos e não substitui orientação jurídica nem laudo técnico. A assinatura na tela não é uma assinatura eletrônica qualificada."
+          ]
+        ]
+      ],
+      [
+        "Dados",
+        [
+          [
+            "Onde ficam meus casos?",
+            "No seu aparelho. Não há conta nem servidor nosso. No iPhone, o backup do iCloud do seu aparelho pode incluir os dados do aplicativo."
+          ],
+          [
+            "O que acontece se eu perder o celular?",
+            "Com um backup você leva seus casos para um aparelho novo. Faça um regularmente em “Ajustes” e guarde o arquivo fora do celular, por exemplo no computador. Sem backup, seus casos podem ser perdidos."
+          ],
+          [
+            "E se eu esquecer a senha do backup?",
+            "Nesse caso o arquivo não pode mais ser aberto. O aplicativo não armazena a senha e nós também não podemos redefini-la. Se seus casos ainda estiverem no celular, faça um novo backup."
+          ],
+          [
+            "O que o bloqueio do aplicativo protege?",
+            "Ele impede que outras pessoas abram o FactNote, mesmo com o celular desbloqueado. Não criptografa seus dados. Por isso, proteja também o celular com um código."
+          ],
+          [
+            "As fotos contêm o local onde foram tiradas?",
+            "No que você compartilha, não. O relatório, o extrato e a seleção de fotos contêm cópias redesenhadas sem essa informação. O original no seu aparelho pode contê-la."
+          ]
+        ]
+      ],
+      [
+        "Aplicativo",
+        [
+          [
+            "Quando o FactNote será lançado?",
+            "O FactNote está em preparação para iPhone e Android. Assim que o app estiver disponível, você encontrará os links para as lojas na página inicial."
+          ],
+          [
+            "Em quais aparelhos o FactNote funciona?",
+            "No iPhone e iPad com iOS 16 ou posterior e em aparelhos Android com Android 8 ou posterior. Seus casos não são sincronizados automaticamente entre aparelhos."
+          ],
+          [
+            "A outra pessoa também precisa do app?",
+            "Não. Ela assina no seu celular e recebe o relatório em PDF, por exemplo por e-mail."
+          ],
+          [
+            "Posso usar o FactNote no trabalho?",
+            "Sim, por exemplo para aluguel, administração de imóveis ou locação de veículos. No uso profissional, você também precisa cumprir as obrigações de proteção de dados."
+          ],
+          [
+            "Preciso de internet?",
+            "Não. Registrar, assinar e criar o relatório funciona offline. Para enviar e para comprar a versão completa, é preciso ter conexão."
+          ],
+          [
+            "Quais idiomas estão disponíveis?",
+            "Português, alemão, inglês, espanhol, francês, italiano, holandês, polonês, turco, russo, indonésio, chinês, japonês, hindi e árabe."
+          ]
+        ]
+      ],
+      [
+        "Teste gratuito e versão completa",
+        [
+          [
+            "Quanto custa o FactNote?",
+            "Você pode testar um caso completo de graça, da criação ao PDF assinado. Para mais casos, você compra a versão completa uma única vez por € 9,99; não é assinatura. Em outros países e moedas, o preço pode ser diferente. Vale o preço que a loja mostra antes da compra. O que já existe você sempre pode continuar usando sem comprar nada."
+          ],
+          [
+            "Preciso da versão completa para uma devolução?",
+            "Sim. Uma devolução ou verificação posterior é um caso novo com relatório próprio. Sem a versão completa, você ainda pode ver, corrigir e compartilhar seu primeiro caso."
+          ],
+          [
+            "A compra também vale em um celular novo?",
+            "Sim, com a mesma conta da Apple ou do Google. Ela não pode ser transferida da Apple para o Google nem o contrário. Seus casos você leva para o celular novo com um backup. Se a versão completa não aparecer nele, toque em “Restaurar compra”."
+          ],
+          [
+            "Posso receber meu dinheiro de volta?",
+            "Fale com a loja onde você comprou. Se não conseguir por lá, escreva para nós. Depois de um reembolso, a versão completa pode ser bloqueada de novo, mas seus casos existentes continuam disponíveis. Seus direitos na compra estão nos termos de uso."
+          ]
+        ]
+      ]
+    ]
+  },
+  "ort": "pt_BR",
+  "zumInhalt": "Ir para o conteúdo",
+  "sprache": "Idioma",
+  "menue": "Páginas",
+  "nav": {
+    "start": "Início",
+    "support": "Suporte",
+    "datenschutz": "Privacidade",
+    "impressum": "Aviso legal",
+    "nutzung": "Termos"
+  },
+  "datenschutz": {
+    "titel": "Política de privacidade do FactNote",
+    "beschreibung": "Política de privacidade do app FactNote e deste site.",
+    "h1": "Política de privacidade",
+    "lead": "Ela vale para o app FactNote e para este site."
+  },
+  "impressum": {
+    "titel": "Aviso legal do FactNote",
+    "beschreibung": "Aviso legal do app FactNote e deste site.",
+    "h1": "Aviso legal",
+    "lead": "Ele vale para o app FactNote e para este site."
+  },
+  "webDatenschutz": {
+    "titel": "Este site",
+    "absaetze": [
+      "O site está hospedado no GitHub Pages, um serviço da GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, EUA. Quando você abre uma página, o GitHub trata em registros (logs) os dados tecnicamente necessários, entre eles o seu endereço IP, o horário, a página acessada, o navegador e o sistema operacional.",
+      "Isso é necessário para exibir o site e operá-lo com segurança. A base legal é o nosso interesse legítimo nisso (art. 6, par. 1, alínea f, do RGPD). Não temos influência sobre a abrangência dos registros nem sobre o tempo de armazenamento. Com isso, dados podem ser transferidos para os EUA. Mais detalhes estão na política de privacidade do GitHub (docs.github.com/site-policy). O GitHub é certificado pelo Quadro de Privacidade de Dados UE-EUA (Data Privacy Framework), para o qual existe uma decisão de adequação da Comissão Europeia (art. 45 do RGPD).",
+      "O site não usa cookies, não mede visitas e não carrega fontes, imagens nem scripts de outros fornecedores. Somente quando você toca em um link para um site de terceiros passam a valer as condições dele."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Links",
+    "absaetze": [
+      "Este site contém links para páginas de outros fornecedores. Eles são responsáveis pelo conteúdo delas. Quando colocamos os links, não havia nenhuma infração aparente. Se tomarmos conhecimento de alguma, removeremos o link."
+    ]
+  },
+  "fehlt": {
+    "titel": "Página não encontrada",
+    "text": "Esta página não existe ou não existe mais.",
+    "link": "Ir para a página inicial"
+  },
+  "storeApple": "Baixar o FactNote na App Store",
+  "storeGoogle": "Baixar o FactNote no Google Play",
+  "nutzung": {
+    "titel": "Termos de uso do FactNote",
+    "beschreibung": "Termos de uso do aplicativo FactNote.",
+    "h1": "Termos de uso",
+    "lead": "Eles valem para o aplicativo FactNote."
+  }
+}

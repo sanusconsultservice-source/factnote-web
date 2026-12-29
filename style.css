@@ -1,0 +1,164 @@
+/* FactNote - eine Datei für alle Seiten. Farben und Schriften wie in der App. */
+/* Je Schriftsystem eine Datei, der Browser lädt nur die nötigen. */
+@font-face { font-family: Fraunces; src: url(schriften/fraunces-latin-ext.woff2) format('woff2'); font-weight: 100 900; font-display: swap;
+  unicode-range: U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CC, U+1D9-1DA, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2C7, U+2DD, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E43, U+1E46-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E5F, U+1E62-1E65, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD; }
+@font-face { font-family: Fraunces; src: url(schriften/fraunces.woff2) format('woff2'); font-weight: 100 900; font-display: swap;
+  unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+1FA-1FB, U+22A-22D, U+2BC, U+2C6, U+2DA, U+2DC, U+1E08-1E09, U+1E2E-1E2F, U+1E4C-1E4F, U+1EA0-1EA1, U+1EA4-1EA7, U+1EAA-1EAD, U+1EB8-1EB9, U+1EBE-1EC1, U+1EC4-1EC7, U+1ECC-1ECD, U+1ED0-1ED3, U+1ED6-1ED9, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215; }
+@font-face { font-family: Inter; src: url(schriften/inter-latin-ext.woff2) format('woff2'); font-weight: 100 900; font-display: swap;
+  unicode-range: U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-1C3, U+1C5-254, U+256-27B, U+27E-284, U+286-290, U+292-2A4, U+2A6-2BA, U+2BC-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-301, U+1D00, U+1D0D, U+1D1B, U+1D43, U+1D47-1D49, U+1D4D, U+1D4F-1D50, U+1D52, U+1D56-1D58, U+1D5B, U+1D62-1D65, U+1D9C, U+1DA0, U+1DBB, U+1DBF, U+1E00-1E9B, U+1E9D-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20AF, U+20B1-20B5, U+20B8-20BA, U+20BC-20BF, U+2113, U+2C7C, U+2C7F, U+A7FF; }
+@font-face { font-family: Inter; src: url(schriften/inter.woff2) format('woff2'); font-weight: 100 900; font-display: swap;
+  unicode-range: U+0, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+1D5-1D8, U+1DB-1DC, U+1DE-1DF, U+1FA-1FB, U+22A-22D, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+1E08-1E09, U+1E2E-1E2F, U+1E4C-1E4F, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF; }
+@font-face { font-family: Inter; src: url(schriften/inter-kyrillisch.woff2) format('woff2'); font-weight: 100 900; font-display: swap;
+  unicode-range: U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+:root {
+  --titel: Fraunces, Georgia, serif; --hoch: 1.12;
+  color-scheme: light dark;
+  --marine: light-dark(#17365d, #14304f); --marine-text: #fff; --marine-leise: #c3d6ec; --hellblau: #a6c8ef;
+  --grund: light-dark(#fff, #161c24); --flaeche: light-dark(#e4ecf6, #202c3a);
+  --text: light-dark(#1b2733, #eef2f7); --leise: light-dark(#556577, #a7b4c2); --linie: light-dark(#d2dce7, #41505f);
+  --akzent: light-dark(#17365d, #a6c8ef); --orange: light-dark(#a04c1c, #f2b08a);
+}
+:root[data-theme=light] { color-scheme: light; }
+:root[data-theme=dark] { color-scheme: dark; }
+
+/* Fraunces kann nur Latein, sonst steht auch der Titel in der Textschrift. Arabische und indische Schrift braucht höhere Zeilen. */
+:lang(ru), :lang(ar), :lang(hi), :lang(zh), :lang(ja) { --titel: Inter, system-ui, sans-serif; --hoch: 1.3; }
+:lang(ar), :lang(hi) { --hoch: 1.45; }
+:lang(zh) :is(h1, h2) { word-break: keep-all; } /* sonst bricht der Titel mitten im Wort um */
+
+* { box-sizing: border-box; min-width: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--grund); color: var(--text); font: 17px/1.6 Inter, system-ui, sans-serif; overflow-wrap: break-word; }
+.breite { max-width: 1120px; margin-inline: auto; padding-inline: 20px; }
+.schmal { max-width: 760px; padding-block: 56px 80px; }
+h1, h2 { font-family: var(--titel); font-weight: 600; line-height: var(--hoch); word-break: auto-phrase; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(32px, 4.6vw, 52px); }
+h2 { font-size: clamp(27px, 3.6vw, 38px); }
+h3 { font-size: 19px; line-height: 1.35; margin: 0; }
+p { margin: 0 0 14px; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--akzent); text-underline-offset: 3px; }
+a:focus-visible, summary:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 4px; }
+ol, dl, dd { margin: 0; padding: 0; }
+.klein { font-size: 14.5px; color: var(--leise); }
+.sprung { position: absolute; inset-inline-start: -9999px; }
+body { overflow-x: clip; }
+.sprung:focus { inset-inline-start: 12px; top: 12px; z-index: 3; background: #fff; color: #17365d; padding: 10px 14px; }
+
+/* Kopf und Fuß */
+header, .auftakt, .daten { background: var(--marine); color: var(--marine-text); }
+.kopf { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 26px; padding-block: 14px; }
+.marke { display: flex; align-items: center; gap: 12px; color: inherit; text-decoration: none; }
+.marke strong { display: block; font: 600 23px/1.1 Fraunces, Georgia, serif; }
+.marke small { display: block; font-size: 13px; line-height: 1.4; color: var(--marine-leise); }
+nav { display: flex; flex-wrap: wrap; gap: 0 22px; margin-inline-start: auto; }
+nav a, .sprachen :is(a, summary) { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; color: var(--marine-leise); text-decoration: none; }
+nav a:hover, .sprachen summary:hover { color: #fff; }
+nav a[aria-current] { color: #fff; font-weight: 600; box-shadow: inset 0 -2px var(--hellblau); }
+/* Sprachauswahl: klappt über dem Inhalt auf, ohne Skript */
+.sprachen { position: relative; border: 0; }
+.sprachen summary { gap: 10px; padding: 0 14px; border: 1px solid #ffffff59; border-radius: 12px; color: #fff; font-weight: 400; }
+.sprachen summary::after { margin: -4px 0 0; border-color: var(--hellblau); }
+.sprachen[open] summary::after { margin: 4px 0 0; }
+.sprachen ul { position: absolute; z-index: 2; inset-inline-end: 0; top: calc(100% + 6px); width: 470px; max-width: calc(100vw - 40px); display: grid; grid-template-columns: repeat(auto-fill, minmax(135px, 1fr)); margin: 0; padding: 8px; list-style: none; background: var(--grund); border: 1px solid var(--linie); border-radius: 16px; box-shadow: 0 14px 40px #0005; }
+.sprachen ul a { width: 100%; padding: 0 12px; border-radius: 10px; color: var(--text); }
+.sprachen ul :is(a:hover, a[aria-current]) { background: var(--flaeche); }
+.sprachen ul a[aria-current] { font-weight: 600; }
+footer { border-top: 1px solid var(--linie); }
+.fuss { display: flex; flex-wrap: wrap; align-items: center; gap: 0 22px; padding-block: 14px; font-size: 14.5px; color: var(--leise); }
+.fuss a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; }
+
+/* Startseite */
+main > section { padding-block: 88px; }
+.auftakt { padding-block: 0; overflow: hidden; }
+.auftakt .breite { display: grid; grid-template-columns: 1fr 1.08fr; gap: 52px; }
+.ansage { padding-block: 72px 80px; align-self: center; }
+.lead { font-size: clamp(18px, 2vw, 20px); color: var(--leise); margin: 20px 0 30px; max-width: 32em; }
+.auftakt .lead { color: var(--marine-leise); }
+.bald { margin: 0; padding-top: 18px; border-top: 1px solid #ffffff40; }
+.bald strong { display: block; color: var(--hellblau); }
+.bald span { font-size: 15px; color: var(--marine-leise); }
+.stores { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; }
+.stores a { padding: 12px 18px; border-radius: 12px; background: #fff; color: #17365d; font-weight: 600; text-decoration: none; }
+.preiszeile { margin: -12px 0 26px; font-weight: 600; }
+.preise { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 24px; margin: 36px 0 22px; }
+.preise > div { padding: 28px; border: 1px solid var(--linie); border-radius: 20px; }
+.preise > div:last-child { border: 2px solid var(--akzent); }
+.preise .betrag { margin: 6px 0 16px; font: 600 30px/var(--hoch) var(--titel); color: var(--akzent); }
+.preise ul { margin: 0; padding-inline-start: 20px; }
+.preise li { margin-top: 6px; }
+/* Handy vorn, der Bericht mit denselben Fotos dahinter. Beide laufen unten aus dem Bild. */
+.buehne { position: relative; height: 610px; margin-top: 40px; }
+.schirm { border-radius: 22px; border: 5px solid #0d1a2b; background: #f4f7fb; }
+.buehne .seite { position: absolute; inset-inline-end: 0; top: 0; width: 84%; border-radius: 4px; box-shadow: 0 24px 60px #0006; }
+.buehne .schirm { position: absolute; inset-inline-start: 0; top: 150px; width: 46%; box-shadow: 0 24px 50px #0008; }
+
+.weg { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px; margin: 40px 0 28px; }
+.weg .schirm { width: 100%; max-width: 270px; margin-bottom: 24px; box-shadow: 0 16px 40px #12264026; }
+.weg p { margin: 6px 0 0; color: var(--leise); }
+.vorlagen { display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px; margin-top: 36px; }
+main > section:has(.vorlagen) { padding-top: 0; }
+.vorlagen svg { width: 52px; margin-bottom: 14px; fill: none; stroke: var(--orange); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.vorlagen p { margin: 6px 0 0; color: var(--leise); }
+.vergleich { background: var(--flaeche); }
+main > .vergleich { padding-block: 0; }
+.vergleich .breite { display: grid; grid-template-columns: 1.2fr 1fr; gap: 60px; align-items: center; }
+.vergleich p { margin: 20px 0 0; font-size: 18px; max-width: 34em; }
+.vergleich .breite > div:first-child { padding-block: 72px; }
+.fenster { height: 500px; overflow: hidden; align-self: end; padding-top: 44px; }
+.fenster .schirm { width: 300px; margin: 0 auto; }
+.kann { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 60px; margin-top: 34px; }
+.kann dt { font-weight: 600; font-size: 19px; }
+.kann dd { margin-top: 4px; color: var(--leise); }
+.daten p { margin: 18px 0 0; font-size: 19px; max-width: 36em; }
+.daten a { color: inherit; font-weight: 600; }
+
+/* Gründer */
+.gruender { display: grid; grid-template-columns: 260px 1fr; gap: 44px; align-items: center; margin-top: 34px; }
+.gruender img { border-radius: 18px; }
+.gruender .name { font: 600 26px/1.25 Fraunces, Georgia, serif; margin: 0; }
+.gruender blockquote { margin: 14px 0 0; font-size: 20px; line-height: 1.55; max-width: 34em; }
+.mehr { margin: 48px 0 0; font-weight: 600; }
+
+/* Support und Rechtstexte */
+.schmal h1 { font-size: clamp(30px, 5vw, 42px); }
+.schmal h2 { font-size: 23px; margin: 42px 0 10px; }
+.schmal h3 { margin: 28px 0 4px; }
+.schmal .gruender { grid-template-columns: 150px 1fr; gap: 26px; align-items: start; margin: 0 0 18px; padding: 24px; background: var(--flaeche); border-radius: 18px; }
+.schmal .gruender blockquote { font-size: 17px; margin-bottom: 16px; }
+.schmal .gruender .name { font-size: 22px; }
+address { font-style: normal; font-size: 15px; color: var(--leise); }
+details { border-bottom: 1px solid var(--linie); }
+summary { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; font-weight: 600; line-height: 1.4; cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ''; flex: none; width: 8px; height: 8px; margin: 5px 4px 0 0; border: solid var(--akzent); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+details[open] summary::after { margin-top: 10px; transform: rotate(225deg); }
+
+@media (max-width: 860px) {
+  .marke { flex: 1; }
+  .sprachen { order: 1; }
+  nav { order: 2; width: 100%; margin: 0; }
+  .auftakt .breite, .vergleich .breite { grid-template-columns: 1fr; gap: 0; }
+  .ansage { padding-block: 44px 0; }
+  .buehne { width: 100%; max-width: 520px; margin: 40px auto 0; height: min(500px, 100vw); }
+  .buehne .schirm { top: 22%; }
+  .vergleich .breite > div:first-child { padding-block: 56px 0; }
+  .vorlagen { gap: 28px; }
+}
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  main > section { padding-block: 60px; }
+  nav { justify-content: space-between; gap: 0 10px; }
+  nav a { font-size: 14.5px; }
+  :lang(ru) nav a { font-size: 12.8px; }
+  :lang(ru) nav { gap: 0 6px; }
+  .weg, .vorlagen, .kann { grid-template-columns: 1fr; }
+  .weg .schirm { margin-inline: auto; }
+  .gruender { grid-template-columns: 1fr; gap: 22px; }
+  .gruender > img { max-width: 220px; }
+  .gruender blockquote { font-size: 18px; }
+  .schmal { padding-block: 40px 60px; }
+  .schmal .gruender { grid-template-columns: 1fr; }
+  .schmal .gruender > img { width: 130px; }
+}

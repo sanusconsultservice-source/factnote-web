@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Informazioni ai sensi del § 5 DDG (legge tedesca sui servizi digitali)",
+      "absaetze": [
+        "{firma}\nTitolare: {inhaber}\n{strasse}\n{ort}\nGermania"
+      ]
+    },
+    {
+      "titel": "Contatto",
+      "absaetze": [
+        "Telefono: {telefon}\nE-mail: {email}"
+      ]
+    },
+    {
+      "titel": "IVA",
+      "absaetze": [
+        "Partita IVA ai sensi del § 27 a della legge tedesca sull’IVA: {ustId}"
+      ]
+    },
+    {
+      "titel": "Responsabile dei contenuti ai sensi del § 18, comma 2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Risoluzione delle controversie dei consumatori",
+      "absaetze": [
+        "Non siamo tenuti a partecipare a procedure di risoluzione delle controversie davanti a un organismo di conciliazione per i consumatori e non vi partecipiamo."
+      ]
+    },
+    {
+      "titel": "Che cosa non fa l’app",
+      "absaetze": [
+        "{app} riporta ciò che inserisci e fotografi. L’app non controlla i tuoi dati e non valuta danni, cause o responsabilità. Non sostituisce una consulenza legale né una perizia. Non possiamo promettere che un rapporto venga accettato come prova.",
+        "Di che cosa rispondiamo è scritto nelle condizioni d’uso."
+      ]
+    },
+    {
+      "titel": "Diritto d’autore",
+      "absaetze": [
+        "I testi, le immagini e il codice dell’app sono protetti dal diritto d’autore. Chi vuole usarli oltre quanto consentito dalla legge ha bisogno del nostro consenso. Per i componenti di terzi inclusi valgono le rispettive licenze.",
+        "Non acquisiamo alcun diritto sui tuoi rapporti e sulle tue foto. Quando li trasmetti, rispetta i diritti degli altri, per esempio su foto e dati personali."
+      ]
+    },
+    {
+      "titel": "Ultimo aggiornamento",
+      "absaetze": [
+        "Dicembre 2026. Se le versioni linguistiche differiscono, vale quella tedesca, salvo diversa disposizione di legge inderogabile."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "In breve",
+      "absaetze": [
+        "{app} salva le tue pratiche, le foto e i rapporti sul tuo dispositivo. Non c’è un account né un nostro server. Non possiamo vedere i tuoi dati.",
+        "L’app trasmette solo ciò che condividi o salvi in un backup tu. L’app non contiene pubblicità né servizi di analisi."
+      ]
+    },
+    {
+      "titel": "Titolare del trattamento",
+      "absaetze": [
+        "{firma}\nTitolare: {inhaber}\n{strasse}\n{ort}\nGermania\nTelefono: {telefon}\nE-mail: {email}",
+        "Siamo responsabili dei trattamenti che svolgiamo noi stessi, per esempio quando ci scrivi un’e-mail. I dati nell’app sono solo nelle tue mani."
+      ]
+    },
+    {
+      "titel": "Quali dati contiene l’app",
+      "absaetze": [
+        "L’app salva ciò che inserisci, fotografi o scegli. Inoltre assegna i numeri delle pratiche e annota quando qualcosa è stato creato, modificato o firmato.",
+        "Pratiche: luogo o veicolo, data, punti di controllo, letture dei contatori, chiavi, osservazioni, etichette e attività con persona di contatto, scadenza e promemoria. La pagina «Date» mostra solo ciò che è già nelle tue pratiche.",
+        "Persone coinvolte: nome, ruolo, dichiarazioni e firma con l’orario.",
+        "Foto con didascalia e ora dello scatto, e i rapporti conclusi. Inoltre i tuoi modelli e le impostazioni, come lingua, aspetto e formato della carta. Inoltre un’annotazione che indica se la tua pratica gratuita è stata usata e se la versione completa è stata acquistata."
+      ]
+    },
+    {
+      "titel": "Memoria sul dispositivo",
+      "absaetze": [
+        "Tutto si trova nell’area protetta dell’app. L’app non ne trasmette nulla né a noi né a terzi e funziona senza internet. L’accesso a questa memoria è necessario perché l’app faccia ciò che le chiedi (§ 25, comma 2, n. 2 TDDDG, legge tedesca).",
+        "Su iPhone il backup iCloud del dispositivo può contenere i dati dell’app. Decidi tu nelle impostazioni del dispositivo se attivarlo, e valgono le condizioni di Apple. Su Android l’app è esclusa dal backup dell’account Google.",
+        "In «Impostazioni» puoi salvare in un file le tue pratiche con foto e rapporti e i tuoi modelli, e ripristinarli da lì. Le impostazioni e le pratiche danneggiate non sono incluse. Il file non arriva a noi, ma all’app o al luogo che scegli. Contiene anche le foto originali con il luogo dello scatto, se vi è riportato.",
+        "Il file è cifrato con la tua password. L’app non la salva e noi non la conosciamo. Se la dimentichi, il file non si può più aprire, nemmeno da parte nostra. Senza un backup utilizzabile, perdere il dispositivo può significare perdere le pratiche.",
+        "Puoi bloccare l’app nelle impostazioni con Face ID, Touch ID, impronta o il codice del dispositivo. La verifica la fa il sistema operativo. L’app sa solo se è riuscita. Il blocco impedisce ad altri di aprire l’app. Non cifra i tuoi dati. Se il dispositivo non ha più un codice, l’app resta bloccata finché non ne imposti uno nuovo. Le tue pratiche vengono conservate."
+      ]
+    },
+    {
+      "titel": "Firme",
+      "absaetze": [
+        "Le firme sono salvate come linee disegnate, così da comparire nel rapporto. L’app non registra pressione né velocità di scrittura. Non confronta le firme e non riconosce nessuno da esse. Ognuna appartiene a una sola versione di un rapporto."
+      ]
+    },
+    {
+      "titel": "Fotocamera e foto",
+      "absaetze": [
+        "Una foto entra nell’app solo se la scatti o la scegli tu. L’app non esamina le tue foto.",
+        "L’app conserva l’originale. Può contenere il luogo dello scatto e dati della fotocamera, se il dispositivo li scrive nel file. Per visualizzare, creare rapporti e condividere, l’app usa copie ridisegnate senza questi dati. Dall’originale legge solo l’ora dello scatto.",
+        "Se elimini una foto, l’app elimina anche l’originale e le copie. Se la foto appartiene a un rapporto concluso, resta per quel rapporto finché non elimini la pratica. Se dalla pratica hai creato una riconsegna o un controllo successivo, questi conservano i dati e le foto ripresi. Le immagini nella tua raccolta foto non sono interessate."
+      ]
+    },
+    {
+      "titel": "Dati di altre persone",
+      "absaetze": [
+        "In una pratica possono esserci dati su altre persone, come nomi, dichiarazioni, firme e foto della loro casa o del loro veicolo. Inserisci solo ciò che serve alla pratica. Su questi dati decidi tu, non noi.",
+        "Se usi l’app per lavoro, tu o la tua azienda siete responsabili di questi dati ai sensi del GDPR. Ciò comprende informare le persone coinvolte e rispettare i loro diritti.",
+        "Non fotografare nessuno senza consenso, né cose riservate estranee alla pratica."
+      ]
+    },
+    {
+      "titel": "Quando condividi qualcosa",
+      "absaetze": [
+        "Quando condividi, l’app consegna il rapporto, l’estratto o le foto all’app che scegli, per esempio un programma di posta. Da quel momento valgono le condizioni di quel fornitore e del destinatario.",
+        "Il rapporto completo contiene nomi, dichiarazioni e firme. L’estratto per la riparazione e la selezione di foto contengono solo ciò che autorizzi.",
+        "Per condividere, l’app mette una copia nella memoria temporanea. Viene sostituita alla condivisione successiva. Se ha più di un giorno, l’app la elimina al prossimo avvio. Anche «Elimina tutti i dati» la rimuove."
+      ]
+    },
+    {
+      "titel": "Autorizzazioni e notifiche",
+      "absaetze": [
+        "L’app usa fotocamera e foto solo quando aggiungi una foto. Non accede a posizione, microfono e contatti.",
+        "L’app chiede il permesso per le notifiche solo quando attivi un promemoria. Lo programma il dispositivo stesso, senza server. La notifica dice solo che un’attività è in scadenza."
+      ]
+    },
+    {
+      "titel": "Nessuna pubblicità, nessun tracciamento",
+      "absaetze": [
+        "L’app non contiene pubblicità, servizi di analisi né identificatori con cui riconoscerti. Non creiamo profili e non prendiamo decisioni automatizzate."
+      ]
+    },
+    {
+      "titel": "App Store e Google Play",
+      "absaetze": [
+        "Ricevi l’app dall’App Store di Apple o da Google Play. Durante il download, il pagamento e l’aggiornamento il gestore dello store tratta dati come il tuo account cliente, i dati di pagamento e l’orario. Ne è responsabile lui. Valgono le informative sulla privacy di Apple (apple.com/legal/privacy) e Google (policies.google.com/privacy).",
+        "La versione completa si acquista nell’app tramite Apple o Google. All’avvio, al momento dell’acquisto e quando ripristini un acquisto, l’app chiede allo store se è stata acquistata. Finché è in esecuzione, l’app riceve anche i messaggi dello store al riguardo, per esempio quando un pagamento va a buon fine o viene rimborsato. Sul dispositivo ricorda solo sì o no e se la pratica gratuita è stata usata. Non riceviamo il tuo nome né i tuoi dati di pagamento, e i tuoi dati inseriti non vanno allo store. Senza internet vale l’ultima risposta. Questa verifica è necessaria perché tu possa usare ciò che hai acquistato (§ 25, comma 2, n. 2 TDDDG, art. 6, par. 1, lett. b GDPR).",
+        "Apple e Google ci forniscono statistiche su quante volte l’app è stata scaricata, acquistata o rimborsata, per esempio per paese e periodo. Il tuo nome non vi compare. Se scrivi una recensione, la vediamo con il nome con cui la pubblichi e possiamo rispondere. La base giuridica è il nostro legittimo interesse a contabilizzare e migliorare l’app (art. 6, par. 1, lett. f GDPR) e, se la legge ci obbliga a conservare registrazioni, l’art. 6, par. 1, lett. c GDPR.",
+        "Dopo un po’ di tempo l’app può chiederti una recensione. La finestra per farlo è di Apple o Google. L’app non viene a sapere se hai lasciato una recensione. Ricorda solo sul dispositivo quando te l’ha chiesto.",
+        "Se sul dispositivo hai consentito di condividere i dati diagnostici con gli sviluppatori, Apple e Google ci forniscono rapporti sugli arresti anomali. Contengono dati tecnici come modello del dispositivo e versione del sistema operativo, ma nessuna pratica. La base giuridica è il nostro legittimo interesse a un’app priva di errori (art. 6, par. 1, lett. f GDPR). Puoi disattivarlo in qualsiasi momento nelle impostazioni del dispositivo."
+      ]
+    },
+    {
+      "titel": "Se ci scrivi o ci chiami",
+      "absaetze": [
+        "Se ci scrivi o ci chiami, trattiamo i tuoi dati di contatto e la tua richiesta per risponderti. La base giuridica è l’art. 6, par. 1, lett. b GDPR se si tratta di un contratto con te, altrimenti l’art. 6, par. 1, lett. f GDPR. Il nostro legittimo interesse è rispondere alle richieste e migliorare l’app. Non sei tenuto a comunicarci nulla, ma senza dati di contatto non possiamo risponderti.",
+        "La funzione di feedback nelle impostazioni apre la tua app di posta con il nostro indirizzo. Sono già inseriti solo la versione dell’app, il sistema del dispositivo e la lingua. Li vedi prima dell’invio e puoi eliminarli. Pratiche e foto non sono incluse.",
+        "La nostra casella è presso Google (Gmail). I dati possono essere trasferiti negli USA. Google è certificata secondo il quadro UE-USA per la protezione dei dati (Data Privacy Framework). Per esso esiste una decisione di adeguatezza della Commissione europea (art. 45 GDPR). Maggiori informazioni nelle norme sulla privacy di Google (policies.google.com/privacy).",
+        "Eliminiamo i messaggi appena non ci servono più e nessun termine di conservazione di legge lo impedisce. Ti preghiamo di non inviarci rapporti o foto delle tue pratiche."
+      ]
+    },
+    {
+      "titel": "Per quanto tempo restano i dati",
+      "absaetze": [
+        "I tuoi dati restano sul dispositivo finché non elimini i singoli dati o intere pratiche. «Elimina tutti i dati» nelle impostazioni cancella tutto in una volta. Resta solo l’annotazione che la tua pratica gratuita è stata usata. I rapporti conclusi restano finché non elimini la pratica. Se rimuovi l’app, il dispositivo elimina anche i suoi dati.",
+        "Non riguarda i file che hai condiviso o salvato come backup e i backup del dispositivo."
+      ]
+    },
+    {
+      "titel": "I tuoi diritti",
+      "absaetze": [
+        "Hai diritto di accesso (art. 15 GDPR), rettifica (art. 16), cancellazione (art. 17), limitazione del trattamento (art. 18) e portabilità dei dati (art. 20).",
+        "I dati nell’app li vedi, modifichi ed elimini tu sul tuo dispositivo. Noi non li abbiamo. Se compari nel rapporto di un’altra persona, rivolgiti a lei. Per tutto il resto basta un messaggio informale a {email}."
+      ]
+    },
+    {
+      "titel": "Diritto di opposizione",
+      "absaetze": [
+        "Se trattiamo dati in base a un legittimo interesse (art. 6, par. 1, lett. f GDPR), puoi opporti in qualsiasi momento per motivi connessi alla tua situazione particolare (art. 21 GDPR). Basta un messaggio informale a {email}."
+      ]
+    },
+    {
+      "titel": "Diritto di reclamo",
+      "absaetze": [
+        "Puoi presentare reclamo a un’autorità per la protezione dei dati, per esempio dove vivi o lavori. Per noi è competente il Garante per la protezione dei dati e la libertà d’informazione della Renania-Palatinato, Germania."
+      ]
+    },
+    {
+      "titel": "Modifiche",
+      "absaetze": [
+        "Aggiorniamo questa informativa quando cambiano l’app o la legge. La versione attuale è qui.",
+        "Ultimo aggiornamento: dicembre 2026. Se le versioni linguistiche differiscono, vale quella tedesca, salvo diversa disposizione di legge inderogabile."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Di che cosa si tratta",
+      "absaetze": [
+        "Queste condizioni valgono tra te e noi per l’app {app}, sia per uso privato sia professionale.",
+        "{firma}\nTitolare: {inhaber}\n{strasse}\n{ort}\nGermania\nTelefono: {telefon}\nE-mail: {email}",
+        "Come consumatore mantieni tutti i diritti che la legge ti garantisce in modo inderogabile. Nulla in queste condizioni li limita.",
+        "Se non sei ancora maggiorenne, per un acquisto ti serve il consenso dei genitori o di chi ne fa le veci."
+      ]
+    },
+    {
+      "titel": "Che cosa fa l’app",
+      "absaetze": [
+        "Con {app} documenti consegne e danni con dati, foto e firme e li trasmetti come PDF. Puoi confrontare gli stati precedenti, creare attività e ricevere promemoria.",
+        "Tutto si trova sul tuo dispositivo. Non ci sono account né nostri server. Per lavorare non serve internet; per scaricare l’app, acquistare la versione completa e inviare i rapporti sì."
+      ]
+    },
+    {
+      "titel": "Che cosa non fa l’app",
+      "absaetze": [
+        "L’app non controlla se i dati sono corretti. Non valuta danni, cause, colpe, costi o responsabilità. Non sostituisce una consulenza legale né una perizia.",
+        "Se un tribunale, un’assicurazione o l’altra parte riconosce un rapporto lo decidono loro. Non possiamo prometterlo.",
+        "La firma sullo schermo non è una firma elettronica qualificata. Se la legge richiede la forma scritta, non basta. L’app non controlla nemmeno chi firma.",
+        "Gli orari provengono dal tuo dispositivo o dal file dell’immagine. Se lì sono sbagliati, lo sono anche nel rapporto.",
+        "I promemoria sono un aiuto. Il dispositivo può ritardarli o bloccarli. Per scadenze importanti non affidarti solo a essi.",
+        "Il rapporto è disponibile in più lingue. Sono tradotti solo i testi fissi dell’app, non ciò che inserisci tu."
+      ]
+    },
+    {
+      "titel": "Che cosa fai tu",
+      "absaetze": [
+        "Decidi tu che cosa contiene una pratica. Controlla i dati prima di far firmare un rapporto, concluderlo o trasmetterlo.",
+        "Mostra il rapporto a tutti prima che firmino. Ogni persona firma di persona e volontariamente.",
+        "Inserisci su altre persone solo ciò che serve alla pratica e rispetta i loro diritti, per esempio quando fotografi e trasmetti. Se usi l’app per lavoro, devi rispettare anche gli obblighi sulla protezione dei dati.",
+        "Non usare l’app per ingannare altri, per esempio con dati falsi o firme altrui."
+      ]
+    },
+    {
+      "titel": "Mettere al sicuro i tuoi dati",
+      "absaetze": [
+        "Non abbiamo alcuna copia delle tue pratiche e non possiamo recuperarle. Se il dispositivo va perso o si rompe, o se rimuovi l’app, possono sparire.",
+        "Perciò crea regolarmente un backup in «Impostazioni» e conservalo fuori dal dispositivo. Controlla che il file sia arrivato lì. Senza la password non si può aprire, nemmeno da parte nostra.",
+        "Il blocco impedisce ad altri di aprire l’app. Non cifra i tuoi dati. Proteggi quindi il dispositivo con un codice."
+      ]
+    },
+    {
+      "titel": "Che cosa puoi fare con l’app",
+      "absaetze": [
+        "Puoi usare l’app in tutto il mondo e senza limiti di tempo, per uso privato e professionale, su tutti i dispositivi su cui il tuo store lo consente. Questo diritto non è esclusivo, cioè lo concediamo anche ad altri.",
+        "Non puoi vendere né noleggiare l’app, né distribuirla modificata. Ciò che la legge ti consente resta consentito. Per i componenti di terzi inclusi valgono le rispettive licenze.",
+        "Non acquisiamo alcun diritto sui tuoi rapporti e sulle tue foto. Puoi continuare a usarli anche se non usi più l’app."
+      ]
+    },
+    {
+      "titel": "Prezzo, acquisto e recesso",
+      "absaetze": [
+        "Puoi provare gratis una pratica completa, dalla creazione al PDF firmato. Sono comprese le sue attività e le correzioni come nuova versione. Se la elimini, conta comunque se vi avevi già controllato, fotografato o concluso qualcosa.",
+        "Per ogni altra pratica ti serve la versione completa. Vale anche per una riconsegna o un controllo successivo, perché è una nuova pratica con un proprio rapporto. La acquisti una sola volta nell’app, non è un abbonamento. Lo store ti mostra il prezzo prima dell’acquisto. Di pagamento e fattura si occupano Apple o Google.",
+        "Ciò che esiste già puoi sempre vederlo, modificarlo, concluderlo, condividerlo, salvarlo in un backup, ripristinarlo ed eliminarlo senza acquistare nulla.",
+        "Su un nuovo dispositivo l’acquisto vale con lo stesso account dello store. Non si può trasferire tra Apple e Google. Se ricevi un rimborso, la versione completa può essere di nuovo bloccata. Le pratiche esistenti restano utilizzabili.",
+        "Se acquisti come consumatore nell’UE, in linea di principio puoi recedere da un acquisto entro 14 giorni senza indicare un motivo. Questo diritto può terminare prima se accetti espressamente il download immediato e confermi che così lo perdi. Lo store ti mostra se vale per il tuo acquisto.",
+        "Recedi da un acquisto dove lo hai fatto: con Apple nella cronologia acquisti del tuo account, con Google tramite l’assistenza di Google Play. Lì chiedi anche un rimborso. Se non riesci, scrivici."
+      ]
+    },
+    {
+      "titel": "Se qualcosa non funziona",
+      "absaetze": [
+        "Scrivici che cosa è successo, con quale dispositivo e quale versione. Ce ne occupiamo noi.",
+        "Se la versione completa acquistata ha un difetto, come consumatore hai i diritti previsti dalla legge: prima correggiamo il difetto gratuitamente e in tempi ragionevoli. Se non riesce, la legge ti consente di ridurre il prezzo o di porre fine al contratto e riavere il denaro. Può inoltre spettarti un risarcimento, per il quale vale la sezione «Di che cosa rispondiamo».",
+        "Di regola questi diritti non si prescrivono prima di due anni da quando hai ricevuto la versione completa. Se il difetto si manifesta nel primo anno, di regola si presume che esistesse dall’inizio.",
+        "Se hai trovato una falla di sicurezza, segnalacela subito a {email}."
+      ]
+    },
+    {
+      "titel": "Aggiornamenti e modifiche dell’app",
+      "absaetze": [
+        "Ricevi gli aggiornamenti, anche di sicurezza, tramite lo store. Installali presto. Alle condizioni previste dalla legge non rispondiamo di difetti dovuti solo alla mancanza di un aggiornamento offerto.",
+        "Le nuove versioni possono modificare funzioni, per esempio per la sicurezza, per nuovi sistemi operativi, nuove leggi o un uso più semplice. Per te non ci sono costi. Se una modifica peggiora sensibilmente l’app per te, valgono i tuoi diritti di legge."
+      ]
+    },
+    {
+      "titel": "Se tu o noi smettiamo",
+      "absaetze": [
+        "Puoi rimuovere l’app in qualsiasi momento. Prima condividi i rapporti che ti servono ancora o crea un backup. Non perdi per questo la versione completa acquistata.",
+        "Se un giorno non offriremo più l’app, non cancelleremo nulla sul tuo dispositivo. Puoi usarla finché vi funziona. Nuovi sistemi operativi possono impedirlo, quindi condividi per tempo i rapporti importanti come PDF. I tuoi diritti di legge restano."
+      ]
+    },
+    {
+      "titel": "Di che cosa rispondiamo",
+      "absaetze": [
+        "Rispondiamo senza limiti dei danni che causiamo con dolo o colpa grave e dei danni alla vita, al corpo o alla salute. Lo stesso vale secondo la legge tedesca sulla responsabilità per prodotti difettosi, se nascondiamo un difetto con dolo e nella misura in cui diamo una garanzia.",
+        "In caso di colpa lieve, per il resto rispondiamo solo se violiamo un obbligo essenziale del contratto. È un obbligo senza il quale non potresti usare l’app come concordato e sul quale puoi quindi fare affidamento. In tal caso risarciamo il danno tipico e prevedibile per un contratto di questo tipo. Oltre a ciò non rispondiamo per colpa lieve.",
+        "Se in un caso del paragrafo precedente si perdono dati, il danno tipico è di regola il lavoro per ripristinarli da un backup aggiornato.",
+        "Tutto questo vale anche quando qualcuno agisce per noi, e per la sua responsabilità personale. Non cambia chi deve provare che cosa.",
+        "Questi limiti non riguardano la correzione dei difetti, la riduzione del prezzo, la fine del contratto e il tuo diritto di recesso."
+      ]
+    },
+    {
+      "titel": "Se scarichi l’app da Apple",
+      "absaetze": [
+        "Questo contratto è tra te e noi, non con Apple. Dell’app, dei contenuti, della manutenzione e dell’assistenza siamo responsabili noi. Apple non deve fornire nulla di tutto ciò.",
+        "Puoi usare l’app sui dispositivi Apple che possiedi o controlli, come consentito dalle regole d’uso di Apple, anche con «In famiglia». Il diritto non è trasferibile.",
+        "Se l’app non rispetta una garanzia, puoi rivolgerti ad Apple. Apple rimborsa allora il prezzo pagato. Apple non ha altri obblighi in merito, nella misura consentita dalla legge.",
+        "Rivolgi a noi le pretese relative all’app, per esempio per responsabilità da prodotto, tutela dei consumatori, protezione dei dati o violazione di diritti altrui.",
+        "Confermi di non trovarti in un paese soggetto a embargo degli USA o che gli USA indicano come sostenitore del terrorismo, e di non figurare in alcuna lista di soggetti limitati degli USA.",
+        "Usando l’app rispetta anche i tuoi contratti con altri, per esempio con il tuo operatore mobile. Apple e le sue controllate possono far valere queste condizioni direttamente nei tuoi confronti."
+      ]
+    },
+    {
+      "titel": "Se scarichi l’app da Google Play",
+      "absaetze": [
+        "Per scaricare e acquistare valgono anche i termini di servizio di Google Play. Nell’UE il venditore è Google. Dell’app, dei contenuti e dell’assistenza ci occupiamo noi.",
+        "Se le regole di Google Play sul tuo diritto d’uso prevalgono su queste condizioni, valgono quelle."
+      ]
+    },
+    {
+      "titel": "Legge applicabile e controversie",
+      "absaetze": [
+        "Vale il diritto tedesco. Se vivi in un altro paese, mantieni anche la tutela che ti danno lì le norme inderogabili a favore dei consumatori.",
+        "In caso di problemi, scrivici prima. Non partecipiamo a procedure davanti a un organismo di conciliazione per i consumatori e non vi siamo obbligati. Puoi comunque rivolgerti al tribunale."
+      ]
+    },
+    {
+      "titel": "Modifiche di queste condizioni",
+      "absaetze": [
+        "Per te vale la versione che hai accettato. Una nuova vale solo se la accetti.",
+        "Se una frase di questo testo non è valida, al suo posto vale la legge. Il resto rimane valido.",
+        "Ultimo aggiornamento: dicembre 2026. Se le versioni linguistiche differiscono, vale quella tedesca, salvo diversa disposizione di legge inderogabile."
+      ]
+    }
+  ]
+}

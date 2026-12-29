@@ -1,0 +1,270 @@
+{
+  "name": "English",
+  "untertitel": "Handovers and damage as PDF",
+  "start": {
+    "titel": "FactNote: record handovers and damage with photos",
+    "beschreibung": "Record a home, a vehicle or damage point by point with photos, sign on your phone and share it as a PDF. No account, your data stays on your device.",
+    "h1": "Record what it looked like at the handover",
+    "lead": "Walk through a home or around a vehicle with your phone, photograph what stands out and have everyone sign. You end up with a finished PDF report.",
+    "bald": "Coming to iPhone and Android",
+    "baldText": "Not available yet. As soon as it is, you will find the links to the App Store and Google Play here.",
+    "bilder": {
+      "punkt": "The Floor item in the app, marked as an issue, with an observation and two photos",
+      "seite": "Page from the PDF report with the same photos",
+      "unterschrift": "Signing with a finger in the app",
+      "bericht": "Finished report in the app",
+      "vergleich": "Return in the app: the earlier crack, recorded today as unchanged",
+      "raum": "Kitchen checkpoints in the app, with the floor marked as an issue"
+    },
+    "bilderHinweis": "Pictures from the app. All names, places and photos are made up.",
+    "wegTitel": "From walk-through to report",
+    "weg": [
+      [
+        "Record",
+        "Rooms, checkpoints, meters and keys are already set up. Tap what is fine and photograph what stands out."
+      ],
+      [
+        "Sign",
+        "Everyone sees the report before signing with a finger. After that, this version no longer changes."
+      ],
+      [
+        "Share",
+        "Send the PDF by email or messenger. A correction becomes a new version, and the old one is kept."
+      ]
+    ],
+    "vorlagenTitel": "Three templates, ready to go",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Home",
+        "Room by room, with meter readings and keys. For moving in, moving out and property management."
+      ],
+      [
+        "fahrzeug",
+        "Vehicle",
+        "Outside, inside, mileage, fuel or battery and accessories. For rentals, sales and company cars."
+      ],
+      [
+        "schaden",
+        "Damage",
+        "What was visible, who says what, what was done? Each entry has its own time and its own photos."
+      ]
+    ],
+    "vergleichTitel": "On return, see then and now",
+    "vergleichText": "Start the return from the original handover. For each item, FactNote shows you what was recorded back then, including the photos. You note what has stayed the same and what has changed, and the report sets the two side by side.",
+    "kannTitel": "What else is included",
+    "kann": [
+      [
+        "Repair extract",
+        "Give the repair company only the places and photos it needs, without signatures."
+      ],
+      [
+        "Tasks and dates",
+        "Create tasks with a contact and a due date, and follow up later. Your phone can remind you if you like."
+      ],
+      [
+        "Your own templates",
+        "Save the rooms and check items you often need as a template for the next case."
+      ],
+      [
+        "Backup and app lock",
+        "Back up your cases to a file encrypted with your password, and lock the app with your face, fingerprint or device passcode."
+      ],
+      [
+        "15 languages",
+        "The app and the report can be in different languages, so the other person gets a report they can read."
+      ],
+      [
+        "Neutral wording",
+        "FactNote records what can be seen and who says what. The app does not judge cause, blame or liability."
+      ]
+    ],
+    "datenTitel": "Your cases stay on your device",
+    "datenText": "No account, no server of ours, no ads, no tracking. We cannot see your entries. The app passes on only what you share or back up yourself.",
+    "datenLink": "Read the privacy policy",
+    "gruenderTitel": "Who is behind it",
+    "mehr": "Common questions and contact",
+    "preisZeile": "The first case is free. Full version €9.99 once, no subscription.",
+    "preis": {
+      "titel": "Try it first, then buy once",
+      "karten": [
+        [
+          "First case",
+          "free",
+          [
+            "From creating it to the signed PDF",
+            "With photos, tasks and corrections",
+            "You can always keep using what is there"
+          ]
+        ],
+        [
+          "Full version",
+          "€9.99 once",
+          [
+            "As many further cases as you like",
+            "Including returns and follow-up inspections with comparison",
+            "No subscription"
+          ]
+        ]
+      ],
+      "hinweis": "The price may differ in other countries and currencies. The price the store shows you before you buy applies."
+    }
+  },
+  "support": {
+    "titel": "FactNote support",
+    "beschreibung": "Help with FactNote: common questions and contact.",
+    "h1": "Support",
+    "lead": "Here are answers to common questions. If yours is not among them, write to us.",
+    "rolle": "Founder · Sanus Consult",
+    "motivation": "I want to make handovers easier: look at the condition together, record it with photos, sign on the spot and pass it on as a PDF. That way, both sides can look up later how things were. Fairness from the very start.",
+    "email": "Email",
+    "telefon": "Phone",
+    "land": "Germany",
+    "hinweis": "If something goes wrong, it helps to know your device model, the version of its operating system and when the problem occurs. Please do not send us reports or photos from your cases.",
+    "faqTitel": "Common questions",
+    "faq": [
+      [
+        "Report and signature",
+        [
+          [
+            "Can I still change a signed report?",
+            "The signed version stays as it is. Tap “Correct” to create a new version, which everyone signs again. You can still open the earlier version."
+          ],
+          [
+            "What if someone does not want to sign?",
+            "You can complete the report anyway. The app first shows you whose signature is missing."
+          ],
+          [
+            "Does the report count as evidence?",
+            "We cannot promise that. FactNote records details and photos and does not replace legal advice or an expert report. The signature on the screen is not a qualified electronic signature."
+          ]
+        ]
+      ],
+      [
+        "Data",
+        [
+          [
+            "Where are my cases stored?",
+            "On your device. There is no account and no server of ours. On an iPhone, your device’s iCloud backup may include the app’s data."
+          ],
+          [
+            "What happens if I lose my phone?",
+            "With a backup, you can move your cases to a new device. Create one regularly under “Settings” and keep the file somewhere other than your phone, for example on a computer. Without a backup, your cases may be lost."
+          ],
+          [
+            "What if I forget the backup password?",
+            "Then the file can no longer be opened. The app does not store the password, and we cannot reset it either. If your cases are still on the phone, create a new backup."
+          ],
+          [
+            "What does the app lock protect?",
+            "It keeps others from opening FactNote, even when your phone is unlocked. It does not encrypt your data. So protect your phone with a passcode as well."
+          ],
+          [
+            "Do the photos contain the location?",
+            "Not in what you share. The report, the extract and the photo selection contain redrawn copies without it. The original on your device may contain it."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "When will FactNote be released?",
+            "FactNote is coming to iPhone and Android. As soon as the app is available, you will find the links to the stores on the home page."
+          ],
+          [
+            "Which devices does FactNote run on?",
+            "On iPhone and iPad with iOS 16 or later and on Android devices with Android 8 or later. Your cases are not synced automatically between devices."
+          ],
+          [
+            "Does the other person need the app too?",
+            "No. They sign on your phone and receive the report as a PDF, for example by email."
+          ],
+          [
+            "Can I use FactNote for work?",
+            "Yes, for example for letting, property management or vehicle rental. If you use it for work, you must also meet your obligations under data protection law."
+          ],
+          [
+            "Do I need the internet?",
+            "No. Recording, signing and creating the report work offline. You need a connection to send it and to buy the full version."
+          ],
+          [
+            "Which languages are available?",
+            "English, German, Spanish, French, Portuguese, Italian, Dutch, Polish, Turkish, Russian, Indonesian, Chinese, Japanese, Hindi and Arabic."
+          ]
+        ]
+      ],
+      [
+        "Free trial and full version",
+        [
+          [
+            "What does FactNote cost?",
+            "You can try one complete case free of charge, from creating it to the signed PDF. For further cases, you buy the full version once for €9.99. It is not a subscription. The price may differ in other countries and currencies. The price the store shows you before you buy applies. You can always keep using what is already there without buying anything."
+          ],
+          [
+            "Do I need the full version for a return?",
+            "Yes. A return or follow-up inspection is a new case with its own report. Without the full version, you can still view, correct and share your first case."
+          ],
+          [
+            "Is the purchase also valid on a new phone?",
+            "Yes, with the same Apple or Google account. It cannot be transferred from Apple to Google or the other way round. You move your cases to the new phone with a backup. If the full version is missing there, tap “Restore purchase”."
+          ],
+          [
+            "Can I get my money back?",
+            "Please contact the store where you made the purchase. If you get stuck there, write to us. After a refund, the full version may be locked again, but your existing cases remain usable. Your rights when buying are set out in the terms of use."
+          ]
+        ]
+      ]
+    ]
+  },
+  "ort": "en_GB",
+  "zumInhalt": "Skip to content",
+  "sprache": "Language",
+  "menue": "Pages",
+  "nav": {
+    "start": "Home",
+    "support": "Support",
+    "datenschutz": "Privacy",
+    "impressum": "Legal notice",
+    "nutzung": "Terms"
+  },
+  "datenschutz": {
+    "titel": "FactNote privacy policy",
+    "beschreibung": "Privacy policy for the FactNote app and this website.",
+    "h1": "Privacy policy",
+    "lead": "It applies to the FactNote app and to this website."
+  },
+  "impressum": {
+    "titel": "FactNote legal notice",
+    "beschreibung": "Legal notice for the FactNote app and this website.",
+    "h1": "Legal notice",
+    "lead": "It applies to the FactNote app and to this website."
+  },
+  "webDatenschutz": {
+    "titel": "This website",
+    "absaetze": [
+      "The website is hosted on GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. When you open a page, GitHub processes technically necessary data in logs, including your IP address, the time, the page you opened, your browser and your operating system.",
+      "This is necessary to deliver the website and run it securely. The legal basis is our legitimate interest in doing so (Art. 6 (1) (f) GDPR). We have no influence on the extent of the logs or how long they are kept. Data may be transferred to the USA. For details, see GitHub’s privacy statement (docs.github.com/site-policy). GitHub is certified under the EU-US Data Privacy Framework, for which the EU Commission has adopted an adequacy decision (Art. 45 GDPR).",
+      "The website sets no cookies, does not measure visits and loads no fonts, images or scripts from other providers. Only when you tap a link to another site do that site’s terms apply."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Links",
+    "absaetze": [
+      "This website contains links to pages of other providers. Those providers are responsible for their content. When we set the links, no legal violations were apparent. If we learn of one, we will remove the link."
+    ]
+  },
+  "fehlt": {
+    "titel": "Page not found",
+    "text": "This page does not exist (any more).",
+    "link": "Go to the home page"
+  },
+  "storeApple": "Download FactNote on the App Store",
+  "storeGoogle": "Get FactNote on Google Play",
+  "nutzung": {
+    "titel": "FactNote terms of use",
+    "beschreibung": "Terms of use for the FactNote app.",
+    "h1": "Terms of use",
+    "lead": "They apply to the FactNote app."
+  }
+}

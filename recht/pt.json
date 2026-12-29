@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Informações conforme o § 5 DDG (lei alemã de serviços digitais)",
+      "absaetze": [
+        "{firma}\nProprietário: {inhaber}\n{strasse}\n{ort}\nAlemanha"
+      ]
+    },
+    {
+      "titel": "Contato",
+      "absaetze": [
+        "Telefone: {telefon}\nE-mail: {email}"
+      ]
+    },
+    {
+      "titel": "Imposto sobre valor agregado",
+      "absaetze": [
+        "Número de identificação do IVA conforme o § 27 a da lei alemã do IVA: {ustId}"
+      ]
+    },
+    {
+      "titel": "Responsável pelo conteúdo conforme o § 18, par. 2, MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Resolução de litígios de consumo",
+      "absaetze": [
+        "Não somos obrigados a participar de procedimentos de resolução de litígios perante um órgão de conciliação de consumo e também não participamos deles."
+      ]
+    },
+    {
+      "titel": "O que o app não faz",
+      "absaetze": [
+        "{app} registra o que você digita e fotografa. O app não confere seus dados nem avalia danos, causas ou responsabilidades. Ele não substitui orientação jurídica nem laudo técnico. Não podemos prometer que um relatório seja aceito como prova.",
+        "Pelo que respondemos está nos termos de uso."
+      ]
+    },
+    {
+      "titel": "Direitos autorais",
+      "absaetze": [
+        "Os textos, as imagens e o código do app são protegidos por direitos autorais. Quem quiser usá-los além do que a lei permite precisa do nosso consentimento. Os componentes de terceiros incluídos seguem suas próprias licenças.",
+        "Não adquirimos nenhum direito sobre seus relatórios e fotos. Ao repassá-los, respeite os direitos de outras pessoas, por exemplo sobre fotos e dados pessoais."
+      ]
+    },
+    {
+      "titel": "Última atualização",
+      "absaetze": [
+        "Dezembro de 2026. Se as versões nos diferentes idiomas divergirem, vale a versão alemã, salvo disposição legal obrigatória em contrário."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Em resumo",
+      "absaetze": [
+        "{app} salva seus casos, fotos e relatórios no seu aparelho. Não há conta nem servidor nosso. Não podemos ver os seus dados.",
+        "O app só repassa o que você mesmo compartilha ou salva em um backup. O app não contém publicidade nem serviços de análise."
+      ]
+    },
+    {
+      "titel": "Responsável pelo tratamento",
+      "absaetze": [
+        "{firma}\nProprietário: {inhaber}\n{strasse}\n{ort}\nAlemanha\nTelefone: {telefon}\nE-mail: {email}",
+        "Somos responsáveis pelo tratamento que nós mesmos realizamos, por exemplo quando você nos escreve um e-mail. Os dados no app estão somente em suas mãos."
+      ]
+    },
+    {
+      "titel": "Quais dados estão no app",
+      "absaetze": [
+        "O app guarda o que você digita, fotografa ou escolhe. Ele também atribui números aos casos e registra quando algo foi criado, alterado ou assinado.",
+        "Casos: local ou veículo, data, itens de verificação, leituras de medidores, chaves, observações, etiquetas e tarefas com pessoa de contato, prazo e lembrete. A página “Datas” mostra apenas o que já está nos seus casos.",
+        "Pessoas envolvidas: nome, função, declarações e assinatura com o horário.",
+        "Fotos com legenda e horário, além dos relatórios concluídos. Também seus próprios modelos e ajustes, como idioma, aparência e formato do papel. Há também um registro que indica se o seu caso gratuito já foi usado e se a versão completa foi comprada."
+      ]
+    },
+    {
+      "titel": "Armazenamento no aparelho",
+      "absaetze": [
+        "Tudo fica na área protegida do app. O app não transmite nada disso a nós nem a terceiros e funciona sem internet. O acesso a esse armazenamento é necessário para que o app faça o que você deseja dele (§ 25, par. 2, n.º 2, TDDDG, lei alemã).",
+        "No iPhone, o backup do iCloud do seu aparelho pode conter os dados do app. Você decide nos ajustes do aparelho se ele é feito, e valem as condições da Apple. No Android, o app fica fora do backup da conta do Google.",
+        "Em “Ajustes” você pode salvar em um arquivo seus casos com fotos e relatórios e seus próprios modelos, e restaurá-los a partir dele. Seus ajustes e casos danificados não são incluídos. Quem recebe o arquivo não somos nós, mas o app ou o local que você escolher. Ele também contém as fotos originais com o local em que foram tiradas, se constar nelas.",
+        "O arquivo é criptografado com a sua senha. O app não a armazena e nós não a conhecemos. Se você a esquecer, o arquivo não poderá mais ser aberto, nem por nós. Sem um backup utilizável, perder o aparelho pode significar perder seus casos.",
+        "Você pode bloquear o app nos ajustes com Face ID, Touch ID, impressão digital ou o código do aparelho. Quem verifica é o sistema operacional. O app só fica sabendo se a verificação deu certo. O bloqueio impede que outras pessoas abram o app. Ele não criptografa seus dados. Se o aparelho não tiver mais código, o app continua bloqueado até você configurar um novo. Seus casos são mantidos."
+      ]
+    },
+    {
+      "titel": "Assinaturas",
+      "absaetze": [
+        "As assinaturas são salvas como linhas desenhadas para aparecerem no relatório. O app não registra pressão nem velocidade ao assinar. Ele não compara assinaturas nem reconhece ninguém por elas. Cada uma pertence a uma única versão de um relatório."
+      ]
+    },
+    {
+      "titel": "Câmera e fotos",
+      "absaetze": [
+        "Uma foto só entra no app se você mesmo a tirar ou escolher. O app não vasculha as suas fotos.",
+        "O app guarda o original. Ele pode conter o local e dados da câmera, se o aparelho os gravar no arquivo. Para exibir, criar relatórios e compartilhar, o app usa cópias redesenhadas sem esses dados. Do original ele lê apenas o horário em que a foto foi tirada.",
+        "Se você excluir uma foto, o app também exclui o original e as cópias. Se a foto pertence a um relatório concluído, ela é mantida para ele até você excluir o caso. Se você criou uma devolução ou uma verificação posterior a partir do caso, ela mantém os dados e as fotos que recebeu. As imagens da sua galeria não são afetadas."
+      ]
+    },
+    {
+      "titel": "Dados sobre outras pessoas",
+      "absaetze": [
+        "Um caso pode conter dados sobre outras pessoas, como nomes, declarações, assinaturas e fotos do imóvel ou veículo delas. Registre só o necessário para o caso. Quem decide sobre esses dados é você, não nós.",
+        "Se você usa o app no trabalho, você ou sua empresa são responsáveis por esses dados segundo o RGPD. Isso inclui informar os envolvidos e atender aos direitos deles.",
+        "Não fotografe ninguém sem consentimento nem nada confidencial que não pertença ao caso."
+      ]
+    },
+    {
+      "titel": "Quando você compartilha algo",
+      "absaetze": [
+        "Ao compartilhar, o app entrega o relatório, o extrato ou as fotos ao app que você escolher, por exemplo um programa de e-mail. A partir daí valem as condições desse fornecedor e do destinatário.",
+        "O relatório completo contém nomes, declarações e assinaturas. O extrato para reparo e a seleção de fotos contêm apenas o que você libera para isso.",
+        "Para compartilhar, o app coloca uma cópia na memória temporária. Ela é substituída no próximo compartilhamento. Se tiver mais de um dia, o app a exclui na próxima abertura. “Excluir todos os dados” também a remove."
+      ]
+    },
+    {
+      "titel": "Permissões e notificações",
+      "absaetze": [
+        "O app usa a câmera e as fotos apenas quando você adiciona uma foto. Ele não acessa localização, microfone nem contatos.",
+        "O app só pede permissão para notificações quando você ativa um lembrete. O próprio aparelho o programa, sem servidor. A notificação só diz que há uma tarefa no prazo."
+      ]
+    },
+    {
+      "titel": "Sem publicidade, sem rastreamento",
+      "absaetze": [
+        "O app não contém publicidade, serviços de análise nem identificadores que permitam reconhecer você. Não criamos perfis nem tomamos decisões automatizadas."
+      ]
+    },
+    {
+      "titel": "App Store e Google Play",
+      "absaetze": [
+        "Você obtém o app na App Store da Apple ou no Google Play. Ao baixar, pagar e atualizar, o respectivo operador trata dados como a sua conta de cliente, dados de pagamento e horário. Ele mesmo é responsável por isso. Valem as políticas de privacidade da Apple (apple.com/legal/privacy) e do Google (policies.google.com/privacy).",
+        "A versão completa é comprada no app, pela Apple ou pelo Google. Ao iniciar, na compra e quando você restaura uma compra, o app pergunta à loja se ela foi comprada. Enquanto está em execução, ele também recebe avisos da loja sobre isso, por exemplo quando um pagamento é concluído ou reembolsado. No aparelho, ele guarda apenas sim ou não e se o caso gratuito já foi usado. Não recebemos seu nome nem seus dados de pagamento, e seus registros não vão para a loja. Sem internet, vale a última resposta. Essa consulta é necessária para que você possa usar o que comprou (§ 25, par. 2, n.º 2, TDDDG; art. 6, par. 1, alínea b, do RGPD).",
+        "A Apple e o Google nos fornecem estatísticas sobre quantas vezes o app foi baixado, comprado ou reembolsado, por exemplo por país e período. Seu nome não aparece nelas. Se você escrever uma avaliação, nós a vemos com o nome com que você a publica e podemos responder. A base jurídica é nosso interesse legítimo em contabilizar e melhorar o app (art. 6, par. 1, alínea f, do RGPD) e, quando a lei nos obriga a guardar registros, o art. 6, par. 1, alínea c, do RGPD.",
+        "Depois de algum tempo, o app pode pedir uma avaliação. A janela para isso vem da Apple ou do Google. O app não fica sabendo se você avaliou. Ele só guarda no aparelho quando fez o pedido.",
+        "Se você permitiu no seu aparelho o compartilhamento de dados de diagnóstico com desenvolvedores de apps, a Apple e o Google nos fornecem relatórios de falhas. Eles contêm dados técnicos, como o modelo do aparelho e a versão do sistema operacional, mas nenhum caso. A base legal é o nosso interesse legítimo em um app sem erros (art. 6, par. 1, alínea f, do RGPD). Você pode desativar isso a qualquer momento nas configurações do seu aparelho."
+      ]
+    },
+    {
+      "titel": "Se você nos escrever ou ligar",
+      "absaetze": [
+        "Se você nos escrever ou ligar, tratamos seus dados de contato e seu pedido para responder. A base jurídica é o art. 6, par. 1, alínea b, do RGPD quando se trata de um contrato com você; nos demais casos, o art. 6, par. 1, alínea f, do RGPD. Nosso interesse legítimo é responder às consultas e melhorar o app. Você não precisa nos informar nada, mas sem dados de contato não podemos responder.",
+        "A opção de feedback nos ajustes abre seu aplicativo de e-mail com nosso endereço. Já vêm preenchidos apenas a versão do app, o sistema do aparelho e o idioma. Você vê isso antes de enviar e pode apagar. Casos e fotos não são incluídos.",
+        "Nossa caixa de e-mail fica no Google (Gmail). Dados podem ser transferidos para os EUA. O Google é certificado pelo Quadro de Privacidade de Dados UE-EUA (Data Privacy Framework). Para isso existe uma decisão de adequação da Comissão Europeia (art. 45 do RGPD). Saiba mais na política de privacidade do Google (policies.google.com/privacy).",
+        "Excluímos as mensagens assim que não precisamos mais delas e nenhum prazo legal de guarda o impeça. Por favor, não nos envie relatórios nem fotos dos seus casos."
+      ]
+    },
+    {
+      "titel": "Por quanto tempo os dados ficam",
+      "absaetze": [
+        "Seus registros ficam no aparelho até você excluí-los ou excluir casos inteiros. “Excluir todos os dados” nos ajustes remove tudo de uma vez. Só permanece a indicação de que o seu caso gratuito já foi usado. Relatórios concluídos ficam até você excluir o caso. Se você remover o app, o aparelho também exclui os dados dele.",
+        "Arquivos que você compartilhou ou salvou como backup e backups do aparelho não são afetados."
+      ]
+    },
+    {
+      "titel": "Seus direitos",
+      "absaetze": [
+        "Você tem direito de acesso (art. 15 do RGPD), retificação (art. 16), apagamento (art. 17), limitação do tratamento (art. 18) e portabilidade dos dados (art. 20).",
+        "Você mesmo vê, altera e exclui seus registros no aparelho. Nós não os temos. Se você aparece no relatório de outra pessoa, fale com ela. Para todo o resto, basta uma mensagem informal para {email}."
+      ]
+    },
+    {
+      "titel": "Direito de oposição",
+      "absaetze": [
+        "Se tratarmos dados com base em um interesse legítimo (art. 6, par. 1, alínea f, do RGPD), você pode se opor a qualquer momento por motivos relacionados à sua situação particular (art. 21 do RGPD). Basta uma mensagem informal para {email}."
+      ]
+    },
+    {
+      "titel": "Direito de reclamação",
+      "absaetze": [
+        "Você pode apresentar uma reclamação a uma autoridade de proteção de dados, por exemplo onde mora ou trabalha. A autoridade competente para nós é o Comissário para a Proteção de Dados e a Liberdade de Informação do estado da Renânia-Palatinado (Alemanha)."
+      ]
+    },
+    {
+      "titel": "Alterações",
+      "absaetze": [
+        "Atualizamos esta declaração quando o app ou a lei muda. A versão atual está aqui.",
+        "Última atualização: dezembro de 2026. Se as versões nos diferentes idiomas divergirem, vale a versão alemã, salvo disposição legal obrigatória em contrário."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Do que se trata",
+      "absaetze": [
+        "Estes termos valem entre você e nós para o app {app}, tanto no uso particular quanto no profissional.",
+        "{firma}\nProprietário: {inhaber}\n{strasse}\n{ort}\nAlemanha\nTelefone: {telefon}\nE-mail: {email}",
+        "Como consumidor, você mantém todos os direitos que a lei garante de forma obrigatória. Nada nestes termos os limita.",
+        "Se você ainda é menor de idade, precisa do consentimento dos seus pais ou responsáveis para fazer uma compra."
+      ]
+    },
+    {
+      "titel": "O que o app faz",
+      "absaetze": [
+        "Com o {app} você registra entregas e danos com dados, fotos e assinaturas e os repassa em PDF. Você pode comparar estados anteriores, criar tarefas e receber lembretes.",
+        "Tudo fica no seu aparelho. Não há conta nem servidor nosso. Para trabalhar você não precisa de internet; para baixar o app, comprar a versão completa e enviar relatórios, sim."
+      ]
+    },
+    {
+      "titel": "O que o app não faz",
+      "absaetze": [
+        "O app não confere se os dados estão corretos. Ele não avalia danos, causas, culpa, custos nem responsabilidade. Não substitui orientação jurídica nem laudo técnico.",
+        "Se um tribunal, uma seguradora ou a outra parte aceita um relatório, são eles que decidem. Não podemos prometer isso.",
+        "A assinatura na tela não é uma assinatura eletrônica qualificada. Se a lei exigir a forma escrita, ela não basta. O app também não confere quem assina.",
+        "Os horários vêm do seu aparelho ou do arquivo da imagem. Se estiverem errados ali, também estarão errados no relatório.",
+        "Os lembretes são uma ajuda. Seu aparelho pode atrasá-los ou suprimi-los. Não confie só neles para prazos importantes.",
+        "O relatório existe em vários idiomas. Só os textos fixos do app são traduzidos, não o que você mesmo escreve."
+      ]
+    },
+    {
+      "titel": "O que você faz",
+      "absaetze": [
+        "Você decide o que entra em um caso. Confira os dados antes de colher assinaturas em um relatório, concluí-lo ou repassá-lo.",
+        "Mostre o relatório a todos antes de assinarem. Cada pessoa assina por si mesma e de livre vontade.",
+        "Registre sobre outras pessoas só o necessário para o caso e respeite os direitos delas, por exemplo ao fotografar e repassar. Se você usa o app no trabalho, também precisa cumprir as obrigações de proteção de dados.",
+        "Não use o app para enganar outras pessoas, por exemplo com dados falsos ou assinaturas alheias."
+      ]
+    },
+    {
+      "titel": "Fazer backup dos seus dados",
+      "absaetze": [
+        "Não temos cópia dos seus casos e não podemos recuperá-los. Se o aparelho for perdido ou quebrar, ou se você remover o app, eles podem se perder.",
+        "Por isso, faça um backup regularmente em “Ajustes” e guarde-o fora do aparelho. Verifique se o arquivo chegou lá. Sem a senha ele não pode ser aberto, nem por nós.",
+        "O bloqueio do app impede que outras pessoas o abram. Ele não criptografa seus dados. Por isso, proteja seu aparelho com um código."
+      ]
+    },
+    {
+      "titel": "O que você pode fazer com o app",
+      "absaetze": [
+        "Você pode usar o app no mundo todo e sem limite de tempo, de forma particular e profissional, em todos os aparelhos em que sua loja permitir. Esse direito não é exclusivo, ou seja, também o concedemos a outros.",
+        "Você não pode vender nem alugar o app, nem distribuí-lo modificado. O que a lei permite continua permitido. Os componentes de terceiros incluídos seguem suas próprias licenças.",
+        "Não adquirimos nenhum direito sobre seus relatórios e fotos. Você pode continuar a usá-los mesmo que não use mais o app."
+      ]
+    },
+    {
+      "titel": "Preço, compra e direito de arrependimento",
+      "absaetze": [
+        "Você pode testar um caso completo de graça, da criação ao PDF assinado. As tarefas dele e as correções como nova versão estão incluídas. Se você o excluir, ele conta mesmo assim, caso já tenha verificado, fotografado ou concluído algo nele.",
+        "Para cada caso adicional você precisa da versão completa. Isso vale também para uma devolução ou uma verificação posterior, porque é um caso novo com relatório próprio. Você a compra uma única vez no app; não é assinatura. A loja mostra o preço antes da compra. Pagamento e fatura ficam com a Apple ou o Google.",
+        "O que já existe você sempre pode ver, editar, concluir, compartilhar, salvar em backup, restaurar e excluir sem comprar nada.",
+        "Em um aparelho novo, a compra vale com a mesma conta da loja. Ela não pode ser transferida entre Apple e Google. Se você receber o dinheiro de volta, a versão completa pode ser bloqueada de novo. Seus casos existentes continuam disponíveis.",
+        "Se você compra como consumidor na UE, em princípio pode desistir da compra em até 14 dias sem dar motivo. Esse direito pode terminar antes se você concordar expressamente com o download imediato e confirmar que com isso o perde. A loja mostra se é o caso da sua compra.",
+        "Você desiste de uma compra no lugar onde a fez: na Apple, no histórico de compras da sua conta; no Google, pela ajuda do Google Play. Lá você também pede o reembolso. Se não conseguir, escreva para nós."
+      ]
+    },
+    {
+      "titel": "Se algo não funcionar",
+      "absaetze": [
+        "Escreva para nós contando o que aconteceu, em qual aparelho e em qual versão. Nós cuidamos disso.",
+        "Se a versão completa comprada tiver um defeito, como consumidor você tem os direitos previstos em lei: primeiro corrigimos o defeito de graça e em prazo razoável. Se não der certo, a lei permite reduzir o preço ou encerrar o contrato e receber o dinheiro de volta. Também pode caber indenização; para ela vale a seção “Pelo que respondemos”.",
+        "Em regra, esses direitos não prescrevem antes de dois anos depois que você recebeu a versão completa. Se o defeito aparecer no primeiro ano, em regra presume-se que existia desde o início.",
+        "Se você encontrou uma falha de segurança, avise-nos imediatamente em {email}."
+      ]
+    },
+    {
+      "titel": "Atualizações e mudanças do app",
+      "absaetze": [
+        "Você recebe as atualizações, inclusive de segurança, pela loja. Instale-as logo. Nas condições previstas em lei, não respondemos por defeitos que surjam só porque falta uma atualização oferecida.",
+        "Novas versões podem mudar funções, por exemplo por segurança, novos sistemas operacionais, novas leis ou para facilitar o uso. Isso não gera custos para você. Se uma mudança piorar o app de forma perceptível para você, valem seus direitos legais."
+      ]
+    },
+    {
+      "titel": "Se você ou nós pararmos",
+      "absaetze": [
+        "Você pode remover o app a qualquer momento. Antes, compartilhe os relatórios de que ainda precisa ou faça um backup. Com isso você não perde a versão completa que comprou.",
+        "Se um dia deixarmos de oferecer o app, não apagamos nada no seu aparelho. Você pode usá-lo enquanto ele funcionar ali. Novos sistemas operacionais podem impedir isso, então compartilhe a tempo os relatórios importantes em PDF. Seus direitos legais permanecem."
+      ]
+    },
+    {
+      "titel": "Pelo que respondemos",
+      "absaetze": [
+        "Respondemos sem limite por danos que causarmos com intenção ou negligência grave e por danos à vida, ao corpo ou à saúde. O mesmo vale segundo a lei alemã de responsabilidade pelo produto, se ocultarmos um defeito com dolo e na medida em que dermos uma garantia.",
+        "Em caso de negligência simples, no mais só respondemos se violarmos uma obrigação essencial do contrato. É uma obrigação sem a qual você não poderia usar o app como combinado e na qual, por isso, pode confiar. Nesse caso indenizamos o dano típico e previsível em um contrato desse tipo. Além disso, não respondemos por negligência simples.",
+        "Se dados forem perdidos em um caso do parágrafo anterior, o dano típico é, em regra, o trabalho de restaurá-los a partir de um backup atual.",
+        "Tudo isso também vale quando alguém age por nós, e para a responsabilidade própria dessa pessoa. Não muda quem precisa provar o quê.",
+        "Esses limites não afetam a correção de defeitos, a redução do preço, o fim do contrato nem seu direito de arrependimento."
+      ]
+    },
+    {
+      "titel": "Se você baixar o app da Apple",
+      "absaetze": [
+        "Este contrato é entre você e nós, não com a Apple. Nós somos responsáveis pelo app, seu conteúdo, manutenção e suporte. A Apple não precisa prestar nada disso.",
+        "Você pode usar o app em aparelhos Apple que lhe pertençam ou que você controle, conforme as regras de uso da Apple, inclusive pelo Compartilhamento Familiar. O direito não é transferível.",
+        "Se o app não cumprir uma garantia, você pode recorrer à Apple. Ela então reembolsa o preço pago. A Apple não tem outras obrigações nesse ponto, na medida em que a lei permitir.",
+        "Dirija a nós as reclamações sobre o app, por exemplo por responsabilidade pelo produto, defesa do consumidor, proteção de dados ou violação de direitos de terceiros.",
+        "Você confirma que não está em um país sob embargo dos EUA ou que os EUA classifiquem como apoiador do terrorismo, e que não consta em nenhuma lista de restrições dos EUA.",
+        "Ao usar o app, cumpra também seus contratos com outros, por exemplo com sua operadora de celular. A Apple e suas subsidiárias podem fazer valer estes termos diretamente perante você."
+      ]
+    },
+    {
+      "titel": "Se você baixar o app do Google Play",
+      "absaetze": [
+        "Para baixar e comprar valem também os termos de serviço do Google Play. Na UE, o vendedor é o Google. Pelo app, seu conteúdo e o suporte respondemos nós.",
+        "Se regras do Google Play sobre seu direito de uso prevalecerem sobre estes termos, valem aquelas."
+      ]
+    },
+    {
+      "titel": "Lei aplicável e conflitos",
+      "absaetze": [
+        "Vale a lei alemã. Se você mora em outro país, mantém também a proteção que as normas obrigatórias de defesa do consumidor de lá lhe dão.",
+        "Em caso de problema, escreva primeiro para nós. Não participamos de procedimentos perante um órgão de mediação de consumo e não somos obrigados a isso. O caminho à Justiça continua aberto."
+      ]
+    },
+    {
+      "titel": "Mudanças destes termos",
+      "absaetze": [
+        "Para você vale a versão que você aceitou. Uma nova só vale se você a aceitar.",
+        "Se uma frase aqui for inválida, vale a lei no lugar dela. O resto continua válido.",
+        "Última atualização: dezembro de 2026. Se as versões nos diferentes idiomas divergirem, vale a versão alemã, salvo disposição legal obrigatória em contrário."
+      ]
+    }
+  ]
+}

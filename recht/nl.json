@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Gegevens volgens § 5 DDG (Duitse wet digitale diensten)",
+      "absaetze": [
+        "{firma}\nEigenaar: {inhaber}\n{strasse}\n{ort}\nDuitsland"
+      ]
+    },
+    {
+      "titel": "Contact",
+      "absaetze": [
+        "Telefoon: {telefon}\nE-mail: {email}"
+      ]
+    },
+    {
+      "titel": "Btw",
+      "absaetze": [
+        "Btw-identificatienummer volgens § 27 a van de Duitse btw-wet: {ustId}"
+      ]
+    },
+    {
+      "titel": "Verantwoordelijk voor de inhoud volgens § 18 lid 2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Geschillenbeslechting voor consumenten",
+      "absaetze": [
+        "Wij zijn niet verplicht deel te nemen aan een geschillenprocedure bij een geschilleninstantie voor consumenten en doen dat ook niet."
+      ]
+    },
+    {
+      "titel": "Wat de app niet doet",
+      "absaetze": [
+        "{app} legt vast wat je invult en fotografeert. De app controleert je gegevens niet en beoordeelt geen schade, oorzaak of aansprakelijkheid. Ze vervangt geen juridisch advies en geen deskundigenrapport. We kunnen niet toezeggen dat een rapport als bewijs wordt aanvaard.",
+        "Waarvoor we aansprakelijk zijn, staat in de gebruiksvoorwaarden."
+      ]
+    },
+    {
+      "titel": "Auteursrecht",
+      "absaetze": [
+        "De teksten, afbeeldingen en programmacode van de app zijn auteursrechtelijk beschermd. Wie ze verder wil gebruiken dan de wet toestaat, heeft onze toestemming nodig. Voor meegeleverde onderdelen van anderen gelden hun eigen licenties.",
+        "We krijgen geen rechten op je rapporten en foto’s. Let bij het doorgeven op de rechten van anderen, bijvoorbeeld op foto’s en persoonlijke gegevens."
+      ]
+    },
+    {
+      "titel": "Stand",
+      "absaetze": [
+        "December 2026. Verschillen de taalversies, dan geldt de Duitse, tenzij dwingend recht anders bepaalt."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "In het kort",
+      "absaetze": [
+        "{app} bewaart je dossiers, foto’s en rapporten op je apparaat. Er is geen account en geen server van ons. Wij kunnen je gegevens niet zien.",
+        "De app geeft alleen door wat je zelf deelt of in een back-up opslaat. De app bevat geen reclame en geen analysediensten."
+      ]
+    },
+    {
+      "titel": "Verwerkingsverantwoordelijke",
+      "absaetze": [
+        "{firma}\nEigenaar: {inhaber}\n{strasse}\n{ort}\nDuitsland\nTelefoon: {telefon}\nE-mail: {email}",
+        "Wij zijn verantwoordelijk voor de verwerking die we zelf uitvoeren, bijvoorbeeld als je ons een e-mail stuurt. De gegevens in de app liggen alleen bij jou."
+      ]
+    },
+    {
+      "titel": "Welke gegevens in de app staan",
+      "absaetze": [
+        "De app bewaart wat je invult, fotografeert of kiest. Daarnaast geeft ze dossiernummers en legt ze vast wanneer iets is aangemaakt, gewijzigd of ondertekend.",
+        "Dossiers: plaats of voertuig, datum, controlepunten, meterstanden, sleutels, waarnemingen, trefwoorden en taken met contactpersoon, termijn en herinnering. De pagina ‘Afspraken’ toont alleen wat al in je dossiers staat.",
+        "Betrokkenen: naam, rol, verklaringen en handtekening met tijdstip.",
+        "Foto’s met bijschrift en opnametijd, en de voltooide rapporten. Ook je eigen sjablonen en instellingen, zoals taal, weergave en papierformaat. Daarnaast een aantekening of je gratis dossier is gebruikt en of de volledige versie is gekocht."
+      ]
+    },
+    {
+      "titel": "Opslag op het apparaat",
+      "absaetze": [
+        "Alles staat in de beveiligde opslag van de app. De app stuurt er niets van naar ons of naar derden en werkt zonder internet. Toegang tot deze opslag is nodig zodat de app doet wat je van haar vraagt (§ 25 lid 2 nr. 2 TDDDG, Duitse wet).",
+        "Op de iPhone kan de iCloud-reservekopie van je apparaat de gegevens van de app bevatten. Of die wordt gemaakt, bepaal je in de instellingen van het apparaat, en de voorwaarden van Apple gelden. Op Android is de app uitgesloten van de back-up in het Google-account.",
+        "Onder ‘Instellingen’ kun je je dossiers met foto’s en rapporten en je eigen sjablonen in een bestand opslaan en daaruit herstellen. Je instellingen en beschadigde dossiers zitten er niet in. Niet wij krijgen het bestand, maar de app of plek die je kiest. Het bevat ook de originele foto’s met de opnameplaats, als die erin staat.",
+        "Het bestand is versleuteld met je wachtwoord. De app bewaart het niet en wij kennen het niet. Vergeet je het, dan kan het bestand niet meer worden geopend, ook niet door ons. Zonder bruikbare back-up kunnen met het apparaat ook je dossiers verloren gaan.",
+        "Je kunt de app in de instellingen vergrendelen met Face ID, Touch ID, vingerafdruk of de toegangscode van je apparaat. Het besturingssysteem doet de controle. De app hoort alleen of die is gelukt. De vergrendeling voorkomt dat anderen de app openen. Ze versleutelt je gegevens niet. Heeft je apparaat geen toegangscode meer, dan blijft de app vergrendeld tot je er weer een instelt. Je dossiers blijven bewaard."
+      ]
+    },
+    {
+      "titel": "Handtekeningen",
+      "absaetze": [
+        "Handtekeningen worden bewaard als getekende lijnen, zodat ze in het rapport verschijnen. Druk en snelheid bij het schrijven legt de app niet vast. Ze vergelijkt geen handtekeningen en herkent niemand eraan. Elke handtekening hoort bij precies één versie van een rapport."
+      ]
+    },
+    {
+      "titel": "Camera en foto’s",
+      "absaetze": [
+        "Een foto komt alleen in de app als je die zelf maakt of kiest. De app doorzoekt je foto’s niet.",
+        "De app bewaart het origineel. Daarin kunnen de plaats en gegevens van de camera staan, als je apparaat die erin schrijft. Voor weergave, rapport en delen gebruikt de app opnieuw getekende kopieën zonder die gegevens. Uit het origineel leest ze alleen de opnametijd.",
+        "Verwijder je een foto, dan verwijdert de app ook het origineel en de kopieën. Hoort de foto bij een afgerond rapport, dan blijft ze daarvoor bewaard tot je het dossier verwijdert. Heb je vanuit het dossier een teruggave of nacontrole aangemaakt, dan houdt die de overgenomen gegevens en foto’s. Afbeeldingen in je fotobibliotheek blijven ongemoeid."
+      ]
+    },
+    {
+      "titel": "Gegevens over andere personen",
+      "absaetze": [
+        "In een dossier kunnen gegevens over anderen staan, zoals namen, verklaringen, handtekeningen en foto’s van hun woning of voertuig. Vul alleen in wat voor het dossier nodig is. Jij beslist over deze gegevens, niet wij.",
+        "Gebruik je de app voor je werk, dan ben jij of je bedrijf volgens de AVG verantwoordelijk voor deze gegevens. Daarbij hoort dat je de betrokkenen informeert en hun rechten nakomt.",
+        "Fotografeer niemand zonder toestemming en niets vertrouwelijks dat niet bij het dossier hoort."
+      ]
+    },
+    {
+      "titel": "Als je iets deelt",
+      "absaetze": [
+        "Bij het delen geeft de app het rapport, het uittreksel of de foto’s aan de app die je kiest, bijvoorbeeld een e-mailprogramma. Vanaf dan gelden de voorwaarden van die aanbieder en van de ontvanger.",
+        "Het volledige rapport bevat namen, verklaringen en handtekeningen. Het uittreksel voor reparatie en de fotoselectie bevatten alleen wat je daarvoor vrijgeeft.",
+        "Om te delen zet de app een kopie in haar tijdelijke opslag. Die wordt vervangen als je weer iets deelt. Is ze ouder dan een dag, dan verwijdert de app haar bij de volgende start. Ook ‘Alle gegevens verwijderen’ wist haar."
+      ]
+    },
+    {
+      "titel": "Toestemmingen en meldingen",
+      "absaetze": [
+        "De app gebruikt camera en foto’s alleen als je een foto toevoegt. Ze heeft geen toegang tot locatie, microfoon en contacten.",
+        "De app vraagt pas toestemming voor meldingen als je een herinnering inschakelt. Je apparaat plant die zelf, zonder server. In de melding staat alleen dat een taak aan de beurt is."
+      ]
+    },
+    {
+      "titel": "Geen reclame, geen tracking",
+      "absaetze": [
+        "De app bevat geen reclame, geen analysediensten en geen kenmerken waaraan je te herkennen bent. We maken geen profielen en nemen geen geautomatiseerde beslissingen."
+      ]
+    },
+    {
+      "titel": "App Store en Google Play",
+      "absaetze": [
+        "Je krijgt de app via de App Store van Apple of via Google Play. Bij het downloaden, betalen en bijwerken verwerkt de beheerder van de store gegevens, zoals je klantaccount, betaalgegevens en tijdstip. Daarvoor is die zelf verantwoordelijk. Het privacybeleid van Apple (apple.com/legal/privacy) en Google (policies.google.com/privacy) geldt.",
+        "De volledige versie koop je in de app via Apple of Google. Bij het starten, bij de aankoop en wanneer je een aankoop herstelt, vraagt de app aan de store of ze is gekocht. Zolang de app draait, ontvangt ze ook berichten van de store hierover, bijvoorbeeld als een betaling is gelukt of wordt terugbetaald. Op het apparaat onthoudt ze alleen ja of nee en of het gratis dossier is gebruikt. Je naam en betaalgegevens krijgen wij daarbij niet, en je gegevens gaan niet naar de store. Zonder internet geldt het laatste antwoord. Deze controle is nodig zodat je kunt gebruiken wat je hebt gekocht (§ 25 lid 2 nr. 2 TDDDG, art. 6 lid 1 onder b AVG).",
+        "Van Apple en Google krijgen we statistieken over hoe vaak de app is gedownload, gekocht of terugbetaald, bijvoorbeeld per land en periode. Je naam staat daar niet in. Schrijf je een beoordeling, dan zien we die met de naam waaronder je haar publiceert en kunnen we antwoorden. De rechtsgrond is ons gerechtvaardigd belang om de app af te rekenen en te verbeteren (art. 6 lid 1 onder f AVG) en, waar de wet ons verplicht gegevens te bewaren, art. 6 lid 1 onder c AVG.",
+        "Na enige tijd kan de app je om een beoordeling vragen. Het venster daarvoor komt van Apple of Google. De app komt niet te weten of je hebt beoordeeld. Ze onthoudt alleen op het apparaat wanneer ze het heeft gevraagd.",
+        "Heb je op je apparaat toegestaan dat diagnosegegevens met app-ontwikkelaars worden gedeeld, dan geven Apple en Google ons crashrapporten. Die bevatten technische gegevens zoals apparaatmodel en versie van het besturingssysteem, maar geen dossiers. De rechtsgrond is ons gerechtvaardigd belang bij een goed werkende app (art. 6 lid 1 onder f AVG). Je kunt dit altijd uitzetten in de instellingen van je apparaat."
+      ]
+    },
+    {
+      "titel": "Als je ons schrijft of belt",
+      "absaetze": [
+        "Als je ons schrijft of belt, verwerken we je contactgegevens en je vraag om je te antwoorden. De rechtsgrond is art. 6 lid 1 onder b AVG als het om een overeenkomst met jou gaat, anders art. 6 lid 1 onder f AVG. Ons gerechtvaardigd belang is vragen beantwoorden en de app verbeteren. Je hoeft ons niets te vertellen, maar zonder contactgegevens kunnen we je niet antwoorden.",
+        "De feedbackknop in de instellingen opent je e-mailprogramma met ons adres. Alleen de versie van de app, het systeem van je apparaat en de taal zijn al ingevuld. Je ziet dat voor het verzenden en kunt het verwijderen. Dossiers en foto’s zitten er niet bij.",
+        "Onze mailbox staat bij Google (Gmail). Daarbij kunnen gegevens naar de VS worden doorgegeven. Google is gecertificeerd onder het EU-US Data Privacy Framework. Daarvoor bestaat een adequaatheidsbesluit van de Europese Commissie (art. 45 AVG). Meer staat in het privacybeleid van Google (policies.google.com/privacy).",
+        "We verwijderen berichten zodra we ze niet meer nodig hebben en geen wettelijke bewaartermijn dat verhindert. Stuur ons geen rapporten of foto’s uit je dossiers."
+      ]
+    },
+    {
+      "titel": "Hoe lang de gegevens blijven",
+      "absaetze": [
+        "Je gegevens blijven op het apparaat tot je ze of hele dossiers verwijdert. ‘Alle gegevens verwijderen’ in de instellingen wist alles in één keer. Alleen de aantekening dat je gratis dossier is gebruikt, blijft daarbij bewaard. Afgeronde rapporten blijven tot je het dossier verwijdert. Verwijder je de app, dan wist je apparaat ook haar gegevens.",
+        "Bestanden die je hebt gedeeld of als back-up hebt opgeslagen en back-ups van het apparaat vallen hier niet onder."
+      ]
+    },
+    {
+      "titel": "Je rechten",
+      "absaetze": [
+        "Je hebt recht op inzage (art. 15 AVG), rectificatie (art. 16), wissing (art. 17), beperking van de verwerking (art. 18) en overdraagbaarheid van gegevens (art. 20).",
+        "Je gegevens in de app bekijk, wijzig en verwijder je zelf op je apparaat. Wij hebben ze niet. Sta je in het rapport van iemand anders, neem dan contact op met die persoon. Voor al het andere is een gewoon bericht aan {email} genoeg."
+      ]
+    },
+    {
+      "titel": "Recht van bezwaar",
+      "absaetze": [
+        "Verwerken we gegevens op grond van een gerechtvaardigd belang (art. 6 lid 1 onder f AVG), dan kun je daar altijd bezwaar tegen maken om redenen die met je specifieke situatie te maken hebben (art. 21 AVG). Een gewoon bericht aan {email} is genoeg."
+      ]
+    },
+    {
+      "titel": "Klachtrecht",
+      "absaetze": [
+        "Je kunt een klacht indienen bij een toezichthouder voor gegevensbescherming, bijvoorbeeld waar je woont of werkt. Voor ons is de functionaris voor gegevensbescherming en vrijheid van informatie van de deelstaat Rijnland-Palts, Duitsland, bevoegd."
+      ]
+    },
+    {
+      "titel": "Wijzigingen",
+      "absaetze": [
+        "We passen deze verklaring aan als de app of de wet verandert. De actuele versie vind je hier.",
+        "Laatst bijgewerkt: december 2026. Verschillen de taalversies, dan geldt de Duitse, tenzij dwingend recht anders bepaalt."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Waar het om gaat",
+      "absaetze": [
+        "Deze voorwaarden gelden tussen jou en ons voor de app {app}, of je die nu privé of voor je werk gebruikt.",
+        "{firma}\nEigenaar: {inhaber}\n{strasse}\n{ort}\nDuitsland\nTelefoon: {telefon}\nE-mail: {email}",
+        "Als consument houd je alle rechten die de wet je dwingend geeft. Niets in deze voorwaarden beperkt ze.",
+        "Ben je nog niet meerderjarig, dan heb je voor een aankoop toestemming nodig van je ouders of voogd."
+      ]
+    },
+    {
+      "titel": "Wat de app doet",
+      "absaetze": [
+        "Met {app} leg je overdrachten en schade vast met gegevens, foto’s en handtekeningen en geef je ze door als pdf. Je kunt eerdere toestanden vergelijken, taken aanmaken en je laten herinneren.",
+        "Alles staat op je apparaat. Er is geen account en geen server van ons. Om te werken heb je geen internet nodig, om de app te downloaden, de volledige versie te kopen en rapporten te versturen wel."
+      ]
+    },
+    {
+      "titel": "Wat de app niet doet",
+      "absaetze": [
+        "De app controleert niet of gegevens kloppen. Ze beoordeelt geen schade, oorzaak, schuld, kosten of aansprakelijkheid. Ze vervangt geen juridisch advies en geen deskundigenrapport.",
+        "Of een rechtbank, een verzekeraar of de andere partij een rapport erkent, beslissen zij zelf. Dat kunnen we niet toezeggen.",
+        "De handtekening op het scherm is geen gekwalificeerde elektronische handtekening. Eist de wet een schriftelijke vorm, dan is ze niet genoeg. De app controleert ook niet wie er tekent.",
+        "Tijden komen van je apparaat of uit het afbeeldingsbestand. Zijn ze daar fout, dan zijn ze dat ook in het rapport.",
+        "Herinneringen zijn een hulpmiddel. Je apparaat kan ze vertragen of onderdrukken. Vertrouw er bij belangrijke termijnen niet alleen op.",
+        "Het rapport is er in meerdere talen. Alleen de vaste teksten van de app zijn vertaald, niet wat je zelf invult."
+      ]
+    },
+    {
+      "titel": "Wat jij doet",
+      "absaetze": [
+        "Jij beslist wat er in een dossier staat. Controleer de gegevens voordat je een rapport laat ondertekenen, afrondt of doorgeeft.",
+        "Laat iedereen het rapport zien voordat ze tekenen. Iedereen tekent zelf en vrijwillig.",
+        "Vul over anderen alleen in wat voor het dossier nodig is en let op hun rechten, bijvoorbeeld bij het fotograferen en doorgeven. Gebruik je de app voor je werk, dan moet je ook aan de privacywetgeving voldoen.",
+        "Gebruik de app niet om anderen te misleiden, bijvoorbeeld met onjuiste gegevens of andermans handtekening."
+      ]
+    },
+    {
+      "titel": "Je gegevens veiligstellen",
+      "absaetze": [
+        "We hebben geen kopie van je dossiers en kunnen ze niet terughalen. Raakt je apparaat kwijt of kapot, of verwijder je de app, dan kunnen ze weg zijn.",
+        "Maak daarom regelmatig een back-up onder ‘Instellingen’ en bewaar die buiten je apparaat. Controleer of het bestand daar is aangekomen. Zonder het wachtwoord kan het niet worden geopend, ook niet door ons.",
+        "De app-vergrendeling voorkomt dat anderen de app openen. Ze versleutelt je gegevens niet. Beveilig je apparaat daarom met een toegangscode."
+      ]
+    },
+    {
+      "titel": "Wat je met de app mag doen",
+      "absaetze": [
+        "Je mag de app wereldwijd en onbeperkt in tijd gebruiken, privé en voor je werk, op alle apparaten waarop je store dat toestaat. Dit recht is niet exclusief, we geven het dus ook aan anderen.",
+        "Je mag de app niet verkopen, verhuren of gewijzigd doorgeven. Wat de wet je toestaat, blijft toegestaan. Voor meegeleverde onderdelen van anderen gelden hun eigen licenties.",
+        "We krijgen geen rechten op je rapporten en foto’s. Je kunt ze ook blijven gebruiken als je de app niet meer gebruikt."
+      ]
+    },
+    {
+      "titel": "Prijs, aankoop en herroeping",
+      "absaetze": [
+        "Je kunt één compleet dossier gratis uitproberen, van aanmaken tot ondertekende pdf. De taken en correcties als nieuwe versie horen daarbij. Verwijder je het, dan telt het toch mee zodra je er iets in had gecontroleerd, gefotografeerd of afgerond.",
+        "Voor elk volgend dossier heb je de volledige versie nodig. Dat geldt ook voor een teruggave of nacontrole, want dat is een nieuw dossier met een eigen rapport. Je koopt haar één keer in de app, het is geen abonnement. De store toont de prijs voordat je koopt. Betaling en factuur lopen via Apple of Google.",
+        "Wat er al is, kun je altijd zonder aankoop bekijken, bewerken, afronden, delen, back-uppen, terugzetten en verwijderen.",
+        "Op een nieuw apparaat geldt de aankoop met hetzelfde store-account. Overdragen tussen Apple en Google kan niet. Krijg je je geld terug, dan kan de volledige versie weer worden vergrendeld. Je bestaande dossiers blijven bruikbaar.",
+        "Koop je als consument in de EU, dan kun je een aankoop in principe binnen 14 dagen zonder reden herroepen. Dit recht kan eerder eindigen als je uitdrukkelijk instemt met de directe download en bevestigt dat je het daardoor verliest. De store laat zien of dat bij je aankoop zo is.",
+        "Een aankoop herroep je waar je hebt gekocht: bij Apple in de aankoopgeschiedenis van je account, bij Google via de hulp van Google Play. Daar vraag je ook een terugbetaling aan. Kom je niet verder, schrijf ons dan."
+      ]
+    },
+    {
+      "titel": "Als iets niet werkt",
+      "absaetze": [
+        "Schrijf ons wat er is gebeurd, met welk apparaat en welke versie. We kijken ernaar.",
+        "Heeft de gekochte volledige versie een gebrek, dan heb je als consument de wettelijke rechten: eerst verhelpen we het gebrek gratis en binnen een redelijke tijd. Lukt dat niet, dan mag je volgens de wet de prijs verlagen of de overeenkomst beëindigen en je geld terugkrijgen. Daarnaast kan er schadevergoeding zijn; daarvoor geldt het deel ‘Waarvoor we aansprakelijk zijn’.",
+        "In de regel verjaren deze rechten niet eerder dan twee jaar nadat je de volledige versie hebt gekregen. Blijkt het gebrek in het eerste jaar, dan wordt in de regel vermoed dat het er vanaf het begin was.",
+        "Heb je een beveiligingslek gevonden, meld het ons dan meteen via {email}."
+      ]
+    },
+    {
+      "titel": "Updates en wijzigingen van de app",
+      "absaetze": [
+        "Updates, ook voor de veiligheid, krijg je via de store. Installeer ze snel. Onder de wettelijke voorwaarden zijn we niet aansprakelijk voor gebreken die alleen ontstaan doordat een aangeboden update ontbreekt.",
+        "Nieuwe versies kunnen functies wijzigen, bijvoorbeeld vanwege de veiligheid, nieuwe besturingssystemen, nieuwe wetten of eenvoudiger gebruik. Dat kost je niets. Maakt een wijziging de app voor jou merkbaar slechter, dan gelden je wettelijke rechten."
+      ]
+    },
+    {
+      "titel": "Als jij of wij stoppen",
+      "absaetze": [
+        "Je kunt de app op elk moment verwijderen. Deel eerst rapporten die je nog nodig hebt of maak een back-up. De gekochte volledige versie raak je daardoor niet kwijt.",
+        "Bieden we de app ooit niet meer aan, dan wissen we niets op je apparaat. Je kunt haar gebruiken zolang ze daar werkt. Nieuwe besturingssystemen kunnen daar een eind aan maken. Deel belangrijke rapporten daarom op tijd als pdf. Je wettelijke rechten blijven."
+      ]
+    },
+    {
+      "titel": "Waarvoor we aansprakelijk zijn",
+      "absaetze": [
+        "We zijn onbeperkt aansprakelijk voor schade die we met opzet of door grove nalatigheid veroorzaken, en voor schade aan leven, lichaam of gezondheid. Hetzelfde geldt volgens de Duitse wet op de productaansprakelijkheid, als we een gebrek bedrieglijk verzwijgen en voor zover we een garantie geven.",
+        "Bij lichte nalatigheid zijn we verder alleen aansprakelijk als we een wezenlijke verplichting uit de overeenkomst schenden. Dat is een verplichting zonder welke je de app niet zoals afgesproken zou kunnen gebruiken en waarop je dus mag vertrouwen. Dan vergoeden we de schade die bij zo’n overeenkomst typisch en voorzienbaar is. Verder zijn we bij lichte nalatigheid niet aansprakelijk.",
+        "Gaan in een geval uit de vorige alinea gegevens verloren, dan is de typische schade in de regel de moeite om ze uit een actuele back-up te herstellen.",
+        "Dit alles geldt ook als iemand namens ons handelt, en voor diens eigen aansprakelijkheid. Wie wat moet bewijzen, verandert daardoor niet.",
+        "Deze grenzen gelden niet voor het herstel van gebreken, prijsverlaging, het einde van de overeenkomst en je herroepingsrecht."
+      ]
+    },
+    {
+      "titel": "Als je de app bij Apple downloadt",
+      "absaetze": [
+        "Deze overeenkomst is tussen jou en ons, niet met Apple. Wij zijn verantwoordelijk voor de app, de inhoud, het onderhoud en de hulp. Apple hoeft daar niets voor te doen.",
+        "Je mag de app gebruiken op Apple-apparaten die van jou zijn of die je beheert, zoals de gebruiksregels van Apple toestaan, ook via Delen met gezin. Het recht is niet overdraagbaar.",
+        "Voldoet de app niet aan een garantie, dan kun je bij Apple terecht. Apple betaalt dan een betaalde aankoopprijs terug. Verdere verplichtingen heeft Apple daarbij niet, voor zover de wet dat toestaat.",
+        "Richt claims over de app aan ons, bijvoorbeeld over productaansprakelijkheid, consumentenbescherming, gegevensbescherming of inbreuk op rechten van anderen.",
+        "Je bevestigt dat je niet in een land bent waarvoor een embargo van de VS geldt of dat de VS aanmerkt als ondersteuner van terrorisme, en dat je niet op een beperkingslijst van de VS staat.",
+        "Houd je bij het gebruik ook aan overeenkomsten met anderen, bijvoorbeeld met je mobiele provider. Apple en zijn dochterondernemingen mogen deze voorwaarden zelf tegenover jou afdwingen."
+      ]
+    },
+    {
+      "titel": "Als je de app bij Google Play downloadt",
+      "absaetze": [
+        "Voor downloaden en kopen gelden ook de servicevoorwaarden van Google Play. In de EU is Google daarbij de verkoper. Voor de app, de inhoud en de hulp zijn wij er.",
+        "Gaan regels van Google Play over je gebruiksrecht vóór deze voorwaarden, dan gelden die."
+      ]
+    },
+    {
+      "titel": "Recht en geschillen",
+      "absaetze": [
+        "Het Duitse recht geldt. Woon je in een ander land, dan houd je ook de bescherming die de dwingende consumentenregels daar je geven.",
+        "Schrijf ons bij een probleem eerst. We nemen niet deel aan procedures bij een geschillencommissie voor consumenten en zijn daar niet toe verplicht. De weg naar de rechter blijft open."
+      ]
+    },
+    {
+      "titel": "Wijzigingen van deze voorwaarden",
+      "absaetze": [
+        "Voor jou geldt de versie waarmee je hebt ingestemd. Een nieuwe geldt alleen als je ermee instemt.",
+        "Is een zin hier ongeldig, dan geldt in plaats daarvan de wet. De rest blijft geldig.",
+        "Laatst bijgewerkt: december 2026. Verschillen de taalversies, dan geldt de Duitse, tenzij dwingend recht anders bepaalt."
+      ]
+    }
+  ]
+}

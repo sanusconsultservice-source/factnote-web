@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Informacje zgodnie z § 5 DDG (niemiecka ustawa o usługach cyfrowych)",
+      "absaetze": [
+        "{firma}\nWłaściciel: {inhaber}\n{strasse}\n{ort}\nNiemcy"
+      ]
+    },
+    {
+      "titel": "Kontakt",
+      "absaetze": [
+        "Telefon: {telefon}\nE-mail: {email}"
+      ]
+    },
+    {
+      "titel": "VAT",
+      "absaetze": [
+        "Numer identyfikacyjny VAT zgodnie z § 27 a niemieckiej ustawy o VAT: {ustId}"
+      ]
+    },
+    {
+      "titel": "Odpowiedzialność za treść zgodnie z § 18 ust. 2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Rozstrzyganie sporów konsumenckich",
+      "absaetze": [
+        "Nie jesteśmy zobowiązani do udziału w postępowaniu przed organem rozstrzygania sporów konsumenckich i nie bierzemy w nim udziału."
+      ]
+    },
+    {
+      "titel": "Czego aplikacja nie robi",
+      "absaetze": [
+        "{app} zapisuje to, co wpisujesz i fotografujesz. Aplikacja nie sprawdza twoich danych i nie ocenia szkody, przyczyny ani odpowiedzialności. Nie zastępuje porady prawnej ani opinii rzeczoznawcy. Nie możemy obiecać, że raport zostanie uznany za dowód.",
+        "Za co odpowiadamy, opisują warunki korzystania."
+      ]
+    },
+    {
+      "titel": "Prawo autorskie",
+      "absaetze": [
+        "Teksty, obrazy i kod aplikacji są chronione prawem autorskim. Kto chce ich używać w szerszym zakresie, niż pozwala prawo, potrzebuje naszej zgody. Dołączone składniki innych twórców podlegają własnym licencjom.",
+        "Nie nabywamy żadnych praw do twoich raportów i zdjęć. Przekazując je, szanuj prawa innych, na przykład do zdjęć i danych osobowych."
+      ]
+    },
+    {
+      "titel": "Stan",
+      "absaetze": [
+        "Grudzień 2026. W razie różnic między wersjami językowymi obowiązuje wersja niemiecka, chyba że bezwzględnie obowiązujące prawo stanowi inaczej."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "W skrócie",
+      "absaetze": [
+        "{app} zapisuje twoje sprawy, zdjęcia i raporty na twoim urządzeniu. Nie ma konta ani naszego serwera. Nie widzimy twoich wpisów.",
+        "Aplikacja przekazuje tylko to, co samodzielnie udostępnisz lub zapiszesz w kopii zapasowej. Nie zawiera reklam ani usług analitycznych."
+      ]
+    },
+    {
+      "titel": "Administrator danych",
+      "absaetze": [
+        "{firma}\nWłaściciel: {inhaber}\n{strasse}\n{ort}\nNiemcy\nTelefon: {telefon}\nE-mail: {email}",
+        "Odpowiadamy za przetwarzanie, które prowadzimy sami, na przykład gdy napiszesz do nas e-mail. Wpisy w aplikacji są wyłącznie w twoich rękach."
+      ]
+    },
+    {
+      "titel": "Jakie dane są w aplikacji",
+      "absaetze": [
+        "Aplikacja zapisuje to, co wpisujesz, fotografujesz lub wybierasz. Nadaje też numery spraw i zapisuje, kiedy coś utworzono, zmieniono lub podpisano.",
+        "Sprawy: miejsce lub pojazd, data, punkty kontroli, stany liczników, klucze, obserwacje, etykiety oraz zadania z osobą kontaktową, terminem i przypomnieniem. Strona „Terminy” pokazuje tylko to, co już jest w twoich sprawach.",
+        "Uczestnicy: imię i nazwisko, rola, wypowiedzi i podpis z godziną.",
+        "Zdjęcia z podpisem i czasem wykonania oraz gotowe raporty. Ponadto twoje własne szablony i ustawienia, na przykład język, wygląd i format papieru. Do tego informacja, czy twoja bezpłatna sprawa została wykorzystana i czy kupiono pełną wersję."
+      ]
+    },
+    {
+      "titel": "Zapis na urządzeniu",
+      "absaetze": [
+        "Wszystko znajduje się w chronionej pamięci aplikacji. Aplikacja nie przesyła niczego nam ani osobom trzecim i działa bez internetu. Dostęp do tej pamięci jest niezbędny, aby aplikacja robiła to, czego od niej oczekujesz (§ 25 ust. 2 nr 2 TDDDG, prawo niemieckie).",
+        "Na iPhonie kopia zapasowa iCloud twojego urządzenia może zawierać dane aplikacji. O tym, czy jest włączona, decydujesz w ustawieniach urządzenia, a obowiązują warunki Apple. Na Androidzie aplikacja jest wyłączona z kopii zapasowej na koncie Google.",
+        "W „Ustawieniach” możesz zapisać w pliku swoje sprawy ze zdjęciami i raportami oraz własne szablony, a potem je z niego przywrócić. Ustawień i uszkodzonych spraw w nim nie ma. Pliku nie dostajemy my, lecz aplikacja lub miejsce, które wybierzesz. Zawiera on też oryginalne zdjęcia z miejscem wykonania, jeśli jest w nich zapisane.",
+        "Plik jest zaszyfrowany twoim hasłem. Aplikacja go nie zapisuje, a my go nie znamy. Jeśli je zapomnisz, pliku nie da się już otworzyć, także przez nas. Bez działającej kopii zapasowej wraz z urządzeniem możesz stracić też swoje sprawy.",
+        "W ustawieniach możesz zablokować aplikację przez Face ID, Touch ID, odcisk palca lub kod urządzenia. Sprawdza to system operacyjny. Aplikacja dowiaduje się tylko, czy się powiodło. Blokada nie pozwala innym otworzyć aplikacji. Nie szyfruje twoich danych. Jeśli urządzenie nie ma już kodu, aplikacja pozostaje zablokowana, dopóki nie ustawisz nowego. Twoje sprawy zostają zachowane."
+      ]
+    },
+    {
+      "titel": "Podpisy",
+      "absaetze": [
+        "Podpisy są zapisywane jako narysowane linie, aby pojawiły się w raporcie. Aplikacja nie rejestruje nacisku ani szybkości pisania. Nie porównuje podpisów i nikogo po nich nie rozpoznaje. Każdy należy do dokładnie jednej wersji raportu."
+      ]
+    },
+    {
+      "titel": "Aparat i zdjęcia",
+      "absaetze": [
+        "Zdjęcie trafia do aplikacji tylko wtedy, gdy samodzielnie je zrobisz lub wybierzesz. Aplikacja nie przeszukuje twoich zdjęć.",
+        "Aplikacja przechowuje oryginał. Może on zawierać miejsce wykonania i dane aparatu, jeśli zapisuje je twoje urządzenie. Do wyświetlania, raportu i udostępniania aplikacja używa narysowanych na nowo kopii bez tych danych. Z oryginału odczytuje tylko czas wykonania.",
+        "Gdy usuniesz zdjęcie, aplikacja usuwa też oryginał i kopie. Jeśli zdjęcie należy do zakończonego raportu, pozostaje dla niego zapisane, dopóki nie usuniesz sprawy. Jeśli na podstawie sprawy powstał zwrot lub kontrola następcza, zachowują one przejęte informacje i zdjęcia. Obrazy w twojej galerii pozostają bez zmian."
+      ]
+    },
+    {
+      "titel": "Dane innych osób",
+      "absaetze": [
+        "W sprawie mogą być dane innych osób, na przykład nazwiska, oświadczenia, podpisy i zdjęcia ich mieszkania lub pojazdu. Wpisuj tylko to, co jest potrzebne w sprawie. O tych danych decydujesz ty, nie my.",
+        "Jeśli używasz aplikacji w pracy, za te dane według RODO odpowiadasz ty lub twoja firma. Obejmuje to poinformowanie uczestników i realizację ich praw.",
+        "Nie fotografuj nikogo bez zgody ani niczego poufnego, co nie należy do sprawy."
+      ]
+    },
+    {
+      "titel": "Gdy coś udostępniasz",
+      "absaetze": [
+        "Przy udostępnianiu aplikacja przekazuje raport, wyciąg lub zdjęcia wybranej przez ciebie aplikacji, na przykład programowi pocztowemu. Od tej chwili obowiązują warunki tego dostawcy i odbiorcy.",
+        "Pełny raport zawiera nazwiska, wypowiedzi i podpisy. Wyciąg do naprawy i wybór zdjęć zawierają tylko to, na co pozwolisz.",
+        "Aby coś udostępnić, aplikacja umieszcza kopię w pamięci tymczasowej. Przy następnym udostępnieniu zostaje ona zastąpiona. Jeśli ma więcej niż dzień, aplikacja usuwa ją przy kolejnym uruchomieniu. Usuwa ją też „Usuń wszystkie dane”."
+      ]
+    },
+    {
+      "titel": "Uprawnienia i powiadomienia",
+      "absaetze": [
+        "Aplikacja używa aparatu i zdjęć tylko wtedy, gdy dodajesz zdjęcie. Nie ma dostępu do lokalizacji, mikrofonu ani kontaktów.",
+        "O zgodę na powiadomienia aplikacja pyta dopiero wtedy, gdy włączysz przypomnienie. Planuje je samo urządzenie, bez serwera. W powiadomieniu jest tylko informacja, że zbliża się termin zadania."
+      ]
+    },
+    {
+      "titel": "Bez reklam, bez śledzenia",
+      "absaetze": [
+        "Aplikacja nie zawiera reklam, usług analitycznych ani identyfikatorów, po których można cię rozpoznać. Nie tworzymy profili i nie podejmujemy zautomatyzowanych decyzji."
+      ]
+    },
+    {
+      "titel": "App Store i Google Play",
+      "absaetze": [
+        "Aplikację otrzymujesz przez App Store firmy Apple lub Google Play. Przy pobieraniu, płaceniu i aktualizacji operator sklepu przetwarza dane, na przykład konto klienta, dane płatności i czas. Odpowiada za to samodzielnie. Obowiązują zasady ochrony prywatności Apple (apple.com/legal/privacy) i Google (policies.google.com/privacy).",
+        "Pełną wersję kupujesz w aplikacji przez Apple lub Google. Przy uruchomieniu, przy zakupie i przy przywracaniu zakupu aplikacja pyta sklep, czy pełna wersja została kupiona. Gdy aplikacja działa, odbiera też komunikaty sklepu na ten temat, na przykład gdy płatność dojdzie do skutku lub zostanie zwrócona. Na urządzeniu zapamiętuje tylko „tak” lub „nie” oraz to, czy bezpłatna sprawa została wykorzystana. Nie otrzymujemy przy tym twojego imienia i nazwiska ani danych płatniczych, a twoje wpisy nie trafiają do sklepu. Bez internetu obowiązuje ostatnia odpowiedź. Sprawdzenie jest potrzebne, abyś mógł lub mogła korzystać z tego, co zostało kupione (§ 25 ust. 2 nr 2 TDDDG, art. 6 ust. 1 lit. b RODO).",
+        "Od Apple i Google dostajemy statystyki, jak często aplikację pobrano, kupiono lub zwrócono, na przykład według kraju i okresu. Nie ma w nich twojego nazwiska. Jeśli napiszesz opinię, widzimy ją z nazwą, pod którą ją publikujesz, i możemy odpowiedzieć. Podstawą prawną jest nasz prawnie uzasadniony interes w rozliczaniu i ulepszaniu aplikacji (art. 6 ust. 1 lit. f RODO), a gdy prawo nakazuje nam przechowywać dokumentację, art. 6 ust. 1 lit. c RODO.",
+        "Po pewnym czasie aplikacja może poprosić cię o opinię. Okno do tego pochodzi od Apple lub Google. Aplikacja nie dowiaduje się, czy opinia została wystawiona. Zapamiętuje tylko na urządzeniu, kiedy o nią poprosiła.",
+        "Jeśli na urządzeniu włączono udostępnianie danych diagnostycznych twórcom aplikacji, Apple i Google przekazują nam raporty o awariach. Zawierają one dane techniczne, takie jak model urządzenia i wersja systemu, ale nie zawierają spraw. Podstawą prawną jest nasz prawnie uzasadniony interes w sprawnym działaniu aplikacji (art. 6 ust. 1 lit. f RODO). Możesz to w każdej chwili wyłączyć w ustawieniach urządzenia."
+      ]
+    },
+    {
+      "titel": "Gdy do nas piszesz lub dzwonisz",
+      "absaetze": [
+        "Gdy do nas piszesz lub dzwonisz, przetwarzamy twoje dane kontaktowe i treść sprawy, aby ci odpowiedzieć. Podstawą prawną jest art. 6 ust. 1 lit. b RODO, jeśli chodzi o umowę z tobą, a w innych przypadkach art. 6 ust. 1 lit. f RODO. Naszym prawnie uzasadnionym interesem jest odpowiadanie na pytania i ulepszanie aplikacji. Nie musisz nam nic podawać, ale bez danych kontaktowych nie możemy odpowiedzieć.",
+        "Przycisk opinii w ustawieniach otwiera twój program pocztowy z naszym adresem. Wpisane są już tylko wersja aplikacji, system urządzenia i język. Widzisz to przed wysłaniem i możesz usunąć. Sprawy i zdjęcia nie są dołączane.",
+        "Nasza skrzynka jest w Google (Gmail). Dane mogą przy tym trafiać do USA. Google ma certyfikat Ram ochrony danych UE-USA (Data Privacy Framework). Komisja Europejska wydała w tej sprawie decyzję stwierdzającą odpowiedni stopień ochrony (art. 45 RODO). Więcej w polityce prywatności Google (policies.google.com/privacy).",
+        "Usuwamy wiadomości, gdy nie są już potrzebne i nie stoi temu na przeszkodzie ustawowy okres przechowywania. Prosimy nie wysyłać nam raportów ani zdjęć ze swoich spraw."
+      ]
+    },
+    {
+      "titel": "Jak długo pozostają dane",
+      "absaetze": [
+        "Twoje wpisy pozostają na urządzeniu, dopóki nie usuniesz ich lub całych spraw. „Usuń wszystkie dane” w ustawieniach usuwa wszystko naraz. Pozostaje jedynie informacja, że bezpłatna sprawa została wykorzystana. Zakończone raporty pozostają do usunięcia sprawy. Gdy usuniesz aplikację, urządzenie usuwa też jej dane.",
+        "Nie dotyczy to plików udostępnionych lub zapisanych jako kopia oraz kopii zapasowych urządzenia."
+      ]
+    },
+    {
+      "titel": "Twoje prawa",
+      "absaetze": [
+        "Masz prawo dostępu (art. 15 RODO), sprostowania (art. 16), usunięcia (art. 17), ograniczenia przetwarzania (art. 18) i przenoszenia danych (art. 20).",
+        "Swoje wpisy w aplikacji przeglądasz, zmieniasz i usuwasz samodzielnie na urządzeniu. My ich nie mamy. Jeśli twoje dane są w raporcie innej osoby, zwróć się do niej. W pozostałych sprawach wystarczy zwykła wiadomość na {email}."
+      ]
+    },
+    {
+      "titel": "Prawo sprzeciwu",
+      "absaetze": [
+        "Jeśli przetwarzamy dane na podstawie prawnie uzasadnionego interesu (art. 6 ust. 1 lit. f RODO), możesz w każdej chwili wnieść sprzeciw z przyczyn związanych z twoją szczególną sytuacją (art. 21 RODO). Wystarczy zwykła wiadomość na adres {email}."
+      ]
+    },
+    {
+      "titel": "Prawo do skargi",
+      "absaetze": [
+        "Możesz złożyć skargę do organu ochrony danych, na przykład tam, gdzie mieszkasz lub pracujesz. Dla nas właściwy jest krajowy pełnomocnik ds. ochrony danych i wolności informacji Nadrenii-Palatynatu w Niemczech."
+      ]
+    },
+    {
+      "titel": "Zmiany",
+      "absaetze": [
+        "Dostosowujemy tę informację, gdy zmienia się aplikacja lub prawo. Aktualną wersję znajdziesz tutaj.",
+        "Stan: grudzień 2026. W razie różnic między wersjami językowymi obowiązuje wersja niemiecka, chyba że bezwzględnie obowiązujące prawo stanowi inaczej."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "O co chodzi",
+      "absaetze": [
+        "Te warunki obowiązują między tobą a nami w odniesieniu do aplikacji {app}, niezależnie od tego, czy używasz jej prywatnie, czy zawodowo.",
+        "{firma}\nWłaściciel: {inhaber}\n{strasse}\n{ort}\nNiemcy\nTelefon: {telefon}\nE-mail: {email}",
+        "Jako konsument zachowujesz wszystkie prawa, które bezwzględnie zapewnia ci ustawa. Nic w tych warunkach ich nie ogranicza.",
+        "Jeśli nie masz jeszcze ukończonych 18 lat, do zakupu potrzebujesz zgody rodziców lub opiekunów."
+      ]
+    },
+    {
+      "titel": "Co robi aplikacja",
+      "absaetze": [
+        "W {app} dokumentujesz przekazania i szkody za pomocą opisów, zdjęć i podpisów i przekazujesz je jako PDF. Możesz porównywać wcześniejsze stany, tworzyć zadania i ustawiać przypomnienia.",
+        "Wszystko jest na twoim urządzeniu. Nie ma konta ani naszego serwera. Do pracy nie potrzebujesz internetu, ale do pobrania aplikacji, zakupu pełnej wersji i wysyłania raportów już tak."
+      ]
+    },
+    {
+      "titel": "Czego aplikacja nie robi",
+      "absaetze": [
+        "Aplikacja nie sprawdza, czy informacje są prawdziwe. Nie ocenia szkody, przyczyny, winy, kosztów ani odpowiedzialności. Nie zastępuje porady prawnej ani opinii rzeczoznawcy.",
+        "O tym, czy uznać raport, decydują sami: sąd, ubezpieczyciel lub druga strona. Nie możemy tego obiecać.",
+        "Podpis na ekranie nie jest kwalifikowanym podpisem elektronicznym. Jeśli prawo wymaga formy pisemnej, nie wystarczy. Aplikacja nie sprawdza też, kto podpisuje.",
+        "Godziny pochodzą z urządzenia lub z pliku zdjęcia. Jeśli tam są błędne, będą błędne także w raporcie.",
+        "Przypomnienia są pomocą. Urządzenie może je opóźnić lub zablokować. Przy ważnych terminach nie polegaj tylko na nich.",
+        "Raport jest dostępny w kilku językach. Przetłumaczone są tylko stałe teksty aplikacji, a nie to, co wpisujesz."
+      ]
+    },
+    {
+      "titel": "Co robisz ty",
+      "absaetze": [
+        "Ty decydujesz, co jest w sprawie. Sprawdź informacje, zanim dasz raport do podpisu, zakończysz go lub przekażesz.",
+        "Pokaż raport wszystkim, zanim podpiszą. Każda osoba podpisuje się sama i dobrowolnie.",
+        "O innych osobach wpisuj tylko to, co jest potrzebne w sprawie, i szanuj ich prawa, na przykład przy fotografowaniu i przekazywaniu. Jeśli używasz aplikacji w pracy, musisz też spełnić obowiązki wynikające z ochrony danych.",
+        "Nie używaj aplikacji do wprowadzania innych w błąd, na przykład fałszywymi informacjami lub cudzym podpisem."
+      ]
+    },
+    {
+      "titel": "Zabezpieczenie twoich danych",
+      "absaetze": [
+        "Nie mamy kopii twoich spraw i nie możemy ich odzyskać. Jeśli urządzenie zginie lub się zepsuje albo usuniesz aplikację, mogą przepaść.",
+        "Dlatego regularnie twórz kopię zapasową w „Ustawieniach” i przechowuj ją poza urządzeniem. Sprawdź, czy plik tam dotarł. Bez hasła nie da się go otworzyć, także przez nas.",
+        "Blokada nie pozwala innym otworzyć aplikacji. Nie szyfruje twoich danych. Dlatego zabezpiecz urządzenie kodem."
+      ]
+    },
+    {
+      "titel": "Co możesz robić z aplikacją",
+      "absaetze": [
+        "Możesz używać aplikacji na całym świecie i bez ograniczenia czasowego, prywatnie i zawodowo, na wszystkich urządzeniach, na których pozwala na to twój sklep. To prawo nie jest wyłączne, czyli przyznajemy je też innym.",
+        "Nie możesz sprzedawać ani wynajmować aplikacji ani rozpowszechniać jej w zmienionej postaci. To, na co pozwala prawo, pozostaje dozwolone. Dołączone składniki innych twórców podlegają własnym licencjom.",
+        "Nie nabywamy żadnych praw do twoich raportów i zdjęć. Możesz ich używać także wtedy, gdy nie korzystasz już z aplikacji."
+      ]
+    },
+    {
+      "titel": "Cena, zakup i odstąpienie",
+      "absaetze": [
+        "Jedną kompletną sprawę możesz wypróbować bezpłatnie, od utworzenia do podpisanego pliku PDF. Obejmuje to jej zadania i poprawki jako nową wersję. Jeśli ją usuniesz, i tak się liczy, o ile coś w niej wcześniej sprawdzono, sfotografowano lub zakończono.",
+        "Do każdej kolejnej sprawy potrzebujesz pełnej wersji. Dotyczy to też zwrotu lub kontroli następczej, bo to nowa sprawa z własnym raportem. Kupujesz ją raz w aplikacji, to nie jest subskrypcja. Sklep pokazuje cenę przed zakupem. Płatność i rachunek obsługuje Apple lub Google.",
+        "To, co już jest, możesz zawsze bez zakupu oglądać, edytować, kończyć, udostępniać, zapisywać w kopii zapasowej, przywracać i usuwać.",
+        "Na nowym urządzeniu zakup działa z tym samym kontem w sklepie. Nie można go przenieść między Apple a Google. Jeśli otrzymasz zwrot pieniędzy, pełna wersja może zostać ponownie zablokowana. Z istniejących spraw nadal możesz korzystać.",
+        "Jeśli kupujesz jako konsument w UE, zasadniczo możesz odstąpić od zakupu w ciągu 14 dni bez podania przyczyny. Prawo to może wygasnąć wcześniej, jeśli wyraźnie zgodzisz się na natychmiastowe pobranie i potwierdzisz, że przez to je tracisz. Sklep pokazuje, czy tak jest przy twoim zakupie.",
+        "Od zakupu odstępujesz tam, gdzie go dokonano: w Apple w historii zakupów na swoim koncie, w Google przez pomoc Google Play. Tam też składasz wniosek o zwrot pieniędzy. Jeśli to się nie uda, napisz do nas."
+      ]
+    },
+    {
+      "titel": "Gdy coś nie działa",
+      "absaetze": [
+        "Napisz nam, co się stało, na jakim urządzeniu i w jakiej wersji. Zajmiemy się tym.",
+        "Jeśli kupiona pełna wersja ma wadę, jako konsument masz prawa ustawowe: najpierw usuwamy wadę bezpłatnie i w rozsądnym czasie. Jeśli to się nie uda, prawo pozwala ci obniżyć cenę lub zakończyć umowę i odzyskać pieniądze. Może ci też przysługiwać odszkodowanie; dotyczy go część „Za co odpowiadamy”.",
+        "Z reguły prawa te nie przedawniają się wcześniej niż dwa lata po otrzymaniu pełnej wersji. Jeśli wada ujawni się w pierwszym roku, z reguły domniemywa się, że istniała od początku.",
+        "Jeśli znajdziesz lukę w zabezpieczeniach, zgłoś ją nam od razu na {email}."
+      ]
+    },
+    {
+      "titel": "Aktualizacje i zmiany aplikacji",
+      "absaetze": [
+        "Aktualizacje, także bezpieczeństwa, dostajesz przez sklep. Instaluj je szybko. Na warunkach określonych w ustawie nie odpowiadamy za wady wynikające wyłącznie z braku udostępnionej aktualizacji.",
+        "Nowe wersje mogą zmieniać funkcje, na przykład ze względu na bezpieczeństwo, nowe systemy operacyjne, nowe przepisy lub łatwiejszą obsługę. Nie ponosisz przez to kosztów. Jeśli zmiana wyraźnie pogorszy dla ciebie aplikację, przysługują ci prawa ustawowe."
+      ]
+    },
+    {
+      "titel": "Gdy ty lub my kończymy",
+      "absaetze": [
+        "Możesz w każdej chwili usunąć aplikację. Przedtem udostępnij raporty, których jeszcze potrzebujesz, lub utwórz kopię zapasową. Nie tracisz przez to kupionej pełnej wersji.",
+        "Jeśli kiedyś przestaniemy oferować aplikację, nie usuniemy niczego z twojego urządzenia. Możesz jej używać, dopóki na nim działa. Nowe systemy operacyjne mogą to przerwać, dlatego ważne raporty udostępnij na czas jako PDF. Twoje prawa ustawowe pozostają."
+      ]
+    },
+    {
+      "titel": "Za co odpowiadamy",
+      "absaetze": [
+        "Odpowiadamy bez ograniczeń za szkody wyrządzone umyślnie lub przez rażące niedbalstwo oraz za szkody na życiu, ciele lub zdrowiu. To samo dotyczy niemieckiej ustawy o odpowiedzialności za produkt, podstępnego zatajenia wady oraz zakresu, w jakim udzielamy gwarancji.",
+        "Przy zwykłym niedbalstwie poza tym odpowiadamy tylko wtedy, gdy naruszymy istotny obowiązek umowny. To obowiązek, bez którego nie można byłoby używać aplikacji zgodnie z umową i na którego spełnienie możesz dlatego liczyć. Naprawiamy wtedy szkodę typową i przewidywalną dla takiej umowy. W pozostałym zakresie nie odpowiadamy za zwykłe niedbalstwo.",
+        "Jeśli w przypadku z poprzedniego akapitu utracone zostaną dane, typową szkodą jest z reguły nakład pracy na przywrócenie ich z aktualnej kopii zapasowej.",
+        "Wszystko to dotyczy także sytuacji, gdy ktoś działa w naszym imieniu, oraz jego własnej odpowiedzialności. Nie zmienia to tego, kto co musi udowodnić.",
+        "Te ograniczenia nie dotyczą usunięcia wady, obniżenia ceny, zakończenia umowy ani twojego prawa odstąpienia."
+      ]
+    },
+    {
+      "titel": "Gdy pobierasz aplikację z Apple",
+      "absaetze": [
+        "Ta umowa jest między tobą a nami, nie z Apple. Za aplikację, jej treść, utrzymanie i pomoc odpowiadamy my. Apple nie musi niczego w tym zakresie zapewniać.",
+        "Możesz używać aplikacji na urządzeniach Apple, które posiadasz lub kontrolujesz, zgodnie z zasadami użytkowania Apple, także przez Chmurę rodzinną. Prawa tego nie można przenieść.",
+        "Jeśli aplikacja nie spełnia gwarancji, możesz zwrócić się do Apple. Apple zwraca wtedy zapłaconą cenę. Dalszych obowiązków Apple w tym zakresie nie ma, o ile pozwala na to prawo.",
+        "Roszczenia dotyczące aplikacji kieruj do nas, na przykład z tytułu odpowiedzialności za produkt, ochrony konsumentów, ochrony danych lub naruszenia praw innych osób.",
+        "Potwierdzasz, że nie przebywasz w kraju objętym embargiem USA ani uznanym przez USA za wspierający terroryzm i że nie ma cię na żadnej amerykańskiej liście osób objętych ograniczeniami.",
+        "Korzystając z aplikacji, przestrzegaj też umów z innymi, na przykład z operatorem komórkowym. Apple i jego spółki zależne mogą same egzekwować te warunki wobec ciebie."
+      ]
+    },
+    {
+      "titel": "Gdy pobierasz aplikację z Google Play",
+      "absaetze": [
+        "Do pobierania i kupowania mają też zastosowanie warunki korzystania z Google Play. W UE sprzedawcą jest Google. Za aplikację, jej treść i pomoc odpowiadamy my.",
+        "Jeśli zasady Google Play dotyczące twojego prawa do korzystania mają pierwszeństwo przed tymi warunkami, obowiązują one."
+      ]
+    },
+    {
+      "titel": "Prawo i spory",
+      "absaetze": [
+        "Obowiązuje prawo niemieckie. Jeśli mieszkasz w innym kraju, zachowujesz też ochronę, jaką dają ci tamtejsze bezwzględnie obowiązujące przepisy konsumenckie.",
+        "W razie problemu najpierw napisz do nas. Nie bierzemy udziału w postępowaniach przed organem pozasądowego rozwiązywania sporów konsumenckich i nie mamy takiego obowiązku. Droga sądowa pozostaje otwarta."
+      ]
+    },
+    {
+      "titel": "Zmiany tych warunków",
+      "absaetze": [
+        "Obowiązuje cię wersja, na którą wyrażono zgodę. Nowa obowiązuje tylko wtedy, gdy się na nią zgodzisz.",
+        "Jeśli jakieś zdanie jest tu nieważne, w jego miejsce obowiązuje ustawa. Reszta pozostaje w mocy.",
+        "Stan: grudzień 2026. W razie różnic między wersjami językowymi obowiązuje wersja niemiecka, chyba że bezwzględnie obowiązujące prawo stanowi inaczej."
+      ]
+    }
+  ]
+}

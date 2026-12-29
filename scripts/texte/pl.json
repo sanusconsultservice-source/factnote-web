@@ -1,0 +1,270 @@
+{
+  "name": "Polski",
+  "untertitel": "Przekazania i szkody w PDF",
+  "start": {
+    "titel": "FactNote: przekazania i szkody na zdjęciach",
+    "beschreibung": "Udokumentuj lokal, pojazd lub szkodę punkt po punkcie ze zdjęciami, podpisz na telefonie i przekaż jako PDF. Bez konta, dane zostają na Twoim urządzeniu.",
+    "h1": "Zapisz, jak wszystko wyglądało przy przekazaniu",
+    "lead": "Obejdź z telefonem lokal lub pojazd, sfotografuj to, co zwraca uwagę, i zbierz podpisy. Na koniec masz gotowy raport PDF.",
+    "bald": "Wkrótce na iPhone’a i Androida",
+    "baldText": "Jeszcze niedostępna. Gdy się pojawi, znajdziesz tu linki do App Store i Google Play.",
+    "bilder": {
+      "punkt": "Punkt „Podłoga” w aplikacji, oznaczony jako usterka, z obserwacją i dwoma zdjęciami",
+      "seite": "Strona raportu PDF z tymi samymi zdjęciami",
+      "unterschrift": "Podpis palcem w aplikacji",
+      "bericht": "Gotowy raport w aplikacji",
+      "vergleich": "Zwrot w aplikacji: wcześniejsze pęknięcie, dziś zapisane jako bez zmian",
+      "raum": "Punkty kontrolne kuchni w aplikacji, podłoga oznaczona jako usterka"
+    },
+    "bilderHinweis": "Obrazy z aplikacji. Wszystkie nazwiska, miejsca i zdjęcia są zmyślone.",
+    "wegTitel": "Od obchodu do raportu",
+    "weg": [
+      [
+        "Zapisz",
+        "Pomieszczenia, punkty, liczniki i klucze są już przygotowane. Zaznaczasz, co jest w porządku, i fotografujesz to, co zwraca uwagę."
+      ],
+      [
+        "Podpisz",
+        "Wszyscy widzą raport, zanim podpiszą palcem. Potem ta wersja już się nie zmienia."
+      ],
+      [
+        "Przekaż",
+        "Wyślij PDF e-mailem lub komunikatorem. Poprawka staje się nową wersją, a poprzednia zostaje zachowana."
+      ]
+    ],
+    "vorlagenTitel": "Trzy szablony gotowe do użycia",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Lokal",
+        "Pomieszczenie po pomieszczeniu, ze stanem liczników i kluczami. Na wprowadzenie się, wyprowadzkę i dla zarządców."
+      ],
+      [
+        "fahrzeug",
+        "Pojazd",
+        "Z zewnątrz, w środku, przebieg, bak lub akumulator i wyposażenie. Dla wypożyczalni, sprzedaży i aut firmowych."
+      ],
+      [
+        "schaden",
+        "Szkoda",
+        "Co było widać, kto co mówi, co zrobiono? Każdy wpis ma własną godzinę i własne zdjęcia."
+      ]
+    ],
+    "vergleichTitel": "Przy zwrocie widzisz dawniej i dziś",
+    "vergleichText": "Rozpocznij zwrot od pierwotnego przekazania. Przy każdym punkcie FactNote pokazuje, co wtedy zapisano, także zdjęcia. Zapisujesz, co pozostało bez zmian, a co się zmieniło, a raport zestawia jedno z drugim.",
+    "kannTitel": "Co jeszcze znajdziesz",
+    "kann": [
+      [
+        "Wyciąg do naprawy",
+        "Przekazujesz wykonawcy tylko potrzebne miejsca i zdjęcia, bez podpisów."
+      ],
+      [
+        "Zadania i terminy",
+        "Twórz zadania z osobą kontaktową i terminem, a później sprawdź ponownie. Jeśli chcesz, telefon Ci o nich przypomni."
+      ],
+      [
+        "Własne szablony",
+        "Zapisz często używane pomieszczenia i punkty kontroli jako szablon na następną sprawę."
+      ],
+      [
+        "Kopia zapasowa i blokada",
+        "Zapisz sprawy w pliku zaszyfrowanym Twoim hasłem i zablokuj aplikację twarzą, odciskiem palca lub kodem urządzenia."
+      ],
+      [
+        "15 języków",
+        "Aplikacja i raport mogą być w różnych językach. Dzięki temu druga strona dostaje raport, który może przeczytać."
+      ],
+      [
+        "Neutralny język",
+        "FactNote zapisuje, co widać i kto co mówi. Aplikacja nie ocenia przyczyny, winy ani odpowiedzialności."
+      ]
+    ],
+    "datenTitel": "Twoje sprawy zostają na Twoim urządzeniu",
+    "datenText": "Bez konta, bez naszego serwera, bez reklam, bez śledzenia. Nie widzimy tego, co wpisujesz. Aplikacja przekazuje tylko to, co samodzielnie udostępnisz lub zapiszesz w kopii zapasowej.",
+    "datenLink": "Przeczytaj politykę prywatności",
+    "gruenderTitel": "Kto za tym stoi",
+    "mehr": "Częste pytania i kontakt",
+    "preisZeile": "Pierwsza sprawa jest bezpłatna. Pełna wersja jednorazowo za 9,99 €, bez subskrypcji.",
+    "preis": {
+      "titel": "Najpierw wypróbuj, potem kup raz",
+      "karten": [
+        [
+          "Pierwsza sprawa",
+          "bezpłatnie",
+          [
+            "Od utworzenia do podpisanego pliku PDF",
+            "Ze zdjęciami, zadaniami i poprawkami",
+            "Z tego, co już jest, możesz zawsze korzystać"
+          ]
+        ],
+        [
+          "Pełna wersja",
+          "9,99 € jednorazowo",
+          [
+            "Dowolna liczba kolejnych spraw",
+            "Także zwroty i kontrole następcze z porównaniem",
+            "Bez subskrypcji"
+          ]
+        ]
+      ],
+      "hinweis": "W innych krajach i walutach cena może być inna. Obowiązuje cena, którą sklep pokazuje przed zakupem."
+    }
+  },
+  "support": {
+    "titel": "Pomoc FactNote",
+    "beschreibung": "Pomoc do FactNote: częste pytania i kontakt.",
+    "h1": "Pomoc",
+    "lead": "Tu znajdziesz odpowiedzi na częste pytania. Jeśli Twojego nie ma na liście, napisz do nas.",
+    "rolle": "Założyciel · Sanus Consult",
+    "motivation": "Chcę, aby przekazania były prostsze: wspólnie obejrzeć stan, udokumentować go zdjęciami, od razu na miejscu podpisać i przekazać PDF. Dzięki temu obie strony mogą później sprawdzić, jak było. Uczciwość od samego początku.",
+    "email": "E-mail",
+    "telefon": "Telefon",
+    "land": "Niemcy",
+    "hinweis": "W razie błędu pomogą nam model urządzenia, wersja systemu i krótki opis, kiedy się pojawia. Prosimy, nie wysyłaj nam raportów ani zdjęć ze swoich spraw.",
+    "faqTitel": "Częste pytania",
+    "faq": [
+      [
+        "Raport i podpis",
+        [
+          [
+            "Czy mogę zmienić podpisany raport?",
+            "Podpisana wersja pozostaje bez zmian. Przyciskiem „Popraw” tworzysz nową wersję, którą wszyscy podpisują ponownie. Poprzednią nadal możesz otworzyć."
+          ],
+          [
+            "A jeśli ktoś nie chce podpisać?",
+            "Raport możesz zakończyć mimo to. Aplikacja najpierw pokaże, czyjego podpisu brakuje."
+          ],
+          [
+            "Czy raport jest dowodem?",
+            "Nie możemy tego zagwarantować. FactNote zapisuje informacje i zdjęcia i nie zastępuje porady prawnej ani opinii rzeczoznawcy. Podpis na ekranie nie jest kwalifikowanym podpisem elektronicznym."
+          ]
+        ]
+      ],
+      [
+        "Dane",
+        [
+          [
+            "Gdzie są moje sprawy?",
+            "Na Twoim urządzeniu. Nie ma konta ani naszego serwera. Na iPhonie kopia zapasowa iCloud Twojego urządzenia może zawierać dane aplikacji."
+          ],
+          [
+            "Co się stanie, jeśli zgubię telefon?",
+            "Dzięki kopii zapasowej przeniesiesz sprawy na nowe urządzenie. Twórz ją regularnie w „Ustawieniach” i przechowuj plik poza telefonem, na przykład na komputerze. Bez kopii zapasowej sprawy mogą przepaść."
+          ],
+          [
+            "Co, jeśli zapomnę hasła do kopii zapasowej?",
+            "Wtedy pliku nie da się już otworzyć. Aplikacja nie zapisuje hasła, a my też nie możemy go zresetować. Jeśli sprawy są jeszcze w telefonie, utwórz nową kopię."
+          ],
+          [
+            "Co chroni blokada aplikacji?",
+            "Nie pozwala innym otworzyć FactNote, nawet gdy telefon jest odblokowany. Nie szyfruje Twoich danych. Dlatego zabezpiecz kodem także telefon."
+          ],
+          [
+            "Czy zdjęcia zawierają miejsce wykonania?",
+            "W tym, co udostępniasz, nie. Raport, wyciąg i wybór zdjęć zawierają na nowo narysowane kopie bez tej informacji. Oryginał na Twoim urządzeniu może ją zawierać."
+          ]
+        ]
+      ],
+      [
+        "Aplikacja",
+        [
+          [
+            "Kiedy pojawi się FactNote?",
+            "FactNote pojawi się wkrótce na iPhone’a i Androida. Gdy aplikacja będzie dostępna, linki do sklepów znajdziesz na stronie głównej."
+          ],
+          [
+            "Na jakich urządzeniach działa FactNote?",
+            "Na iPhonie i iPadzie od iOS 16 oraz na urządzeniach z Androidem od wersji 8. Sprawy nie są automatycznie synchronizowane między urządzeniami."
+          ],
+          [
+            "Czy druga osoba też potrzebuje aplikacji?",
+            "Nie. Podpisuje się na twoim telefonie i otrzymuje raport w pliku PDF, na przykład e-mailem."
+          ],
+          [
+            "Czy mogę używać FactNote w pracy?",
+            "Tak, na przykład przy wynajmie, zarządzaniu nieruchomościami lub wypożyczaniu pojazdów. Przy użytku zawodowym musisz też spełniać obowiązki wynikające z ochrony danych."
+          ],
+          [
+            "Czy potrzebuję internetu?",
+            "Nie. Zapisywanie, podpisywanie i tworzenie raportu działa offline. Połączenie jest potrzebne do wysłania i do zakupu pełnej wersji."
+          ],
+          [
+            "Jakie są języki?",
+            "Polski, niemiecki, angielski, hiszpański, francuski, portugalski, włoski, niderlandzki, turecki, rosyjski, indonezyjski, chiński, japoński, hindi i arabski."
+          ]
+        ]
+      ],
+      [
+        "Bezpłatna próba i pełna wersja",
+        [
+          [
+            "Ile kosztuje FactNote?",
+            "Jedną kompletną sprawę możesz wypróbować bezpłatnie, od utworzenia do podpisanego pliku PDF. Do kolejnych spraw kupujesz raz pełną wersję za 9,99 €, to nie jest subskrypcja. W innych krajach i walutach cena może być inna. Obowiązuje cena, którą sklep pokazuje przed zakupem. Z tego, co już jest, możesz zawsze korzystać bez zakupu."
+          ],
+          [
+            "Czy do zwrotu potrzebuję pełnej wersji?",
+            "Tak. Zwrot lub kontrola następcza to nowa sprawa z własnym raportem. Bez pełnej wersji nadal możesz oglądać, poprawiać i udostępniać swoją pierwszą sprawę."
+          ],
+          [
+            "Czy zakup działa też na nowym telefonie?",
+            "Tak, z tym samym kontem Apple lub Google. Nie można go przenieść z Apple do Google ani odwrotnie. Sprawy przeniesiesz na nowy telefon za pomocą kopii zapasowej. Jeśli brakuje tam pełnej wersji, stuknij „Przywróć zakup”."
+          ],
+          [
+            "Czy mogę odzyskać pieniądze?",
+            "Zwróć się do sklepu, w którym dokonano zakupu. Jeśli tam się nie uda, napisz do nas. Po zwrocie pieniędzy pełna wersja może zostać ponownie zablokowana, ale z istniejących spraw nadal możesz korzystać. Twoje prawa przy zakupie opisują warunki korzystania."
+          ]
+        ]
+      ]
+    ]
+  },
+  "ort": "pl_PL",
+  "zumInhalt": "Przejdź do treści",
+  "sprache": "Język",
+  "menue": "Strony",
+  "nav": {
+    "start": "Start",
+    "support": "Pomoc",
+    "datenschutz": "Prywatność",
+    "impressum": "Dane wydawcy",
+    "nutzung": "Warunki"
+  },
+  "datenschutz": {
+    "titel": "Polityka prywatności FactNote",
+    "beschreibung": "Polityka prywatności aplikacji FactNote i tej strony internetowej.",
+    "h1": "Polityka prywatności",
+    "lead": "Dotyczy aplikacji FactNote i tej strony internetowej."
+  },
+  "impressum": {
+    "titel": "Dane wydawcy FactNote",
+    "beschreibung": "Dane wydawcy aplikacji FactNote i tej strony internetowej.",
+    "h1": "Dane wydawcy",
+    "lead": "Dotyczą aplikacji FactNote i tej strony internetowej."
+  },
+  "webDatenschutz": {
+    "titel": "Ta strona internetowa",
+    "absaetze": [
+      "Strona działa w serwisie GitHub Pages, usłudze firmy GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Gdy otwierasz stronę, GitHub przetwarza w dziennikach dane niezbędne technicznie, w tym Twój adres IP, czas, otwartą stronę, przeglądarkę i system operacyjny.",
+      "Jest to potrzebne, aby wyświetlać stronę i bezpiecznie ją prowadzić. Podstawą prawną jest nasz prawnie uzasadniony interes (art. 6 ust. 1 lit. f RODO). Nie mamy wpływu na zakres dzienników ani czas ich przechowywania. Dane mogą być przy tym przekazywane do USA. Więcej informacji zawiera oświadczenie o prywatności GitHub (docs.github.com/site-policy). GitHub ma certyfikat Ram ochrony danych UE-USA (Data Privacy Framework), dla których istnieje decyzja Komisji Europejskiej stwierdzająca odpowiedni stopień ochrony (art. 45 RODO).",
+      "Strona nie używa plików cookie, nie mierzy odwiedzin i nie wczytuje czcionek, obrazów ani skryptów od innych dostawców. Dopiero gdy dotkniesz linku do innej strony, obowiązują jej zasady."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Linki",
+    "absaetze": [
+      "Ta strona zawiera linki do stron innych dostawców. Za ich treść odpowiadają ci dostawcy. Gdy umieszczaliśmy linki, nie było widać żadnych naruszeń prawa. Jeśli dowiemy się o naruszeniu, usuniemy link."
+    ]
+  },
+  "fehlt": {
+    "titel": "Nie znaleziono strony",
+    "text": "Ta strona nie istnieje (lub już nie istnieje).",
+    "link": "Do strony startowej"
+  },
+  "storeApple": "Pobierz FactNote z App Store",
+  "storeGoogle": "Pobierz FactNote z Google Play",
+  "nutzung": {
+    "titel": "Warunki korzystania z FactNote",
+    "beschreibung": "Warunki korzystania z aplikacji FactNote.",
+    "h1": "Warunki korzystania",
+    "lead": "Dotyczą aplikacji FactNote."
+  }
+}

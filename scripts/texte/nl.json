@@ -1,0 +1,270 @@
+{
+  "name": "Nederlands",
+  "untertitel": "Overdracht en schade als pdf",
+  "start": {
+    "titel": "FactNote: overdracht en schade vastleggen met foto’s",
+    "beschreibung": "Leg een woning, voertuig of schade punt voor punt vast met foto’s, onderteken op je telefoon en deel het als pdf. Zonder account, je gegevens blijven op je apparaat.",
+    "h1": "Leg vast hoe het er bij de overdracht uitzag",
+    "lead": "Loop met je telefoon door de woning of om het voertuig, fotografeer wat opvalt en laat iedereen tekenen. Daarna heb je een kant-en-klaar pdf-rapport.",
+    "bald": "Binnenkort voor iPhone en Android",
+    "baldText": "Nog niet verkrijgbaar. Zodra het zover is, vind je hier de links naar de App Store en Google Play.",
+    "bilder": {
+      "punkt": "Controlepunt Vloer in de app, gemarkeerd met een gebrek, met een waarneming en twee foto’s",
+      "seite": "Pagina uit het pdf-rapport met dezelfde foto’s",
+      "unterschrift": "Tekenen met de vinger in de app",
+      "bericht": "Voltooid rapport in de app",
+      "vergleich": "Teruggave in de app: de eerdere barst, vandaag als onveranderd genoteerd",
+      "raum": "Controlepunten van de keuken in de app, met de vloer gemarkeerd met een gebrek"
+    },
+    "bilderHinweis": "Beelden uit de app. Alle namen, plaatsen en foto’s zijn verzonnen.",
+    "wegTitel": "Van rondgang tot rapport",
+    "weg": [
+      [
+        "Vastleggen",
+        "Ruimtes, controlepunten, meters en sleutels staan al klaar. Je tikt aan wat in orde is en fotografeert wat opvalt."
+      ],
+      [
+        "Ondertekenen",
+        "Iedereen ziet het rapport voordat er met de vinger wordt getekend. Daarna verandert deze versie niet meer."
+      ],
+      [
+        "Delen",
+        "Stuur de pdf per e-mail of via een berichtenapp. Een correctie wordt een nieuwe versie, de oude blijft bewaard."
+      ]
+    ],
+    "vorlagenTitel": "Drie sjablonen, meteen klaar voor gebruik",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Woning",
+        "Ruimte voor ruimte, met meterstanden en sleutels. Voor intrek, vertrek en beheer."
+      ],
+      [
+        "fahrzeug",
+        "Voertuig",
+        "Buitenkant, interieur, kilometerstand, tank of accu en toebehoren. Voor verhuur, verkoop en bedrijfsauto’s."
+      ],
+      [
+        "schaden",
+        "Schade",
+        "Wat was er te zien, wie zegt wat, wat is er gedaan? Elke vermelding heeft een eigen tijd en eigen foto’s."
+      ]
+    ],
+    "vergleichTitel": "Bij teruggave zie je toen en nu",
+    "vergleichText": "Start de teruggave vanuit de oorspronkelijke overdracht. FactNote toont je bij elk punt wat er toen is genoteerd, ook de foto’s. Jij legt vast wat gelijk is gebleven en wat is veranderd, en het rapport zet beide naast elkaar.",
+    "kannTitel": "Wat er nog meer bij hoort",
+    "kann": [
+      [
+        "Uittreksel voor de reparatie",
+        "Je geeft het reparatiebedrijf alleen de plekken en foto’s die het nodig heeft, zonder handtekeningen."
+      ],
+      [
+        "Taken en afspraken",
+        "Maak taken aan met een contactpersoon en een datum en controleer later opnieuw. Als je wilt, herinnert je telefoon je eraan."
+      ],
+      [
+        "Eigen sjablonen",
+        "Bewaar ruimtes en controlepunten die je vaak nodig hebt als sjabloon voor het volgende dossier."
+      ],
+      [
+        "Back-up en vergrendeling",
+        "Bewaar je dossiers in een bestand dat met je wachtwoord is versleuteld, en vergrendel de app met je gezicht, vingerafdruk of toegangscode."
+      ],
+      [
+        "15 talen",
+        "De app en het rapport kunnen verschillende talen hebben. Zo krijgt de ander een rapport dat die kan lezen."
+      ],
+      [
+        "Neutraal geformuleerd",
+        "FactNote legt vast wat te zien is en wie wat zegt. De app oordeelt niet over oorzaak, schuld of aansprakelijkheid."
+      ]
+    ],
+    "datenTitel": "Je dossiers blijven op je apparaat",
+    "datenText": "Geen account, geen server van ons, geen reclame, geen tracking. We kunnen niet zien wat je invult. De app geeft alleen door wat je zelf deelt of in een back-up opslaat.",
+    "datenLink": "Privacyverklaring lezen",
+    "gruenderTitel": "Wie erachter zit",
+    "mehr": "Veelgestelde vragen en contact",
+    "preisZeile": "Het eerste dossier is gratis. Volledige versie eenmalig € 9,99, geen abonnement.",
+    "preis": {
+      "titel": "Eerst uitproberen, dan één keer kopen",
+      "karten": [
+        [
+          "Eerste dossier",
+          "gratis",
+          [
+            "Van aanmaken tot ondertekende pdf",
+            "Met foto’s, taken en correcties",
+            "Wat er al is, kun je altijd blijven gebruiken"
+          ]
+        ],
+        [
+          "Volledige versie",
+          "€ 9,99 eenmalig",
+          [
+            "Zoveel extra dossiers als je wilt",
+            "Ook teruggaven en nacontroles met vergelijking",
+            "Geen abonnement"
+          ]
+        ]
+      ],
+      "hinweis": "In andere landen en valuta’s kan de prijs afwijken. De prijs die de store vóór de aankoop toont, geldt."
+    }
+  },
+  "support": {
+    "titel": "Support voor FactNote",
+    "beschreibung": "Hulp bij FactNote: veelgestelde vragen en contact.",
+    "h1": "Hulp",
+    "lead": "Hier vind je antwoorden op veelgestelde vragen. Staat de jouwe er niet bij, schrijf ons dan.",
+    "rolle": "Oprichter · Sanus Consult",
+    "motivation": "Ik wil overdrachten eenvoudiger maken: samen de staat bekijken, met foto’s vastleggen, meteen ter plekke ondertekenen en als pdf doorgeven. Zo kunnen beide partijen later nakijken hoe het was. Eerlijk vanaf het begin.",
+    "email": "E-mail",
+    "telefon": "Telefoon",
+    "land": "Duitsland",
+    "hinweis": "Bij een fout helpen ons het model van je apparaat, de versie van het besturingssysteem en een korte beschrijving van wanneer de fout optreedt. Stuur ons alsjeblieft geen rapporten of foto’s uit je dossiers.",
+    "faqTitel": "Veelgestelde vragen",
+    "faq": [
+      [
+        "Rapport en handtekening",
+        [
+          [
+            "Kan ik een ondertekend rapport nog wijzigen?",
+            "De ondertekende versie blijft zoals die is. Met ‘Corrigeren’ maak je een nieuwe versie, die iedereen opnieuw ondertekent. De eerdere versie kun je blijven openen."
+          ],
+          [
+            "Wat als iemand niet wil tekenen?",
+            "Je kunt het rapport toch afronden. De app laat je eerst zien wiens handtekening ontbreekt."
+          ],
+          [
+            "Geldt het rapport als bewijs?",
+            "Dat kunnen we niet toezeggen. FactNote legt gegevens en foto’s vast en vervangt geen juridisch advies en geen deskundigenrapport. De handtekening op het scherm is geen gekwalificeerde elektronische handtekening."
+          ]
+        ]
+      ],
+      [
+        "Gegevens",
+        [
+          [
+            "Waar staan mijn dossiers?",
+            "Op je apparaat. Er is geen account en geen server van ons. Op de iPhone kan de iCloud-reservekopie van je apparaat de gegevens van de app bevatten."
+          ],
+          [
+            "Wat gebeurt er als ik mijn telefoon verlies?",
+            "Met een back-up zet je je dossiers op een nieuw apparaat. Maak er regelmatig een onder ‘Instellingen’ en bewaar het bestand buiten je telefoon, bijvoorbeeld op je computer. Zonder back-up kunnen je dossiers verloren zijn."
+          ],
+          [
+            "En als ik het wachtwoord van de back-up vergeet?",
+            "Dan kan het bestand niet meer worden geopend. De app bewaart het wachtwoord niet en ook wij kunnen het niet opnieuw instellen. Staan je dossiers nog op je telefoon, maak dan een nieuwe back-up."
+          ],
+          [
+            "Wat beschermt de app-vergrendeling?",
+            "Ze voorkomt dat anderen FactNote openen, ook als je telefoon ontgrendeld is. Ze versleutelt je gegevens niet. Beveilig daarom ook je telefoon met een toegangscode."
+          ],
+          [
+            "Staat de locatie in de foto’s?",
+            "Niet in wat je deelt. Rapport, uittreksel en fotoselectie bevatten opnieuw getekende kopieën zonder dat gegeven. Het origineel op je apparaat kan de locatie bevatten."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Wanneer verschijnt FactNote?",
+            "FactNote komt binnenkort naar iPhone en Android. Zodra de app verkrijgbaar is, vind je de links naar de stores op de startpagina."
+          ],
+          [
+            "Op welke apparaten werkt FactNote?",
+            "Op iPhone en iPad vanaf iOS 16 en op Android-apparaten vanaf Android 8. Je dossiers worden niet automatisch tussen apparaten gesynchroniseerd."
+          ],
+          [
+            "Heeft de andere persoon de app ook nodig?",
+            "Nee. Die ondertekent op jouw telefoon en krijgt het rapport als pdf, bijvoorbeeld per e-mail."
+          ],
+          [
+            "Kan ik FactNote zakelijk gebruiken?",
+            "Ja, bijvoorbeeld voor verhuur, vastgoedbeheer of autoverhuur. Bij zakelijk gebruik moet je ook voldoen aan de plichten uit het privacyrecht."
+          ],
+          [
+            "Heb ik internet nodig?",
+            "Nee. Vastleggen, ondertekenen en het rapport maken werkt offline. Voor het versturen en voor het kopen van de volledige versie heb je een verbinding nodig."
+          ],
+          [
+            "Welke talen zijn er?",
+            "Nederlands, Duits, Engels, Spaans, Frans, Portugees, Italiaans, Pools, Turks, Russisch, Indonesisch, Chinees, Japans, Hindi en Arabisch."
+          ]
+        ]
+      ],
+      [
+        "Gratis proberen en volledige versie",
+        [
+          [
+            "Wat kost FactNote?",
+            "Je kunt één compleet dossier gratis uitproberen, van aanmaken tot ondertekende pdf. Voor meer dossiers koop je één keer de volledige versie voor € 9,99, het is geen abonnement. In andere landen en valuta’s kan de prijs afwijken. De prijs die de store vóór de aankoop toont, geldt. Wat er al is, kun je altijd zonder aankoop blijven gebruiken."
+          ],
+          [
+            "Heb ik voor een teruggave de volledige versie nodig?",
+            "Ja. Een teruggave of nacontrole is een nieuw dossier met een eigen rapport. Zonder de volledige versie kun je je eerste dossier wel blijven bekijken, corrigeren en delen."
+          ],
+          [
+            "Geldt de aankoop ook op een nieuwe telefoon?",
+            "Ja, met hetzelfde account bij Apple of Google. Overdragen van Apple naar Google of andersom kan niet. Je dossiers zet je met een back-up op de nieuwe telefoon. Ontbreekt de volledige versie daar, tik dan op ‘Aankoop herstellen’."
+          ],
+          [
+            "Kan ik mijn geld terugkrijgen?",
+            "Neem contact op met de store waar je hebt gekocht. Kom je daar niet verder, schrijf ons dan. Na een terugbetaling kan de volledige versie weer worden vergrendeld, maar je bestaande dossiers blijven bruikbaar. Je rechten bij de aankoop staan in de gebruiksvoorwaarden."
+          ]
+        ]
+      ]
+    ]
+  },
+  "ort": "nl_NL",
+  "zumInhalt": "Naar de inhoud",
+  "sprache": "Taal",
+  "menue": "Pagina’s",
+  "nav": {
+    "start": "Start",
+    "support": "Hulp",
+    "datenschutz": "Privacy",
+    "impressum": "Colofon",
+    "nutzung": "Voorwaarden"
+  },
+  "datenschutz": {
+    "titel": "Privacyverklaring van FactNote",
+    "beschreibung": "Privacyverklaring voor de app FactNote en deze website.",
+    "h1": "Privacyverklaring",
+    "lead": "Deze geldt voor de app FactNote en voor deze website."
+  },
+  "impressum": {
+    "titel": "Colofon van FactNote",
+    "beschreibung": "Colofon van de app FactNote en deze website.",
+    "h1": "Colofon",
+    "lead": "Dit geldt voor de app FactNote en voor deze website."
+  },
+  "webDatenschutz": {
+    "titel": "Deze website",
+    "absaetze": [
+      "De website staat bij GitHub Pages, een dienst van GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Als je een pagina opent, verwerkt GitHub technisch noodzakelijke gegevens in logbestanden, waaronder je IP-adres, het tijdstip, de geopende pagina, de browser en het besturingssysteem.",
+      "Dat is nodig om de website te tonen en veilig te laten werken. De rechtsgrond is ons gerechtvaardigd belang daarbij (art. 6 lid 1 onder f AVG). Op de omvang en bewaartermijn van de logbestanden hebben we geen invloed. Daarbij kunnen gegevens naar de VS worden doorgegeven. Meer staat in de privacyverklaring van GitHub (docs.github.com/site-policy). GitHub is gecertificeerd onder het EU-US Data Privacy Framework, waarvoor een adequaatheidsbesluit van de Europese Commissie bestaat (art. 45 AVG).",
+      "De website plaatst geen cookies, meet geen bezoeken en laadt geen lettertypen, afbeeldingen of scripts van andere aanbieders. Pas als je op een link naar een andere site tikt, gelden de voorwaarden van die site."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Links",
+    "absaetze": [
+      "Deze website bevat links naar pagina’s van andere aanbieders. Die aanbieders zijn verantwoordelijk voor de inhoud ervan. Toen we de links plaatsten, waren er geen overtredingen zichtbaar. Horen we van een overtreding, dan verwijderen we de link."
+    ]
+  },
+  "fehlt": {
+    "titel": "Pagina niet gevonden",
+    "text": "Deze pagina bestaat niet (meer).",
+    "link": "Naar de startpagina"
+  },
+  "storeApple": "FactNote downloaden in de App Store",
+  "storeGoogle": "FactNote downloaden via Google Play",
+  "nutzung": {
+    "titel": "Gebruiksvoorwaarden van FactNote",
+    "beschreibung": "Gebruiksvoorwaarden voor de app FactNote.",
+    "h1": "Gebruiksvoorwaarden",
+    "lead": "Ze gelden voor de app FactNote."
+  }
+}

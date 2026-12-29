@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "DDG § 5 uyarınca bilgiler (Alman Dijital Hizmetler Yasası)",
+      "absaetze": [
+        "{firma}\nSahibi: {inhaber}\n{strasse}\n{ort}\nAlmanya"
+      ]
+    },
+    {
+      "titel": "İletişim",
+      "absaetze": [
+        "Telefon: {telefon}\nE-posta: {email}"
+      ]
+    },
+    {
+      "titel": "KDV",
+      "absaetze": [
+        "Alman KDV Yasası § 27 a uyarınca KDV kimlik numarası: {ustId}"
+      ]
+    },
+    {
+      "titel": "MStV § 18 f. 2 uyarınca içerikten sorumlu",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Tüketici uyuşmazlıklarının çözümü",
+      "absaetze": [
+        "Bir tüketici hakem kuruluşundaki uyuşmazlık çözüm sürecine katılmakla yükümlü değiliz ve katılmıyoruz."
+      ]
+    },
+    {
+      "titel": "Uygulamanın yapmadıkları",
+      "absaetze": [
+        "{app} girdiklerinizi ve fotoğrafladıklarınızı kaydeder. Uygulama bilgilerinizi denetlemez; hasar, neden veya sorumluluk hakkında değerlendirme yapmaz. Hukuki danışmanlığın veya bilirkişi raporunun yerini tutmaz. Bir raporun kanıt olarak kabul edileceğine söz veremeyiz.",
+        "Nelerden sorumlu olduğumuz kullanım koşullarında yazar."
+      ]
+    },
+    {
+      "titel": "Telif hakkı",
+      "absaetze": [
+        "Uygulamanın metinleri, görselleri ve program kodu telif hakkıyla korunur. Bunları yasanın izin verdiğinden fazla kullanmak isteyenlerin onayımızı alması gerekir. Birlikte verilen üçüncü taraf bileşenler için kendi lisansları geçerlidir.",
+        "Raporlarınız ve fotoğraflarınız üzerinde hiçbir hak edinmeyiz. Bunları iletirken başkalarının, örneğin fotoğraflar ve kişisel bilgiler üzerindeki haklarına dikkat edin."
+      ]
+    },
+    {
+      "titel": "Son güncelleme",
+      "absaetze": [
+        "Aralık 2026. Dil sürümleri farklıysa, emredici hukuk aksini öngörmedikçe Almanca sürüm geçerlidir."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Kısaca",
+      "absaetze": [
+        "{app}, dosyalarınızı, fotoğraflarınızı ve raporlarınızı cihazınızda saklar. Hesap yoktur ve bize ait bir sunucu yoktur. Girdiklerinizi göremeyiz.",
+        "Uygulama yalnızca sizin paylaştığınızı veya yedeklediğinizi dışarı aktarır. Uygulamada reklam ve analiz hizmeti yoktur."
+      ]
+    },
+    {
+      "titel": "Veri sorumlusu",
+      "absaetze": [
+        "{firma}\nSahibi: {inhaber}\n{strasse}\n{ort}\nAlmanya\nTelefon: {telefon}\nE-posta: {email}",
+        "Kendi yaptığımız işlemelerden biz sorumluyuz, örneğin bize e-posta yazdığınızda. Uygulamadaki veriler yalnızca sizdedir."
+      ]
+    },
+    {
+      "titel": "Uygulamada hangi veriler var",
+      "absaetze": [
+        "Uygulama girdiklerinizi, fotoğrafladıklarınızı veya seçtiklerinizi kaydeder. Ayrıca dosya numarası verir ve bir şeyin ne zaman oluşturulduğunu, değiştirildiğini veya imzalandığını kaydeder.",
+        "Dosyalar: yer veya araç, tarih, kontrol noktaları, sayaç değerleri, anahtarlar, gözlemler, etiketler ve ilgili kişi, son tarih ve hatırlatmayla birlikte görevler. “Randevular” sayfası yalnızca dosyalarınızda zaten bulunanları gösterir.",
+        "İlgili kişiler: ad, rol, beyanlar ve saatiyle birlikte imza.",
+        "Açıklaması ve çekim saatiyle fotoğraflar ve tamamlanan raporlar. Ayrıca kendi şablonlarınız ve dil, görünüm, kâğıt boyutu gibi ayarlarınız. Ayrıca ücretsiz dosyanızın kullanılıp kullanılmadığı ve tam sürümün satın alınıp alınmadığı bilgisi."
+      ]
+    },
+    {
+      "titel": "Cihazda saklama",
+      "absaetze": [
+        "Her şey uygulamanın korumalı depolama alanındadır. Uygulama bunların hiçbirini bize veya üçüncü kişilere aktarmaz ve internet olmadan çalışır. Bu alana erişim, uygulamanın sizin istediğinizi yapabilmesi için gereklidir (Alman TDDDG § 25 f. 2 no. 2).",
+        "iPhone’da cihazınızın iCloud yedeği uygulamanın verilerini içerebilir. Yedeklemenin açık olup olmadığına cihaz ayarlarında siz karar verirsiniz ve Apple’ın koşulları geçerlidir. Android’de uygulama, Google hesabındaki yedeklemenin dışındadır.",
+        "“Ayarlar” bölümünde dosyalarınızı fotoğraf ve raporlarla birlikte ve kendi şablonlarınızı bir yedek dosyasına kaydedebilir ve oradan geri yükleyebilirsiniz. Ayarlarınız ve hasarlı dosyalar buna dahil değildir. Yedeği biz değil, seçtiğiniz uygulama veya yer alır. İçinde, kayıtlıysa çekim yeriyle birlikte özgün fotoğraflar da bulunur.",
+        "Yedek, parolanızla şifrelenir. Uygulama parolayı saklamaz, biz de bilmeyiz. Unutursanız yedek bir daha açılamaz, biz de açamayız. Kullanılabilir bir yedek yoksa cihazla birlikte dosyalarınız da kaybolabilir.",
+        "Uygulamayı ayarlardan Face ID, Touch ID, parmak izi veya cihaz şifrenizle kilitleyebilirsiniz. Kontrolü işletim sistemi yapar. Uygulama yalnızca başarılı olup olmadığını öğrenir. Kilit, başkalarının uygulamayı açmasını engeller. Verilerinizi şifrelemez. Cihazınızda artık şifre yoksa, yeniden bir şifre belirleyene kadar uygulama kilitli kalır. Dosyalarınız korunur."
+      ]
+    },
+    {
+      "titel": "İmzalar",
+      "absaetze": [
+        "İmzalar, raporda görünmeleri için çizilmiş çizgiler olarak saklanır. Uygulama yazma basıncını ve hızını kaydetmez. İmzaları karşılaştırmaz ve kimseyi imzasından tanımaz. Her imza bir raporun yalnızca tek bir sürümüne aittir."
+      ]
+    },
+    {
+      "titel": "Kamera ve fotoğraflar",
+      "absaetze": [
+        "Bir fotoğraf yalnızca siz çektiğinizde veya seçtiğinizde uygulamaya girer. Uygulama fotoğraflarınızı taramaz.",
+        "Uygulama özgün dosyayı saklar. Cihazınız yazıyorsa bu dosyada çekim yeri ve kamera bilgileri bulunabilir. Gösterim, rapor ve paylaşım için uygulama bu bilgileri içermeyen, yeniden çizilmiş kopyalar kullanır. Özgün dosyadan yalnızca çekim zamanını okur.",
+        "Bir fotoğrafı silerseniz uygulama özgün dosyayı ve kopyaları da siler. Fotoğraf tamamlanmış bir rapora aitse, dosyayı silene kadar o rapor için saklanır. Dosyadan bir iade veya sonraki kontrol oluşturduysanız, aktarılan bilgi ve fotoğraflar orada kalır. Fotoğraf arşivinizdeki resimler bundan etkilenmez."
+      ]
+    },
+    {
+      "titel": "Başka kişilere ait bilgiler",
+      "absaetze": [
+        "Bir dosyada başkalarına ait bilgiler olabilir: adlar, beyanlar, imzalar, konut veya araçlarının fotoğrafları gibi. Yalnızca dosya için gerekli olanı girin. Bu bilgilere biz değil, siz karar verirsiniz.",
+        "Uygulamayı iş için kullanıyorsanız, GDPR’ye göre bu bilgilerden siz veya şirketiniz sorumludur. İlgili kişileri bilgilendirmek ve haklarını yerine getirmek de buna dahildir.",
+        "Kimseyi onayı olmadan ve dosyayla ilgisi olmayan gizli şeyleri fotoğraflamayın."
+      ]
+    },
+    {
+      "titel": "Bir şey paylaştığınızda",
+      "absaetze": [
+        "Paylaşırken uygulama raporu, özeti veya fotoğrafları seçtiğiniz uygulamaya, örneğin bir e-posta programına verir. O andan itibaren o sağlayıcının ve alıcının koşulları geçerlidir.",
+        "Tam rapor adları, beyanları ve imzaları içerir. Onarım özeti ve fotoğraf seçimi yalnızca izin verdiklerinizi içerir.",
+        "Paylaşmak için uygulama geçici belleğine bir kopya koyar. Bir sonraki paylaşımda bu kopya değiştirilir. Bir günden eskiyse uygulama onu bir sonraki açılışta siler. “Tüm verileri sil” de onu kaldırır."
+      ]
+    },
+    {
+      "titel": "İzinler ve bildirimler",
+      "absaetze": [
+        "Uygulama kamerayı ve fotoğrafları yalnızca fotoğraf eklediğinizde kullanır. Konuma, mikrofona ve kişilere erişmez.",
+        "Uygulama bildirim iznini ancak bir hatırlatıcıyı açtığınızda ister. Hatırlatıcıyı sunucu olmadan cihazınız planlar. Bildirimde yalnızca bir görevin zamanının geldiği yazar."
+      ]
+    },
+    {
+      "titel": "Reklam yok, izleme yok",
+      "absaetze": [
+        "Uygulamada reklam, analiz hizmeti veya sizi tanımaya yarayan kimlikler yoktur. Profil oluşturmayız ve otomatik kararlar vermeyiz."
+      ]
+    },
+    {
+      "titel": "App Store ve Google Play",
+      "absaetze": [
+        "Uygulamayı Apple’ın App Store’undan veya Google Play’den alırsınız. İndirme, ödeme ve güncelleme sırasında mağaza işletmecisi müşteri hesabınız, ödeme bilgileri ve zaman gibi verileri işler. Bundan kendisi sorumludur. Apple (apple.com/legal/privacy) ve Google (policies.google.com/privacy) gizlilik politikaları geçerlidir.",
+        "Tam sürümü uygulama içinde Apple veya Google üzerinden satın alırsınız. Uygulama; açılışta, satın alma sırasında ve bir satın almayı geri yüklediğinizde mağazaya tam sürümün satın alınıp alınmadığını sorar. Açık olduğu sürece mağazanın bu konudaki bildirimlerini de alır, örneğin bir ödeme tamamlandığında veya iade edildiğinde. Cihazda yalnızca evet veya hayır yanıtını ve ücretsiz dosyanın kullanılıp kullanılmadığını saklar. Bu sırada adınız ve ödeme bilgileriniz bize ulaşmaz, girdikleriniz de mağazaya gönderilmez. İnternet yoksa son yanıt geçerlidir. Bu sorgu, satın aldığınızı kullanabilmeniz için gereklidir (TDDDG § 25 f. 2 no. 2, GDPR m. 6 f. 1 b. b).",
+        "Apple ve Google bize uygulamanın ne sıklıkta indirildiği, satın alındığı veya iade edildiği hakkında, örneğin ülkeye ve döneme göre istatistikler verir. Bunlarda adınız yer almaz. Bir değerlendirme yazarsanız, onu yayımladığınız adla görürüz ve yanıtlayabiliriz. Hukuki dayanak, uygulamanın hesabını tutma ve onu geliştirme yönündeki meşru menfaatimizdir (GDPR m. 6 f. 1 b. f); yasa kayıt tutmamızı gerektiriyorsa GDPR m. 6 f. 1 b. c’dir.",
+        "Bir süre sonra uygulama sizden değerlendirme isteyebilir. Bunun penceresi Apple veya Google’dan gelir. Uygulama değerlendirme yapıp yapmadığınızı öğrenmez. Yalnızca ne zaman sorduğunu cihazda saklar.",
+        "Cihazınızda tanılama verilerinin uygulama geliştiricileriyle paylaşılmasına izin verdiyseniz Apple ve Google bize çökme raporları sunar. Bunlar cihaz modeli ve işletim sistemi sürümü gibi teknik bilgiler içerir, dosyalarınızı içermez. Hukuki dayanak, sorunsuz çalışan bir uygulamadaki meşru menfaatimizdir (GDPR m. 6 f. 1 b. f). Bunu cihaz ayarlarınızdan istediğiniz zaman kapatabilirsiniz."
+      ]
+    },
+    {
+      "titel": "Bize yazdığınızda veya bizi aradığınızda",
+      "absaetze": [
+        "Bize yazarsanız veya bizi ararsanız, size yanıt vermek için iletişim bilgilerinizi ve talebinizi işleriz. Konu sizinle bir sözleşmeyse hukuki dayanak GDPR m. 6 f. 1 b. b, aksi hâlde GDPR m. 6 f. 1 b. f’dir. Meşru menfaatimiz soruları yanıtlamak ve uygulamayı geliştirmektir. Bize bir şey bildirmek zorunda değilsiniz, ancak iletişim bilgisi olmadan yanıt veremeyiz.",
+        "Ayarlardaki geri bildirim, e-posta uygulamanızı adresimizle açar. Yalnızca uygulamanın sürümü, cihazınızın sistemi ve dil önceden yazılıdır. Bunları göndermeden önce görür ve silebilirsiniz. Dosyalar ve fotoğraflar eklenmez.",
+        "E-posta kutumuz Google’dadır (Gmail). Bu sırada veriler ABD’ye aktarılabilir. Google, AB-ABD Veri Gizliliği Çerçevesi (Data Privacy Framework) kapsamında sertifikalıdır. Bunun için AB Komisyonunun bir yeterlilik kararı vardır (GDPR m. 45). Ayrıntılar Google’ın gizlilik politikasındadır (policies.google.com/privacy).",
+        "İletileri, artık ihtiyaç duymadığımızda ve yasal bir saklama süresi engel olmadığında sileriz. Lütfen bize dosyalarınızdan rapor veya fotoğraf göndermeyin."
+      ]
+    },
+    {
+      "titel": "Veriler ne kadar kalır",
+      "absaetze": [
+        "Girdikleriniz, siz onları veya dosyaların tamamını silene kadar cihazda kalır. Ayarlardaki “Tüm verileri sil” her şeyi bir defada kaldırır. Yalnızca ücretsiz dosyanızın kullanıldığı bilgisi saklı kalır. Tamamlanan raporlar, dosyayı silene kadar kalır. Uygulamayı kaldırırsanız cihazınız verilerini de siler.",
+        "Paylaştığınız veya yedeklediğiniz dosyalar ve cihaz yedekleri bundan etkilenmez."
+      ]
+    },
+    {
+      "titel": "Haklarınız",
+      "absaetze": [
+        "Erişim (GDPR m. 15), düzeltme (m. 16), silme (m. 17), işlemenin kısıtlanması (m. 18) ve veri taşınabilirliği (m. 20) haklarına sahipsiniz.",
+        "Uygulamadaki kayıtlarınızı cihazınızda kendiniz görür, değiştirir ve silersiniz. Bu kayıtlar bizde yoktur. Başka birinin raporunda yer alıyorsanız o kişiye başvurun. Diğer her şey için {email} adresine kısa bir mesaj yeterlidir."
+      ]
+    },
+    {
+      "titel": "İtiraz hakkı",
+      "absaetze": [
+        "Verileri meşru menfaate dayanarak işlersek (GDPR m. 6 f. 1 b. f), özel durumunuzdan kaynaklanan nedenlerle buna her zaman itiraz edebilirsiniz (GDPR m. 21). {email} adresine kısa bir mesaj yeterlidir."
+      ]
+    },
+    {
+      "titel": "Şikâyet hakkı",
+      "absaetze": [
+        "Bir veri koruma kurumuna, örneğin yaşadığınız veya çalıştığınız yerde şikâyette bulunabilirsiniz. Bizim için yetkili makam, Almanya’daki Rheinland-Pfalz Eyaleti Veri Koruma ve Bilgi Edinme Özgürlüğü Sorumlusudur."
+      ]
+    },
+    {
+      "titel": "Değişiklikler",
+      "absaetze": [
+        "Uygulama veya hukuki durum değiştiğinde bu açıklamayı güncelleriz. Güncel sürümü burada bulursunuz.",
+        "Son güncelleme: Aralık 2026. Dil sürümleri farklıysa, emredici hukuk aksini öngörmedikçe Almanca sürüm geçerlidir."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Konu nedir",
+      "absaetze": [
+        "Bu koşullar, {app} uygulaması için sizinle bizim aramızda geçerlidir; uygulamayı özel veya iş amaçlı kullanmanız fark etmez.",
+        "{firma}\nSahibi: {inhaber}\n{strasse}\n{ort}\nAlmanya\nTelefon: {telefon}\nE-posta: {email}",
+        "Tüketici olarak yasanın size emredici biçimde tanıdığı tüm haklarınızı korursunuz. Bu koşullardaki hiçbir şey onları kısıtlamaz.",
+        "Henüz reşit değilseniz satın alma için ebeveynlerinizin veya yasal temsilcinizin onayı gerekir."
+      ]
+    },
+    {
+      "titel": "Uygulama ne yapar",
+      "absaetze": [
+        "{app} ile teslimleri ve hasarları bilgi, fotoğraf ve imzalarla kaydeder, PDF olarak iletirsiniz. Önceki durumları karşılaştırabilir, görev oluşturabilir ve hatırlatma alabilirsiniz.",
+        "Her şey cihazınızdadır. Hesap veya bize ait bir sunucu yoktur. Çalışmak için internet gerekmez, uygulamayı indirmek, tam sürümü satın almak ve rapor göndermek için gerekir."
+      ]
+    },
+    {
+      "titel": "Uygulama ne yapmaz",
+      "absaetze": [
+        "Uygulama bilgilerin doğru olup olmadığını denetlemez. Hasar, neden, kusur, maliyet veya sorumluluk hakkında değerlendirme yapmaz. Hukuki danışmanlığın veya bilirkişi raporunun yerini tutmaz.",
+        "Bir raporu kabul edip etmeyeceğine mahkeme, sigorta veya karşı taraf kendisi karar verir. Bunun sözünü veremeyiz.",
+        "Ekrandaki imza nitelikli elektronik imza değildir. Yasa yazılı şekil arıyorsa yeterli olmaz. Uygulama kimin imzaladığını da denetlemez.",
+        "Saatler cihazınızdan veya görüntü dosyasından gelir. Orada yanlışsa raporda da yanlıştır.",
+        "Hatırlatmalar bir yardımdır. Cihazınız bunları geciktirebilir veya engelleyebilir. Önemli tarihlerde yalnızca onlara güvenmeyin.",
+        "Rapor birkaç dilde sunulur. Yalnızca uygulamanın sabit metinleri çevrilir, kendi yazdıklarınız çevrilmez."
+      ]
+    },
+    {
+      "titel": "Siz ne yaparsınız",
+      "absaetze": [
+        "Bir dosyada ne olacağına siz karar verirsiniz. Bir raporu imzalatmadan, tamamlamadan veya iletmeden önce bilgileri kontrol edin.",
+        "İmzalamadan önce raporu herkese gösterin. Herkes kendisi ve gönüllü olarak imzalar.",
+        "Başkaları hakkında yalnızca dosya için gerekli olanı girin ve örneğin fotoğraf çekerken ve iletirken haklarına dikkat edin. Uygulamayı iş için kullanıyorsanız veri koruma hukukundan doğan yükümlülükleri de yerine getirmelisiniz.",
+        "Uygulamayı, örneğin yanlış bilgi veya başkasının imzasıyla, başkalarını yanıltmak için kullanmayın."
+      ]
+    },
+    {
+      "titel": "Verilerinizi yedekleme",
+      "absaetze": [
+        "Dosyalarınızın bir kopyası bizde yoktur ve onları geri getiremeyiz. Cihazınız kaybolur veya bozulursa ya da uygulamayı kaldırırsanız dosyalarınız yok olabilir.",
+        "Bu nedenle “Ayarlar” bölümünde düzenli olarak yedek oluşturun ve cihazınızın dışında saklayın. Yedeğin oraya ulaştığını kontrol edin. Parola olmadan açılamaz, biz de açamayız.",
+        "Uygulama kilidi başkalarının uygulamayı açmasını engeller. Verilerinizi şifrelemez. Bu nedenle cihazınızı bir şifreyle koruyun."
+      ]
+    },
+    {
+      "titel": "Uygulamayla neler yapabilirsiniz",
+      "absaetze": [
+        "Uygulamayı dünya genelinde ve süresiz olarak, özel ve iş amaçlı, mağazanızın izin verdiği tüm cihazlarda kullanabilirsiniz. Bu hak münhasır değildir, yani başkalarına da veririz.",
+        "Uygulamayı satamaz, kiralayamaz veya değiştirilmiş hâliyle dağıtamazsınız. Yasanın izin verdikleri serbest kalır. Birlikte verilen üçüncü taraf bileşenler için kendi lisansları geçerlidir.",
+        "Raporlarınız ve fotoğraflarınız üzerinde hiçbir hak edinmeyiz. Uygulamayı artık kullanmasanız da onları kullanmaya devam edebilirsiniz."
+      ]
+    },
+    {
+      "titel": "Fiyat, satın alma ve cayma",
+      "absaetze": [
+        "Bir dosyanın tamamını, oluşturmadan imzalı PDF’ye kadar ücretsiz deneyebilirsiniz. Dosyanın görevleri ve yeni sürüm olarak yapılan düzeltmeler buna dahildir. Dosyada bir şeyi kontrol ettiyseniz, fotoğrafladıysanız veya tamamladıysanız, silseniz de kullanılmış sayılır.",
+        "Sonraki her dosya için tam sürüm gerekir. Bu, iade veya sonraki kontrol için de geçerlidir, çünkü bunlar kendi raporu olan yeni dosyalardır. Tam sürümü uygulamada bir kez satın alırsınız, abonelik değildir. Mağaza, satın almadan önce fiyatı gösterir. Ödeme ve fatura Apple veya Google üzerinden yürür.",
+        "Mevcut olan her şeyi satın alma yapmadan her zaman görüntüleyebilir, düzenleyebilir, tamamlayabilir, paylaşabilir, yedekleyebilir, geri yükleyebilir ve silebilirsiniz.",
+        "Yeni bir cihazda satın alma, aynı mağaza hesabıyla geçerlidir. Apple ile Google arasında aktarılamaz. Paranızı geri alırsanız tam sürüm yeniden kilitlenebilir. Mevcut dosyalarınız kullanılabilir kalır.",
+        "AB’de tüketici olarak satın alıyorsanız, kural olarak 14 gün içinde neden göstermeden cayabilirsiniz. Hemen indirmeye açıkça onay verir ve bu nedenle hakkı kaybettiğinizi doğrularsanız bu hak daha erken sona erebilir. Satın alımınızda böyle olup olmadığını mağaza gösterir.",
+        "Bir satın almadan, onu yaptığınız yerde cayarsınız: Apple’da hesabınızın satın alma geçmişinden, Google’da Google Play yardımı üzerinden. Para iadesini de orada istersiniz. Sonuç alamazsanız bize yazın."
+      ]
+    },
+    {
+      "titel": "Bir şey çalışmazsa",
+      "absaetze": [
+        "Ne olduğunu, hangi cihazda ve hangi sürümde olduğunu bize yazın. İlgileniriz.",
+        "Satın aldığınız tam sürümde kusur varsa tüketici olarak yasal haklarınız vardır: Önce kusuru ücretsiz ve makul sürede gideririz. Bu başarılı olmazsa yasaya göre fiyatı indirebilir veya sözleşmeyi sona erdirip paranızı geri alabilirsiniz. Ayrıca tazminat söz konusu olabilir; bunun için “Nelerden sorumluyuz” bölümü geçerlidir.",
+        "Bu haklar kural olarak, tam sürümü aldığınız tarihten itibaren iki yıl geçmeden zamanaşımına uğramaz. Kusur ilk yılda ortaya çıkarsa, kural olarak baştan beri var olduğu varsayılır.",
+        "Bir güvenlik açığı bulduysanız lütfen hemen {email} adresine bildirin."
+      ]
+    },
+    {
+      "titel": "Uygulamanın güncellemeleri ve değişiklikleri",
+      "absaetze": [
+        "Güvenlik dahil güncellemeleri mağaza üzerinden alırsınız. Onları kısa sürede yükleyin. Yalnızca sunulan bir güncelleme eksik olduğu için ortaya çıkan kusurlardan, yasadaki koşullar altında sorumlu değiliz.",
+        "Yeni sürümler, örneğin güvenlik, yeni işletim sistemleri, yeni yasalar veya daha kolay kullanım nedeniyle işlevleri değiştirebilir. Bunun size maliyeti olmaz. Bir değişiklik uygulamayı sizin için belirgin biçimde kötüleştirirse yasal haklarınız geçerlidir."
+      ]
+    },
+    {
+      "titel": "Siz veya biz bırakırsak",
+      "absaetze": [
+        "Uygulamayı istediğiniz zaman kaldırabilirsiniz. Önce hâlâ gereken raporları paylaşın veya yedek oluşturun. Satın aldığınız tam sürümü bununla kaybetmezsiniz.",
+        "Uygulamayı bir gün sunmayı bırakırsak cihazınızda hiçbir şeyi silmeyiz. Orada çalıştığı sürece kullanabilirsiniz. Yeni işletim sistemleri buna son verebilir. Bu nedenle önemli raporları zamanında PDF olarak paylaşın. Yasal haklarınız sürer."
+      ]
+    },
+    {
+      "titel": "Nelerden sorumluyuz",
+      "absaetze": [
+        "Kasten veya ağır ihmalle verdiğimiz zararlardan ve yaşam, beden veya sağlık zararlarından sınırsız sorumluyuz. Aynısı Alman ürün sorumluluğu yasası uyarınca, bir kusuru hileyle gizlersek ve garanti verdiğimiz ölçüde de geçerlidir.",
+        "Basit ihmalde bunun dışında yalnızca esaslı bir sözleşme yükümlülüğünü ihlal edersek sorumluyuz. Bu, yerine getirilmezse uygulamayı kararlaştırıldığı gibi kullanamayacağınız ve bu nedenle güvenebileceğiniz bir yükümlülüktür. O zaman böyle bir sözleşme için tipik ve öngörülebilir zararı karşılarız. Bunun ötesinde basit ihmalden sorumlu değiliz.",
+        "Önceki paragraftaki bir durumda veri kaybolursa, tipik zarar kural olarak verileri güncel bir yedekten geri yükleme emeğidir.",
+        "Bunların hepsi, biri bizim adımıza hareket ettiğinde ve o kişinin kendi sorumluluğu için de geçerlidir. Kimin neyi kanıtlaması gerektiği bununla değişmez.",
+        "Bu sınırlar kusurun giderilmesini, fiyat indirimini, sözleşmenin sona ermesini ve cayma hakkınızı etkilemez."
+      ]
+    },
+    {
+      "titel": "Uygulamayı Apple’dan indirirseniz",
+      "absaetze": [
+        "Bu sözleşme sizinle bizim aramızdadır, Apple ile değildir. Uygulamadan, içeriğinden, bakımından ve destekten biz sorumluyuz. Apple bunlar için bir şey yapmak zorunda değildir.",
+        "Uygulamayı, sahibi olduğunuz veya denetlediğiniz Apple cihazlarında, Apple’ın kullanım kurallarının izin verdiği şekilde, Aile Paylaşımı ile de kullanabilirsiniz. Bu hak devredilemez.",
+        "Uygulama bir garantiyi karşılamazsa Apple’a başvurabilirsiniz. Apple bu durumda ödenen satın alma bedelini iade eder. Yasanın izin verdiği ölçüde Apple’ın bu konuda başka yükümlülüğü yoktur.",
+        "Uygulamayla ilgili taleplerinizi, örneğin ürün sorumluluğu, tüketicinin korunması, veri koruma veya başkalarının haklarının ihlali konusunda, bize yöneltin.",
+        "ABD ambargosu altındaki veya ABD’nin terörü desteklediğini belirttiği bir ülkede olmadığınızı ve ABD’nin hiçbir kısıtlı kişiler listesinde yer almadığınızı onaylarsınız.",
+        "Uygulamayı kullanırken başkalarıyla, örneğin mobil operatörünüzle olan sözleşmelerinize de uyun. Apple ve bağlı şirketleri bu koşulları size karşı kendileri uygulatabilir."
+      ]
+    },
+    {
+      "titel": "Uygulamayı Google Play’den indirirseniz",
+      "absaetze": [
+        "İndirme ve satın alma için ayrıca Google Play hizmet şartları geçerlidir. AB’de satıcı Google’dır. Uygulama, içeriği ve desteği için biz varız.",
+        "Kullanım hakkınızla ilgili Google Play kuralları bu koşullardan önce geliyorsa o kurallar geçerlidir."
+      ]
+    },
+    {
+      "titel": "Hukuk ve uyuşmazlıklar",
+      "absaetze": [
+        "Alman hukuku geçerlidir. Başka bir ülkede yaşıyorsanız oradaki emredici tüketici kurallarının sağladığı korumayı da saklı tutarsınız.",
+        "Bir sorun olursa lütfen önce bize yazın. Tüketici uyuşmazlıkları için bir hakem kurulu önündeki işlemlere katılmıyoruz ve buna zorunlu değiliz. Mahkeme yolu açık kalır."
+      ]
+    },
+    {
+      "titel": "Bu koşullardaki değişiklikler",
+      "absaetze": [
+        "Sizin için onayladığınız sürüm geçerlidir. Yeni bir sürüm yalnızca onaylarsanız geçerli olur.",
+        "Buradaki bir cümle geçersizse onun yerine yasa geçerlidir. Geri kalanı geçerli kalır.",
+        "Son güncelleme: Aralık 2026. Dil sürümleri farklıysa, emredici hukuk aksini öngörmedikçe Almanca sürüm geçerlidir."
+      ]
+    }
+  ]
+}

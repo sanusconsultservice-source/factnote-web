@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Angaben gemäß § 5 DDG",
+      "absaetze": [
+        "{firma}\nInhaber: {inhaber}\n{strasse}\n{ort}\nDeutschland"
+      ]
+    },
+    {
+      "titel": "Kontakt",
+      "absaetze": [
+        "Telefon: {telefon}\nE-Mail: {email}"
+      ]
+    },
+    {
+      "titel": "Umsatzsteuer",
+      "absaetze": [
+        "Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz: {ustId}"
+      ]
+    },
+    {
+      "titel": "Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Verbraucherstreitbeilegung",
+      "absaetze": [
+        "Zur Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle sind wir nicht verpflichtet und nehmen daran auch nicht teil."
+      ]
+    },
+    {
+      "titel": "Was die App nicht leistet",
+      "absaetze": [
+        "{app} hält fest, was du einträgst und fotografierst. Die App prüft deine Angaben nicht und bewertet weder Schaden noch Ursache oder Haftung. Sie ersetzt keine Rechtsberatung und kein Gutachten. Ob ein Bericht als Beweis anerkannt wird, können wir nicht zusagen.",
+        "Wofür wir haften, steht in den Nutzungsbedingungen."
+      ]
+    },
+    {
+      "titel": "Urheberrecht",
+      "absaetze": [
+        "Die Texte, Bilder und Programmteile der App sind urheberrechtlich geschützt. Wer sie über das gesetzlich Erlaubte hinaus nutzen will, braucht unsere Zustimmung. Für mitgelieferte Bausteine anderer gelten deren Lizenzen.",
+        "An deinen Berichten und Fotos bekommen wir keine Rechte. Achte beim Weitergeben auf die Rechte anderer, zum Beispiel an Fotos und persönlichen Angaben."
+      ]
+    },
+    {
+      "titel": "Stand",
+      "absaetze": [
+        "Dezember 2026"
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Kurz gesagt",
+      "absaetze": [
+        "{app} speichert deine Fälle, Fotos und Berichte auf deinem Gerät. Es gibt kein Konto und keinen Server von uns. Wir können deine Einträge nicht sehen.",
+        "Die App gibt nur weiter, was du selbst teilst oder sicherst. Die App enthält keine Werbung und keine Analysedienste."
+      ]
+    },
+    {
+      "titel": "Verantwortlicher",
+      "absaetze": [
+        "{firma}\nInhaber: {inhaber}\n{strasse}\n{ort}\nDeutschland\nTelefon: {telefon}\nE-Mail: {email}",
+        "Verantwortlich sind wir für die Verarbeitung, die wir selbst vornehmen, zum Beispiel wenn du uns eine E-Mail schreibst. Die Einträge in der App liegen allein bei dir."
+      ]
+    },
+    {
+      "titel": "Welche Daten in der App stehen",
+      "absaetze": [
+        "Die App speichert, was du einträgst, aufnimmst oder auswählst. Dazu vergibt sie Fallnummern und hält fest, wann etwas angelegt, geändert oder unterschrieben wurde.",
+        "Fälle: Ort oder Fahrzeug, Datum, Prüfpunkte, Zählerstände, Schlüssel, Beobachtungen, Schlagwörter und Aufgaben mit Ansprechperson, Frist und Erinnerung. Die Seite „Termine“ zeigt nur, was schon in deinen Fällen steht.",
+        "Beteiligte: Name, Rolle, Aussagen und Unterschrift mit Zeitpunkt.",
+        "Fotos mit Bildtext und Aufnahmezeit, dazu die fertigen Berichte. Außerdem deine eigenen Vorlagen und Einstellungen, etwa Sprache, Darstellung und Papierformat. Dazu ein Vermerk, ob dein kostenloser Fall verbraucht und ob die Vollversion gekauft ist."
+      ]
+    },
+    {
+      "titel": "Speicherung auf dem Gerät",
+      "absaetze": [
+        "Alles liegt im geschützten Speicherbereich der App. Die App überträgt nichts davon an uns oder an Dritte und funktioniert ohne Internet. Der Zugriff auf diesen Speicher ist nötig, damit die App das tut, was du von ihr möchtest (§ 25 Abs. 2 Nr. 2 TDDDG).",
+        "Auf dem iPhone kann die iCloud-Sicherung deines Geräts die Daten der App enthalten. Ob sie läuft, legst du in den Einstellungen des Geräts fest, und es gelten die Bedingungen von Apple. Auf Android ist die App von der Sicherung im Google-Konto ausgenommen.",
+        "Unter „Einstellungen“ kannst du deine Fälle mit Fotos und Berichten und deine eigenen Vorlagen in eine Datei sichern und daraus wiederherstellen. Deine Einstellungen und beschädigte Fälle sind nicht dabei. Die Datei bekommen nicht wir, sondern die App oder der Ort, den du auswählst. Sie enthält auch die Originalfotos samt Aufnahmeort, falls er darin steht.",
+        "Die Datei ist mit deinem Passwort verschlüsselt. Die App speichert es nicht, und wir kennen es nicht. Vergisst du es, lässt sich die Datei nicht mehr öffnen, auch nicht von uns. Ohne brauchbare Sicherung können mit dem Gerät auch deine Fälle verloren gehen.",
+        "Du kannst die App in den Einstellungen mit Face ID, Touch ID, Fingerabdruck oder dem Code deines Geräts sperren. Die Prüfung macht das Betriebssystem. Die App erfährt nur, ob sie bestanden ist. Die Sperre hält andere davon ab, die App zu öffnen. Sie verschlüsselt deine Daten nicht. Hat dein Gerät keinen Code mehr, bleibt die App zu, bis du dort wieder einen einrichtest. Deine Fälle bleiben erhalten."
+      ]
+    },
+    {
+      "titel": "Unterschriften",
+      "absaetze": [
+        "Unterschriften werden als gezeichnete Linien gespeichert, damit sie im Bericht erscheinen. Druck und Geschwindigkeit beim Schreiben zeichnet die App nicht auf. Sie vergleicht Unterschriften nicht und erkennt niemanden daran. Jede gehört zu genau einer Version eines Berichts."
+      ]
+    },
+    {
+      "titel": "Kamera und Fotos",
+      "absaetze": [
+        "Ein Foto kommt nur in die App, wenn du es selbst aufnimmst oder auswählst. Die App durchsucht deine Fotos nicht.",
+        "Die App bewahrt das Original auf. Es kann den Aufnahmeort und Angaben zur Kamera enthalten, wenn dein Gerät sie hineinschreibt. Für Anzeige, Bericht und Weitergabe nutzt die App neu gezeichnete Kopien ohne diese Angaben. Aus dem Original liest sie nur die Aufnahmezeit.",
+        "Löschst du ein Foto, löscht die App auch das Original und die Kopien. Gehört das Foto zu einem abgeschlossenen Bericht, bleibt es dafür gespeichert, bis du den Fall löschst. Hast du aus dem Fall eine Rückgabe oder Nachkontrolle angelegt, behält diese die übernommenen Angaben und Fotos. Bilder in deiner Fotosammlung bleiben davon unberührt."
+      ]
+    },
+    {
+      "titel": "Angaben über andere Personen",
+      "absaetze": [
+        "In einem Fall können Angaben über andere stehen, etwa Namen, Aussagen, Unterschriften und Fotos ihrer Wohnung oder ihres Fahrzeugs. Trage nur ein, was für den Fall nötig ist. Über diese Angaben entscheidest du, nicht wir.",
+        "Nutzt du die App beruflich, bist du oder deine Firma nach der DSGVO dafür verantwortlich. Dazu gehört, die Beteiligten zu informieren und ihre Rechte zu erfüllen.",
+        "Fotografiere niemanden ohne Einverständnis und nichts Vertrauliches, das nicht zum Fall gehört."
+      ]
+    },
+    {
+      "titel": "Wenn du etwas teilst",
+      "absaetze": [
+        "Beim Teilen übergibt die App den Bericht, den Auszug oder die Fotos an die App, die du auswählst, zum Beispiel ein E-Mail-Programm. Ab dann gelten die Bestimmungen dieses Anbieters und des Empfängers.",
+        "Der vollständige Bericht enthält Namen, Aussagen und Unterschriften. Der Auszug für die Reparatur und die Fotoauswahl enthalten nur, was du dafür freigibst.",
+        "Zum Teilen legt die App eine Kopie in ihren Zwischenspeicher. Sie wird beim nächsten Teilen ersetzt. Ist sie älter als ein Tag, löscht die App sie beim nächsten Start. Auch „Alle Daten löschen“ entfernt sie."
+      ]
+    },
+    {
+      "titel": "Berechtigungen und Mitteilungen",
+      "absaetze": [
+        "Kamera und Fotos nutzt die App nur, wenn du ein Foto hinzufügst. Auf Standort, Mikrofon und Kontakte greift sie nicht zu.",
+        "Nach der Erlaubnis für Mitteilungen fragt die App erst, wenn du eine Erinnerung einschaltest. Dein Gerät plant sie selbst, ohne Server. In der Mitteilung steht nur, dass eine Aufgabe fällig ist."
+      ]
+    },
+    {
+      "titel": "Keine Werbung, kein Tracking",
+      "absaetze": [
+        "Die App enthält keine Werbung, keine Analysedienste und keine Kennungen, mit denen man dich wiedererkennen könnte. Wir bilden keine Profile und treffen keine automatisierten Entscheidungen."
+      ]
+    },
+    {
+      "titel": "App Store und Google Play",
+      "absaetze": [
+        "Du bekommst die App über den App Store von Apple oder über Google Play. Beim Herunterladen, Bezahlen und Aktualisieren verarbeitet der jeweilige Betreiber Daten, etwa dein Kundenkonto, Zahlungsdaten und Zeitpunkt. Dafür ist er selbst verantwortlich. Es gelten die Datenschutzbestimmungen von Apple (apple.com/legal/privacy) und Google (policies.google.com/privacy).",
+        "Die Vollversion kaufst du in der App über Apple oder Google. Beim Start, beim Kauf und wenn du einen Kauf wiederherstellst, fragt die App den Store, ob sie gekauft ist. Solange die App läuft, nimmt sie auch Meldungen des Stores dazu entgegen, etwa wenn eine Zahlung durchgeht oder erstattet wird. Auf dem Gerät merkt sie sich nur Ja oder Nein und ob der kostenlose Fall verbraucht ist. Deinen Namen und deine Zahlungsdaten bekommen wir dabei nicht, und deine Einträge gehen nicht an den Store. Ohne Internet gilt die letzte Antwort. Die Abfrage ist nötig, damit du nutzen kannst, was du gekauft hast (§ 25 Abs. 2 Nr. 2 TDDDG, Art. 6 Abs. 1 lit. b DSGVO).",
+        "Von Apple und Google bekommen wir Auswertungen darüber, wie oft die App geladen, gekauft oder erstattet wurde, etwa nach Land und Zeitraum. Deinen Namen nennen sie darin nicht. Schreibst du eine Bewertung, sehen wir sie mit dem Namen, unter dem du sie veröffentlichst, und können antworten. Rechtsgrundlage ist unser berechtigtes Interesse, die App abzurechnen und zu verbessern (Art. 6 Abs. 1 lit. f DSGVO), bei gesetzlichen Aufzeichnungspflichten Art. 6 Abs. 1 lit. c DSGVO.",
+        "Nach einiger Zeit kann dich die App um eine Bewertung bitten. Das Fenster dafür kommt von Apple oder Google. Die App erfährt nicht, ob du bewertet hast. Sie merkt sich nur auf dem Gerät, wann sie gefragt hat.",
+        "Hast du auf deinem Gerät erlaubt, Diagnosedaten mit App-Entwicklern zu teilen, stellen Apple und Google uns Absturzberichte bereit. Sie enthalten technische Angaben wie Gerätemodell und Version des Betriebssystems, aber keine Fälle. Rechtsgrundlage ist unser berechtigtes Interesse an einer fehlerfreien App (Art. 6 Abs. 1 lit. f DSGVO). Du kannst das jederzeit in den Einstellungen deines Geräts abschalten."
+      ]
+    },
+    {
+      "titel": "Wenn du uns schreibst oder anrufst",
+      "absaetze": [
+        "Schreibst du uns oder rufst du an, verarbeiten wir deine Kontaktdaten und dein Anliegen, um dir zu antworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um einen Vertrag mit dir geht, sonst Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse ist es, Anfragen zu beantworten und die App zu verbessern. Du musst uns nichts mitteilen, ohne Kontaktdaten können wir dir aber nicht antworten.",
+        "Das Feedback in den Einstellungen öffnet dein E-Mail-Programm mit unserer Adresse. Schon eingetragen sind nur die Version der App, das System deines Geräts und die Sprache. Du siehst das vor dem Senden und kannst es löschen. Fälle und Fotos sind nicht dabei.",
+        "Unser Postfach liegt bei Google (Gmail). Dabei können Daten in die USA übermittelt werden. Google ist nach dem EU-US Data Privacy Framework zertifiziert. Dafür besteht ein Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO). Näheres steht in der Datenschutzerklärung von Google (policies.google.com/privacy).",
+        "Wir löschen Nachrichten, sobald wir sie nicht mehr brauchen und keine gesetzliche Aufbewahrungsfrist entgegensteht. Schicke uns bitte keine Berichte oder Fotos aus deinen Fällen."
+      ]
+    },
+    {
+      "titel": "Wie lange die Daten bleiben",
+      "absaetze": [
+        "Deine Einträge bleiben auf dem Gerät, bis du sie oder ganze Fälle löschst. „Alle Daten löschen“ in den Einstellungen entfernt alles auf einmal. Nur der Vermerk, dass dein kostenloser Fall verbraucht ist, bleibt dabei erhalten. Abgeschlossene Berichte bleiben, bis du den Fall löschst. Entfernst du die App, löscht dein Gerät auch ihre Daten.",
+        "Nicht betroffen sind Dateien, die du geteilt oder gesichert hast, und Gerätesicherungen."
+      ]
+    },
+    {
+      "titel": "Deine Rechte",
+      "absaetze": [
+        "Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18) und Datenübertragbarkeit (Art. 20).",
+        "Deine Einträge in der App siehst, änderst und löschst du selbst auf deinem Gerät. Wir haben sie nicht. Stehst du im Bericht einer anderen Person, wende dich an sie. Für alles andere genügt eine formlose Nachricht an {email}."
+      ]
+    },
+    {
+      "titel": "Widerspruchsrecht",
+      "absaetze": [
+        "Verarbeiten wir Daten aufgrund eines berechtigten Interesses (Art. 6 Abs. 1 lit. f DSGVO), kannst du dem jederzeit aus Gründen widersprechen, die sich aus deiner besonderen Situation ergeben (Art. 21 DSGVO). Eine formlose Nachricht an {email} genügt."
+      ]
+    },
+    {
+      "titel": "Beschwerderecht",
+      "absaetze": [
+        "Du kannst dich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel dort, wo du wohnst oder arbeitest. Für uns zuständig ist der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Rheinland-Pfalz."
+      ]
+    },
+    {
+      "titel": "Änderungen",
+      "absaetze": [
+        "Wir passen diese Erklärung an, wenn sich die App oder die Rechtslage ändert. Die aktuelle Fassung findest du hier.",
+        "Stand: Dezember 2026"
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Worum es geht",
+      "absaetze": [
+        "Diese Bedingungen gelten zwischen dir und uns für die App {app}, egal ob du sie privat oder beruflich nutzt.",
+        "{firma}\nInhaber: {inhaber}\n{strasse}\n{ort}\nDeutschland\nTelefon: {telefon}\nE-Mail: {email}",
+        "Als Verbraucherin oder Verbraucher behältst du alle Rechte, die dir das Gesetz zwingend gibt. Nichts in diesen Bedingungen schränkt sie ein.",
+        "Bist du noch nicht volljährig, brauchst du für einen Kauf die Zustimmung deiner Eltern oder Sorgeberechtigten."
+      ]
+    },
+    {
+      "titel": "Was die App tut",
+      "absaetze": [
+        "Mit {app} hältst du Übergaben und Schäden mit Angaben, Fotos und Unterschriften fest und gibst sie als PDF weiter. Du kannst frühere Zustände vergleichen, Aufgaben anlegen und dich erinnern lassen.",
+        "Alles liegt auf deinem Gerät. Ein Konto oder einen Server von uns gibt es nicht. Zum Arbeiten brauchst du kein Internet, zum Laden der App, zum Kaufen der Vollversion und zum Verschicken schon."
+      ]
+    },
+    {
+      "titel": "Was die App nicht tut",
+      "absaetze": [
+        "Die App prüft nicht, ob Angaben stimmen. Sie bewertet weder Schaden noch Ursache, Schuld, Kosten oder Haftung. Sie ersetzt keine Rechtsberatung und kein Gutachten.",
+        "Ob ein Gericht, eine Versicherung oder die andere Seite einen Bericht anerkennt, entscheiden diese selbst. Das können wir nicht zusagen.",
+        "Die Unterschrift auf dem Bildschirm ist keine qualifizierte elektronische Signatur. Verlangt das Gesetz die Schriftform, reicht sie nicht. Die App prüft auch nicht, wer unterschreibt.",
+        "Uhrzeiten stammen von deinem Gerät oder aus der Bilddatei. Sind sie dort falsch, sind sie es auch im Bericht.",
+        "Erinnerungen sind eine Hilfe. Dein Gerät kann sie verzögern oder unterdrücken. Verlass dich bei wichtigen Fristen nicht allein darauf.",
+        "Den Bericht gibt es in mehreren Sprachen. Übersetzt sind nur die festen Texte der App, nicht das, was du selbst einträgst."
+      ]
+    },
+    {
+      "titel": "Was du tust",
+      "absaetze": [
+        "Du entscheidest, was in einem Fall steht. Prüfe die Angaben, bevor du einen Bericht unterschreiben lässt, abschließt oder weitergibst.",
+        "Zeige allen den Bericht, bevor sie unterschreiben. Jede Person unterschreibt selbst und freiwillig.",
+        "Trage über andere nur ein, was für den Fall nötig ist, und achte auf ihre Rechte, etwa beim Fotografieren und Weitergeben. Nutzt du die App beruflich, musst du auch die Pflichten aus dem Datenschutzrecht erfüllen.",
+        "Nutze die App nicht, um andere zu täuschen, etwa mit falschen Angaben oder fremden Unterschriften."
+      ]
+    },
+    {
+      "titel": "Deine Daten sichern",
+      "absaetze": [
+        "Wir haben keine Kopie deiner Fälle und können sie nicht zurückholen. Geht dein Gerät verloren oder kaputt oder entfernst du die App, können sie weg sein.",
+        "Erstelle deshalb regelmäßig eine Sicherung unter „Einstellungen“ und bewahre sie außerhalb deines Geräts auf. Prüfe, ob die Datei dort angekommen ist. Ohne das Passwort lässt sie sich nicht öffnen, auch nicht von uns.",
+        "Die App-Sperre hält andere davon ab, die App zu öffnen. Sie verschlüsselt deine Daten nicht. Schütze dein Gerät deshalb mit einem Code."
+      ]
+    },
+    {
+      "titel": "Was du mit der App machen darfst",
+      "absaetze": [
+        "Du darfst die App weltweit und zeitlich unbegrenzt nutzen, privat und beruflich, auf allen Geräten, auf denen dein Store das erlaubt. Dieses Recht ist nicht ausschließlich, wir geben es also auch anderen.",
+        "Du darfst die App nicht verkaufen, vermieten oder verändert weitergeben. Was dir das Gesetz erlaubt, bleibt erlaubt. Für mitgelieferte Bausteine anderer gelten deren Lizenzen.",
+        "An deinen Berichten und Fotos bekommen wir keine Rechte. Du kannst sie auch weiter verwenden, wenn du die App nicht mehr nutzt."
+      ]
+    },
+    {
+      "titel": "Preis, Kauf und Widerruf",
+      "absaetze": [
+        "Einen kompletten Fall kannst du kostenlos ausprobieren, vom Anlegen bis zum unterschriebenen PDF. Seine Aufgaben und Korrekturen als neue Version gehören dazu. Löschst du ihn, zählt er trotzdem, sobald du darin etwas geprüft, fotografiert oder abgeschlossen hattest.",
+        "Für jeden weiteren Fall brauchst du die Vollversion. Das gilt auch für eine Rückgabe oder Nachkontrolle, denn das ist ein neuer Fall mit eigenem Bericht. Du kaufst sie einmal in der App, es ist kein Abo. Den Preis zeigt dir der Store, bevor du kaufst. Bezahlung und Rechnung laufen über Apple oder Google.",
+        "Was schon da ist, kannst du immer ohne Kauf ansehen, bearbeiten, abschließen, teilen, sichern, wiederherstellen und löschen.",
+        "Auf einem neuen Gerät gilt der Kauf mit demselben Store-Konto. Zwischen Apple und Google lässt er sich nicht übertragen. Bekommst du dein Geld zurück, kann die Vollversion wieder gesperrt werden. Deine vorhandenen Fälle bleiben nutzbar.",
+        "Kaufst du als Verbraucherin oder Verbraucher in der EU, kannst du einen Kauf grundsätzlich innerhalb von 14 Tagen ohne Grund widerrufen. Dieses Recht kann vorzeitig enden, wenn du dem sofortigen Laden ausdrücklich zustimmst und bestätigst, dass du es dadurch verlierst. Ob das bei deinem Kauf so ist, zeigt dir der Store.",
+        "Einen Kauf widerrufst du dort, wo du gekauft hast: bei Apple in der Kaufhistorie deines Accounts, bei Google über die Hilfe von Google Play. Auch eine Erstattung beantragst du dort. Kommst du nicht weiter, schreib uns."
+      ]
+    },
+    {
+      "titel": "Wenn etwas nicht funktioniert",
+      "absaetze": [
+        "Schreib uns, was passiert ist, mit welchem Gerät und welcher Version. Wir kümmern uns darum.",
+        "Hat die gekaufte Vollversion einen Mangel, stehen dir als Verbraucherin oder Verbraucher die gesetzlichen Rechte zu: Zuerst beheben wir den Mangel kostenlos und in angemessener Zeit. Gelingt das nicht, kannst du nach dem Gesetz den Preis mindern oder den Vertrag beenden und dein Geld zurückbekommen. Daneben kann es Schadensersatz geben, dafür gilt der Abschnitt „Wofür wir haften“.",
+        "Diese Rechte verjähren in der Regel frühestens zwei Jahre nachdem du die Vollversion bekommen hast. Zeigt sich der Mangel im ersten Jahr, wird in der Regel vermutet, dass er von Anfang an da war.",
+        "Hast du eine Sicherheitslücke gefunden, melde sie uns bitte sofort an {email}."
+      ]
+    },
+    {
+      "titel": "Aktualisierungen und Änderungen der App",
+      "absaetze": [
+        "Aktualisierungen, auch für die Sicherheit, bekommst du über den Store. Installiere sie bald. Für Mängel, die nur entstehen, weil eine angebotene Aktualisierung fehlt, haften wir unter den gesetzlichen Voraussetzungen nicht.",
+        "Neue Versionen können Funktionen ändern, etwa wegen der Sicherheit, neuer Betriebssysteme, neuer Gesetze oder einer besseren Bedienung. Kosten entstehen dir dadurch nicht. Verschlechtert eine Änderung die App für dich spürbar, gelten deine gesetzlichen Rechte."
+      ]
+    },
+    {
+      "titel": "Wenn du oder wir aufhören",
+      "absaetze": [
+        "Du kannst die App jederzeit entfernen. Teile vorher Berichte, die du noch brauchst, oder erstelle eine Sicherung. Die gekaufte Vollversion verlierst du dadurch nicht.",
+        "Bieten wir die App einmal nicht mehr an, löschen wir nichts auf deinem Gerät. Du kannst sie nutzen, solange sie dort läuft. Neue Betriebssysteme können das beenden. Teile wichtige Berichte deshalb rechtzeitig als PDF. Deine gesetzlichen Rechte bleiben."
+      ]
+    },
+    {
+      "titel": "Wofür wir haften",
+      "absaetze": [
+        "Wir haften unbeschränkt für Schäden, die wir vorsätzlich oder grob fahrlässig verursachen, und für Schäden an Leben, Körper oder Gesundheit. Dasselbe gilt nach dem Produkthaftungsgesetz, wenn wir einen Mangel arglistig verschweigen und soweit wir eine Garantie geben.",
+        "Bei einfacher Fahrlässigkeit haften wir sonst nur, wenn wir eine wesentliche Vertragspflicht verletzen. Das ist eine Pflicht, ohne deren Erfüllung du die App nicht wie vereinbart nutzen könntest und auf die du dich deshalb verlassen darfst. Dann ersetzen wir den Schaden, der bei einem solchen Vertrag typisch und vorhersehbar ist. Darüber hinaus haften wir bei einfacher Fahrlässigkeit nicht.",
+        "Gehen in einem Fall des vorigen Absatzes Daten verloren, ist in der Regel der Aufwand typisch, sie aus einer aktuellen Sicherung wiederherzustellen.",
+        "Das alles gilt auch, wenn jemand für uns handelt, und für dessen eigene Haftung. Wer was beweisen muss, ändert sich dadurch nicht.",
+        "Nacherfüllung, Minderung, das Ende des Vertrags und dein Widerrufsrecht sind von diesen Grenzen nicht betroffen."
+      ]
+    },
+    {
+      "titel": "Wenn du die App bei Apple lädst",
+      "absaetze": [
+        "Dieser Vertrag besteht zwischen dir und uns, nicht mit Apple. Für die App, ihren Inhalt, Wartung und Hilfe sind wir verantwortlich. Apple muss dafür nichts leisten.",
+        "Du darfst die App auf Apple-Geräten nutzen, die dir gehören oder über die du bestimmst, so wie es die Nutzungsregeln von Apple erlauben, auch über die Familienfreigabe. Das Recht ist nicht übertragbar.",
+        "Erfüllt die App eine Zusage nicht, kannst du dich an Apple wenden. Apple erstattet dann einen gezahlten Kaufpreis. Weitere Pflichten hat Apple dabei nicht, soweit das Gesetz das zulässt.",
+        "Ansprüche wegen der App richtest du an uns, zum Beispiel wegen Produkthaftung, Verbraucherschutz, Datenschutz oder verletzter Rechte anderer.",
+        "Du bestätigst, dass du nicht in einem Land bist, gegen das die USA ein Embargo verhängt haben oder das sie als Unterstützer von Terrorismus einstufen, und dass du auf keiner Sperrliste der USA stehst.",
+        "Beachte bei der Nutzung auch Verträge mit anderen, etwa mit deinem Mobilfunkanbieter. Apple und seine Tochterfirmen dürfen diese Bedingungen dir gegenüber selbst durchsetzen."
+      ]
+    },
+    {
+      "titel": "Wenn du die App bei Google Play lädst",
+      "absaetze": [
+        "Für das Laden und Kaufen gelten zusätzlich die Nutzungsbedingungen von Google Play. In der EU ist Google dabei der Verkäufer. Für die App, ihren Inhalt und die Hilfe dazu sind wir da.",
+        "Gehen Regeln von Google Play über dein Nutzungsrecht diesen Bedingungen vor, gelten jene."
+      ]
+    },
+    {
+      "titel": "Recht und Streitfälle",
+      "absaetze": [
+        "Es gilt deutsches Recht. Wohnst du in einem anderen Land, behältst du zusätzlich den Schutz, den dir die zwingenden Verbraucherregeln dort geben.",
+        "Bei einem Problem schreib uns bitte zuerst. An einem Verfahren vor einer Verbraucherschlichtungsstelle nehmen wir nicht teil und sind dazu nicht verpflichtet. Dein Weg zum Gericht bleibt offen."
+      ]
+    },
+    {
+      "titel": "Änderungen dieser Bedingungen",
+      "absaetze": [
+        "Für dich gilt die Fassung, der du zugestimmt hast. Eine neue gilt nur, wenn du ihr zustimmst.",
+        "Ist ein Satz hier unwirksam, gilt an seiner Stelle das Gesetz. Der Rest bleibt bestehen.",
+        "Stand: Dezember 2026"
+      ]
+    }
+  ]
+}

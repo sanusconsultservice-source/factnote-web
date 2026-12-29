@@ -1,0 +1,270 @@
+{
+  "name": "Deutsch",
+  "untertitel": "Übergaben und Schäden als PDF",
+  "start": {
+    "titel": "FactNote: Übergaben und Schäden mit Fotos festhalten",
+    "beschreibung": "Wohnung, Fahrzeug oder Schaden Punkt für Punkt mit Fotos festhalten, auf dem Handy unterschreiben und als PDF weitergeben. Ohne Konto, die Daten bleiben auf deinem Gerät.",
+    "h1": "Halte fest, wie es bei der Übergabe aussah",
+    "lead": "Geh mit dem Handy durch Wohnung oder Fahrzeug, fotografiere, was auffällt, und lass alle unterschreiben. Am Ende hast du einen fertigen PDF-Bericht.",
+    "bald": "In Vorbereitung für iPhone und Android",
+    "baldText": "Noch nicht erhältlich. Sobald es so weit ist, stehen hier die Links zum App Store und zu Google Play.",
+    "bilder": {
+      "punkt": "Prüfpunkt Boden in der App, als auffällig markiert, mit Beobachtung und zwei Fotos",
+      "seite": "Seite aus dem PDF-Bericht mit denselben Fotos",
+      "unterschrift": "Unterschrift mit dem Finger in der App",
+      "bericht": "Fertiger Bericht in der App",
+      "vergleich": "Rückgabe in der App: der frühere Riss, heute als unverändert eingetragen",
+      "raum": "Prüfpunkte der Küche in der App, der Boden ist als auffällig markiert"
+    },
+    "bilderHinweis": "Bilder aus der App. Alle Namen, Orte und Fotos sind erfunden.",
+    "wegTitel": "Vom Rundgang zum Bericht",
+    "weg": [
+      [
+        "Aufnehmen",
+        "Räume, Prüfpunkte, Zähler und Schlüssel sind schon angelegt. Du tippst an, was in Ordnung ist, und fotografierst, was auffällt."
+      ],
+      [
+        "Unterschreiben",
+        "Alle sehen den Bericht, bevor sie mit dem Finger unterschreiben. Danach ändert sich diese Fassung nicht mehr."
+      ],
+      [
+        "Weitergeben",
+        "Teile das PDF per E-Mail oder Messenger. Eine Korrektur wird eine neue Version, die alte bleibt erhalten."
+      ]
+    ],
+    "vorlagenTitel": "Drei Vorlagen, gleich startklar",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Wohnung",
+        "Raum für Raum, mit Zählerständen und Schlüsseln. Für Einzug, Auszug und Verwaltung."
+      ],
+      [
+        "fahrzeug",
+        "Fahrzeug",
+        "Außen, innen, Kilometerstand, Tank oder Akku und Zubehör. Für Verleih, Verkauf und Firmenwagen."
+      ],
+      [
+        "schaden",
+        "Schaden",
+        "Was war zu sehen, wer sagt was, was wurde getan? Jeder Eintrag mit eigener Zeit und eigenen Fotos."
+      ]
+    ],
+    "vergleichTitel": "Bei der Rückgabe siehst du früher und heute",
+    "vergleichText": "Starte die Rückgabe aus der alten Übergabe. FactNote zeigt dir zu jedem Punkt, was damals eingetragen war, auch die Fotos. Du hältst fest, was gleich geblieben ist und was sich verändert hat, und der Bericht stellt beides gegenüber.",
+    "kannTitel": "Was noch dazugehört",
+    "kann": [
+      [
+        "Auszug für die Reparatur",
+        "Du gibst dem Handwerksbetrieb nur die Stellen und Fotos, die er braucht, ohne Unterschriften."
+      ],
+      [
+        "Aufgaben und Termine",
+        "Lege Aufgaben mit Ansprechperson und Termin an und kontrolliere später nach. Auf Wunsch erinnert dich dein Handy."
+      ],
+      [
+        "Eigene Vorlagen",
+        "Speichere Räume und Prüfpunkte, die du oft brauchst, als Vorlage für den nächsten Fall."
+      ],
+      [
+        "Sicherung und App-Sperre",
+        "Sichere deine Fälle in eine Datei, die mit deinem Passwort verschlüsselt ist, und sperre die App mit Gesicht, Fingerabdruck oder Gerätecode."
+      ],
+      [
+        "15 Sprachen",
+        "Die App und der Bericht können verschiedene Sprachen haben. So bekommt dein Gegenüber einen Bericht, den es lesen kann."
+      ],
+      [
+        "Neutral formuliert",
+        "FactNote hält fest, was zu sehen ist und wer was sagt. Ursache, Schuld und Haftung bewertet die App nicht."
+      ]
+    ],
+    "datenTitel": "Deine Fälle bleiben auf deinem Gerät",
+    "datenText": "Kein Konto, kein Server von uns, keine Werbung, kein Tracking. Wir können deine Einträge nicht sehen. Die App gibt nur weiter, was du selbst teilst oder sicherst.",
+    "datenLink": "Datenschutzerklärung lesen",
+    "gruenderTitel": "Wer dahintersteht",
+    "mehr": "Häufige Fragen und Kontakt",
+    "preisZeile": "Der erste Fall ist kostenlos. Vollversion einmalig 9,99 €, kein Abo.",
+    "preis": {
+      "titel": "Erst ausprobieren, dann einmal kaufen",
+      "karten": [
+        [
+          "Erster Fall",
+          "kostenlos",
+          [
+            "Vom Anlegen bis zum unterschriebenen PDF",
+            "Mit Fotos, Aufgaben und Korrekturen",
+            "Was da ist, kannst du immer weiter nutzen"
+          ]
+        ],
+        [
+          "Vollversion",
+          "9,99 € einmalig",
+          [
+            "Beliebig viele weitere Fälle",
+            "Auch Rückgaben und Nachkontrollen mit Vergleich",
+            "Kein Abo"
+          ]
+        ]
+      ],
+      "hinweis": "In anderen Ländern und Währungen kann der Preis abweichen. Es gilt der Preis, den dir der Store vor dem Kauf zeigt."
+    }
+  },
+  "support": {
+    "titel": "Support für FactNote",
+    "beschreibung": "Hilfe zu FactNote: häufige Fragen und Kontakt.",
+    "h1": "Support",
+    "lead": "Hier findest du Antworten auf häufige Fragen. Wenn deine nicht dabei ist, schreib uns.",
+    "rolle": "Gründer · Sanus Consult",
+    "motivation": "Ich möchte Übergaben einfacher machen: den Zustand gemeinsam ansehen, mit Fotos festhalten, gleich vor Ort unterschreiben und als PDF weitergeben. So können beide Seiten später nachsehen, wie es war. Fairness von Anfang an.",
+    "email": "E-Mail",
+    "telefon": "Telefon",
+    "land": "Deutschland",
+    "hinweis": "Bei einem Fehler helfen uns dein Gerätemodell, die Version des Betriebssystems und eine kurze Beschreibung, wann er auftritt. Schick uns bitte keine Berichte oder Fotos aus deinen Fällen.",
+    "faqTitel": "Häufige Fragen",
+    "faq": [
+      [
+        "Bericht und Unterschrift",
+        [
+          [
+            "Kann ich einen unterschriebenen Bericht noch ändern?",
+            "Die unterschriebene Fassung bleibt, wie sie ist. Über „Korrigieren“ legst du eine neue Version an, die alle noch einmal unterschreiben. Die frühere Version kannst du weiter öffnen."
+          ],
+          [
+            "Was, wenn jemand nicht unterschreiben möchte?",
+            "Du kannst den Bericht trotzdem abschließen. Die App zeigt dir vorher, wessen Unterschrift fehlt."
+          ],
+          [
+            "Gilt der Bericht als Beweis?",
+            "Das können wir nicht zusagen. FactNote hält Angaben und Fotos fest und ersetzt keine Rechtsberatung und kein Gutachten. Die Unterschrift auf dem Bildschirm ist keine qualifizierte elektronische Signatur."
+          ]
+        ]
+      ],
+      [
+        "Daten",
+        [
+          [
+            "Wo liegen meine Fälle?",
+            "Auf deinem Gerät. Es gibt kein Konto und keinen Server von uns. Auf dem iPhone kann die iCloud-Sicherung deines Geräts die Daten der App enthalten."
+          ],
+          [
+            "Was passiert, wenn ich mein Handy verliere?",
+            "Mit einer Sicherung holst du deine Fälle auf ein neues Gerät. Erstelle sie regelmäßig unter „Einstellungen“ und lege die Datei außerhalb deines Handys ab, zum Beispiel am Computer. Ohne Sicherung können deine Fälle verloren sein."
+          ],
+          [
+            "Was, wenn ich das Passwort der Sicherung vergesse?",
+            "Dann lässt sich die Datei nicht mehr öffnen. Die App speichert das Passwort nicht, und auch wir können es nicht zurücksetzen. Sind deine Fälle noch auf dem Handy, erstelle eine neue Sicherung."
+          ],
+          [
+            "Was schützt die App-Sperre?",
+            "Sie hält andere davon ab, FactNote zu öffnen, auch wenn dein Handy entsperrt ist. Sie verschlüsselt deine Daten nicht. Schütze dein Handy deshalb auch mit einem Code."
+          ],
+          [
+            "Steht der Aufnahmeort in den Fotos?",
+            "In dem, was du teilst, nicht. Bericht, Auszug und Fotoauswahl enthalten neu gezeichnete Kopien ohne diese Angabe. Das Original auf deinem Gerät kann sie enthalten."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Wann erscheint FactNote?",
+            "FactNote ist in Vorbereitung für iPhone und Android. Sobald die App erhältlich ist, findest du die Links zu den Stores auf der Startseite."
+          ],
+          [
+            "Auf welchen Geräten läuft FactNote?",
+            "Auf iPhone und iPad ab iOS 16 und auf Android-Geräten ab Android 8. Deine Fälle werden nicht automatisch zwischen Geräten abgeglichen."
+          ],
+          [
+            "Braucht die andere Person die App auch?",
+            "Nein. Sie unterschreibt auf deinem Handy und bekommt den Bericht als PDF, zum Beispiel per E-Mail."
+          ],
+          [
+            "Kann ich FactNote beruflich nutzen?",
+            "Ja, zum Beispiel für Vermietung, Hausverwaltung oder Fahrzeugverleih. Bei beruflicher Nutzung musst du auch die Pflichten aus dem Datenschutzrecht erfüllen."
+          ],
+          [
+            "Brauche ich Internet?",
+            "Nein. Aufnehmen, unterschreiben und den Bericht erstellen geht offline. Zum Verschicken und zum Kaufen der Vollversion brauchst du eine Verbindung."
+          ],
+          [
+            "Welche Sprachen gibt es?",
+            "Deutsch, Englisch, Spanisch, Französisch, Portugiesisch, Italienisch, Niederländisch, Polnisch, Türkisch, Russisch, Indonesisch, Chinesisch, Japanisch, Hindi und Arabisch."
+          ]
+        ]
+      ],
+      [
+        "Kostenlos testen und Vollversion",
+        [
+          [
+            "Was kostet FactNote?",
+            "Einen kompletten Fall kannst du kostenlos ausprobieren, vom Anlegen bis zum unterschriebenen PDF. Für weitere Fälle kaufst du einmal die Vollversion für 9,99 €, es ist kein Abo. In anderen Ländern und Währungen kann der Preis abweichen. Es gilt der Preis, den dir der Store vor dem Kauf zeigt. Was schon da ist, kannst du immer ohne Kauf weiter nutzen."
+          ],
+          [
+            "Brauche ich für die Rückgabe die Vollversion?",
+            "Ja. Eine Rückgabe oder Nachkontrolle ist ein neuer Fall mit eigenem Bericht. Ohne Vollversion kannst du deinen ersten Fall aber weiter ansehen, korrigieren und teilen."
+          ],
+          [
+            "Gilt der Kauf auch auf einem neuen Handy?",
+            "Ja, mit demselben Konto bei Apple oder Google. Von Apple zu Google oder umgekehrt lässt er sich nicht übertragen. Deine Fälle bringst du mit einer Sicherung auf das neue Handy. Fehlt die Vollversion dort, tippe auf „Kauf wiederherstellen“."
+          ],
+          [
+            "Kann ich mein Geld zurückbekommen?",
+            "Wende dich dafür an den Store, über den du gekauft hast. Kommst du dort nicht weiter, schreib uns. Nach einer Erstattung kann die Vollversion wieder gesperrt werden, deine vorhandenen Fälle bleiben nutzbar. Deine Rechte beim Kauf stehen in den Nutzungsbedingungen."
+          ]
+        ]
+      ]
+    ]
+  },
+  "ort": "de_DE",
+  "zumInhalt": "Zum Inhalt",
+  "sprache": "Sprache",
+  "menue": "Seiten",
+  "nav": {
+    "start": "Start",
+    "support": "Support",
+    "datenschutz": "Datenschutz",
+    "impressum": "Impressum",
+    "nutzung": "Bedingungen"
+  },
+  "datenschutz": {
+    "titel": "Datenschutzerklärung von FactNote",
+    "beschreibung": "Datenschutzerklärung für die App FactNote und diese Website.",
+    "h1": "Datenschutzerklärung",
+    "lead": "Sie gilt für die App FactNote und für diese Website."
+  },
+  "impressum": {
+    "titel": "Impressum von FactNote",
+    "beschreibung": "Impressum der App FactNote und dieser Website.",
+    "h1": "Impressum",
+    "lead": "Es gilt für die App FactNote und für diese Website."
+  },
+  "webDatenschutz": {
+    "titel": "Diese Website",
+    "absaetze": [
+      "Die Website liegt bei GitHub Pages, einem Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Wenn du eine Seite öffnest, verarbeitet GitHub technisch nötige Daten in Protokollen, darunter deine IP-Adresse, Zeitpunkt, aufgerufene Seite, Browser und Betriebssystem.",
+      "Das ist nötig, um die Website auszuliefern und sicher zu betreiben. Rechtsgrundlage ist unser berechtigtes Interesse daran (Art. 6 Abs. 1 lit. f DSGVO). Auf Umfang und Speicherdauer der Protokolle haben wir keinen Einfluss. Dabei können Daten in die USA übermittelt werden. Näheres steht in der Datenschutzerklärung von GitHub (docs.github.com/site-policy). GitHub ist nach dem EU-US Data Privacy Framework zertifiziert, für das ein Angemessenheitsbeschluss der EU-Kommission besteht (Art. 45 DSGVO).",
+      "Die Website setzt keine Cookies, misst keine Besuche und lädt keine Schriften, Bilder oder Skripte von anderen Anbietern. Erst wenn du einen Link zu einer fremden Seite antippst, gelten deren Bestimmungen."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Links",
+    "absaetze": [
+      "Diese Website enthält Links zu Seiten anderer Anbieter. Für deren Inhalte sind diese Anbieter verantwortlich. Als wir die Links gesetzt haben, waren keine Rechtsverstöße erkennbar. Erfahren wir von einem, entfernen wir den Link."
+    ]
+  },
+  "fehlt": {
+    "titel": "Seite nicht gefunden",
+    "text": "Diese Seite gibt es nicht (mehr).",
+    "link": "Zur Startseite"
+  },
+  "storeApple": "FactNote im App Store laden",
+  "storeGoogle": "FactNote bei Google Play laden",
+  "nutzung": {
+    "titel": "Nutzungsbedingungen von FactNote",
+    "beschreibung": "Nutzungsbedingungen für die App FactNote.",
+    "h1": "Nutzungsbedingungen",
+    "lead": "Sie gelten für die App FactNote."
+  }
+}
