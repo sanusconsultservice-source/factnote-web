@@ -4,8 +4,8 @@ export const APP_NAME = 'FactNote';
 /** Adresse der Website, mit / am Ende. */
 export const ADRESSE = 'https://sanusconsultservice-source.github.io/factnote-web/';
 
-/** Solange beide leer sind, steht auf der Startseite „In Vorbereitung“. */
-export const STORES = { apple: '', google: '' };
+/** Mit Link erscheint der Knopf des Stores. Solange beide leer sind, steht dort nur, für welche Geräte es die App gibt. */
+export const STORES = { apple: '', google: 'https://play.google.com/store/apps/details?id=de.sanusconsult.factnote' };
 
 /** Dieselben Daten wie in der App (proofnote: src/inhalt/anbieter.ts). */
 export const ANBIETER = {
