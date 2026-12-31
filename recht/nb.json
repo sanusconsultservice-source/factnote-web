@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Opplysninger i henhold til § 5 i den tyske loven om digitale tjenester (DDG)",
+      "absaetze": [
+        "{firma}\nInnehaver: {inhaber}\n{strasse}\n{ort}\nTyskland"
+      ]
+    },
+    {
+      "titel": "Kontakt",
+      "absaetze": [
+        "Telefon: {telefon}\nE-post: {email}"
+      ]
+    },
+    {
+      "titel": "Merverdiavgift",
+      "absaetze": [
+        "Merverdiavgiftsnummer i henhold til § 27 a i den tyske merverdiavgiftsloven: {ustId}"
+      ]
+    },
+    {
+      "titel": "Ansvarlig for innholdet i henhold til § 18 annet ledd i den tyske medietraktaten (MStV)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Tvisteløsning for forbrukere",
+      "absaetze": [
+        "Vi er ikke forpliktet til å delta i en tvisteløsningsprosedyre ved et klageorgan for forbrukere, og deltar heller ikke i slike."
+      ]
+    },
+    {
+      "titel": "Hva appen ikke gjør",
+      "absaetze": [
+        "{app} registrerer det du skriver inn og fotograferer. Appen kontrollerer ikke opplysningene dine og vurderer verken skade, årsak eller ansvar. Den erstatter verken juridisk rådgivning eller en sakkyndig vurdering. Vi kan ikke love at en rapport godtas som bevis.",
+        "Hva vi er ansvarlige for, står i bruksvilkårene."
+      ]
+    },
+    {
+      "titel": "Opphavsrett",
+      "absaetze": [
+        "Appens tekster, bilder og programdeler er vernet av opphavsrett. Den som vil bruke dem ut over det loven tillater, trenger vårt samtykke. For medfølgende komponenter fra andre gjelder lisensene deres.",
+        "Vi får ingen rettigheter til rapportene og bildene dine. Ta hensyn til andres rettigheter når du gir noe videre, for eksempel til bilder og personopplysninger."
+      ]
+    },
+    {
+      "titel": "Sist oppdatert",
+      "absaetze": [
+        "Desember 2026. Hvis språkversjonene avviker fra hverandre, gjelder den tyske versjonen, med mindre ufravikelig lovgivning bestemmer noe annet."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Kort fortalt",
+      "absaetze": [
+        "{app} lagrer sakene, bildene og rapportene dine på enheten din. Det finnes ingen konto og ingen server hos oss. Vi kan ikke se det du har registrert.",
+        "Appen gir bare videre det du selv deler eller sikkerhetskopierer. Appen inneholder ingen reklame og ingen analysetjenester."
+      ]
+    },
+    {
+      "titel": "Behandlingsansvarlig",
+      "absaetze": [
+        "{firma}\nInnehaver: {inhaber}\n{strasse}\n{ort}\nTyskland\nTelefon: {telefon}\nE-post: {email}",
+        "Vi er ansvarlige for behandlingen vi selv utfører, for eksempel når du skriver en e-post til oss. Det du fyller ut i appen, finnes bare hos deg."
+      ]
+    },
+    {
+      "titel": "Hvilke data som finnes i appen",
+      "absaetze": [
+        "Appen lagrer det du skriver inn, tar opp eller velger. I tillegg tildeler den saksnumre og registrerer når noe ble opprettet, endret eller underskrevet.",
+        "Saker: sted eller kjøretøy, dato, kontrollpunkter, måleravlesninger, nøkler, observasjoner, stikkord og oppgaver med kontaktperson, frist og påminnelse. Siden «Avtaler» viser bare det som allerede står i sakene dine.",
+        "Deltakere: navn, rolle, utsagn og underskrift med tidspunkt.",
+        "Bilder med bildetekst og opptakstid samt de ferdige rapportene. Dessuten dine egne maler og innstillinger, for eksempel språk, utseende og papirformat. I tillegg en merknad om gratissaken din er brukt og om fullversjonen er kjøpt. Påbegynt inntasting husker appen til du lagrer eller forkaster den."
+      ]
+    },
+    {
+      "titel": "Lagring på enheten",
+      "absaetze": [
+        "Alt ligger i appens beskyttede lagringsområde. Appen overfører ingenting av dette til oss eller tredjeparter og fungerer uten internett. Tilgangen til dette lageret er nødvendig for at appen skal gjøre det du ønsker av den (§ 25 andre ledd nr. 2 i den tyske loven TDDDG).",
+        "På iPhone kan iCloud-sikkerhetskopien av enheten din inneholde appens data. Om den er slått på, bestemmer du i enhetens innstillinger, og Apples vilkår gjelder. På Android er appen unntatt fra sikkerhetskopien i Google-kontoen.",
+        "Under «Innstillinger» kan du sikkerhetskopiere sakene dine med bilder og rapporter og dine egne maler til en fil og gjenopprette dem derfra. Innstillingene dine og skadde saker er ikke med. Det er ikke vi som får filen, men appen eller stedet du velger. Den inneholder også originalbildene med opptakssted, hvis det står i dem.",
+        "Filen er kryptert med passordet ditt. Appen lagrer det ikke, og vi kjenner det ikke. Glemmer du det, kan filen ikke lenger åpnes, heller ikke av oss. Uten en brukbar sikkerhetskopi kan sakene dine gå tapt sammen med enheten.",
+        "Du kan låse appen i innstillingene med Face ID, Touch ID, fingeravtrykk eller enhetens kode. Kontrollen utføres av operativsystemet. Appen får bare vite om den er bestått. Låsen hindrer andre i å åpne appen. Den krypterer ikke dataene dine. Har enheten din ikke lenger noen kode, forblir appen lukket til du setter opp en igjen. Sakene dine beholdes."
+      ]
+    },
+    {
+      "titel": "Underskrifter",
+      "absaetze": [
+        "Underskrifter lagres som tegnede linjer, slik at de kan vises i rapporten. Appen registrerer ikke trykk og hastighet under skrivingen. Den sammenligner ikke underskrifter og kjenner ikke igjen noen ut fra dem. Hver underskrift hører til nøyaktig én versjon av en rapport."
+      ]
+    },
+    {
+      "titel": "Kamera og bilder",
+      "absaetze": [
+        "Et bilde kommer bare inn i appen når du selv tar eller velger det. Appen søker ikke gjennom bildene dine.",
+        "Appen oppbevarer originalen. Den kan inneholde opptaksstedet og opplysninger om kameraet, hvis enheten din skriver dem inn. Til visning, rapport og deling bruker appen nytegnede kopier uten disse opplysningene. Fra originalen leser den bare opptakstiden.",
+        "Sletter du et bilde, sletter appen også originalen og kopiene. Filene forsvinner kort tid etter, slik at du kan angre slettingen med en gang. Hører bildet til en avsluttet rapport, forblir det lagret for den til du sletter saken. Har du opprettet en tilbakelevering eller etterkontroll fra saken, beholder den opplysningene og bildene som er overtatt. Bilder i bildesamlingen din berøres ikke."
+      ]
+    },
+    {
+      "titel": "Opplysninger om andre personer",
+      "absaetze": [
+        "I en sak kan det stå opplysninger om andre, for eksempel navn, utsagn, underskrifter og bilder av boligen eller kjøretøyet deres. Registrer bare det som er nødvendig for saken. Det er du som bestemmer over disse opplysningene, ikke vi.",
+        "Bruker du appen i næring, er du eller firmaet ditt behandlingsansvarlig etter GDPR. Det innebærer å informere deltakerne og oppfylle rettighetene deres.",
+        "Ikke fotografer noen uten samtykke, og ikke noe fortrolig som ikke hører til saken."
+      ]
+    },
+    {
+      "titel": "Når du deler noe",
+      "absaetze": [
+        "Når du deler, overlater appen rapporten, utdraget eller bildene til appen du velger, for eksempel et e-postprogram. Fra da av gjelder bestemmelsene til denne leverandøren og mottakeren.",
+        "Den fullstendige rapporten inneholder navn, utsagn og underskrifter. Utdraget for reparasjon og bildeutvalget inneholder bare det du frigir for formålet. En rapport om oppgaver inneholder bare navn fra kontaktfeltene og adressen hvis du slår dem på. Det du har skrevet i beskrivelser og merknader, står i den.",
+        "Når du deler, legger appen en kopi i hurtigbufferen sin. Den erstattes neste gang du deler. Er den eldre enn en dag, sletter appen den ved neste oppstart. Også «Slett alle data» fjerner den."
+      ]
+    },
+    {
+      "titel": "Tillatelser og varsler",
+      "absaetze": [
+        "Appen bruker kamera og bilder bare når du legger til et bilde. Den har ikke tilgang til posisjon, mikrofon eller kontakter.",
+        "Appen ber om tillatelse til varsler først når du slår på en påminnelse. Enheten din planlegger dem selv, uten server. I varselet står det bare at en oppgave forfaller."
+      ]
+    },
+    {
+      "titel": "Ingen reklame, ingen sporing",
+      "absaetze": [
+        "Appen inneholder ingen reklame, ingen analysetjenester og ingen identifikatorer som man kan gjenkjenne deg med. Vi lager ingen profiler og treffer ingen automatiserte avgjørelser."
+      ]
+    },
+    {
+      "titel": "App Store og Google Play",
+      "absaetze": [
+        "Du får appen via Apples App Store eller via Google Play. Når du laster ned, betaler for og oppdaterer appen, behandler den aktuelle butikken data, for eksempel kundekontoen din, betalingsopplysninger og tidspunkt. Butikken er selv ansvarlig for dette. Personvernerklæringene fra Apple (apple.com/legal/privacy) og Google (policies.google.com/privacy) gjelder.",
+        "Fullversjonen kjøper du i appen via Apple eller Google. Ved oppstart, ved kjøp og når du gjenoppretter et kjøp, spør appen butikken om den er kjøpt. Mens appen kjører, tar den også imot meldinger fra butikken om dette, for eksempel når en betaling går gjennom eller refunderes. På enheten husker den bare ja eller nei og om gratissaken er brukt. Vi får verken navnet eller betalingsopplysningene dine, og det du har registrert, sendes ikke til butikken. Uten internett gjelder det siste svaret. Forespørselen er nødvendig for at du skal kunne bruke det du har kjøpt (§ 25 andre ledd nr. 2 i den tyske loven TDDDG, art. 6 nr. 1 bokstav b i GDPR).",
+        "Fra Apple og Google får vi statistikk over hvor ofte appen er lastet ned, kjøpt eller refundert, for eksempel etter land og tidsrom. De oppgir ikke navnet ditt i den. Skriver du en vurdering, ser vi den med navnet du publiserer den under, og kan svare. Rettsgrunnlaget er vår berettigede interesse i å avregne og forbedre appen (art. 6 nr. 1 bokstav f i GDPR), ved lovpålagt dokumentasjon art. 6 nr. 1 bokstav c i GDPR.",
+        "Etter en tid kan appen be deg om en vurdering. Vinduet kommer fra Apple eller Google. Appen får ikke vite om du har gitt en vurdering. Den husker bare på enheten når den har spurt.",
+        "Har du på enheten din tillatt å dele diagnosedata med apputviklere, gir Apple og Google oss krasjrapporter. De inneholder tekniske opplysninger som enhetsmodell og versjon av operativsystemet, men ingen saker. Rettsgrunnlaget er vår berettigede interesse i en feilfri app (art. 6 nr. 1 bokstav f i GDPR). Du kan når som helst slå dette av i enhetens innstillinger."
+      ]
+    },
+    {
+      "titel": "Når du skriver eller ringer til oss",
+      "absaetze": [
+        "Skriver eller ringer du til oss, behandler vi kontaktopplysningene og henvendelsen din for å svare deg. Rettsgrunnlaget er art. 6 nr. 1 bokstav b i GDPR når det gjelder en avtale med deg, ellers art. 6 nr. 1 bokstav f i GDPR. Vår berettigede interesse er å besvare henvendelser og forbedre appen. Du trenger ikke å gi oss opplysninger, men uten kontaktopplysninger kan vi ikke svare deg.",
+        "Tilbakemelding i innstillingene åpner e-postprogrammet ditt med adressen vår. Bare appens versjon, enhetens system og språket er fylt ut på forhånd. Du ser dette før du sender og kan slette det. Saker og bilder er ikke med.",
+        "Postkassen vår ligger hos Google (Gmail). Da kan data bli overført til USA. Google er sertifisert etter EU-US Data Privacy Framework. For dette finnes det en beslutning fra EU-kommisjonen om tilstrekkelig beskyttelsesnivå (art. 45 i GDPR). Du finner mer i Googles personvernerklæring (policies.google.com/privacy).",
+        "Vi sletter meldinger så snart vi ikke trenger dem lenger og ingen lovbestemt oppbevaringsfrist er til hinder for det. Ikke send oss rapporter eller bilder fra sakene dine."
+      ]
+    },
+    {
+      "titel": "Hvor lenge dataene blir lagret",
+      "absaetze": [
+        "Det du har registrert, blir på enheten til du sletter det eller hele saker. «Slett alle data» i innstillingene fjerner alt på én gang. Bare merknaden om at gratissaken din er brukt, beholdes. Avsluttede rapporter beholdes til du sletter saken. Fjerner du appen, sletter enheten din også dataene dens. På iPhone blir det bare igjen en merknad om at gratissaken din er brukt. Den ligger i enhetens nøkkelring og kan bestå etter at appen er slettet. Den inneholder ingen opplysninger om deg eller sakene dine og forlater ikke enheten via appen. På Android ligger den samme merknaden hos Google Play-tjenester på enheten din. Den består etter sletting av appen bare hvis du har slått på Google-sikkerhetskopiering der. Appen lar den ikke bli sikkerhetskopiert til skyen.",
+        "Filer du har delt eller sikkerhetskopiert, og sikkerhetskopier av enheten er ikke omfattet."
+      ]
+    },
+    {
+      "titel": "Rettighetene dine",
+      "absaetze": [
+        "Du har rett til innsyn (GDPR artikkel 15), retting (artikkel 16), sletting (artikkel 17), begrensning av behandlingen (artikkel 18) og dataportabilitet (artikkel 20).",
+        "Det du har registrert i appen, ser, endrer og sletter du selv på enheten din. Vi har det ikke. Står du i rapporten til en annen person, så henvend deg til vedkommende. For alt annet holder det med en uformell melding til {email}."
+      ]
+    },
+    {
+      "titel": "Rett til å protestere",
+      "absaetze": [
+        "Behandler vi opplysninger på grunnlag av en berettiget interesse (GDPR artikkel 6 nr. 1 bokstav f), kan du når som helst protestere mot det av grunner knyttet til din særlige situasjon (GDPR artikkel 21). Det holder med en uformell melding til {email}."
+      ]
+    },
+    {
+      "titel": "Rett til å klage",
+      "absaetze": [
+        "Du kan klage til en personvernmyndighet, for eksempel der du bor eller arbeider. Ansvarlig myndighet for oss er personvernmyndigheten i delstaten Rheinland-Pfalz (Landesbeauftragter für den Datenschutz und die Informationsfreiheit Rheinland-Pfalz)."
+      ]
+    },
+    {
+      "titel": "Endringer",
+      "absaetze": [
+        "Vi tilpasser denne erklæringen når appen eller rettstilstanden endres. Den gjeldende utgaven finner du her.",
+        "Sist oppdatert: desember 2026. Hvis språkversjonene avviker fra hverandre, gjelder den tyske versjonen, med mindre ufravikelig lovgivning bestemmer noe annet."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Hva det handler om",
+      "absaetze": [
+        "Disse vilkårene gjelder mellom deg og oss for appen {app}, uansett om du bruker den privat eller i næring.",
+        "{firma}\nInnehaver: {inhaber}\n{strasse}\n{ort}\nTyskland\nTelefon: {telefon}\nE-post: {email}",
+        "Som forbruker beholder du alle rettigheter som loven ufravikelig gir deg. Ingenting i disse vilkårene begrenser dem.",
+        "Er du ennå ikke myndig, trenger du samtykke fra foreldrene eller vergene dine for et kjøp."
+      ]
+    },
+    {
+      "titel": "Hva appen gjør",
+      "absaetze": [
+        "Med {app} registrerer du overleveringer og skader med opplysninger, bilder og underskrifter og gir dem videre som PDF. Du kan sammenligne tidligere tilstander, opprette oppgaver og få påminnelser.",
+        "Alt ligger på enheten din. Det finnes ingen konto og ingen server hos oss. Du trenger ikke internett for å arbeide, men for å laste ned appen, kjøpe fullversjonen og sende trenger du det."
+      ]
+    },
+    {
+      "titel": "Hva appen ikke gjør",
+      "absaetze": [
+        "Appen kontrollerer ikke om opplysninger stemmer. Den vurderer verken skade, årsak, skyld, kostnader eller ansvar. Den erstatter verken juridisk rådgivning eller en sakkyndig vurdering.",
+        "Om en domstol, et forsikringsselskap eller motparten godtar en rapport, avgjør de selv. Det kan vi ikke love.",
+        "Underskriften på skjermen er ikke en kvalifisert elektronisk signatur. Krever loven skriftlig form, er den ikke tilstrekkelig. Appen kontrollerer heller ikke hvem som skriver under.",
+        "Klokkeslett kommer fra enheten din eller fra bildefilen. Er de feil der, er de det også i rapporten.",
+        "Påminnelser er en hjelp. Enheten din kan forsinke eller undertrykke dem. Ikke stol bare på dem ved viktige frister.",
+        "Rapporten finnes på flere språk. Bare appens faste tekster er oversatt, ikke det du selv skriver."
+      ]
+    },
+    {
+      "titel": "Hva du gjør",
+      "absaetze": [
+        "Du bestemmer hva som står i en sak. Kontroller opplysningene før du lar en rapport bli underskrevet, avslutter den eller gir den videre.",
+        "Vis rapporten til alle før de skriver under. Hver person skriver under selv og frivillig.",
+        "Registrer bare det om andre som er nødvendig for saken, og ta hensyn til rettighetene deres, for eksempel når du fotograferer og gir noe videre. Bruker du appen i næring, må du også oppfylle pliktene etter personvernreglene.",
+        "Ikke bruk appen til å villede andre, for eksempel med falske opplysninger eller andres underskrifter."
+      ]
+    },
+    {
+      "titel": "Sikkerhetskopier dataene dine",
+      "absaetze": [
+        "Vi har ingen kopi av sakene dine og kan ikke hente dem tilbake. Mister du enheten, går den i stykker eller fjerner du appen, kan de være borte.",
+        "Lag derfor regelmessig en sikkerhetskopi under «Innstillinger», og oppbevar den utenfor enheten din. Sjekk om filen har kommet frem. Uten passordet kan den ikke åpnes, heller ikke av oss.",
+        "Applåsen hindrer andre i å åpne appen. Den krypterer ikke dataene dine. Beskytt derfor enheten din med en kode."
+      ]
+    },
+    {
+      "titel": "Hva du kan gjøre med appen",
+      "absaetze": [
+        "Du kan bruke appen i hele verden og uten tidsbegrensning, privat og i næring, på alle enheter der butikken din tillater det. Denne retten er ikke eksklusiv, vi gir den altså også til andre.",
+        "Du kan ikke selge eller leie ut appen eller gi den videre i endret form. Det loven tillater deg, er fortsatt tillatt. For medfølgende komponenter fra andre gjelder lisensene deres.",
+        "Vi får ingen rettigheter til rapportene og bildene dine. Du kan også bruke dem videre når du ikke lenger bruker appen."
+      ]
+    },
+    {
+      "titel": "Pris, kjøp og angrerett",
+      "absaetze": [
+        "Du kan prøve en komplett sak gratis, fra opprettelsen til den underskrevne PDF-en. Oppgavene og rettelsene i form av nye versjoner er med. Du kan forkaste utkastet og begynne på nytt. Gratissaken er først brukt når du avslutter den første rapporten og den er lagret. Sletter du saken etterpå, er den fortsatt brukt.",
+        "For hver ny sak trenger du fullversjonen. Det gjelder også for en tilbakelevering eller etterkontroll, for det er en ny sak med egen rapport. Du kjøper den én gang i appen, det er ikke et abonnement. Butikken viser deg prisen før du kjøper. Betaling og faktura går via Apple eller Google.",
+        "Det som allerede finnes, kan du alltid se, redigere, dele, sikkerhetskopiere, gjenopprette og slette uten kjøp. Er gratissaken brukt, trenger du fullversjonen også for å avslutte et nytt utkast, for eksempel et fra en sikkerhetskopi. En ferdig rapport kan du alltid rette.",
+        "På en ny enhet gjelder kjøpet med samme butikkonto. Det kan ikke overføres mellom Apple og Google. Får du pengene tilbake, kan fullversjonen bli låst igjen. Sakene du har, kan fortsatt brukes.",
+        "Kjøper du som forbruker i EU, kan du i utgangspunktet angre et kjøp innen 14 dager uten grunn. Denne retten kan opphøre før tiden hvis du uttrykkelig samtykker i at nedlastingen starter med en gang, og bekrefter at du dermed mister den. Butikken viser deg om det gjelder for kjøpet ditt.",
+        "Et kjøp angrer du der du har kjøpt: hos Apple i kjøpshistorikken til kontoen din, hos Google via hjelpen til Google Play. Refusjon søker du også om der. Kommer du ikke videre, så skriv til oss."
+      ]
+    },
+    {
+      "titel": "Hvis noe ikke fungerer",
+      "absaetze": [
+        "Skriv til oss hva som har skjedd, med hvilken enhet og hvilken versjon. Vi tar oss av det.",
+        "Har den kjøpte fullversjonen en mangel, har du som forbruker de rettighetene loven gir: Først retter vi mangelen gratis og innen rimelig tid. Lykkes ikke det, kan du etter loven få prisavslag eller heve avtalen og få pengene tilbake. I tillegg kan det være rett til erstatning, og for det gjelder avsnittet «Hva vi er ansvarlige for».",
+        "Disse rettighetene foreldes som regel tidligst to år etter at du fikk fullversjonen. Viser mangelen seg i løpet av det første året, antas det som regel at den var der fra starten.",
+        "Har du funnet et sikkerhetshull, så meld fra til oss med en gang på {email}."
+      ]
+    },
+    {
+      "titel": "Oppdateringer og endringer av appen",
+      "absaetze": [
+        "Oppdateringer, også for sikkerheten, får du via butikken. Installer dem snart. For mangler som bare oppstår fordi en tilbudt oppdatering mangler, er vi ikke ansvarlige når lovens vilkår er oppfylt.",
+        "Nye versjoner kan endre funksjoner, for eksempel av hensyn til sikkerhet, nye operativsystemer, nye lover eller bedre brukervennlighet. Det medfører ingen kostnader for deg. Gjør en endring appen merkbart dårligere for deg, gjelder dine lovbestemte rettigheter."
+      ]
+    },
+    {
+      "titel": "Hvis du eller vi slutter",
+      "absaetze": [
+        "Du kan fjerne appen når som helst. Del først rapportene du fortsatt trenger, eller lag en sikkerhetskopi. Du mister ikke den kjøpte fullversjonen av den grunn.",
+        "Hvis vi en gang ikke lenger tilbyr appen, sletter vi ingenting på enheten din. Du kan bruke den så lenge den fungerer der. Nye operativsystemer kan sette en stopper for det. Del derfor viktige rapporter som PDF i god tid. Dine lovbestemte rettigheter består."
+      ]
+    },
+    {
+      "titel": "Hva vi er ansvarlige for",
+      "absaetze": [
+        "Vi er ubegrenset ansvarlige for skader som vi forårsaker forsettlig eller grovt uaktsomt, og for skader på liv, kropp eller helse. Det samme gjelder etter den tyske produktansvarsloven (Produkthaftungsgesetz), når vi svikaktig fortier en mangel, og i den grad vi gir en garanti.",
+        "Ved simpel uaktsomhet er vi ellers bare ansvarlige hvis vi bryter en vesentlig avtaleforpliktelse. Det er en forpliktelse som må oppfylles for at du skal kunne bruke appen som avtalt, og som du derfor har rett til å stole på. Da erstatter vi den skaden som er typisk og påregnelig ved en slik avtale. Utover dette er vi ikke ansvarlige ved simpel uaktsomhet.",
+        "Går data tapt i et tilfelle som i forrige avsnitt, er den typiske skaden som regel arbeidet med å gjenopprette dem fra en oppdatert sikkerhetskopi.",
+        "Alt dette gjelder også når noen handler for oss, og for vedkommendes eget ansvar. Det endrer ikke på hvem som må bevise hva.",
+        "Retting, prisavslag, avslutning av avtalen og angreretten din berøres ikke av disse begrensningene."
+      ]
+    },
+    {
+      "titel": "Hvis du laster ned appen hos Apple",
+      "absaetze": [
+        "Denne avtalen gjelder mellom deg og oss, ikke med Apple. Vi er ansvarlige for appen, innholdet, vedlikehold og hjelp. Apple har ingen forpliktelser til dette.",
+        "Du kan bruke appen på Apple-enheter som du eier eller råder over, slik Apples bruksregler tillater, også via Familiedeling. Retten kan ikke overdras.",
+        "Oppfyller appen ikke et tilsagn, kan du henvende deg til Apple. Apple refunderer da en betalt kjøpesum. Apple har ingen ytterligere forpliktelser i den forbindelse, i den grad loven tillater det.",
+        "Krav som gjelder appen, retter du til oss, for eksempel om produktansvar, forbrukervern, personvern eller brudd på andres rettigheter.",
+        "Du bekrefter at du ikke befinner deg i et land som USA har innført embargo mot eller regner som støttespiller for terrorisme, og at du ikke står på noen amerikansk sperreliste.",
+        "Overhold også avtaler med andre når du bruker appen, for eksempel med mobiloperatøren din. Apple og datterselskapene kan selv håndheve disse vilkårene overfor deg."
+      ]
+    },
+    {
+      "titel": "Hvis du laster ned appen hos Google Play",
+      "absaetze": [
+        "For nedlasting og kjøp gjelder i tillegg vilkårene for Google Play. I EU er Google selgeren. For appen, innholdet og hjelp til den er det vi som står til tjeneste.",
+        "Går regler fra Google Play om bruksretten din foran disse vilkårene, gjelder de."
+      ]
+    },
+    {
+      "titel": "Lovvalg og tvister",
+      "absaetze": [
+        "Tysk rett gjelder. Bor du i et annet land, beholder du i tillegg den beskyttelsen som de ufravikelige forbrukerreglene der gir deg.",
+        "Skriv først til oss hvis du har et problem. Vi deltar ikke i saker for et klageorgan for forbrukere og er heller ikke forpliktet til det. Du kan fortsatt gå til domstolene."
+      ]
+    },
+    {
+      "titel": "Endringer av disse vilkårene",
+      "absaetze": [
+        "For deg gjelder utgaven du har godtatt. En ny gjelder bare hvis du godtar den.",
+        "Er en setning her ugyldig, gjelder loven i stedet. Resten består.",
+        "Sist oppdatert: desember 2026. Hvis språkversjonene avviker fra hverandre, gjelder den tyske versjonen, med mindre ufravikelig lovgivning bestemmer noe annet."
+      ]
+    }
+  ]
+}

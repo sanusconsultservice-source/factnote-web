@@ -28,7 +28,7 @@
       ],
       [
         "Condividere",
-        "Invia il PDF per e-mail o messaggio. Una correzione diventa una nuova versione e quella precedente resta disponibile."
+        "Invia il PDF per e-mail o messaggio. Una correzione diventa una nuova versione e quella precedente resta disponibile. Se il file è troppo grande per la tua casella di posta, condividi una versione compatta con foto più piccole."
       ]
     ],
     "vorlagenTitel": "Tre modelli già pronti",
@@ -50,7 +50,7 @@
       ]
     ],
     "vergleichTitel": "Alla riconsegna vedi prima e oggi",
-    "vergleichText": "Avvia la riconsegna dalla consegna originale. Per ogni punto FactNote ti mostra che cosa era stato registrato allora, foto comprese. Tu annoti che cosa è rimasto uguale e che cosa è cambiato, e il rapporto mette le due cose a confronto.",
+    "vergleichText": "Avvia la riconsegna dalla consegna originale. Per ogni punto FactNote ti mostra che cosa era stato registrato allora, foto comprese. Tu annoti che cosa è rimasto uguale e che cosa è cambiato, e il rapporto mette le due cose a confronto. Accanto alla foto precedente puoi scattare subito quella nuova dello stesso punto.",
     "kannTitel": "Che cos’altro c’è",
     "kann": [
       [
@@ -59,7 +59,7 @@
       ],
       [
         "Attività e date",
-        "Crea attività con una persona di riferimento e una scadenza e ricontrolla più tardi. Se vuoi, il telefono te lo ricorda."
+        "Crea attività con una persona di riferimento e una scadenza e ricontrolla più tardi. Se vuoi, il telefono te lo ricorda. Per ogni oggetto vedi tutte le pratiche e ciò che è ancora aperto."
       ],
       [
         "Modelli personali",
@@ -70,7 +70,7 @@
         "Salva le tue pratiche in un file cifrato con la tua password e blocca l’app con il volto, l’impronta o il codice del dispositivo."
       ],
       [
-        "15 lingue",
+        "44 lingue",
         "L’app e il rapporto possono essere in lingue diverse. Così l’altra persona riceve un rapporto che può leggere."
       ],
       [
@@ -138,6 +138,10 @@
           [
             "Il rapporto vale come prova?",
             "Non possiamo garantirlo. FactNote riporta indicazioni e foto e non sostituisce una consulenza legale né una perizia. La firma sullo schermo non è una firma elettronica qualificata."
+          ],
+          [
+            "Il rapporto è troppo grande per la mia e-mail. Che cosa posso fare?",
+            "Apri il rapporto finito e scegli «Compatta». L’app riduce le foto, mentre testo e firme restano uguali. La versione salvata in piena qualità non cambia. La scelta compare con i rapporti grandi."
           ]
         ]
       ],
@@ -186,8 +190,8 @@
             "No. Registrare, firmare e creare il rapporto funziona offline. Per inviarlo e per acquistare la versione completa serve una connessione."
           ],
           [
-            "Quali lingue sono disponibili?",
-            "Italiano, tedesco, inglese, spagnolo, francese, portoghese, olandese, polacco, turco, russo, indonesiano, cinese, giapponese, hindi e arabo."
+            "In quali lingue è disponibile FactNote?",
+            "In 44 lingue, le stesse di questo sito. La lingua del PDF si sceglie separatamente da quella dell’app."
           ]
         ]
       ],
@@ -201,6 +205,10 @@
           [
             "Mi serve la versione completa per una riconsegna?",
             "Sì. Una riconsegna o un controllo successivo è una nuova pratica con un proprio rapporto. Senza la versione completa puoi comunque vedere, correggere e condividere la tua prima pratica."
+          ],
+          [
+            "Posso provare prima una riconsegna?",
+            "Sì, con «Esempio: riconsegna» nella pagina iniziale vuota o in «Impostazioni». L’auto dell’esempio è inventata. Non viene salvato nulla e la tua pratica gratuita resta disponibile."
           ],
           [
             "L’acquisto vale anche su un nuovo telefono?",

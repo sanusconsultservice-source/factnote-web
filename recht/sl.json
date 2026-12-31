@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Podatki po 5. členu nemškega zakona o digitalnih storitvah (DDG)",
+      "absaetze": [
+        "{firma}\nLastnik: {inhaber}\n{strasse}\n{ort}\nNemčija"
+      ]
+    },
+    {
+      "titel": "Stik",
+      "absaetze": [
+        "Telefon: {telefon}\nE-pošta: {email}"
+      ]
+    },
+    {
+      "titel": "Davek na dodano vrednost",
+      "absaetze": [
+        "Identifikacijska številka za DDV po členu 27 a nemškega zakona o prometnem davku: {ustId}"
+      ]
+    },
+    {
+      "titel": "Odgovoren za vsebino po drugem odstavku 18. člena nemške državne pogodbe o medijih (MStV)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Reševanje potrošniških sporov",
+      "absaetze": [
+        "Nismo dolžni sodelovati v postopku reševanja sporov pred izvajalcem izvensodnega reševanja potrošniških sporov in v njem ne sodelujemo."
+      ]
+    },
+    {
+      "titel": "Česa aplikacija ne počne",
+      "absaetze": [
+        "{app} zapiše, kar vpišeš in fotografiraš. Aplikacija tvojih podatkov ne preverja in ne ocenjuje škode, vzroka ali odgovornosti. Ne nadomešča pravnega svetovanja ali izvedenskega mnenja. Ali bo poročilo priznano kot dokaz, ne moremo obljubiti.",
+        "Za kaj odgovarjamo, piše v pogojih uporabe."
+      ]
+    },
+    {
+      "titel": "Avtorska pravica",
+      "absaetze": [
+        "Besedila, slike in deli programa so avtorsko zaščiteni. Kdor jih želi uporabljati čez zakonsko dovoljeno mero, potrebuje naše soglasje. Za priložene sestavine drugih veljajo njihove licence.",
+        "Na tvojih poročilih in fotografijah ne dobimo nobenih pravic. Pri deljenju pazi na pravice drugih, na primer na fotografijah in osebnih podatkih."
+      ]
+    },
+    {
+      "titel": "Stanje",
+      "absaetze": [
+        "December 2026. Če se jezikovne različice razlikujejo, velja nemška različica, razen če prisilno pravo določa drugače."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Na kratko",
+      "absaetze": [
+        "{app} shranjuje tvoje primere, fotografije in poročila na tvoji napravi. Ni nobenega računa in nobenega našega strežnika. Tvojih vnosov ne vidimo.",
+        "Aplikacija posreduje samo to, kar ti deliš ali varnostno kopiraš. Ne vsebuje oglasov in analitičnih storitev."
+      ]
+    },
+    {
+      "titel": "Upravljavec",
+      "absaetze": [
+        "{firma}\nLastnik: {inhaber}\n{strasse}\n{ort}\nNemčija\nTelefon: {telefon}\nE-pošta: {email}",
+        "Odgovorni smo za obdelave, ki jih izvajamo sami, na primer kadar nam pišeš e-pošto. Vnosi v aplikaciji so samo pri tebi."
+      ]
+    },
+    {
+      "titel": "Kateri podatki so v aplikaciji",
+      "absaetze": [
+        "Aplikacija shrani, kar vpišeš, posnameš ali izbereš. Poleg tega dodeljuje številke primerov in beleži, kdaj je bilo kaj ustvarjeno, spremenjeno ali podpisano.",
+        "Primeri: kraj ali vozilo, datum, kontrolne točke, stanja števcev, ključi, opažanja, oznake in naloge s kontaktno osebo, rokom in opomnikom. Stran »Termini« prikazuje samo to, kar je že v tvojih primerih.",
+        "Udeleženci: ime, vloga, izjave in podpis s časom.",
+        "Fotografije z napisom in časom posnetka ter gotova poročila. Poleg tega tvoje lastne predloge in nastavitve, na primer jezik, videz in format papirja. Dodan je zaznamek, ali je tvoj brezplačni primer porabljen in ali je polna različica kupljena. Začeti vnos si aplikacija zapomni, dokler ga ne shraniš ali zavržeš."
+      ]
+    },
+    {
+      "titel": "Shranjevanje na tvoji napravi",
+      "absaetze": [
+        "Vse je v zaščitenem prostoru aplikacije. Aplikacija ničesar od tega ne prenaša nam ali tretjim osebam in deluje brez interneta. Dostop do tega prostora je potreben, da aplikacija naredi, kar od nje želiš (25. člen, drugi odstavek, točka 2 nemškega zakona TDDDG).",
+        "Na iPhonu lahko varnostna kopija naprave v iCloudu vsebuje podatke aplikacije. Ali je vklopljena, določiš v nastavitvah naprave, zanjo pa veljajo Applovi pogoji. V Androidu je aplikacija izvzeta iz varnostnega kopiranja v račun Google.",
+        "Pod »Nastavitve« lahko svoje primere s fotografijami in poročili ter lastne predloge varnostno kopiraš v datoteko in jih iz nje obnoviš. Tvoje nastavitve in poškodovani primeri niso vključeni. Datoteke ne dobimo mi, ampak aplikacija ali mesto, ki ga izbereš. Vsebuje tudi izvirne fotografije s krajem posnetka, če je v njih zapisan.",
+        "Datoteka je šifrirana s tvojim geslom. Aplikacija ga ne shrani in mi ga ne poznamo. Če ga pozabiš, datoteke ni več mogoče odpreti, tudi mi je ne moremo. Brez uporabne varnostne kopije se lahko z napravo izgubijo tudi tvoji primeri.",
+        "Aplikacijo lahko v nastavitvah zakleneš s Face ID, Touch ID, prstnim odtisom ali kodo naprave. Preverjanje opravi operacijski sistem. Aplikacija izve samo, ali je uspelo. Zaklep drugim prepreči, da bi odprli aplikacijo. Tvojih podatkov ne šifrira. Če tvoja naprava nima več kode, aplikacija ostane zaprta, dokler je znova ne nastaviš. Tvoji primeri ostanejo ohranjeni."
+      ]
+    },
+    {
+      "titel": "Podpisi",
+      "absaetze": [
+        "Podpisi se shranijo kot narisane črte, da se prikažejo v poročilu. Pritiska in hitrosti pisanja aplikacija ne beleži. Podpisov ne primerja in po njih nikogar ne prepozna. Vsak sodi k natanko eni različici poročila."
+      ]
+    },
+    {
+      "titel": "Kamera in fotografije",
+      "absaetze": [
+        "Fotografija pride v aplikacijo samo, če jo ti posnameš ali izbereš. Aplikacija tvojih fotografij ne pregleduje.",
+        "Aplikacija hrani izvirnik. Ta lahko vsebuje kraj posnetka in podatke o kameri, če jih tvoja naprava vanj zapiše. Za prikaz, poročilo in deljenje aplikacija uporablja na novo izrisane kopije brez teh podatkov. Iz izvirnika prebere samo čas posnetka.",
+        "Če izbrišeš fotografijo, aplikacija izbriše tudi izvirnik in kopije. Datoteke izginejo malo pozneje, da lahko brisanje takoj razveljaviš. Če fotografija sodi k zaključenemu poročilu, ostane zanj shranjena, dokler ne izbrišeš primera. Če iz primera nastane vračilo ali naknadni pregled, ta obdrži prevzete podatke in fotografije. Slik v tvoji zbirki fotografij to ne zadeva."
+      ]
+    },
+    {
+      "titel": "Podatki o drugih osebah",
+      "absaetze": [
+        "V primeru so lahko podatki o drugih, na primer imena, izjave, podpisi in fotografije njihovega stanovanja ali vozila. Vpiši samo to, kar je za primer potrebno. O teh podatkih odločaš ti, ne mi.",
+        "Če aplikacijo uporabljaš poklicno, je upravljavec po GDPR ti ali tvoje podjetje. K temu sodi, da udeležence obvestiš in izpolniš njihove pravice.",
+        "Nikogar ne fotografiraj brez soglasja in ničesar zaupnega, kar ne sodi k primeru."
+      ]
+    },
+    {
+      "titel": "Ko kaj deliš",
+      "absaetze": [
+        "Pri deljenju aplikacija preda poročilo, izvleček ali fotografije aplikaciji, ki jo izbereš, na primer programu za e-pošto. Od takrat veljajo določbe tega ponudnika in prejemnika.",
+        "Celotno poročilo vsebuje imena, izjave in podpise. Izvleček za popravilo in izbor fotografij vsebujeta samo to, kar zanju dovoliš. Poročilo o nalogah vsebuje imena iz kontaktnih polj in naslov samo, če ju vklopiš. Kar je zapisano v opisih in opombah, je v njem.",
+        "Za deljenje aplikacija odloži kopijo v svoj predpomnilnik. Pri naslednjem deljenju se nadomesti. Če je starejša od enega dneva, jo aplikacija ob naslednjem zagonu izbriše. Odstrani jo tudi »Izbriši vse podatke«."
+      ]
+    },
+    {
+      "titel": "Dovoljenja in obvestila",
+      "absaetze": [
+        "Kamero in fotografije aplikacija uporablja samo, ko dodajaš fotografijo. Do lokacije, mikrofona in stikov ne dostopa.",
+        "Za dovoljenje za obvestila aplikacija vpraša šele, ko vklopiš opomnik. Tvoja naprava jih načrtuje sama, brez strežnika. V obvestilu piše samo, da je nastopil rok naloge."
+      ]
+    },
+    {
+      "titel": "Brez oglasov, brez sledenja",
+      "absaetze": [
+        "Aplikacija ne vsebuje oglasov, analitičnih storitev ali oznak za tvojo ponovno prepoznavo. Ne ustvarjamo profilov in ne sprejemamo avtomatiziranih odločitev."
+      ]
+    },
+    {
+      "titel": "App Store in Google Play",
+      "absaetze": [
+        "Aplikacijo dobiš v Applovi trgovini App Store ali v Google Playu. Ob prenosu, plačilu in posodobitvi posamezna trgovina obdeluje podatke, na primer tvoj uporabniški račun, podatke o plačilu in čas. Za to je odgovorna sama. Veljajo pravila o zasebnosti družb Apple (apple.com/legal/privacy) in Google (policies.google.com/privacy).",
+        "Polno različico kupiš v aplikaciji prek Appla ali Googla. Ob zagonu, ob nakupu in ob obnovitvi nakupa aplikacija trgovino vpraša, ali je kupljena. Dokler teče, sprejema tudi sporočila trgovine o tem, na primer ko je plačilo izvedeno ali povrnjeno. Na napravi si zapomni samo da ali ne in ali je brezplačni primer porabljen. Tvojega imena in podatkov o plačilu pri tem ne dobimo, tvoji vnosi pa ne gredo v trgovino. Brez interneta velja zadnji odgovor. Poizvedba je potrebna, da lahko uporabljaš, kar kupiš (25. člen, drugi odstavek, točka 2 nemškega zakona TDDDG, člen 6(1)(b) GDPR).",
+        "Od Appla in Googla dobivamo preglede o tem, kolikokrat je bila aplikacija prenesena, kupljena ali povrnjena, na primer po državi in obdobju. Tvojega imena v njih ne navajata. Če napišeš oceno, jo vidimo z imenom, pod katerim jo objaviš, in lahko odgovorimo. Pravna podlaga je naš zakoniti interes, da aplikacijo obračunavamo in izboljšujemo (člen 6(1)(f) GDPR), pri zakonskih obveznostih evidentiranja pa člen 6(1)(c) GDPR.",
+        "Čez nekaj časa te lahko aplikacija prosi za oceno. Okno za to prihaja od Appla ali Googla. Aplikacija ne izve, ali je bila ocena oddana. Samo na napravi si zapomni, kdaj je vprašala.",
+        "Če je na tvoji napravi dovoljeno deljenje diagnostičnih podatkov z razvijalci aplikacij, nam Apple in Google dajeta na voljo poročila o sesutjih. Vsebujejo tehnične podatke, kot sta model naprave in različica operacijskega sistema, vendar nobenih primerov. Pravna podlaga je naš zakoniti interes za aplikacijo brez napak (člen 6(1)(f) GDPR). To lahko kadar koli izklopiš v nastavitvah naprave."
+      ]
+    },
+    {
+      "titel": "Ko nam pišeš ali pokličeš",
+      "absaetze": [
+        "Če nam pišeš ali pokličeš, obdelamo tvoje kontaktne podatke in tvojo zadevo, da ti odgovorimo. Pravna podlaga je člen 6(1)(b) GDPR, če gre za pogodbo s tabo, sicer pa člen 6(1)(f) GDPR. Naš zakoniti interes je odgovarjati na vprašanja in izboljševati aplikacijo. Ničesar nam ni treba sporočiti, brez kontaktnih podatkov pa ti ne moremo odgovoriti.",
+        "Povratne informacije v nastavitvah odprejo tvoj program za e-pošto z našim naslovom. Vnaprej so vpisani samo različica aplikacije, sistem tvoje naprave in jezik. To vidiš pred pošiljanjem in lahko izbrišeš. Primeri in fotografije niso priloženi.",
+        "Naš poštni predal je pri Googlu (Gmail). Pri tem se podatki lahko prenesejo v ZDA. Google je certificiran po okviru EU-ZDA za varstvo podatkov (EU-US Data Privacy Framework). Zanj velja sklep Evropske komisije o ustreznosti (člen 45 GDPR). Več je v Googlovem pravilniku o zasebnosti (policies.google.com/privacy).",
+        "Sporočila izbrišemo, takoj ko jih ne potrebujemo več in temu ne nasprotuje zakonski rok hrambe. Ne pošiljaj nam poročil ali fotografij iz svojih primerov."
+      ]
+    },
+    {
+      "titel": "Kako dolgo podatki ostanejo",
+      "absaetze": [
+        "Tvoji vnosi ostanejo na napravi, dokler jih ali celotnih primerov ne izbrišeš. »Izbriši vse podatke« v nastavitvah odstrani vse naenkrat. Ohrani se samo zaznamek, da je tvoj brezplačni primer porabljen. Zaključena poročila ostanejo, dokler ne izbrišeš primera. Če aplikacijo odstraniš, tvoja naprava izbriše tudi njene podatke. Na iPhonu od njih ostane samo zaznamek, da je tvoj brezplačni primer porabljen. Je v verigi ključev naprave in lahko preživi izbris aplikacije. Ne vsebuje podatkov o tebi ali tvojih primerih in prek aplikacije ne zapusti naprave. V Androidu je isti zaznamek pri storitvah Google Play na tvoji napravi. Izbris aplikacije preživi samo, če je tam vklopljeno varnostno kopiranje Google. Aplikacija ne dovoli, da bi se kopiral v oblak.",
+        "To ne zadeva datotek, ki so bile deljene ali varnostno kopirane, in varnostnih kopij naprave."
+      ]
+    },
+    {
+      "titel": "Tvoje pravice",
+      "absaetze": [
+        "Imaš pravico do dostopa (15. člen GDPR), popravka (16. člen), izbrisa (17. člen), omejitve obdelave (18. člen) in prenosljivosti podatkov (20. člen).",
+        "Svoje vnose v aplikaciji vidiš, spreminjaš in brišeš ti na svoji napravi. Mi jih nimamo. Če te navaja poročilo druge osebe, se obrni nanjo. Za vse drugo zadošča neformalno sporočilo na {email}."
+      ]
+    },
+    {
+      "titel": "Pravica do ugovora",
+      "absaetze": [
+        "Če podatke obdelujemo na podlagi zakonitega interesa (točka (f) prvega odstavka 6. člena GDPR), lahko iz razlogov, povezanih s tvojim posebnim položajem, kadar koli ugovarjaš (21. člen GDPR). Zadostuje neformalno sporočilo na {email}."
+      ]
+    },
+    {
+      "titel": "Pravica do pritožbe",
+      "absaetze": [
+        "Pritožiš se lahko pri nadzornem organu za varstvo podatkov, na primer tam, kjer živiš ali delaš. Za nas je pristojen pooblaščenec za varstvo podatkov zvezne dežele Porenje - Pfalška (Landesbeauftragter für den Datenschutz und die Informationsfreiheit Rheinland-Pfalz)."
+      ]
+    },
+    {
+      "titel": "Spremembe",
+      "absaetze": [
+        "To izjavo prilagodimo, ko se spremeni aplikacija ali pravni položaj. Trenutno izdajo najdeš tu.",
+        "Stanje: december 2026. Če se jezikovne različice razlikujejo, velja nemška različica, razen če prisilno pravo določa drugače."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Za kaj gre",
+      "absaetze": [
+        "Ti pogoji veljajo med tabo in nami za aplikacijo {app}, ne glede na to, ali jo uporabljaš zasebno ali poklicno.",
+        "{firma}\nLastnik: {inhaber}\n{strasse}\n{ort}\nNemčija\nTelefon: {telefon}\nE-pošta: {email}",
+        "Kot potrošnik ohraniš vse pravice, ki ti jih zakon obvezno daje. Nič v teh pogojih jih ne omejuje.",
+        "Če še nimaš 18 let, za nakup potrebuješ soglasje staršev ali skrbnikov."
+      ]
+    },
+    {
+      "titel": "Kaj aplikacija počne",
+      "absaetze": [
+        "Z aplikacijo {app} zapisuješ predaje in škode s podatki, fotografijami in podpisi ter jih posreduješ kot PDF. Lahko primerjaš prejšnja stanja, ustvarjaš naloge in prejemaš opomnike.",
+        "Vse je na tvoji napravi. Računa ali našega strežnika ni. Za delo ne potrebuješ interneta, za prenos aplikacije, nakup polne različice in pošiljanje pa ga."
+      ]
+    },
+    {
+      "titel": "Česa aplikacija ne počne",
+      "absaetze": [
+        "Aplikacija ne preverja, ali podatki držijo. Ne ocenjuje škode, vzroka, krivde, stroškov ali odgovornosti. Ne nadomešča pravnega svetovanja ali izvedenskega mnenja.",
+        "Ali sodišče, zavarovalnica ali druga stran prizna poročilo, odločajo sami. Tega ne moremo obljubiti.",
+        "Podpis na zaslonu ni kvalificiran elektronski podpis. Če zakon zahteva pisno obliko, ne zadošča. Aplikacija tudi ne preverja, kdo podpisuje.",
+        "Časi izvirajo iz tvoje naprave ali iz slikovne datoteke. Če so tam napačni, so napačni tudi v poročilu.",
+        "Opomniki so v pomoč. Tvoja naprava jih lahko zakasni ali prepreči. Pri pomembnih rokih se ne zanašaj samo nanje.",
+        "Poročilo je na voljo v več jezikih. Prevedena so samo stalna besedila aplikacije, ne pa to, kar vpišeš ti."
+      ]
+    },
+    {
+      "titel": "Kaj storiš ti",
+      "absaetze": [
+        "Ti odločaš, kaj piše v primeru. Preveri podatke, preden daš poročilo v podpis, ga zaključiš ali posreduješ.",
+        "Pokaži poročilo vsem, preden podpišejo. Vsaka oseba podpiše sama in prostovoljno.",
+        "O drugih vpiši samo to, kar je za primer potrebno, in pazi na njihove pravice, na primer pri fotografiranju in posredovanju. Če aplikacijo uporabljaš poklicno, moraš izpolnjevati tudi obveznosti s področja varstva podatkov.",
+        "Aplikacije ne uporabljaj za zavajanje drugih, na primer z napačnimi podatki ali tujimi podpisi."
+      ]
+    },
+    {
+      "titel": "Varnostno kopiranje tvojih podatkov",
+      "absaetze": [
+        "Nimamo nobene kopije tvojih primerov in jih ne moremo vrniti. Če se naprava izgubi ali pokvari ali če aplikacijo odstraniš, so lahko izgubljeni.",
+        "Zato redno ustvarjaj varnostno kopijo pod »Nastavitve« in jo hrani zunaj svoje naprave. Preveri, ali je datoteka tja prispela. Brez gesla je ni mogoče odpreti, tudi mi je ne moremo.",
+        "Zaklep aplikacije drugim prepreči, da bi odprli aplikacijo. Tvojih podatkov ne šifrira. Zato svojo napravo zaščiti s kodo."
+      ]
+    },
+    {
+      "titel": "Kaj smeš z aplikacijo",
+      "absaetze": [
+        "Aplikacijo smeš uporabljati po vsem svetu in časovno neomejeno, zasebno in poklicno, na vseh napravah, na katerih to dovoli tvoja trgovina. Ta pravica ni izključna, torej jo dajemo tudi drugim.",
+        "Aplikacije ne smeš prodajati, dajati v najem ali posredovati spremenjene. Kar ti dovoljuje zakon, ostane dovoljeno. Za priložene sestavine drugih veljajo njihove licence.",
+        "Na tvojih poročilih in fotografijah ne dobimo nobenih pravic. Uporabljaš jih lahko tudi, ko aplikacije ne uporabljaš več."
+      ]
+    },
+    {
+      "titel": "Cena, nakup in odstop",
+      "absaetze": [
+        "En celoten primer lahko preizkusiš brezplačno, od ustvarjanja do podpisanega PDF. K njemu sodijo njegove naloge in popravki kot nova različica. Osnutek smeš zavreči in začeti znova. Brezplačni primer je porabljen šele, ko zaključiš prvo poročilo in je to shranjeno. Če primer potem izbrišeš, ostane porabljen.",
+        "Za vsak nadaljnji primer potrebuješ polno različico. To velja tudi za vračilo ali naknadni pregled, saj je to nov primer z lastnim poročilom. Kupiš jo enkrat v aplikaciji, to ni naročnina. Ceno ti trgovina pokaže pred nakupom. Plačilo in račun potekata prek Appla ali Googla.",
+        "Kar že obstaja, si lahko vedno brez nakupa ogledaš, urejaš, deliš, varnostno kopiraš, obnoviš in izbrišeš. Če je brezplačni primer porabljen, potrebuješ polno različico tudi za zaključek nadaljnjega osnutka, na primer iz varnostne kopije. Gotovo poročilo lahko vedno popraviš.",
+        "Na novi napravi nakup velja z istim računom trgovine. Med Applom in Googlom ga ni mogoče prenesti. Če dobiš denar nazaj, se polna različica lahko spet zaklene. Tvoji obstoječi primeri ostanejo uporabni.",
+        "Če kupuješ kot potrošnik v EU, lahko od nakupa načeloma odstopiš v 14 dneh brez navedbe razloga. Ta pravica lahko preneha predčasno, če izrecno soglašaš s takojšnjo dobavo in potrdiš, da jo s tem izgubiš. Ali to velja za tvoj nakup, ti pokaže trgovina.",
+        "Od nakupa odstopiš tam, kjer je bil opravljen: pri Applu v zgodovini nakupov svojega računa, pri Googlu prek pomoči za Google Play. Tam zahtevaš tudi vračilo denarja. Če ne prideš naprej, nam piši."
+      ]
+    },
+    {
+      "titel": "Če kaj ne deluje",
+      "absaetze": [
+        "Piši nam, kaj se je zgodilo, na kateri napravi in v kateri različici. Poskrbeli bomo za to.",
+        "Če ima kupljena polna različica napako, ti kot potrošniku pripadajo zakonske pravice: Najprej napako odpravimo brezplačno in v razumnem času. Če to ne uspe, lahko po zakonu znižaš ceno ali prekineš pogodbo in dobiš denar nazaj. Poleg tega je mogoča odškodnina, zanjo velja razdelek »Za kaj odgovarjamo«.",
+        "Te pravice praviloma zastarajo najprej dve leti po prejemu polne različice. Če se napaka pokaže v prvem letu, se praviloma domneva, da je obstajala od začetka.",
+        "Če najdeš varnostno ranljivost, nam jo takoj javi na {email}."
+      ]
+    },
+    {
+      "titel": "Posodobitve in spremembe aplikacije",
+      "absaetze": [
+        "Posodobitve, tudi varnostne, dobiš prek trgovine. Namesti jih kmalu. Za napake, ki nastanejo samo zato, ker manjka ponujena posodobitev, pod zakonskimi pogoji ne odgovarjamo.",
+        "Nove različice lahko spremenijo funkcije, na primer zaradi varnosti, novih operacijskih sistemov, novih zakonov ali lažje uporabe. S tem ti ne nastanejo stroški. Če sprememba aplikacijo zate občutno poslabša, veljajo tvoje zakonske pravice."
+      ]
+    },
+    {
+      "titel": "Če ti ali mi prenehamo",
+      "absaetze": [
+        "Aplikacijo lahko kadar koli odstraniš. Prej deli poročila, ki jih še potrebuješ, ali ustvari varnostno kopijo. Kupljene polne različice s tem ne izgubiš.",
+        "Če aplikacije nekoč ne bomo več ponujali, na tvoji napravi ne bomo izbrisali ničesar. Uporabljaš jo lahko, dokler tam deluje. Novi operacijski sistemi lahko to končajo. Zato pomembna poročila pravočasno deli kot PDF. Tvoje zakonske pravice ostanejo."
+      ]
+    },
+    {
+      "titel": "Za kaj odgovarjamo",
+      "absaetze": [
+        "Neomejeno odgovarjamo za škodo, ki jo povzročimo namerno ali iz hude malomarnosti, in za škodo na življenju, telesu ali zdravju. Enako velja po nemškem zakonu o odgovornosti za proizvode (Produkthaftungsgesetz), če napako zvijačno zamolčimo in kolikor damo garancijo.",
+        "Pri navadni malomarnosti sicer odgovarjamo samo, če kršimo bistveno pogodbeno obveznost. To je obveznost, brez izpolnitve katere aplikacije ne bi bilo mogoče uporabljati po dogovoru in na katero se zato smeš zanesti. V tem primeru povrnemo škodo, ki je pri takšni pogodbi značilna in predvidljiva. Onkraj tega pri navadni malomarnosti ne odgovarjamo.",
+        "Če se v primeru iz prejšnjega odstavka izgubijo podatki, je značilna škoda praviloma trud, potreben za njihovo obnovitev iz aktualne varnostne kopije.",
+        "Vse to velja tudi, kadar kdo ravna za nas, in za njegovo lastno odgovornost. Kdo mora kaj dokazati, se s tem ne spremeni.",
+        "Odprava napake, znižanje cene, konec pogodbe in tvoja pravica do odstopa s temi omejitvami niso prizadeti."
+      ]
+    },
+    {
+      "titel": "Če aplikacijo preneseš pri Applu",
+      "absaetze": [
+        "Ta pogodba velja med tabo in nami, ne z Applom. Za aplikacijo, njeno vsebino, vzdrževanje in pomoč smo odgovorni mi. Apple pri tem nima obveznosti.",
+        "Aplikacijo smeš uporabljati na Applovih napravah, ki so tvoje ali o katerih odločaš, tako kot dovoljujejo Applova pravila uporabe, tudi prek družinske skupne rabe. Pravica ni prenosljiva.",
+        "Če aplikacija ne izpolni kakšne obljube, se lahko obrneš na Apple. Apple potem povrne plačano kupnino. Drugih obveznosti Apple pri tem nima, kolikor to dovoljuje zakon.",
+        "Zahtevke zaradi aplikacije uveljavljaš pri nas, na primer zaradi odgovornosti za proizvode, varstva potrošnikov, varstva podatkov ali kršenih pravic drugih.",
+        "Potrjuješ, da nisi v državi, proti kateri so ZDA uvedle embargo ali jo uvrščajo med podpornice terorizma, in da nisi na nobenem seznamu prepovedi ZDA.",
+        "Pri uporabi upoštevaj tudi pogodbe z drugimi, na primer s svojim mobilnim operaterjem. Apple in njegove hčerinske družbe smejo te pogoje do tebe uveljavljati same."
+      ]
+    },
+    {
+      "titel": "Če aplikacijo preneseš iz Google Play",
+      "absaetze": [
+        "Za prenos in nakup dodatno veljajo pogoji uporabe Google Play. V EU je prodajalec Google. Za aplikacijo, njeno vsebino in pomoč smo tu mi.",
+        "Če imajo pravila Google Play o tvoji pravici do uporabe prednost pred temi pogoji, veljajo tista."
+      ]
+    },
+    {
+      "titel": "Pravo in spori",
+      "absaetze": [
+        "Velja nemško pravo. Če živiš v drugi državi, dodatno ohraniš zaščito, ki ti jo dajejo tamkajšnja obvezna pravila o varstvu potrošnikov.",
+        "Če imaš težavo, najprej piši nam. V postopku pred organom za izvensodno reševanje potrošniških sporov ne sodelujemo in k temu nismo zavezani. Pot na sodišče ti ostane odprta."
+      ]
+    },
+    {
+      "titel": "Spremembe teh pogojev",
+      "absaetze": [
+        "Zate velja izdaja, ki jo sprejmeš. Nova velja samo, če jo sprejmeš.",
+        "Če je kateri od stavkov tukaj neveljaven, namesto njega velja zakon. Ostalo ostane v veljavi.",
+        "Stanje: december 2026. Če se jezikovne različice razlikujejo, velja nemška različica, razen če prisilno pravo določa drugače."
+      ]
+    }
+  ]
+}

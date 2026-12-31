@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Adatok a DDG (német digitális szolgáltatási törvény) 5. §-a szerint",
+      "absaetze": [
+        "{firma}\nTulajdonos: {inhaber}\n{strasse}\n{ort}\nNémetország"
+      ]
+    },
+    {
+      "titel": "Kapcsolat",
+      "absaetze": [
+        "Telefon: {telefon}\nE-mail: {email}"
+      ]
+    },
+    {
+      "titel": "Áfa",
+      "absaetze": [
+        "Közösségi adószám a német áfatörvény 27 a §-a szerint: {ustId}"
+      ]
+    },
+    {
+      "titel": "A tartalomért felelős személy az MStV 18. § (2) bekezdése szerint",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Fogyasztói jogviták rendezése",
+      "absaetze": [
+        "Nem vagyunk kötelesek fogyasztói vitarendező testület előtti eljárásban részt venni, és nem is veszünk részt ilyenben."
+      ]
+    },
+    {
+      "titel": "Amit az alkalmazás nem nyújt",
+      "absaetze": [
+        "A(z) {app} azt rögzíti, amit Ön beír és lefényképez. Az alkalmazás nem ellenőrzi az adatait, és nem értékeli sem a kárt, sem az okot, sem a felelősséget. Nem helyettesíti a jogi tanácsadást vagy a szakértői véleményt. Azt, hogy egy jelentést bizonyítékként elfogadnak-e, nem ígérhetjük.",
+        "Azt, hogy miért felelünk, a felhasználási feltételek tartalmazzák."
+      ]
+    },
+    {
+      "titel": "Szerzői jog",
+      "absaetze": [
+        "Az alkalmazás szövegeit, képeit és programrészeit szerzői jog védi. Aki a törvény által megengedettnél szélesebb körben szeretné használni őket, annak a hozzájárulásunkra van szüksége. A mellékelt, másoktól származó összetevőkre azok licencei érvényesek.",
+        "Az Ön jelentésein és fényképein nem szerzünk jogokat. Továbbadáskor ügyeljen mások jogaira, például a fényképekkel és személyes adatokkal kapcsolatban."
+      ]
+    },
+    {
+      "titel": "Állapot",
+      "absaetze": [
+        "2026. december. Ha a nyelvi változatok eltérnek egymástól, a német változat az irányadó, kivéve, ha kötelező jogszabály másként rendelkezik."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Röviden",
+      "absaetze": [
+        "A(z) {app} az Ön eszközén tárolja az ügyeit, fényképeit és jelentéseit. Nincs fiók, és nincs saját szerverünk. A bejegyzéseit nem láthatjuk.",
+        "Az alkalmazás csak azt adja tovább, amit Ön megoszt vagy elment. Az alkalmazás nem tartalmaz reklámot és elemző szolgáltatásokat."
+      ]
+    },
+    {
+      "titel": "Adatkezelő",
+      "absaetze": [
+        "{firma}\nTulajdonos: {inhaber}\n{strasse}\n{ort}\nNémetország\nTelefon: {telefon}\nE-mail: {email}",
+        "Azért az adatkezelésért felelünk, amelyet mi magunk végzünk, például ha Ön e-mailt ír nekünk. Az alkalmazás bejegyzései csak Önnél vannak."
+      ]
+    },
+    {
+      "titel": "Milyen adatok vannak az alkalmazásban",
+      "absaetze": [
+        "Az alkalmazás azt tárolja, amit beír, rögzít vagy kiválaszt. Emellett ügyszámokat ad ki, és rögzíti, mikor hoztak létre, módosítottak vagy írtak alá valamit.",
+        "Ügyek: hely vagy jármű, dátum, ellenőrzési pontok, óraállások, kulcsok, megfigyelések, címkék, valamint feladatok kapcsolattartóval, határidővel és emlékeztetővel. Az „Időpontok” oldal csak azt mutatja, ami már szerepel az ügyeiben.",
+        "Résztvevők: név, szerep, nyilatkozatok és aláírás időponttal.",
+        "Fényképek képaláírással és készítési idővel, valamint a kész jelentések. Továbbá a saját sablonjai és beállításai, például nyelv, megjelenés és papírméret. Emellett egy feljegyzés arról, hogy az ingyenes ügye elhasznált-e, és megvette-e a teljes verziót. A megkezdett bevitelt az alkalmazás megjegyzi, amíg el nem menti vagy el nem veti."
+      ]
+    },
+    {
+      "titel": "Tárolás a készüléken",
+      "absaetze": [
+        "Minden az alkalmazás védett tárhelyén van. Az alkalmazás ebből semmit sem továbbít nekünk vagy harmadik félnek, és internet nélkül működik. A tárhelyhez való hozzáférés szükséges ahhoz, hogy az alkalmazás azt tegye, amit Ön kér tőle (a német TDDDG törvény 25. § (2) bekezdés 2. pont).",
+        "iPhone-on az eszköz iCloud-mentése tartalmazhatja az alkalmazás adatait. Hogy be van-e kapcsolva, azt az eszköz beállításaiban adja meg, és az Apple feltételei érvényesek rá. Androidon az alkalmazás ki van zárva a Google-fiókba történő mentésből.",
+        "A „Beállítások” alatt ügyeit a fényképekkel és jelentésekkel, valamint saját sablonjait fájlba mentheti, és onnan visszaállíthatja. A beállításai és a sérült ügyek nincsenek benne. A fájlt nem mi kapjuk meg, hanem az Ön által választott alkalmazás vagy hely. Az eredeti fényképeket is tartalmazza a készítés helyével együtt, ha az szerepel bennük.",
+        "A fájl az Ön jelszavával van titkosítva. Az alkalmazás nem tárolja, és mi nem ismerjük. Ha elfelejti, a fájl már nem nyitható meg, általunk sem. Használható mentés nélkül az eszközzel együtt az ügyei is elveszhetnek.",
+        "Az alkalmazást a beállításokban Face ID-val, Touch ID-val, ujjlenyomattal vagy az eszköz kódjával zárolhatja. Az ellenőrzést az operációs rendszer végzi. Az alkalmazás csak azt tudja meg, hogy sikerült-e. A zár megakadályozza, hogy mások megnyissák az alkalmazást. Az adatait nem titkosítja. Ha az eszközén már nincs kód, az alkalmazás zárva marad, amíg újra be nem állít egyet. Az ügyei megmaradnak."
+      ]
+    },
+    {
+      "titel": "Aláírások",
+      "absaetze": [
+        "Az aláírásokat rajzolt vonalként tárolja, hogy megjelenjenek a jelentésben. Az írás nyomását és sebességét az alkalmazás nem rögzíti. Nem hasonlít össze aláírásokat, és senkit sem ismer fel róluk. Mindegyik pontosan egy jelentés egy verziójához tartozik."
+      ]
+    },
+    {
+      "titel": "Kamera és fényképek",
+      "absaetze": [
+        "Fénykép csak akkor kerül az alkalmazásba, ha Ön készíti vagy választja ki. Az alkalmazás nem kutatja át a fényképeit.",
+        "Az alkalmazás megőrzi az eredetit. Ez tartalmazhatja a készítés helyét és a kamera adatait, ha az eszköze beleírja őket. Megjelenítéshez, jelentéshez és továbbadáshoz az alkalmazás újrarajzolt másolatokat használ ezen adatok nélkül. Az eredetiből csak a készítés idejét olvassa ki.",
+        "Ha töröl egy fényképet, az alkalmazás az eredetit és a másolatokat is törli. A fájlok kicsivel később tűnnek el, hogy a törlést azonnal visszavonhassa. Ha a fénykép lezárt jelentéshez tartozik, ahhoz megmarad, amíg az ügyet nem törli. Ha az ügyből visszaadást vagy utóellenőrzést hozott létre, az megtartja az átvett adatokat és fényképeket. A fényképtárában lévő képeket ez nem érinti."
+      ]
+    },
+    {
+      "titel": "Más emberek adatai",
+      "absaetze": [
+        "Egy ügyben mások adatai is szerepelhetnek, például nevek, nyilatkozatok, aláírások, valamint fényképek a lakásukról vagy járművükről. Csak azt írja be, ami az ügyhöz szükséges. Ezekről az adatokról Ön dönt, nem mi.",
+        "Ha munkához használja az alkalmazást, a GDPR szerint Ön vagy a cége az adatkezelő. Ehhez tartozik a résztvevők tájékoztatása és jogaik teljesítése.",
+        "Senkit ne fényképezzen hozzájárulás nélkül, és semmi bizalmasat, ami nem tartozik az ügyhöz."
+      ]
+    },
+    {
+      "titel": "Ha megoszt valamit",
+      "absaetze": [
+        "Megosztáskor az alkalmazás a jelentést, a kivonatot vagy a fényképeket az Ön által választott alkalmazásnak adja át, például egy levelezőprogramnak. Onnantól az adott szolgáltató és a címzett szabályai érvényesek.",
+        "A teljes jelentés neveket, nyilatkozatokat és aláírásokat tartalmaz. A javításhoz készült kivonat és a fényképválogatás csak azt tartalmazza, amit ezekhez engedélyez. A feladatokról szóló jelentés a kapcsolattartói mezők neveit és a címet csak akkor tartalmazza, ha bekapcsolja őket. Amit a leírásokba és megjegyzésekbe írt, benne van.",
+        "Megosztáshoz az alkalmazás másolatot helyez a gyorsítótárába. Ezt a következő megosztás felülírja. Ha egy napnál régebbi, az alkalmazás a következő indításkor törli. A „Minden adat törlése” is eltávolítja."
+      ]
+    },
+    {
+      "titel": "Engedélyek és értesítések",
+      "absaetze": [
+        "A kamerát és a fényképeket az alkalmazás csak akkor használja, ha fényképet ad hozzá. A helyadatokhoz, a mikrofonhoz és a névjegyekhez nem fér hozzá.",
+        "Értesítésekre az alkalmazás csak akkor kér engedélyt, amikor bekapcsol egy emlékeztetőt. Az eszköze maga ütemezi őket, szerver nélkül. Az értesítésben csak annyi áll, hogy egy feladat esedékes."
+      ]
+    },
+    {
+      "titel": "Nincs reklám, nincs követés",
+      "absaetze": [
+        "Az alkalmazásban nincs reklám, elemző szolgáltatás vagy olyan azonosító, amelyről Önt fel lehetne ismerni. Nem készítünk profilokat, és nem hozunk automatizált döntéseket."
+      ]
+    },
+    {
+      "titel": "App Store és Google Play",
+      "absaetze": [
+        "Az alkalmazást az Apple App Store-jából vagy a Google Playről szerezheti be. Letöltéskor, fizetéskor és frissítéskor az adott üzemeltető adatokat kezel, például a fiókját, a fizetési adatokat és az időpontot. Ezért ő maga felel. Az Apple (apple.com/legal/privacy) és a Google (policies.google.com/privacy) adatvédelmi szabályai érvényesek.",
+        "A teljes verziót az alkalmazásban az Apple-ön vagy a Google-on keresztül vásárolja meg. Indításkor, vásárláskor és a vásárlás visszaállításakor az alkalmazás megkérdezi az áruházat, hogy megvették-e. Amíg fut, az áruház erre vonatkozó üzeneteit is fogadja, például ha egy fizetés teljesül vagy visszatérítik. Az eszközön csak az igent vagy a nemet jegyzi meg, valamint azt, hogy az ingyenes ügy elhasznált-e. A nevét és a fizetési adatait eközben nem kapjuk meg, és a bejegyzései nem jutnak el az áruházhoz. Internet nélkül az utolsó válasz érvényes. A lekérdezés szükséges ahhoz, hogy használhassa, amit megvett (a német TDDDG törvény 25. § (2) bekezdés 2. pont, a GDPR 6. cikk (1) bekezdés b) pont).",
+        "Az Apple-től és a Google-tól kimutatásokat kapunk arról, hányszor töltötték le, vásárolták meg vagy térítették vissza az alkalmazást, például ország és időszak szerint. Az Ön nevét ezekben nem közlik. Ha értékelést ír, azzal a névvel látjuk, amellyel közzéteszi, és válaszolhatunk rá. A jogalap az alkalmazás elszámolásához és fejlesztéséhez fűződő jogos érdekünk (a GDPR 6. cikk (1) bekezdés f) pont), jogszabályi nyilvántartási kötelezettség esetén a GDPR 6. cikk (1) bekezdés c) pont.",
+        "Egy idő után az alkalmazás értékelést kérhet Öntől. Az ablak az Apple-től vagy a Google-tól származik. Az alkalmazás nem tudja meg, hogy értékelt-e. Csak az eszközön jegyzi meg, mikor kérdezett.",
+        "Ha az eszközén engedélyezte a diagnosztikai adatok megosztását az alkalmazásfejlesztőkkel, az Apple és a Google összeomlási jelentéseket bocsát a rendelkezésünkre. Ezek műszaki adatokat tartalmaznak, például az eszköz típusát és az operációs rendszer verzióját, de ügyeket nem. A jogalap a hibátlan alkalmazáshoz fűződő jogos érdekünk (a GDPR 6. cikk (1) bekezdés f) pont). Ezt az eszköz beállításaiban bármikor kikapcsolhatja."
+      ]
+    },
+    {
+      "titel": "Ha ír nekünk vagy felhív minket",
+      "absaetze": [
+        "Ha ír nekünk vagy felhív minket, az elérhetőségeit és a megkeresését azért kezeljük, hogy válaszoljunk Önnek. A jogalap a GDPR 6. cikk (1) bekezdés b) pont, ha Önnel kötött szerződésről van szó, egyébként a GDPR 6. cikk (1) bekezdés f) pont. Jogos érdekünk a megkeresések megválaszolása és az alkalmazás fejlesztése. Semmit sem köteles közölni velünk, elérhetőség nélkül azonban nem tudunk válaszolni.",
+        "A beállításokban található visszajelzés megnyitja a levelezőprogramját a mi címünkkel. Előre csak az alkalmazás verziója, az eszköz rendszere és a nyelv van beírva. Küldés előtt látja ezeket, és törölheti. Ügyek és fényképek nincsenek benne.",
+        "A postafiókunk a Google-nál van (Gmail). Ennek során adatok kerülhetnek az USA-ba. A Google az EU–USA adatvédelmi keret (EU-US Data Privacy Framework) szerint tanúsított. Erre az Európai Bizottság megfelelőségi határozata vonatkozik (a GDPR 45. cikke). További részletek a Google adatvédelmi irányelveiben találhatók (policies.google.com/privacy).",
+        "Az üzeneteket töröljük, amint már nincs rájuk szükségünk, és nem áll ennek útjában jogszabályi megőrzési idő. Kérjük, ne küldjön nekünk jelentéseket vagy fényképeket az ügyeiből."
+      ]
+    },
+    {
+      "titel": "Meddig maradnak meg az adatok",
+      "absaetze": [
+        "A bejegyzései az eszközön maradnak, amíg azokat vagy egész ügyeket nem töröl. A beállításokban lévő „Minden adat törlése” mindent egyszerre eltávolít. Csak az a feljegyzés marad meg, hogy az ingyenes ügye elhasznált. A lezárt jelentések megmaradnak, amíg az ügyet nem törli. Ha eltávolítja az alkalmazást, az eszköze az adatait is törli. iPhone-on ezekből csak az a feljegyzés marad, hogy az ingyenes ügye elhasznált. Ez az eszköz kulcskarikájában van, és az alkalmazás törlése után is megmaradhat. Nem tartalmaz adatot Önről vagy az ügyeiről, és az alkalmazáson keresztül nem hagyja el az eszközt. Androidon ugyanez a feljegyzés az eszköz Google Play-szolgáltatásainál van. Az alkalmazás törlése után csak akkor marad meg, ha ott bekapcsolta a Google biztonsági mentését. Az alkalmazás nem engedi a felhőbe menteni.",
+        "Ez nem érinti azokat a fájlokat, amelyeket megosztott vagy elmentett, sem az eszköz biztonsági mentéseit."
+      ]
+    },
+    {
+      "titel": "Az Ön jogai",
+      "absaetze": [
+        "Joga van a hozzáféréshez (GDPR 15. cikk), a helyesbítéshez (16. cikk), a törléshez (17. cikk), az adatkezelés korlátozásához (18. cikk) és az adathordozhatósághoz (20. cikk).",
+        "Az alkalmazásban lévő bejegyzéseit Ön tekinti meg, módosítja és törli az eszközén. Nálunk nincsenek meg. Ha egy másik személy jelentésében szerepel, forduljon hozzá. Minden máshoz elegendő egy kötetlen üzenet a következő címre: {email}."
+      ]
+    },
+    {
+      "titel": "Tiltakozási jog",
+      "absaetze": [
+        "Ha jogos érdek alapján kezelünk adatokat (GDPR 6. cikk (1) bekezdés f) pont), a saját helyzetével kapcsolatos okokból bármikor tiltakozhat ellene (GDPR 21. cikk). Elég egy kötetlen üzenet a következő címre: {email}."
+      ]
+    },
+    {
+      "titel": "Panasztételi jog",
+      "absaetze": [
+        "Panaszt tehet egy adatvédelmi hatóságnál, például ott, ahol él vagy dolgozik. Ránk nézve a németországi Rajna-vidék-Pfalz tartomány adatvédelmi és információszabadság-biztosa az illetékes."
+      ]
+    },
+    {
+      "titel": "Módosítások",
+      "absaetze": [
+        "Ezt a tájékoztatót módosítjuk, ha az alkalmazás vagy a jogi helyzet változik. Az aktuális változatot itt találja.",
+        "Állapot: 2026. december. Ha a nyelvi változatok eltérnek egymástól, a német változat az irányadó, kivéve, ha kötelező jogszabály másként rendelkezik."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Miről van szó",
+      "absaetze": [
+        "Ezek a feltételek Ön és köztünk érvényesek a következő alkalmazásra: {app}, akár magáncélra, akár munkára használja.",
+        "{firma}\nTulajdonos: {inhaber}\n{strasse}\n{ort}\nNémetország\nTelefon: {telefon}\nE-mail: {email}",
+        "Fogyasztóként megtart minden jogot, amelyet a törvény kötelezően biztosít Önnek. Ezekben a feltételekben semmi sem korlátozza ezeket.",
+        "Ha még nem nagykorú, a vásárláshoz szülei vagy gondviselője hozzájárulására van szüksége."
+      ]
+    },
+    {
+      "titel": "Mit tesz az alkalmazás",
+      "absaetze": [
+        "A(z) {app} segítségével átadásokat és károkat rögzít adatokkal, fényképekkel és aláírásokkal, és PDF-ként továbbadja őket. Összehasonlíthatja a korábbi állapotokat, feladatokat hozhat létre, és emlékeztetőt kérhet.",
+        "Minden az Ön eszközén van. Nincs fiók, és nincs saját szerverünk. A munkához nincs szüksége internetre, az alkalmazás letöltéséhez, a teljes verzió megvásárlásához és a küldéshez igen."
+      ]
+    },
+    {
+      "titel": "Mit nem tesz az alkalmazás",
+      "absaetze": [
+        "Az alkalmazás nem ellenőrzi, hogy az adatok helyesek-e. Nem értékeli sem a kárt, sem az okot, a vétkességet, a költségeket vagy a felelősséget. Nem helyettesíti a jogi tanácsadást vagy a szakértői véleményt.",
+        "Azt, hogy egy bíróság, biztosító vagy a másik fél elfogad-e egy jelentést, ők maguk döntik el. Ezt nem ígérhetjük.",
+        "A képernyőn tett aláírás nem minősített elektronikus aláírás. Ha a törvény írásbeli formát ír elő, az nem elegendő. Az alkalmazás azt sem ellenőrzi, ki ír alá.",
+        "Az időpontok az eszközéről vagy a képfájlból származnak. Ha ott hibásak, a jelentésben is azok.",
+        "Az emlékeztetők segítséget jelentenek. Az eszköze késleltetheti vagy elnyomhatja őket. Fontos határidőknél ne csak ezekre hagyatkozzon.",
+        "A jelentés több nyelven elérhető. Csak az alkalmazás állandó szövegei vannak lefordítva, az Ön által beírtak nem."
+      ]
+    },
+    {
+      "titel": "Mit tesz Ön",
+      "absaetze": [
+        "Ön dönti el, mi szerepel egy ügyben. Ellenőrizze az adatokat, mielőtt egy jelentést aláírat, lezár vagy továbbad.",
+        "Mindenkinek mutassa meg a jelentést, mielőtt aláírja. Minden személy maga és önként ír alá.",
+        "Másokról csak azt írja be, ami az ügyhöz szükséges, és ügyeljen a jogaikra, például fényképezéskor és továbbadáskor. Ha munkához használja az alkalmazást, az adatvédelmi jogszabályokból eredő kötelezettségeket is teljesítenie kell.",
+        "Ne használja az alkalmazást mások megtévesztésére, például hamis adatokkal vagy idegen aláírásokkal."
+      ]
+    },
+    {
+      "titel": "Az adatai mentése",
+      "absaetze": [
+        "Nincs másolatunk az ügyeiről, és nem tudjuk visszahozni őket. Ha az eszköze elvész vagy tönkremegy, vagy eltávolítja az alkalmazást, elveszhetnek.",
+        "Ezért rendszeresen készítsen mentést a „Beállítások” alatt, és az eszközén kívül őrizze. Ellenőrizze, hogy a fájl megérkezett-e oda. A jelszó nélkül nem nyitható meg, általunk sem.",
+        "Az alkalmazászár megakadályozza, hogy mások megnyissák az alkalmazást. Az adatait nem titkosítja. Ezért védje az eszközét kóddal."
+      ]
+    },
+    {
+      "titel": "Mit tehet az alkalmazással",
+      "absaetze": [
+        "Az alkalmazást az egész világon és időbeli korlátozás nélkül, magáncélra és munkára használhatja minden olyan eszközön, amelyen az áruháza ezt engedélyezi. Ez a jog nem kizárólagos, vagyis másoknak is megadjuk.",
+        "Az alkalmazást nem adhatja el, nem adhatja bérbe, és módosítva nem adhatja tovább. Amit a törvény megenged Önnek, megengedett marad. A mellékelt, másoktól származó összetevőkre azok licencei érvényesek.",
+        "Az Ön jelentésein és fényképein nem szerzünk jogokat. Akkor is tovább használhatja őket, ha az alkalmazást már nem használja."
+      ]
+    },
+    {
+      "titel": "Ár, vásárlás és elállás",
+      "absaetze": [
+        "Egy teljes ügyet ingyen kipróbálhat, a létrehozástól az aláírt PDF-ig. Ehhez tartoznak a feladatai és az új verzióként készülő javítások. A vázlatot elvetheti, és újrakezdheti. Az ingyenes ügy csak akkor számít elhasználtnak, amikor lezárja az első jelentést, és az el van mentve. Ha az ügyet ezután törli, elhasznált marad.",
+        "Minden további ügyhöz a teljes verzióra van szüksége. Ez a visszaadásra vagy utóellenőrzésre is érvényes, mert az új ügy, saját jelentéssel. Egyszer vásárolja meg az alkalmazásban, ez nem előfizetés. Az árat az áruház megmutatja, mielőtt vásárol. A fizetés és a számla az Apple-ön vagy a Google-on keresztül történik.",
+        "Ami már megvan, azt vásárlás nélkül is mindig megtekintheti, szerkesztheti, megoszthatja, elmentheti, visszaállíthatja és törölheti. Ha az ingyenes ügy elhasznált, egy további vázlat lezárásához is a teljes verzióra van szüksége, például ha az mentésből származik. A kész jelentést mindig kijavíthatja.",
+        "Új eszközön a vásárlás ugyanazzal az áruházfiókkal érvényes. Az Apple és a Google között nem vihető át. Ha visszakapja a pénzét, a teljes verzió ismét zárolható. A meglévő ügyei használhatók maradnak.",
+        "Ha fogyasztóként az EU-ban vásárol, a vásárlástól főszabály szerint 14 napon belül indokolás nélkül elállhat. Ez a jog idő előtt megszűnhet, ha kifejezetten hozzájárul az azonnali teljesítéshez, és tudomásul veszi, hogy ezzel elveszíti. Hogy a vásárlásánál így van-e, azt az áruház mutatja meg.",
+        "A vásárlástól ott áll el, ahol vásárolt: az Apple-nél a fiókja vásárlási előzményeiben, a Google-nál a Google Play súgóján keresztül. A visszatérítést is ott kéri. Ha nem jut előbbre, írjon nekünk."
+      ]
+    },
+    {
+      "titel": "Ha valami nem működik",
+      "absaetze": [
+        "Írja meg nekünk, mi történt, melyik eszközzel és melyik verzióval. Foglalkozunk vele.",
+        "Ha a megvásárolt teljes verzió hibás, fogyasztóként megilletik Önt a törvényes jogok: először díjmentesen és ésszerű időn belül kijavítjuk a hibát. Ha ez nem sikerül, a törvény szerint árleszállítást kérhet, vagy megszüntetheti a szerződést, és visszakaphatja a pénzét. Emellett kártérítés is járhat, erre a „Miért felelünk” szakasz érvényes.",
+        "Ezek a jogok rendszerint legkorábban két évvel azután évülnek el, hogy megkapta a teljes verziót. Ha a hiba az első évben mutatkozik meg, rendszerint azt vélelmezik, hogy kezdettől fogva megvolt.",
+        "Ha biztonsági rést talált, kérjük, azonnal jelentse nekünk a következő címen: {email}."
+      ]
+    },
+    {
+      "titel": "Az alkalmazás frissítései és módosításai",
+      "absaetze": [
+        "A frissítéseket, a biztonságiakat is, az áruházon keresztül kapja meg. Telepítse őket hamarosan. Azokért a hibákért, amelyek csak azért keletkeznek, mert egy felkínált frissítés hiányzik, a törvényi feltételek mellett nem felelünk.",
+        "Az új verziók módosíthatnak funkciókat, például a biztonság, új operációs rendszerek, új jogszabályok vagy a jobb kezelhetőség miatt. Ez Önnek nem jár költséggel. Ha egy módosítás érezhetően rontja az alkalmazást az Ön számára, a törvényes jogai érvényesek."
+      ]
+    },
+    {
+      "titel": "Ha Ön vagy mi abbahagyjuk",
+      "absaetze": [
+        "Az alkalmazást bármikor eltávolíthatja. Előtte ossza meg azokat a jelentéseket, amelyekre még szüksége van, vagy készítsen mentést. A megvásárolt teljes verziót ezzel nem veszíti el.",
+        "Ha egyszer már nem kínáljuk az alkalmazást, semmit sem törlünk az eszközén. Addig használhatja, amíg ott működik. Új operációs rendszerek véget vethetnek ennek. Ezért a fontos jelentéseket időben ossza meg PDF-ként. A törvényes jogai megmaradnak."
+      ]
+    },
+    {
+      "titel": "Miért felelünk",
+      "absaetze": [
+        "Korlátlanul felelünk azokért a károkért, amelyeket szándékosan vagy súlyos gondatlansággal okozunk, valamint az életben, testi épségben vagy egészségben okozott károkért. Ugyanez érvényes a német termékfelelősségi törvény (Produkthaftungsgesetz) szerint, ha egy hibát csalárd módon elhallgatunk, és amennyiben garanciát vállalunk.",
+        "Enyhe gondatlanság esetén egyébként csak akkor felelünk, ha lényeges szerződéses kötelezettséget szegünk meg. Ez olyan kötelezettség, amelynek teljesítése nélkül nem használhatná az alkalmazást a megállapodás szerint, és amelyben ezért megbízhat. Ilyenkor azt a kárt térítjük meg, amely egy ilyen szerződésnél jellemző és előre látható. Ezen túl enyhe gondatlanságért nem felelünk.",
+        "Ha az előző bekezdés szerinti esetben adatok vesznek el, rendszerint az a ráfordítás a jellemző kár, amely egy aktuális mentésből való visszaállításukhoz szükséges.",
+        "Mindez akkor is érvényes, ha valaki a nevünkben jár el, valamint e személy saját felelősségére is. Az, hogy kinek mit kell bizonyítania, ettől nem változik.",
+        "A hiba kijavítását, az árleszállítást, a szerződés megszűnését és az elállási jogát ezek a korlátok nem érintik."
+      ]
+    },
+    {
+      "titel": "Ha az alkalmazást az Apple-től tölti le",
+      "absaetze": [
+        "Ez a szerződés Ön és köztünk áll fenn, nem az Apple-lel. Az alkalmazásért, tartalmáért, karbantartásáért és a segítségnyújtásért mi felelünk. Az Apple-nek ezzel kapcsolatban nincs kötelezettsége.",
+        "Az alkalmazást olyan Apple-eszközökön használhatja, amelyek az Ön tulajdonában vannak vagy amelyek felett rendelkezik, úgy, ahogy az Apple használati szabályai megengedik, családi megosztáson keresztül is. A jog nem ruházható át.",
+        "Ha az alkalmazás nem teljesít egy vállalást, az Apple-höz fordulhat. Az Apple ekkor visszatéríti a kifizetett vételárat. További kötelezettsége ezzel kapcsolatban az Apple-nek nincs, amennyiben ezt a törvény megengedi.",
+        "Az alkalmazással kapcsolatos igényeit felénk érvényesíti, például termékfelelősség, fogyasztóvédelem, adatvédelem vagy mások jogainak megsértése miatt.",
+        "Megerősíti, hogy nem tartózkodik olyan országban, amellyel szemben az USA embargót vezetett be, vagy amelyet a terrorizmus támogatójaként tart nyilván, és hogy nem szerepel az USA egyetlen tiltólistáján sem.",
+        "Használatkor tartsa be a másokkal kötött szerződéseit is, például a mobilszolgáltatójával kötöttet. Az Apple és leányvállalatai ezeket a feltételeket Önnel szemben maguk is érvényesíthetik."
+      ]
+    },
+    {
+      "titel": "Ha az alkalmazást a Google Playről tölti le",
+      "absaetze": [
+        "A letöltésre és a vásárlásra a Google Play felhasználási feltételei is érvényesek. Az EU-ban az eladó a Google. Az alkalmazásért, tartalmáért és a hozzá tartozó segítségért mi vagyunk itt.",
+        "Ha a Google Play szabályai az Ön használati jogáról elsőbbséget élveznek ezekkel a feltételekkel szemben, azok érvényesek."
+      ]
+    },
+    {
+      "titel": "Jog és viták",
+      "absaetze": [
+        "A német jog az irányadó. Ha más országban lakik, ezenfelül megtartja azt a védelmet, amelyet az ottani kötelező fogyasztóvédelmi szabályok biztosítanak Önnek.",
+        "Probléma esetén kérjük, először nekünk írjon. Fogyasztói vitarendező testület előtti eljárásban nem veszünk részt, és erre nem is vagyunk kötelesek. A bírósághoz fordulás lehetősége nyitva marad Ön előtt."
+      ]
+    },
+    {
+      "titel": "E feltételek módosításai",
+      "absaetze": [
+        "Önre az a változat érvényes, amelyet elfogadott. Egy új csak akkor érvényes, ha elfogadja.",
+        "Ha itt egy mondat érvénytelen, helyébe a törvény lép. A többi érvényben marad.",
+        "Állapot: 2026. december. Ha a nyelvi változatok eltérnek egymástól, a német változat az irányadó, kivéve, ha kötelező jogszabály másként rendelkezik."
+      ]
+    }
+  ]
+}

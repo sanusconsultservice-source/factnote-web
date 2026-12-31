@@ -1,0 +1,281 @@
+{
+  "name": "Svenska",
+  "untertitel": "Bostad, bil och skador som PDF",
+  "start": {
+    "titel": "FactNote: Besiktningsprotokoll",
+    "beschreibung": "Dokumentera bostad, fordon eller skada punkt för punkt med foton, skriv under på mobilen och dela som PDF. Utan konto, uppgifterna stannar på din enhet.",
+    "h1": "Håll fast hur det såg ut vid överlämningen",
+    "lead": "Gå igenom bostaden eller fordonet med mobilen, fotografera det som sticker ut och låt alla skriva under. Till slut har du en färdig PDF-rapport.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Kontrollpunkten Golv i appen, markerad med anmärkning, med iakttagelse och två foton",
+      "seite": "Sida ur PDF-rapporten med samma foton",
+      "unterschrift": "Underskrift med fingret i appen",
+      "bericht": "Färdig rapport i appen",
+      "vergleich": "Återlämning i appen: den tidigare sprickan, i dag noterad som oförändrad",
+      "raum": "Kontrollpunkter för köket i appen, golvet är markerat med anmärkning"
+    },
+    "bilderHinweis": "Bilder från appen. Alla namn, platser och foton är påhittade.",
+    "wegTitel": "Från rundgång till rapport",
+    "weg": [
+      [
+        "Ta foto",
+        "Rum, kontrollpunkter, mätare och nycklar finns redan upplagda. Du trycker på det som är i ordning och fotograferar det som sticker ut."
+      ],
+      [
+        "Skriv under",
+        "Alla ser rapporten innan de skriver under med fingret. Därefter ändras den här versionen inte längre."
+      ],
+      [
+        "Skicka vidare",
+        "Dela PDF-filen via e-post eller en meddelandeapp. En rättelse blir en ny version och den gamla finns kvar. Är filen för stor för din inkorg delar du en kompakt utgåva med mindre foton."
+      ]
+    ],
+    "vorlagenTitel": "Tre mallar, klara direkt",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Bostad",
+        "Rum för rum, med mätarställningar och nycklar. För inflyttning, utflyttning och förvaltning."
+      ],
+      [
+        "fahrzeug",
+        "Fordon",
+        "Utvändigt, invändigt, mätarställning, tank eller batteri och tillbehör. För uthyrning, försäljning och tjänstebilar."
+      ],
+      [
+        "schaden",
+        "Skada",
+        "Vad syntes, vem säger vad och vad gjordes? Varje post har sin egen tid och sina egna foton."
+      ]
+    ],
+    "vergleichTitel": "Vid återlämningen ser du då och nu",
+    "vergleichText": "Starta återlämningen från den gamla överlämningen. FactNote visar för varje punkt vad som noterades då, även fotona. Vid det tidigare fotot kan du direkt ta det nya av samma ställe. Du noterar vad som är oförändrat och vad som har ändrats, och rapporten ställer båda bredvid varandra.",
+    "kannTitel": "Vad som också ingår",
+    "kann": [
+      [
+        "Utdrag för reparation",
+        "Du ger hantverkaren bara de ställen och foton som behövs, utan underskrifter."
+      ],
+      [
+        "Uppgifter och datum",
+        "Lägg upp uppgifter med kontaktperson och datum och följ upp senare. Om du vill påminner mobilen dig. För varje objekt ser du alla ärenden och vad som fortfarande är öppet."
+      ],
+      [
+        "Egna mallar",
+        "Spara rum och kontrollpunkter som du ofta behöver som mall för nästa ärende."
+      ],
+      [
+        "Säkerhetskopia och applås",
+        "Spara dina ärenden i en fil som är krypterad med ditt lösenord och lås appen med ansikte, fingeravtryck eller enhetens kod."
+      ],
+      [
+        "44 språk",
+        "Appen och rapporten kan ha olika språk. Så får den andra parten en rapport som går att läsa."
+      ],
+      [
+        "Neutralt formulerat",
+        "FactNote håller fast vad som syns och vem som säger vad. Appen bedömer inte orsak, skuld eller ansvar."
+      ]
+    ],
+    "datenTitel": "Dina ärenden stannar på din enhet",
+    "datenText": "Inget konto, ingen server från oss, ingen reklam, ingen spårning. Vi kan inte se dina anteckningar. Appen lämnar bara vidare det du själv delar eller säkerhetskopierar.",
+    "datenLink": "Läs integritetspolicyn",
+    "gruenderTitel": "Vem som står bakom",
+    "mehr": "Vanliga frågor och kontakt",
+    "preisZeile": "Det första ärendet är gratis. Fullversion för 9,99 € en gång, inget abonnemang.",
+    "preis": {
+      "titel": "Prova först, köp sedan en gång",
+      "karten": [
+        [
+          "Första ärendet",
+          "gratis",
+          [
+            "Från start till underskriven PDF",
+            "Med foton, uppgifter och rättelser",
+            "Färdiga rapporter går alltid att använda",
+            "Räknas först med den första färdiga rapporten"
+          ]
+        ],
+        [
+          "Fullversion",
+          "9,99 € en gång",
+          [
+            "Hur många fler ärenden du vill",
+            "Återlämningar och efterkontroller",
+            "Inget abonnemang"
+          ]
+        ]
+      ],
+      "hinweis": "I andra länder och valutor kan priset vara ett annat. Det pris som butiken visar före köpet gäller."
+    },
+    "preisOrt": "I andra länder gäller det pris som butiken visar där."
+  },
+  "support": {
+    "titel": "Support för FactNote",
+    "beschreibung": "Hjälp till FactNote: vanliga frågor och kontakt.",
+    "h1": "Support",
+    "lead": "Här hittar du svar på vanliga frågor. Om din inte finns med, skriv till oss.",
+    "rolle": "Grundare · Sanus Consult",
+    "motivation": "Jag vill göra överlämningar enklare: titta på skicket tillsammans, hålla fast det med foton, skriva under på plats och lämna vidare som PDF. Då kan båda parter se efteråt hur det var. Rättvist från början.",
+    "email": "E-post",
+    "telefon": "Telefon",
+    "land": "Tyskland",
+    "hinweis": "Vid ett fel hjälper det oss att veta din telefonmodell, operativsystemets version och kort när felet uppstår. Skicka inga rapporter eller foton från dina ärenden till oss.",
+    "faqTitel": "Vanliga frågor",
+    "faq": [
+      [
+        "Rapport och underskrift",
+        [
+          [
+            "Kan jag fortfarande ändra en undertecknad rapport?",
+            "Den undertecknade utgåvan förblir som den är. Med ”Rätta” skapar du en ny version som alla skriver under igen. Den tidigare versionen kan du fortfarande öppna."
+          ],
+          [
+            "Vad händer om någon inte vill skriva under?",
+            "Du kan avsluta rapporten ändå. Appen visar dig först vems underskrift som saknas."
+          ],
+          [
+            "Gäller rapporten som bevis?",
+            "Det kan vi inte lova. FactNote antecknar uppgifter och foton och ersätter varken juridisk rådgivning eller ett sakkunnigutlåtande. Underskriften på skärmen är ingen kvalificerad elektronisk underskrift."
+          ],
+          [
+            "Rapporten är för stor för min e-post. Vad kan jag göra?",
+            "Öppna den färdiga rapporten och välj ”Kompakt”. Appen gör fotona mindre, medan text och underskrifter är oförändrade. Den sparade versionen i full kvalitet ändras inte. Valet visas vid stora rapporter."
+          ]
+        ]
+      ],
+      [
+        "Data",
+        [
+          [
+            "Var finns mina ärenden?",
+            "På din enhet. Det finns inget konto och ingen server hos oss. På iPhone kan iCloud-säkerhetskopian av din enhet innehålla appens data."
+          ],
+          [
+            "Vad händer om jag tappar bort telefonen?",
+            "Med en säkerhetskopia flyttar du dina ärenden till en ny enhet. Skapa den regelbundet under ”Inställningar” och förvara filen utanför telefonen, till exempel på datorn. Utan säkerhetskopia kan dina ärenden vara förlorade."
+          ],
+          [
+            "Vad händer om jag glömmer lösenordet till säkerhetskopian?",
+            "Då går filen inte längre att öppna. Appen sparar inte lösenordet, och vi kan inte heller återställa det. Finns dina ärenden kvar på telefonen, skapa en ny säkerhetskopia."
+          ],
+          [
+            "Vad skyddar applåset?",
+            "Det hindrar andra från att öppna FactNote, även när din telefon är upplåst. Det krypterar inte dina data. Skydda därför även telefonen med en kod."
+          ],
+          [
+            "Står fotoplatsen i fotona?",
+            "Inte i det du delar. Rapport, utdrag och fotourval innehåller omritade kopior utan den uppgiften. Originalet på din enhet kan innehålla den."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "På vilka enheter fungerar FactNote?",
+            "På iPhone och iPad från iOS 16 och på Android-enheter från Android 8. Dina ärenden synkroniseras inte automatiskt mellan enheter."
+          ],
+          [
+            "Behöver den andra personen också appen?",
+            "Nej. Personen skriver under på din telefon och får rapporten som PDF, till exempel via e-post."
+          ],
+          [
+            "Kan jag använda FactNote i arbetet?",
+            "Ja, till exempel för uthyrning, fastighetsförvaltning eller fordonsuthyrning. När du använder appen yrkesmässigt måste du också uppfylla skyldigheterna enligt dataskyddsreglerna."
+          ],
+          [
+            "Behöver jag internet?",
+            "Nej. Att anteckna, skriva under och skapa rapporten fungerar offline. För att skicka och för att köpa fullversionen behöver du en anslutning."
+          ],
+          [
+            "Vilka språk finns FactNote på?",
+            "På 44 språk, samma som den här webbplatsen. Språket i PDF:en väljer du separat från språket i appen."
+          ]
+        ]
+      ],
+      [
+        "Prova gratis och fullversion",
+        [
+          [
+            "Vad kostar FactNote?",
+            "Ett komplett ärende är gratis, från start till undertecknad PDF. Fram till den första färdiga rapporten kan du förkasta utkastet och börja om. För fler ärenden köper du fullversionen en gång, det är ingen prenumeration. Butiken visar priset före köpet. Färdiga rapporter kan du alltid visa, rätta och dela utan köp. I Tyskland kostar den 9,99 € en gång. I andra länder och valutor kan priset vara ett annat. Det pris som butiken visar före köpet gäller."
+          ],
+          [
+            "Behöver jag fullversionen för återlämningen?",
+            "Ja. En återlämning eller efterkontroll är ett nytt ärende med egen rapport. Utan fullversionen kan du ändå fortsätta att visa, rätta och dela ditt första ärende."
+          ],
+          [
+            "Kan jag prova en återlämning först?",
+            "Ja, med ”Exempel: återlämning” på den tomma startsidan eller under ”Inställningar”. Bilen i exemplet är påhittad. Inget sparas och ditt kostnadsfria ärende finns kvar."
+          ],
+          [
+            "Gäller köpet även på en ny telefon?",
+            "Ja, med samma konto hos Apple eller Google. Det går inte att flytta från Apple till Google eller tvärtom. Dina ärenden flyttar du till den nya telefonen med en säkerhetskopia. Saknas fullversionen där, tryck på ”Återställ köp”."
+          ],
+          [
+            "Kan jag få pengarna tillbaka?",
+            "Vänd dig till butiken där du köpte. Kommer du inte vidare där, skriv till oss. Efter en återbetalning kan fullversionen låsas igen, men de ärenden du har går fortfarande att använda. Dina rättigheter vid köpet står i användarvillkoren."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Hjälp om",
+      "kauf": "Köp",
+      "sicherung": "Säkerhetskopia",
+      "kontakt": "Kontakt"
+    }
+  },
+  "ort": "sv_SE",
+  "zumInhalt": "Till innehållet",
+  "sprache": "Språk",
+  "menue": "Sidor",
+  "nav": {
+    "start": "Start",
+    "support": "Support",
+    "datenschutz": "Integritet",
+    "impressum": "Utgivaruppgifter",
+    "nutzung": "Villkor"
+  },
+  "datenschutz": {
+    "titel": "Integritetspolicy för FactNote",
+    "beschreibung": "Integritetspolicy för appen FactNote och den här webbplatsen.",
+    "h1": "Integritetspolicy",
+    "lead": "Den gäller för appen FactNote och för den här webbplatsen."
+  },
+  "impressum": {
+    "titel": "Utgivaruppgifter för FactNote",
+    "beschreibung": "Utgivaruppgifter för appen FactNote och den här webbplatsen.",
+    "h1": "Utgivaruppgifter",
+    "lead": "De gäller för appen FactNote och för den här webbplatsen."
+  },
+  "webDatenschutz": {
+    "titel": "Den här webbplatsen",
+    "absaetze": [
+      "Webbplatsen ligger hos GitHub Pages, en tjänst från GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. När du öppnar en sida behandlar GitHub tekniskt nödvändiga uppgifter i loggar, bland annat din IP-adress, tidpunkt, öppnad sida, webbläsare och operativsystem.",
+      "Det behövs för att visa webbplatsen och driva den säkert. Den rättsliga grunden är vårt berättigade intresse av detta (artikel 6.1 f i dataskyddsförordningen). Vi kan inte påverka loggarnas omfattning eller hur länge de sparas. Uppgifter kan då överföras till USA. Mer finns i GitHubs integritetspolicy (docs.github.com/site-policy). GitHub är certifierat enligt EU-US Data Privacy Framework, för vilket det finns ett beslut om adekvat skyddsnivå från EU-kommissionen (artikel 45 i GDPR).",
+      "Webbplatsen använder inga kakor, mäter inga besök och hämtar inga typsnitt, bilder eller skript från andra leverantörer. Först när du trycker på en länk till en extern sida gäller den sidans villkor."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Länkar",
+    "absaetze": [
+      "Den här webbplatsen innehåller länkar till andra leverantörers sidor. Dessa leverantörer ansvarar för sitt innehåll. När vi lade in länkarna fanns inga synliga lagöverträdelser. Får vi veta om någon tar vi bort länken."
+    ]
+  },
+  "fehlt": {
+    "titel": "Sidan hittades inte",
+    "text": "Den här sidan finns inte (längre).",
+    "link": "Till startsidan"
+  },
+  "storeApple": "Hämta FactNote i App Store",
+  "storeGoogle": "Hämta FactNote på Google Play",
+  "nutzung": {
+    "titel": "FactNote: Användarvillkor",
+    "beschreibung": "FactNote: Användarvillkor.",
+    "h1": "Användarvillkor",
+    "lead": "De gäller för appen FactNote."
+  }
+}

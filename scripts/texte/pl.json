@@ -28,7 +28,7 @@
       ],
       [
         "Przekaż",
-        "Wyślij PDF e-mailem lub komunikatorem. Poprawka staje się nową wersją, a poprzednia zostaje zachowana."
+        "Wyślij PDF e-mailem lub komunikatorem. Poprawka staje się nową wersją, a poprzednia zostaje zachowana. Jeśli plik jest za duży dla Twojej skrzynki, wyślij wersję kompaktową z mniejszymi zdjęciami."
       ]
     ],
     "vorlagenTitel": "Trzy szablony gotowe do użycia",
@@ -50,7 +50,7 @@
       ]
     ],
     "vergleichTitel": "Przy zwrocie widzisz dawniej i dziś",
-    "vergleichText": "Rozpocznij zwrot od pierwotnego przekazania. Przy każdym punkcie FactNote pokazuje, co wtedy zapisano, także zdjęcia. Zapisujesz, co pozostało bez zmian, a co się zmieniło, a raport zestawia jedno z drugim.",
+    "vergleichText": "Rozpocznij zwrot od pierwotnego przekazania. Przy każdym punkcie FactNote pokazuje, co wtedy zapisano, także zdjęcia. Zapisujesz, co pozostało bez zmian, a co się zmieniło, a raport zestawia jedno z drugim. Przy wcześniejszym zdjęciu możesz od razu zrobić nowe tego samego miejsca.",
     "kannTitel": "Co jeszcze znajdziesz",
     "kann": [
       [
@@ -59,7 +59,7 @@
       ],
       [
         "Zadania i terminy",
-        "Twórz zadania z osobą kontaktową i terminem, a później sprawdź ponownie. Jeśli chcesz, telefon Ci o nich przypomni."
+        "Twórz zadania z osobą kontaktową i terminem, a później sprawdź ponownie. Jeśli chcesz, telefon Ci o nich przypomni. Dla każdego obiektu widzisz wszystkie sprawy i to, co jest jeszcze otwarte."
       ],
       [
         "Własne szablony",
@@ -70,7 +70,7 @@
         "Zapisz sprawy w pliku zaszyfrowanym Twoim hasłem i zablokuj aplikację twarzą, odciskiem palca lub kodem urządzenia."
       ],
       [
-        "15 języków",
+        "44 języki",
         "Aplikacja i raport mogą być w różnych językach. Dzięki temu druga strona dostaje raport, który może przeczytać."
       ],
       [
@@ -138,6 +138,10 @@
           [
             "Czy raport jest dowodem?",
             "Nie możemy tego zagwarantować. FactNote zapisuje informacje i zdjęcia i nie zastępuje porady prawnej ani opinii rzeczoznawcy. Podpis na ekranie nie jest kwalifikowanym podpisem elektronicznym."
+          ],
+          [
+            "Raport jest za duży do wysłania e-mailem. Co mogę zrobić?",
+            "Otwórz gotowy raport i wybierz „Kompaktowa”. Aplikacja zmniejszy zdjęcia, a tekst i podpisy pozostaną bez zmian. Zapisana wersja w pełnej jakości się nie zmieni. Wybór pojawia się przy dużych raportach."
           ]
         ]
       ],
@@ -186,8 +190,8 @@
             "Nie. Zapisywanie, podpisywanie i tworzenie raportu działa offline. Połączenie jest potrzebne do wysłania i do zakupu pełnej wersji."
           ],
           [
-            "Jakie są języki?",
-            "Polski, niemiecki, angielski, hiszpański, francuski, portugalski, włoski, niderlandzki, turecki, rosyjski, indonezyjski, chiński, japoński, hindi i arabski."
+            "W jakich językach jest FactNote?",
+            "W 44 językach, tych samych co ta strona. Język pliku PDF wybierasz niezależnie od języka aplikacji."
           ]
         ]
       ],
@@ -201,6 +205,10 @@
           [
             "Czy do zwrotu potrzebuję pełnej wersji?",
             "Tak. Zwrot lub kontrola następcza to nowa sprawa z własnym raportem. Bez pełnej wersji nadal możesz oglądać, poprawiać i udostępniać swoją pierwszą sprawę."
+          ],
+          [
+            "Czy mogę najpierw wypróbować zwrot?",
+            "Tak, przez „Przykład: zwrot” na pustej stronie głównej lub w „Ustawienia”. Samochód w przykładzie jest zmyślony. Nic nie jest zapisywane, a Twoja bezpłatna sprawa pozostaje do wykorzystania."
           ],
           [
             "Czy zakup działa też na nowym telefonie?",

@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Informații conform § 5 DDG (legea germană privind serviciile digitale)",
+      "absaetze": [
+        "{firma}\nProprietar: {inhaber}\n{strasse}\n{ort}\nGermania"
+      ]
+    },
+    {
+      "titel": "Contact",
+      "absaetze": [
+        "Telefon: {telefon}\nE-mail: {email}"
+      ]
+    },
+    {
+      "titel": "TVA",
+      "absaetze": [
+        "Număr de identificare în scopuri de TVA conform § 27 a din legea germană privind TVA: {ustId}"
+      ]
+    },
+    {
+      "titel": "Responsabil pentru conținut conform § 18 alin. 2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Soluționarea litigiilor cu consumatorii",
+      "absaetze": [
+        "Nu suntem obligați să participăm la proceduri de soluționare a litigiilor în fața unui organism de soluționare a litigiilor cu consumatorii și nu participăm la acestea."
+      ]
+    },
+    {
+      "titel": "Ce nu face aplicația",
+      "absaetze": [
+        "{app} consemnează ce introduci și fotografiezi. Aplicația nu îți verifică datele și nu evaluează dauna, cauza sau răspunderea. Nu înlocuiește consultanța juridică sau o expertiză. Nu putem garanta că un raport va fi recunoscut ca dovadă.",
+        "Pentru ce răspundem este precizat în termenii de utilizare."
+      ]
+    },
+    {
+      "titel": "Drepturi de autor",
+      "absaetze": [
+        "Textele, imaginile și părțile de program ale aplicației sunt protejate prin drepturi de autor. Cine vrea să le folosească dincolo de ce permite legea are nevoie de acordul nostru. Pentru componentele incluse ale altora sunt valabile licențele lor.",
+        "Nu dobândim niciun drept asupra rapoartelor și fotografiilor tale. Când le transmiți, respectă drepturile altora, de exemplu asupra fotografiilor și datelor personale."
+      ]
+    },
+    {
+      "titel": "Actualizare",
+      "absaetze": [
+        "Decembrie 2026. Dacă versiunile lingvistice diferă, se aplică versiunea germană, cu excepția cazului în care norme imperative prevăd altfel."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Pe scurt",
+      "absaetze": [
+        "{app} salvează cazurile, fotografiile și rapoartele tale pe dispozitivul tău. Nu există cont și nici server de-al nostru. Nu putem vedea ce ai înregistrat.",
+        "Aplicația transmite doar ce partajezi sau salvezi tu într-o copie. Aplicația nu conține reclame și nici servicii de analiză."
+      ]
+    },
+    {
+      "titel": "Operatorul de date",
+      "absaetze": [
+        "{firma}\nProprietar: {inhaber}\n{strasse}\n{ort}\nGermania\nTelefon: {telefon}\nE-mail: {email}",
+        "Suntem responsabili pentru prelucrarea pe care o efectuăm noi înșine, de exemplu când ne scrii un e-mail. Înregistrările din aplicație se află numai la tine."
+      ]
+    },
+    {
+      "titel": "Ce date se află în aplicație",
+      "absaetze": [
+        "Aplicația salvează ce introduci, fotografiezi sau selectezi. În plus, atribuie numere de caz și reține când a fost creat, modificat sau semnat ceva.",
+        "Cazuri: loc sau vehicul, dată, puncte de control, indexuri de contoare, chei, observații, etichete și sarcini cu persoană de contact, termen și memento. Pagina „Date” arată doar ce apare deja în cazurile tale.",
+        "Participanți: nume, rol, declarații și semnătură cu momentul semnării.",
+        "Fotografii cu legendă și ora fotografierii, precum și rapoartele finalizate. De asemenea, șabloanele și setările tale, de exemplu limba, aspectul și formatul de hârtie. La acestea se adaugă o mențiune dacă ai consumat cazul gratuit și dacă ai cumpărat versiunea completă. O introducere începută este reținută de aplicație până când o salvezi sau renunți la ea."
+      ]
+    },
+    {
+      "titel": "Stocarea pe dispozitiv",
+      "absaetze": [
+        "Totul se află în spațiul de stocare protejat al aplicației. Aplicația nu ne transmite nimic din acestea, nici nouă, nici terților, și funcționează fără internet. Accesul la acest spațiu este necesar pentru ca aplicația să facă ce îi ceri (art. 25 alin. 2 pct. 2 din legea germană TDDDG).",
+        "Pe iPhone, copia de rezervă iCloud a dispozitivului poate conține datele aplicației. În setările dispozitivului stabilești dacă este activă, și se aplică condițiile Apple. Pe Android, aplicația este exclusă din copia de rezervă din contul Google.",
+        "La „Setări” îți poți salva cazurile, cu fotografii și rapoarte, și șabloanele proprii într-un fișier și le poți restaura din el. Setările tale și cazurile deteriorate nu sunt incluse. Fișierul nu îl primim noi, ci aplicația sau locul pe care îl alegi. Conține și fotografiile originale, împreună cu locul fotografierii, dacă acesta apare în ele.",
+        "Fișierul este criptat cu parola ta. Aplicația nu o salvează, iar noi nu o cunoaștem. Dacă o uiți, fișierul nu mai poate fi deschis, nici de noi. Fără o copie de rezervă utilizabilă, odată cu dispozitivul se pot pierde și cazurile tale.",
+        "Poți bloca aplicația din setări cu Face ID, Touch ID, amprentă sau codul dispozitivului. Verificarea o face sistemul de operare. Aplicația află doar dacă a reușit. Blocarea îi împiedică pe alții să deschidă aplicația. Nu îți criptează datele. Dacă dispozitivul tău nu mai are cod, aplicația rămâne închisă până când configurezi din nou unul. Cazurile tale se păstrează."
+      ]
+    },
+    {
+      "titel": "Semnături",
+      "absaetze": [
+        "Semnăturile se salvează ca linii desenate, pentru a apărea în raport. Aplicația nu înregistrează presiunea și viteza scrisului. Nu compară semnături și nu recunoaște pe nimeni după ele. Fiecare aparține exact unei versiuni a unui raport."
+      ]
+    },
+    {
+      "titel": "Camera și fotografiile",
+      "absaetze": [
+        "O fotografie ajunge în aplicație doar dacă o faci sau o alegi tu. Aplicația nu îți cercetează fotografiile.",
+        "Aplicația păstrează originalul. Acesta poate conține locul fotografierii și date despre aparatul foto, dacă dispozitivul tău le scrie în el. Pentru afișare, raport și transmitere, aplicația folosește copii redesenate, fără aceste date. Din original citește doar ora fotografierii.",
+        "Dacă ștergi o fotografie, aplicația șterge și originalul și copiile. Fișierele dispar puțin mai târziu, ca să poți anula imediat ștergerea. Dacă fotografia aparține unui raport încheiat, rămâne salvată pentru acesta până când ștergi cazul. Dacă ai creat din caz o restituire sau o verificare ulterioară, aceasta păstrează datele și fotografiile preluate. Imaginile din colecția ta de fotografii nu sunt afectate."
+      ]
+    },
+    {
+      "titel": "Date despre alte persoane",
+      "absaetze": [
+        "Într-un caz pot apărea date despre alte persoane, de exemplu nume, declarații, semnături și fotografii cu locuința sau vehiculul lor. Trece doar ce este necesar pentru caz. Despre aceste date decizi tu, nu noi.",
+        "Dacă folosești aplicația în scop profesional, tu sau firma ta sunteți operatorul de date conform RGPD. Asta include informarea participanților și respectarea drepturilor lor.",
+        "Nu fotografia pe nimeni fără acord și nimic confidențial care nu ține de caz."
+      ]
+    },
+    {
+      "titel": "Când partajezi ceva",
+      "absaetze": [
+        "La partajare, aplicația predă raportul, extrasul sau fotografiile aplicației pe care o alegi, de exemplu un program de e-mail. Din acel moment sunt valabile regulile acelui furnizor și ale destinatarului.",
+        "Raportul complet conține nume, declarații și semnături. Extrasul pentru reparație și selecția de fotografii conțin doar ce permiți pentru ele. Un raport despre sarcini conține numele din câmpurile de contact și adresa doar dacă le activezi. Ce ai scris în descrieri și observații apare în el.",
+        "Pentru partajare, aplicația pune o copie în memoria ei temporară. La următoarea partajare este înlocuită. Dacă este mai veche de o zi, aplicația o șterge la următoarea pornire. O elimină și „Șterge toate datele”."
+      ]
+    },
+    {
+      "titel": "Permisiuni și notificări",
+      "absaetze": [
+        "Aplicația folosește aparatul foto și fotografiile doar când adaugi o fotografie. Nu accesează locația, microfonul sau contactele.",
+        "Aplicația cere permisiunea pentru notificări abia când activezi un memento. Dispozitivul tău le planifică singur, fără server. În notificare apare doar că o sarcină este scadentă."
+      ]
+    },
+    {
+      "titel": "Fără reclame, fără urmărire",
+      "absaetze": [
+        "Aplicația nu conține reclame, servicii de analiză sau identificatori după care să poți fi recunoscut. Nu creăm profiluri și nu luăm decizii automatizate."
+      ]
+    },
+    {
+      "titel": "App Store și Google Play",
+      "absaetze": [
+        "Primești aplicația prin App Store de la Apple sau prin Google Play. La descărcare, plată și actualizare, operatorul respectiv prelucrează date, de exemplu contul tău, datele de plată și ora. Pentru aceasta răspunde el însuși. Se aplică politicile de confidențialitate ale Apple (apple.com/legal/privacy) și Google (policies.google.com/privacy).",
+        "Versiunea completă o cumperi în aplicație prin Apple sau Google. La pornire, la cumpărare și când restaurezi o achiziție, aplicația întreabă magazinul dacă a fost cumpărată. Cât timp rulează, primește și mesaje ale magazinului în acest sens, de exemplu când o plată este efectuată sau rambursată. Pe dispozitiv reține doar da sau nu și dacă ai consumat cazul gratuit. Nu primim numele și datele tale de plată, iar înregistrările tale nu ajung la magazin. Fără internet este valabil ultimul răspuns. Interogarea este necesară ca să poți folosi ce ai cumpărat (art. 25 alin. 2 pct. 2 din legea germană TDDDG, art. 6 alin. (1) lit. b) RGPD).",
+        "De la Apple și Google primim statistici despre cât de des a fost descărcată, cumpărată sau rambursată aplicația, de exemplu pe țări și perioade. Numele tău nu apare în ele. Dacă scrii o recenzie, o vedem cu numele sub care o publici și putem răspunde. Temeiul juridic este interesul nostru legitim de a factura și îmbunătăți aplicația (art. 6 alin. (1) lit. f) RGPD), iar în cazul obligațiilor legale de evidență, art. 6 alin. (1) lit. c) RGPD.",
+        "După un timp, aplicația îți poate cere o recenzie. Fereastra vine de la Apple sau Google. Aplicația nu află dacă ai lăsat o recenzie. Reține doar pe dispozitiv când a întrebat.",
+        "Dacă ai permis pe dispozitivul tău partajarea datelor de diagnosticare cu dezvoltatorii de aplicații, Apple și Google ne pun la dispoziție rapoarte de erori. Ele conțin date tehnice precum modelul dispozitivului și versiunea sistemului de operare, dar niciun caz. Temeiul juridic este interesul nostru legitim pentru o aplicație fără erori (art. 6 alin. (1) lit. f) RGPD). Poți dezactiva oricând acest lucru în setările dispozitivului."
+      ]
+    },
+    {
+      "titel": "Când ne scrii sau ne suni",
+      "absaetze": [
+        "Dacă ne scrii sau ne suni, prelucrăm datele tale de contact și solicitarea ta pentru a-ți răspunde. Temeiul juridic este art. 6 alin. (1) lit. b) RGPD când este vorba de un contract cu tine, altfel art. 6 alin. (1) lit. f) RGPD. Interesul nostru legitim este să răspundem la solicitări și să îmbunătățim aplicația. Nu trebuie să ne comunici nimic, dar fără date de contact nu îți putem răspunde.",
+        "Feedbackul din setări deschide programul tău de e-mail cu adresa noastră. Sunt trecute deja doar versiunea aplicației, sistemul dispozitivului și limba. Vezi asta înainte de trimitere și o poți șterge. Cazurile și fotografiile nu sunt incluse.",
+        "Căsuța noastră poștală este la Google (Gmail). Astfel, datele pot fi transmise în SUA. Google este certificat conform Cadrului UE-SUA privind confidențialitatea datelor (EU-US Data Privacy Framework). Pentru acesta există o decizie a Comisiei Europene privind caracterul adecvat al nivelului de protecție (art. 45 RGPD). Detalii găsești în politica de confidențialitate Google (policies.google.com/privacy).",
+        "Ștergem mesajele de îndată ce nu mai avem nevoie de ele și nu se opune un termen legal de păstrare. Te rugăm să nu ne trimiți rapoarte sau fotografii din cazurile tale."
+      ]
+    },
+    {
+      "titel": "Cât timp rămân datele",
+      "absaetze": [
+        "Înregistrările tale rămân pe dispozitiv până când le ștergi pe ele sau cazuri întregi. „Șterge toate datele” din setări elimină totul dintr-o dată. Se păstrează doar mențiunea că ai consumat cazul gratuit. Rapoartele încheiate rămân până când ștergi cazul. Dacă elimini aplicația, dispozitivul îi șterge și datele. Pe iPhone rămâne din ele doar o mențiune că ai consumat cazul gratuit. Ea se află în portcheiul dispozitivului și poate supraviețui ștergerii aplicației. Nu conține date despre tine sau cazurile tale și nu părăsește dispozitivul prin aplicație. Pe Android, aceeași mențiune se află la serviciile Google Play de pe dispozitivul tău. Supraviețuiește ștergerii aplicației doar dacă ai activat acolo copia de rezervă Google. Aplicația nu permite salvarea ei în cloud.",
+        "Nu sunt afectate fișierele pe care le-ai partajat sau salvat și nici copiile de rezervă ale dispozitivului."
+      ]
+    },
+    {
+      "titel": "Drepturile tale",
+      "absaetze": [
+        "Ai dreptul de acces (art. 15 RGPD), la rectificare (art. 16), la ștergere (art. 17), la restricționarea prelucrării (art. 18) și la portabilitatea datelor (art. 20).",
+        "Înregistrările tale din aplicație le vezi, le modifici și le ștergi tu, pe dispozitivul tău. Noi nu le avem. Dacă apari în raportul altei persoane, adresează-te ei. Pentru orice altceva este suficient un mesaj simplu la {email}."
+      ]
+    },
+    {
+      "titel": "Dreptul la opoziție",
+      "absaetze": [
+        "Dacă prelucrăm date pe baza unui interes legitim (art. 6 alin. (1) lit. f RGPD), te poți opune oricând din motive legate de situația ta particulară (art. 21 RGPD). Este suficient un mesaj simplu la {email}."
+      ]
+    },
+    {
+      "titel": "Dreptul de a depune plângere",
+      "absaetze": [
+        "Poți depune o plângere la o autoritate de protecție a datelor, de exemplu acolo unde locuiești sau lucrezi. Pentru noi este competent responsabilul pentru protecția datelor și libertatea informației al landului Renania-Palatinat, Germania."
+      ]
+    },
+    {
+      "titel": "Modificări",
+      "absaetze": [
+        "Adaptăm această declarație când se schimbă aplicația sau situația juridică. Ediția actuală o găsești aici.",
+        "Actualizare: decembrie 2026. Dacă versiunile lingvistice diferă, se aplică versiunea germană, cu excepția cazului în care norme imperative prevăd altfel."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Despre ce este vorba",
+      "absaetze": [
+        "Acești termeni sunt valabili între tine și noi pentru aplicația {app}, indiferent dacă o folosești în scop personal sau profesional.",
+        "{firma}\nProprietar: {inhaber}\n{strasse}\n{ort}\nGermania\nTelefon: {telefon}\nE-mail: {email}",
+        "În calitate de consumator îți păstrezi toate drepturile pe care ți le acordă legea în mod imperativ. Nimic din acești termeni nu le limitează.",
+        "Dacă nu ai împlinit încă vârsta majoratului, ai nevoie pentru o achiziție de acordul părinților sau al tutorilor."
+      ]
+    },
+    {
+      "titel": "Ce face aplicația",
+      "absaetze": [
+        "Cu {app} consemnezi predări și daune cu date, fotografii și semnături și le transmiți ca PDF. Poți compara stări anterioare, poți crea sarcini și poți primi mementouri.",
+        "Totul se află pe dispozitivul tău. Nu există cont și nici server de-al nostru. Pentru lucru nu ai nevoie de internet, dar pentru descărcarea aplicației, cumpărarea versiunii complete și trimitere ai."
+      ]
+    },
+    {
+      "titel": "Ce nu face aplicația",
+      "absaetze": [
+        "Aplicația nu verifică dacă datele sunt corecte. Nu evaluează dauna, cauza, vina, costurile sau răspunderea. Nu înlocuiește consultanța juridică sau o expertiză.",
+        "Dacă o instanță, o companie de asigurări sau cealaltă parte recunoaște un raport hotărăsc ele însele. Nu putem garanta asta.",
+        "Semnătura pe ecran nu este o semnătură electronică calificată. Dacă legea cere forma scrisă, ea nu este suficientă. Aplicația nu verifică nici cine semnează.",
+        "Orele provin de la dispozitivul tău sau din fișierul imaginii. Dacă sunt greșite acolo, sunt greșite și în raport.",
+        "Mementourile sunt un ajutor. Dispozitivul tău le poate întârzia sau opri. La termenele importante nu te baza numai pe ele.",
+        "Raportul există în mai multe limbi. Sunt traduse doar textele fixe ale aplicației, nu și ce introduci tu."
+      ]
+    },
+    {
+      "titel": "Ce faci tu",
+      "absaetze": [
+        "Tu decizi ce apare într-un caz. Verifică datele înainte de a da un raport la semnat, de a-l încheia sau de a-l transmite.",
+        "Arată tuturor raportul înainte să semneze. Fiecare persoană semnează ea însăși și de bunăvoie.",
+        "Despre alții trece doar ce este necesar pentru caz și respectă-le drepturile, de exemplu când fotografiezi și transmiți. Dacă folosești aplicația în scop profesional, trebuie să respecți și obligațiile privind protecția datelor.",
+        "Nu folosi aplicația ca să îi induci pe alții în eroare, de exemplu cu date false sau semnături străine."
+      ]
+    },
+    {
+      "titel": "Salvarea datelor tale",
+      "absaetze": [
+        "Nu avem nicio copie a cazurilor tale și nu le putem recupera. Dacă dispozitivul se pierde sau se strică ori dacă elimini aplicația, ele pot dispărea.",
+        "De aceea creează regulat o copie de rezervă la „Setări” și păstreaz-o în afara dispozitivului. Verifică dacă fișierul a ajuns acolo. Fără parolă nu poate fi deschis, nici de noi.",
+        "Blocarea aplicației îi împiedică pe alții să deschidă aplicația. Nu îți criptează datele. De aceea protejează-ți dispozitivul cu un cod."
+      ]
+    },
+    {
+      "titel": "Ce ai voie să faci cu aplicația",
+      "absaetze": [
+        "Ai voie să folosești aplicația în toată lumea și nelimitat în timp, în scop personal și profesional, pe toate dispozitivele pe care magazinul tău permite acest lucru. Acest drept nu este exclusiv, deci îl acordăm și altora.",
+        "Nu ai voie să vinzi sau să închiriezi aplicația ori să o transmiți modificată. Ce îți permite legea rămâne permis. Pentru componentele incluse ale altora sunt valabile licențele lor.",
+        "Nu dobândim niciun drept asupra rapoartelor și fotografiilor tale. Le poți folosi și după ce nu mai folosești aplicația."
+      ]
+    },
+    {
+      "titel": "Preț, achiziție și retragere",
+      "absaetze": [
+        "Poți încerca gratuit un caz complet, de la creare până la PDF-ul semnat. Sunt incluse sarcinile lui și corecturile ca versiune nouă. Ai voie să renunți la ciornă și să începi din nou. Cazul gratuit este consumat abia când închei primul raport și acesta este salvat. Dacă ștergi cazul după aceea, rămâne consumat.",
+        "Pentru fiecare alt caz ai nevoie de versiunea completă. Asta este valabil și pentru o restituire sau o verificare ulterioară, pentru că este un caz nou, cu raport propriu. O cumperi o singură dată în aplicație, nu este abonament. Prețul ți-l arată magazinul înainte de a cumpăra. Plata și factura se fac prin Apple sau Google.",
+        "Ce există deja poți oricând vedea, edita, partaja, salva, restaura și șterge fără achiziție. Dacă ai consumat cazul gratuit, ai nevoie de versiunea completă și pentru a încheia încă o ciornă, de exemplu una dintr-o copie de rezervă. Un raport finalizat îl poți corecta oricând.",
+        "Pe un dispozitiv nou, achiziția este valabilă cu același cont din magazin. Între Apple și Google nu se poate transfera. Dacă îți primești banii înapoi, versiunea completă poate fi blocată din nou. Cazurile tale existente rămân utilizabile.",
+        "Dacă cumperi în calitate de consumator în UE, te poți retrage în principiu dintr-o achiziție în termen de 14 zile, fără să invoci un motiv. Acest drept poate înceta mai devreme dacă ești de acord în mod expres cu furnizarea imediată și confirmi că astfel îl pierzi. Magazinul îți arată dacă este așa la achiziția ta.",
+        "Te retragi dintr-o achiziție acolo unde ai cumpărat: la Apple, în istoricul achizițiilor din contul tău, la Google, prin ajutorul Google Play. Tot acolo ceri și o rambursare. Dacă nu reușești, scrie-ne."
+      ]
+    },
+    {
+      "titel": "Dacă ceva nu funcționează",
+      "absaetze": [
+        "Scrie-ne ce s-a întâmplat, cu ce dispozitiv și cu ce versiune. Ne ocupăm noi.",
+        "Dacă versiunea completă cumpărată are un defect, ca și consumator ai drepturile prevăzute de lege: mai întâi remediem defectul gratuit și într-un termen rezonabil. Dacă nu reușim, potrivit legii poți cere o reducere a prețului sau poți pune capăt contractului și îți poți primi banii înapoi. În plus se pot acorda despăgubiri, pentru care este valabilă secțiunea „Pentru ce răspundem”.",
+        "Aceste drepturi se prescriu de regulă cel mai devreme la doi ani după ce ai primit versiunea completă. Dacă defectul apare în primul an, se prezumă de regulă că a existat de la început.",
+        "Dacă ai găsit o vulnerabilitate de securitate, anunță-ne imediat la {email}."
+      ]
+    },
+    {
+      "titel": "Actualizări și modificări ale aplicației",
+      "absaetze": [
+        "Actualizările, inclusiv cele de securitate, le primești prin magazin. Instalează-le în scurt timp. Pentru defectele apărute doar pentru că lipsește o actualizare oferită nu răspundem, în condițiile prevăzute de lege.",
+        "Versiunile noi pot modifica funcții, de exemplu din motive de securitate, din cauza unor sisteme de operare noi, a unor legi noi sau pentru o utilizare mai bună. Nu îți apar costuri din acest motiv. Dacă o modificare îți înrăutățește vizibil aplicația, sunt valabile drepturile tale legale."
+      ]
+    },
+    {
+      "titel": "Când tu sau noi ne oprim",
+      "absaetze": [
+        "Poți elimina aplicația oricând. Înainte, partajează rapoartele de care mai ai nevoie sau creează o copie de rezervă. Nu pierzi din acest motiv versiunea completă cumpărată.",
+        "Dacă într-o zi nu mai oferim aplicația, nu ștergem nimic de pe dispozitivul tău. O poți folosi cât timp funcționează acolo. Sistemele de operare noi pot pune capăt acestui lucru. De aceea partajează din timp rapoartele importante ca PDF. Drepturile tale legale rămân."
+      ]
+    },
+    {
+      "titel": "Pentru ce răspundem",
+      "absaetze": [
+        "Răspundem nelimitat pentru daunele pe care le provocăm cu intenție sau din culpă gravă și pentru vătămări aduse vieții, integrității corporale sau sănătății. Același lucru este valabil potrivit legii germane privind răspunderea pentru produse (Produkthaftungsgesetz), dacă ascundem cu rea-credință un defect și în măsura în care acordăm o garanție.",
+        "În caz de culpă ușoară, altfel răspundem doar dacă încălcăm o obligație contractuală esențială. Aceasta este o obligație fără a cărei îndeplinire nu ai putea folosi aplicația așa cum s-a convenit și pe care, de aceea, te poți baza. Atunci reparăm dauna care este tipică și previzibilă la un astfel de contract. Dincolo de aceasta nu răspundem în caz de culpă ușoară.",
+        "Dacă într-un caz prevăzut la paragraful anterior se pierd date, dauna tipică este de regulă efortul de a le restaura dintr-o copie de rezervă actuală.",
+        "Toate acestea sunt valabile și când cineva acționează pentru noi, precum și pentru răspunderea proprie a acelei persoane. Nu se schimbă astfel cine ce trebuie să dovedească.",
+        "Remedierea defectelor, reducerea prețului, încetarea contractului și dreptul tău de retragere nu sunt afectate de aceste limite."
+      ]
+    },
+    {
+      "titel": "Dacă descarci aplicația de la Apple",
+      "absaetze": [
+        "Acest contract există între tine și noi, nu cu Apple. Pentru aplicație, conținutul ei, întreținere și ajutor suntem responsabili noi. Apple nu are nicio obligație în acest sens.",
+        "Ai voie să folosești aplicația pe dispozitive Apple care îți aparțin sau de care dispui, așa cum permit regulile de utilizare Apple, inclusiv prin Partajare familială. Dreptul nu este transferabil.",
+        "Dacă aplicația nu respectă o garanție, te poți adresa companiei Apple. Apple rambursează atunci prețul de cumpărare plătit. Apple nu are alte obligații în acest sens, în măsura în care legea permite.",
+        "Pretențiile legate de aplicație ni le adresezi nouă, de exemplu privind răspunderea pentru produse, protecția consumatorilor, protecția datelor sau încălcarea drepturilor altora.",
+        "Confirmi că nu te afli într-o țară asupra căreia SUA au impus un embargo sau pe care o consideră susținătoare a terorismului și că nu figurezi pe nicio listă de interdicții a SUA.",
+        "La utilizare respectă și contractele cu alții, de exemplu cu operatorul tău de telefonie mobilă. Apple și filialele sale au voie să impună ele însele acești termeni față de tine."
+      ]
+    },
+    {
+      "titel": "Dacă descarci aplicația din Google Play",
+      "absaetze": [
+        "Pentru descărcare și cumpărare sunt valabili în plus termenii de utilizare Google Play. În UE, vânzătorul este Google. Pentru aplicație, conținutul ei și ajutorul aferent suntem aici noi.",
+        "Dacă regulile Google Play privind dreptul tău de utilizare au prioritate față de acești termeni, sunt valabile acelea."
+      ]
+    },
+    {
+      "titel": "Lege și litigii",
+      "absaetze": [
+        "Se aplică dreptul german. Dacă locuiești în altă țară, îți păstrezi în plus protecția pe care ți-o oferă normele imperative de acolo privind consumatorii.",
+        "Dacă ai o problemă, te rugăm să ne scrii mai întâi nouă. Nu participăm la proceduri în fața unui organism de soluționare alternativă a litigiilor cu consumatorii și nu suntem obligați să o facem. Calea către instanță îți rămâne deschisă."
+      ]
+    },
+    {
+      "titel": "Modificări ale acestor termeni",
+      "absaetze": [
+        "Pentru tine este valabilă ediția pe care ai acceptat-o. Una nouă este valabilă doar dacă o accepți.",
+        "Dacă o propoziție de aici este nevalabilă, în locul ei se aplică legea. Restul rămâne în vigoare.",
+        "Actualizare: decembrie 2026. Dacă versiunile lingvistice diferă, se aplică versiunea germană, cu excepția cazului în care norme imperative prevăd altfel."
+      ]
+    }
+  ]
+}

@@ -28,7 +28,7 @@
       ],
       [
         "Delen",
-        "Stuur de pdf per e-mail of via een berichtenapp. Een correctie wordt een nieuwe versie, de oude blijft bewaard."
+        "Stuur de pdf per e-mail of via een berichtenapp. Een correctie wordt een nieuwe versie, de oude blijft bewaard. Is het bestand te groot voor je mailbox, deel dan een compacte versie met kleinere foto’s."
       ]
     ],
     "vorlagenTitel": "Drie sjablonen, meteen klaar voor gebruik",
@@ -50,7 +50,7 @@
       ]
     ],
     "vergleichTitel": "Bij teruggave zie je toen en nu",
-    "vergleichText": "Start de teruggave vanuit de oorspronkelijke overdracht. FactNote toont je bij elk punt wat er toen is genoteerd, ook de foto’s. Jij legt vast wat gelijk is gebleven en wat is veranderd, en het rapport zet beide naast elkaar.",
+    "vergleichText": "Start de teruggave vanuit de oorspronkelijke overdracht. FactNote toont je bij elk punt wat er toen is genoteerd, ook de foto’s. Jij legt vast wat gelijk is gebleven en wat is veranderd, en het rapport zet beide naast elkaar. Bij de eerdere foto maak je meteen de nieuwe van dezelfde plek.",
     "kannTitel": "Wat er nog meer bij hoort",
     "kann": [
       [
@@ -59,7 +59,7 @@
       ],
       [
         "Taken en afspraken",
-        "Maak taken aan met een contactpersoon en een datum en controleer later opnieuw. Als je wilt, herinnert je telefoon je eraan."
+        "Maak taken aan met een contactpersoon en een datum en controleer later opnieuw. Als je wilt, herinnert je telefoon je eraan. Per object zie je alle dossiers en wat er nog openstaat."
       ],
       [
         "Eigen sjablonen",
@@ -70,7 +70,7 @@
         "Bewaar je dossiers in een bestand dat met je wachtwoord is versleuteld, en vergrendel de app met je gezicht, vingerafdruk of toegangscode."
       ],
       [
-        "15 talen",
+        "44 talen",
         "De app en het rapport kunnen verschillende talen hebben. Zo krijgt de ander een rapport dat die kan lezen."
       ],
       [
@@ -138,6 +138,10 @@
           [
             "Geldt het rapport als bewijs?",
             "Dat kunnen we niet toezeggen. FactNote legt gegevens en foto’s vast en vervangt geen juridisch advies en geen deskundigenrapport. De handtekening op het scherm is geen gekwalificeerde elektronische handtekening."
+          ],
+          [
+            "Het rapport is te groot voor mijn e-mail. Wat kan ik doen?",
+            "Open het voltooide rapport en kies ‘Compact’. De app verkleint de foto’s; tekst en handtekeningen blijven gelijk. De opgeslagen versie in volledige kwaliteit verandert niet. De keuze verschijnt bij grote rapporten."
           ]
         ]
       ],
@@ -186,8 +190,8 @@
             "Nee. Vastleggen, ondertekenen en het rapport maken werkt offline. Voor het versturen en voor het kopen van de volledige versie heb je een verbinding nodig."
           ],
           [
-            "Welke talen zijn er?",
-            "Nederlands, Duits, Engels, Spaans, Frans, Portugees, Italiaans, Pools, Turks, Russisch, Indonesisch, Chinees, Japans, Hindi en Arabisch."
+            "In welke talen is FactNote er?",
+            "In 44 talen, dezelfde als deze website. De taal van de pdf kies je los van de taal van de app."
           ]
         ]
       ],
@@ -201,6 +205,10 @@
           [
             "Heb ik voor een teruggave de volledige versie nodig?",
             "Ja. Een teruggave of nacontrole is een nieuw dossier met een eigen rapport. Zonder de volledige versie kun je je eerste dossier wel blijven bekijken, corrigeren en delen."
+          ],
+          [
+            "Kan ik een teruggave eerst uitproberen?",
+            "Ja, met ‘Voorbeeld: teruggave’ op de lege startpagina of onder ‘Instellingen’. De auto in het voorbeeld is verzonnen. Er wordt niets opgeslagen en je gratis dossier blijft vrij."
           ],
           [
             "Geldt de aankoop ook op een nieuwe telefoon?",

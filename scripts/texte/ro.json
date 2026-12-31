@@ -1,0 +1,281 @@
+{
+  "name": "Română",
+  "untertitel": "Locuință, mașină, daune în PDF",
+  "start": {
+    "titel": "FactNote: Proces verbal",
+    "beschreibung": "Documentează o locuință, un vehicul sau o daună punct cu punct, cu fotografii, semnează pe telefon și trimite ca PDF. Fără cont, datele rămân pe dispozitivul tău.",
+    "h1": "Consemnează cum arăta totul la predare",
+    "lead": "Parcurge locuința sau vehiculul cu telefonul, fotografiază ce atrage atenția și cere-le tuturor să semneze. La final ai un raport PDF gata făcut.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Punctul de control Podea în aplicație, marcat cu problemă, cu observație și două fotografii",
+      "seite": "Pagină din raportul PDF cu aceleași fotografii",
+      "unterschrift": "Semnătură cu degetul în aplicație",
+      "bericht": "Raport finalizat în aplicație",
+      "vergleich": "Restituire în aplicație: fisura anterioară, notată astăzi ca neschimbată",
+      "raum": "Punctele de control ale bucătăriei în aplicație, podeaua este marcată cu problemă"
+    },
+    "bilderHinweis": "Imagini din aplicație. Toate numele, locurile și fotografiile sunt inventate.",
+    "wegTitel": "De la verificare la raport",
+    "weg": [
+      [
+        "Fotografiază",
+        "Camerele, punctele de control, contoarele și cheile sunt deja pregătite. Atingi ce este în regulă și fotografiezi ce atrage atenția."
+      ],
+      [
+        "Semnare",
+        "Toți văd raportul înainte să semneze cu degetul. După aceea, această versiune nu se mai schimbă."
+      ],
+      [
+        "Trimite mai departe",
+        "Trimite PDF-ul prin e-mail sau printr-o aplicație de mesagerie. O corectură devine o versiune nouă, iar cea veche se păstrează. Dacă fișierul este prea mare pentru căsuța ta de e-mail, trimite o ediție compactă, cu fotografii mai mici."
+      ]
+    ],
+    "vorlagenTitel": "Trei șabloane, gata de folosit",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Locuință",
+        "Cameră cu cameră, cu indexurile contoarelor și chei. Pentru mutare, eliberarea locuinței și administrare."
+      ],
+      [
+        "fahrzeug",
+        "Vehicul",
+        "Exterior, interior, kilometraj, rezervor sau baterie și accesorii. Pentru închiriere, vânzare și mașini de serviciu."
+      ],
+      [
+        "schaden",
+        "Daună",
+        "Ce se vedea, cine ce spune și ce s-a făcut? Fiecare înregistrare are ora ei și fotografiile ei."
+      ]
+    ],
+    "vergleichTitel": "La restituire vezi atunci și acum",
+    "vergleichText": "Pornește restituirea de la predarea veche. FactNote îți arată la fiecare punct ce s-a notat atunci, inclusiv fotografiile. Lângă fotografia anterioară o poți face imediat pe cea nouă, din același loc. Notezi ce a rămas la fel și ce s-a schimbat, iar raportul le pune față în față.",
+    "kannTitel": "Ce mai include",
+    "kann": [
+      [
+        "Extras pentru reparație",
+        "Meșterul primește doar locurile și fotografiile de care are nevoie, fără semnături."
+      ],
+      [
+        "Sarcini și termene",
+        "Creează sarcini cu persoană de contact și termen și verifică-le mai târziu. Dacă vrei, telefonul îți amintește. Pentru fiecare obiect vezi toate cazurile și ce a mai rămas deschis."
+      ],
+      [
+        "Șabloane proprii",
+        "Salvează camerele și punctele de control de care ai des nevoie ca șablon pentru cazul următor."
+      ],
+      [
+        "Copie de siguranță și blocarea aplicației",
+        "Salvează-ți cazurile într-un fișier criptat cu parola ta și blochează aplicația cu fața, amprenta sau codul dispozitivului."
+      ],
+      [
+        "44 de limbi",
+        "Aplicația și raportul pot avea limbi diferite. Astfel, cealaltă parte primește un raport pe care îl poate citi."
+      ],
+      [
+        "Formulare neutră",
+        "FactNote consemnează ce se vede și cine ce spune. Aplicația nu evaluează cauza, vina sau răspunderea."
+      ]
+    ],
+    "datenTitel": "Cazurile tale rămân pe dispozitivul tău",
+    "datenText": "Fără cont, fără server al nostru, fără reclame, fără urmărire. Nu putem vedea înregistrările tale. Aplicația transmite doar ce trimiți sau salvezi tu.",
+    "datenLink": "Citește politica de confidențialitate",
+    "gruenderTitel": "Cine se află în spate",
+    "mehr": "Întrebări frecvente și contact",
+    "preisZeile": "Primul caz este gratuit. Versiunea completă costă 9,99 € o singură dată, fără abonament.",
+    "preis": {
+      "titel": "Întâi încerci, apoi cumperi o singură dată",
+      "karten": [
+        [
+          "Primul caz",
+          "gratuit",
+          [
+            "De la creare până la PDF-ul semnat",
+            "Cu fotografii, sarcini și corecturi",
+            "Rapoartele finalizate rămân mereu disponibile",
+            "Se socotește abia la primul raport finalizat"
+          ]
+        ],
+        [
+          "Versiunea completă",
+          "9,99 € o singură dată",
+          [
+            "Oricâte alte cazuri",
+            "Restituiri și verificări ulterioare",
+            "Fără abonament"
+          ]
+        ]
+      ],
+      "hinweis": "În alte țări și monede, prețul poate fi diferit. Este valabil prețul pe care ți-l arată magazinul înainte de cumpărare."
+    },
+    "preisOrt": "În alte țări este valabil prețul pe care ți-l arată magazinul acolo."
+  },
+  "support": {
+    "titel": "Asistență FactNote",
+    "beschreibung": "Ajutor pentru FactNote: întrebări frecvente și contact.",
+    "h1": "Asistență",
+    "lead": "Aici găsești răspunsuri la întrebările frecvente. Dacă a ta nu se află printre ele, scrie-ne.",
+    "rolle": "Fondator · Sanus Consult",
+    "motivation": "Vreau ca predările să fie mai simple: să privim împreună starea, să o consemnăm cu fotografii, să semnăm pe loc și să o trimitem ca PDF. Așa, ambele părți pot verifica mai târziu cum a fost. Corectitudine de la bun început.",
+    "email": "E-mail",
+    "telefon": "Telefon",
+    "land": "Germania",
+    "hinweis": "În caz de eroare, ne ajută modelul dispozitivului, versiunea sistemului de operare și o scurtă descriere a momentului în care apare. Te rugăm să nu ne trimiți rapoarte sau fotografii din cazurile tale.",
+    "faqTitel": "Întrebări frecvente",
+    "faq": [
+      [
+        "Raport și semnătură",
+        [
+          [
+            "Mai pot modifica un raport semnat?",
+            "Ediția semnată rămâne așa cum este. Prin „Corectează” creezi o versiune nouă, pe care toți o semnează din nou. Versiunea anterioară o poți deschide în continuare."
+          ],
+          [
+            "Ce se întâmplă dacă cineva nu vrea să semneze?",
+            "Poți încheia raportul oricum. Aplicația îți arată înainte a cui semnătură lipsește."
+          ],
+          [
+            "Raportul are valoare de dovadă?",
+            "Nu putem garanta asta. FactNote consemnează date și fotografii și nu înlocuiește consultanța juridică sau o expertiză. Semnătura pe ecran nu este o semnătură electronică calificată."
+          ],
+          [
+            "Raportul este prea mare pentru e-mailul meu. Ce pot face?",
+            "Deschide raportul finalizat și alege „Compact”. Aplicația micșorează fotografiile, iar textul și semnăturile rămân la fel. Versiunea salvată la calitate maximă nu se schimbă. Opțiunea apare la rapoartele mari."
+          ]
+        ]
+      ],
+      [
+        "Date",
+        [
+          [
+            "Unde se află cazurile mele?",
+            "Pe dispozitivul tău. Nu există cont și nici server de-al nostru. Pe iPhone, copia de rezervă iCloud a dispozitivului poate conține datele aplicației."
+          ],
+          [
+            "Ce se întâmplă dacă îmi pierd telefonul?",
+            "Cu o copie de rezervă îți aduci cazurile pe un dispozitiv nou. Creeaz-o regulat la „Setări” și păstrează fișierul în afara telefonului, de exemplu pe calculator. Fără copie de rezervă, cazurile tale se pot pierde."
+          ],
+          [
+            "Ce se întâmplă dacă uit parola copiei de rezervă?",
+            "Atunci fișierul nu mai poate fi deschis. Aplicația nu salvează parola și nici noi nu o putem reseta. Dacă ai încă cazurile pe telefon, creează o copie de rezervă nouă."
+          ],
+          [
+            "Ce protejează blocarea aplicației?",
+            "Îi împiedică pe alții să deschidă FactNote, chiar dacă telefonul tău este deblocat. Nu îți criptează datele. De aceea protejează-ți și telefonul cu un cod."
+          ],
+          [
+            "Apare locul fotografierii în fotografii?",
+            "În ce partajezi, nu. Raportul, extrasul și selecția de fotografii conțin copii redesenate, fără această informație. Originalul de pe dispozitivul tău o poate conține."
+          ]
+        ]
+      ],
+      [
+        "Aplicație",
+        [
+          [
+            "Pe ce dispozitive funcționează FactNote?",
+            "Pe iPhone și iPad de la iOS 16 și pe dispozitive Android de la Android 8. Cazurile tale nu se sincronizează automat între dispozitive."
+          ],
+          [
+            "Are nevoie și cealaltă persoană de aplicație?",
+            "Nu. Semnează pe telefonul tău și primește raportul ca PDF, de exemplu prin e-mail."
+          ],
+          [
+            "Pot folosi FactNote în scop profesional?",
+            "Da, de exemplu pentru închirieri, administrare de imobile sau închiriere de vehicule. În scop profesional trebuie să respecți și obligațiile privind protecția datelor."
+          ],
+          [
+            "Am nevoie de internet?",
+            "Nu. Consemnarea, semnarea și crearea raportului funcționează offline. Pentru trimitere și pentru cumpărarea versiunii complete ai nevoie de conexiune."
+          ],
+          [
+            "În ce limbi este disponibil FactNote?",
+            "În 44 de limbi, aceleași ca pe acest site. Limba PDF-ului se alege separat de limba aplicației."
+          ]
+        ]
+      ],
+      [
+        "Test gratuit și versiunea completă",
+        [
+          [
+            "Cât costă FactNote?",
+            "Un caz complet este gratuit, de la creare până la PDF-ul semnat. Până la primul raport finalizat poți renunța la ciornă și poți începe din nou. Pentru alte cazuri cumperi o singură dată versiunea completă, nu este abonament. Prețul ți-l arată magazinul înainte de cumpărare. Rapoartele finalizate le poți vedea, corecta și partaja oricând fără achiziție. În Germania costă 9,99 € o singură dată. În alte țări și monede, prețul poate fi diferit. Este valabil prețul pe care ți-l arată magazinul înainte de cumpărare."
+          ],
+          [
+            "Am nevoie de versiunea completă pentru restituire?",
+            "Da. O restituire sau o verificare ulterioară este un caz nou, cu raport propriu. Fără versiunea completă poți însă vedea, corecta și partaja în continuare primul tău caz."
+          ],
+          [
+            "Pot încerca înainte o restituire?",
+            "Da, cu „Exemplu: restituire” pe pagina de start goală sau în „Setări”. Mașina din exemplu este inventată. Nu se salvează nimic, iar cazul tău gratuit rămâne disponibil."
+          ],
+          [
+            "Este valabilă achiziția și pe un telefon nou?",
+            "Da, cu același cont Apple sau Google. De la Apple la Google sau invers nu se poate transfera. Cazurile le aduci pe telefonul nou cu o copie de rezervă. Dacă versiunea completă lipsește acolo, atinge „Restaurează achiziția”."
+          ],
+          [
+            "Îmi pot primi banii înapoi?",
+            "Adresează-te magazinului prin care ai cumpărat. Dacă nu reușești acolo, scrie-ne. După o rambursare, versiunea completă poate fi blocată din nou, dar cazurile existente rămân utilizabile. Drepturile tale la cumpărare se găsesc în termenii de utilizare."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Ajutor pentru",
+      "kauf": "Cumpărare",
+      "sicherung": "Copie de siguranță",
+      "kontakt": "Contact"
+    }
+  },
+  "ort": "ro_RO",
+  "zumInhalt": "Mergi la conținut",
+  "sprache": "Limbă",
+  "menue": "Pagini",
+  "nav": {
+    "start": "Acasă",
+    "support": "Asistență",
+    "datenschutz": "Confidențialitate",
+    "impressum": "Furnizor",
+    "nutzung": "Condiții"
+  },
+  "datenschutz": {
+    "titel": "Politica de confidențialitate FactNote",
+    "beschreibung": "Politica de confidențialitate pentru aplicația FactNote și acest site.",
+    "h1": "Politica de confidențialitate",
+    "lead": "Este valabilă pentru aplicația FactNote și pentru acest site."
+  },
+  "impressum": {
+    "titel": "Date despre furnizorul FactNote",
+    "beschreibung": "Date despre furnizorul aplicației FactNote și al acestui site.",
+    "h1": "Date despre furnizor",
+    "lead": "Sunt valabile pentru aplicația FactNote și pentru acest site."
+  },
+  "webDatenschutz": {
+    "titel": "Acest site",
+    "absaetze": [
+      "Site-ul este găzduit pe GitHub Pages, un serviciu al GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Când deschizi o pagină, GitHub prelucrează în jurnale datele necesare din punct de vedere tehnic, printre care adresa ta IP, ora, pagina deschisă, browserul și sistemul de operare.",
+      "Acest lucru este necesar pentru a afișa site-ul și a-l menține în siguranță. Temeiul juridic este interesul nostru legitim în acest sens (art. 6 alin. (1) lit. f) GDPR). Nu avem influență asupra volumului jurnalelor și a duratei de păstrare. Datele pot fi transferate în SUA. Detalii găsești în declarația de confidențialitate GitHub (docs.github.com/site-policy). GitHub este certificat conform EU-US Data Privacy Framework, pentru care există o decizie privind caracterul adecvat a Comisiei Europene (art. 45 din RGPD).",
+      "Site-ul nu folosește cookie-uri, nu măsoară vizitele și nu încarcă fonturi, imagini sau scripturi de la alți furnizori. Abia când atingi un link către alt site se aplică regulile acelui site."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Linkuri",
+    "absaetze": [
+      "Acest site conține linkuri către pagini ale altor furnizori. Acești furnizori răspund de conținutul lor. Când am pus linkurile, nu se vedeau încălcări ale legii. Dacă aflăm de vreuna, eliminăm linkul."
+    ]
+  },
+  "fehlt": {
+    "titel": "Pagina nu a fost găsită",
+    "text": "Această pagină nu există (sau nu mai există).",
+    "link": "La pagina de pornire"
+  },
+  "storeApple": "Descarcă FactNote din App Store",
+  "storeGoogle": "Descarcă FactNote de pe Google Play",
+  "nutzung": {
+    "titel": "FactNote: Termeni de utilizare",
+    "beschreibung": "FactNote: Termeni de utilizare.",
+    "h1": "Termeni de utilizare",
+    "lead": "Se aplică aplicației FactNote."
+  }
+}

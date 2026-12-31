@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Údaje podle § 5 DDG (německý zákon o digitálních službách)",
+      "absaetze": [
+        "{firma}\nMajitel: {inhaber}\n{strasse}\n{ort}\nNěmecko"
+      ]
+    },
+    {
+      "titel": "Kontakt",
+      "absaetze": [
+        "Telefon: {telefon}\nE-mail: {email}"
+      ]
+    },
+    {
+      "titel": "DPH",
+      "absaetze": [
+        "Identifikační číslo pro DPH podle § 27 a německého zákona o DPH: {ustId}"
+      ]
+    },
+    {
+      "titel": "Odpovědnost za obsah podle § 18 odst. 2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Řešení spotřebitelských sporů",
+      "absaetze": [
+        "Nejsme povinni účastnit se řízení před subjektem pro řešení spotřebitelských sporů a neúčastníme se jich."
+      ]
+    },
+    {
+      "titel": "Co aplikace nedělá",
+      "absaetze": [
+        "{app} zaznamenává, co zapíšete a vyfotíte. Aplikace vaše údaje neověřuje a nehodnotí škodu, příčinu ani odpovědnost. Nenahrazuje právní poradenství ani znalecký posudek. Zda bude zpráva uznána jako důkaz, slíbit nemůžeme.",
+        "Za co odpovídáme, je uvedeno v podmínkách užívání."
+      ]
+    },
+    {
+      "titel": "Autorské právo",
+      "absaetze": [
+        "Texty, obrázky a části programu jsou chráněny autorským právem. Kdo je chce užívat nad rámec toho, co dovoluje zákon, potřebuje náš souhlas. Pro dodané součásti třetích stran platí jejich licence.",
+        "K vašim zprávám a fotografiím nezískáváme žádná práva. Při předávání dbejte na práva jiných, například k fotografiím a osobním údajům."
+      ]
+    },
+    {
+      "titel": "Stav",
+      "absaetze": [
+        "Prosinec 2026. Pokud se jazykové verze liší, platí německá verze, nestanoví-li kogentní právní předpisy jinak."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Stručně",
+      "absaetze": [
+        "{app} ukládá vaše případy, fotografie a zprávy ve vašem zařízení. Neexistuje žádný účet ani náš server. Vaše záznamy nevidíme.",
+        "Aplikace předává jen to, co sami sdílíte nebo zálohujete. Neobsahuje reklamu ani analytické služby."
+      ]
+    },
+    {
+      "titel": "Správce údajů",
+      "absaetze": [
+        "{firma}\nMajitel: {inhaber}\n{strasse}\n{ort}\nNěmecko\nTelefon: {telefon}\nE-mail: {email}",
+        "Odpovídáme za zpracování, které sami provádíme, například když nám napíšete e-mail. Záznamy v aplikaci máte jen vy."
+      ]
+    },
+    {
+      "titel": "Jaké údaje jsou v aplikaci",
+      "absaetze": [
+        "Aplikace ukládá to, co zapíšete, pořídíte nebo vyberete. Navíc přiděluje čísla případů a zaznamenává, kdy bylo něco vytvořeno, změněno nebo podepsáno.",
+        "Případy: místo nebo vozidlo, datum, kontrolní body, stavy měřidel, klíče, pozorování, štítky a úkoly s kontaktní osobou, termínem a připomínkou. Stránka „Termíny“ ukazuje jen to, co už je ve vašich případech.",
+        "Zúčastnění: jméno, role, vyjádření a podpis s časem.",
+        "Fotografie s popiskem a časem pořízení a hotové zprávy. Dále vaše vlastní šablony a nastavení, například jazyk, vzhled a formát papíru. K tomu poznámka, zda je váš případ zdarma využitý a zda je plná verze koupena. Rozepsaný záznam si aplikace pamatuje, dokud ho neuložíte nebo nezahodíte."
+      ]
+    },
+    {
+      "titel": "Uložení v zařízení",
+      "absaetze": [
+        "Vše je v chráněném úložišti aplikace. Aplikace z toho nic nepřenáší nám ani třetím stranám a funguje bez internetu. Přístup k tomuto úložišti je nutný, aby aplikace dělala to, co od ní chcete (§ 25 odst. 2 č. 2 německého zákona TDDDG).",
+        "Na iPhonu může záloha zařízení na iCloudu obsahovat data aplikace. Zda je zapnutá, určujete v nastavení zařízení a platí pro ni podmínky společnosti Apple. Na Androidu je aplikace ze zálohování do účtu Google vyňata.",
+        "V části „Nastavení“ můžete své případy s fotografiemi a zprávami a své vlastní šablony zálohovat do souboru a obnovit je z něj. Vaše nastavení a poškozené případy v něm nejsou. Soubor nedostáváme my, ale aplikace nebo místo, které vyberete. Obsahuje i původní fotografie včetně místa pořízení, pokud je v nich uvedeno.",
+        "Soubor je zašifrován vaším heslem. Aplikace je neukládá a my je neznáme. Pokud je zapomenete, soubor už nelze otevřít, ani námi. Bez použitelné zálohy můžete se zařízením přijít i o své případy.",
+        "Aplikaci můžete v nastavení zamknout pomocí Face ID, Touch ID, otisku prstu nebo kódu zařízení. Ověření provádí operační systém. Aplikace se dozví jen to, zda bylo úspěšné. Zámek brání ostatním aplikaci otevřít. Vaše data nešifruje. Pokud vaše zařízení už nemá kód, zůstane aplikace zavřená, dokud ho znovu nenastavíte. Vaše případy zůstanou zachovány."
+      ]
+    },
+    {
+      "titel": "Podpisy",
+      "absaetze": [
+        "Podpisy se ukládají jako nakreslené čáry, aby se zobrazily ve zprávě. Tlak a rychlost psaní aplikace nezaznamenává. Podpisy neporovnává a nikoho podle nich nerozpoznává. Každý patří právě k jedné verzi zprávy."
+      ]
+    },
+    {
+      "titel": "Fotoaparát a fotografie",
+      "absaetze": [
+        "Fotografie se do aplikace dostane, jen když ji sami pořídíte nebo vyberete. Aplikace vaše fotografie neprohledává.",
+        "Aplikace uchovává originál. Ten může obsahovat místo pořízení a údaje o fotoaparátu, pokud je tam vaše zařízení zapisuje. Pro zobrazení, zprávu a sdílení používá aplikace nově vykreslené kopie bez těchto údajů. Z originálu čte jen čas pořízení.",
+        "Když smažete fotografii, aplikace smaže i originál a kopie. Soubory zmizí o chvíli později, abyste mohli smazání hned vzít zpět. Patří-li fotografie k uzavřené zprávě, zůstane pro ni uložena, dokud nesmažete případ. Pokud jste z případu vytvořili vrácení nebo následnou kontrolu, ty si převzaté údaje a fotografie ponechají. Obrázků ve vaší sbírce fotografií se to netýká."
+      ]
+    },
+    {
+      "titel": "Údaje o jiných lidech",
+      "absaetze": [
+        "V případu mohou být údaje o jiných lidech, například jména, vyjádření, podpisy a fotografie jejich bytu nebo vozidla. Zapisujte jen to, co je pro případ nutné. O těchto údajích rozhodujete vy, ne my.",
+        "Používáte-li aplikaci v práci, jste podle GDPR správcem vy nebo vaše firma. Patří k tomu informovat zúčastněné a naplňovat jejich práva.",
+        "Nefotografujte nikoho bez souhlasu ani nic důvěrného, co k případu nepatří."
+      ]
+    },
+    {
+      "titel": "Když něco sdílíte",
+      "absaetze": [
+        "Při sdílení předá aplikace zprávu, výpis nebo fotografie aplikaci, kterou vyberete, například e-mailovému programu. Od té chvíle platí podmínky tohoto poskytovatele a příjemce.",
+        "Úplná zpráva obsahuje jména, vyjádření a podpisy. Výpis pro opravu a výběr fotografií obsahují jen to, co pro ně uvolníte. Zpráva o úkolech obsahuje jména z kontaktních polí a adresu, jen když je zapnete. Co jste napsali do popisů a poznámek, v ní je.",
+        "Pro sdílení ukládá aplikace kopii do své mezipaměti. Při dalším sdílení se nahradí. Je-li starší než jeden den, aplikace ji při příštím spuštění smaže. Odstraní ji i „Smazat všechna data“."
+      ]
+    },
+    {
+      "titel": "Oprávnění a oznámení",
+      "absaetze": [
+        "Fotoaparát a fotografie používá aplikace, jen když přidáváte fotografii. K poloze, mikrofonu a kontaktům nepřistupuje.",
+        "O povolení oznámení aplikace požádá, až když zapnete připomínku. Vaše zařízení je plánuje samo, bez serveru. V oznámení je jen to, že nastal termín úkolu."
+      ]
+    },
+    {
+      "titel": "Bez reklam, bez sledování",
+      "absaetze": [
+        "Aplikace neobsahuje reklamy, analytické služby ani identifikátory, podle kterých by vás bylo možné poznat. Nevytváříme profily a nečiníme automatizovaná rozhodnutí."
+      ]
+    },
+    {
+      "titel": "App Store a Google Play",
+      "absaetze": [
+        "Aplikaci získáte přes App Store od Applu nebo přes Google Play. Při stažení, platbě a aktualizaci zpracovává příslušný provozovatel údaje, například váš účet, platební údaje a čas. Odpovídá za to sám. Platí zásady ochrany osobních údajů společností Apple (apple.com/legal/privacy) a Google (policies.google.com/privacy).",
+        "Plnou verzi kupujete v aplikaci přes Apple nebo Google. Při spuštění, při nákupu a při obnovení nákupu se aplikace ptá obchodu, zda je koupena. Dokud běží, přijímá od obchodu také zprávy o tom, například když platba projde nebo je vrácena. V zařízení si pamatuje jen ano nebo ne a zda je případ zdarma využitý. Vaše jméno ani platební údaje při tom nedostáváme a vaše záznamy obchodu neodcházejí. Bez internetu platí poslední odpověď. Dotaz je nutný, abyste mohli používat to, co jste koupili (§ 25 odst. 2 č. 2 německého zákona TDDDG, čl. 6 odst. 1 písm. b) GDPR).",
+        "Od Applu a Googlu dostáváme přehledy o tom, kolikrát byla aplikace stažena, koupena nebo za ni byly vráceny peníze, například podle země a období. Vaše jméno v nich neuvádějí. Napíšete-li hodnocení, vidíme je se jménem, pod kterým ho zveřejníte, a můžeme odpovědět. Právním základem je náš oprávněný zájem aplikaci vyúčtovat a zlepšovat (čl. 6 odst. 1 písm. f) GDPR), u zákonných povinností vést záznamy čl. 6 odst. 1 písm. c) GDPR.",
+        "Po nějaké době vás aplikace může požádat o hodnocení. Okno pochází od Applu nebo Googlu. Aplikace se nedozví, zda jste hodnotili. Pamatuje si jen v zařízení, kdy se ptala.",
+        "Pokud jste ve svém zařízení povolili sdílení diagnostických údajů s vývojáři aplikací, Apple a Google nám poskytují hlášení o pádech. Obsahují technické údaje, jako je model zařízení a verze operačního systému, ale žádné případy. Právním základem je náš oprávněný zájem na bezchybné aplikaci (čl. 6 odst. 1 písm. f) GDPR). Kdykoli to můžete vypnout v nastavení zařízení."
+      ]
+    },
+    {
+      "titel": "Když nám napíšete nebo zavoláte",
+      "absaetze": [
+        "Když nám napíšete nebo zavoláte, zpracujeme vaše kontaktní údaje a váš dotaz, abychom vám odpověděli. Právním základem je čl. 6 odst. 1 písm. b) GDPR, jde-li o smlouvu s vámi, jinak čl. 6 odst. 1 písm. f) GDPR. Naším oprávněným zájmem je odpovídat na dotazy a zlepšovat aplikaci. Nemusíte nám nic sdělovat, bez kontaktních údajů vám ale nemůžeme odpovědět.",
+        "Zpětná vazba v nastavení otevře váš e-mailový program s naší adresou. Předem je vyplněna jen verze aplikace, systém vašeho zařízení a jazyk. Před odesláním to vidíte a můžete smazat. Případy a fotografie tam nejsou.",
+        "Naše schránka je u Googlu (Gmail). Údaje při tom mohou být předány do USA. Google je certifikován podle rámce EU–USA pro ochranu údajů (EU-US Data Privacy Framework). Existuje k němu rozhodnutí Evropské komise o odpovídající ochraně (čl. 45 GDPR). Podrobnosti jsou v zásadách ochrany soukromí společnosti Google (policies.google.com/privacy).",
+        "Zprávy mažeme, jakmile je už nepotřebujeme a nebrání tomu zákonná lhůta pro uchování. Neposílejte nám prosím zprávy ani fotografie ze svých případů."
+      ]
+    },
+    {
+      "titel": "Jak dlouho údaje zůstávají",
+      "absaetze": [
+        "Vaše záznamy zůstávají v zařízení, dokud je nebo celé případy nesmažete. „Smazat všechna data“ v nastavení odstraní vše najednou. Zachová se jen poznámka, že je váš případ zdarma využitý. Uzavřené zprávy zůstávají, dokud nesmažete případ. Odeberete-li aplikaci, vaše zařízení smaže i její data. Na iPhonu z nich zůstane jen poznámka, že je váš případ zdarma využitý. Je v klíčence zařízení a může smazání aplikace přetrvat. Neobsahuje žádné údaje o vás ani vašich případech a přes aplikaci zařízení neopouští. Na Androidu je stejná poznámka u služeb Google Play ve vašem zařízení. Smazání aplikace přetrvá, jen pokud tam máte zapnuté zálohování Google. Aplikace nedovoluje zálohovat ji do cloudu.",
+        "Netýká se to souborů, které jste sdíleli nebo zálohovali, ani záloh zařízení."
+      ]
+    },
+    {
+      "titel": "Vaše práva",
+      "absaetze": [
+        "Máte právo na přístup (čl. 15 GDPR), opravu (čl. 16), výmaz (čl. 17), omezení zpracování (čl. 18) a přenositelnost údajů (čl. 20).",
+        "Své záznamy v aplikaci prohlížíte, měníte a mažete sami ve svém zařízení. My je nemáme. Jste-li uvedeni ve zprávě jiné osoby, obraťte se na ni. Pro vše ostatní stačí neformální zpráva na {email}."
+      ]
+    },
+    {
+      "titel": "Právo vznést námitku",
+      "absaetze": [
+        "Pokud zpracováváme údaje na základě oprávněného zájmu (čl. 6 odst. 1 písm. f) GDPR), můžete proti tomu kdykoli vznést námitku z důvodů týkajících se vaší konkrétní situace (čl. 21 GDPR). Stačí jednoduchá zpráva na {email}."
+      ]
+    },
+    {
+      "titel": "Právo podat stížnost",
+      "absaetze": [
+        "Můžete podat stížnost u dozorového úřadu pro ochranu osobních údajů, například tam, kde bydlíte nebo pracujete. Pro nás je příslušný zemský pověřenec pro ochranu osobních údajů a svobodu informací spolkové země Porýní-Falc v Německu."
+      ]
+    },
+    {
+      "titel": "Změny",
+      "absaetze": [
+        "Toto prohlášení upravíme, když se změní aplikace nebo právní situace. Aktuální znění najdete zde.",
+        "Stav: prosinec 2026. Pokud se jazykové verze liší, platí německá verze, nestanoví-li kogentní právní předpisy jinak."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "O co jde",
+      "absaetze": [
+        "Tyto podmínky platí mezi vámi a námi pro aplikaci {app}, ať ji používáte soukromě nebo v práci.",
+        "{firma}\nMajitel: {inhaber}\n{strasse}\n{ort}\nNěmecko\nTelefon: {telefon}\nE-mail: {email}",
+        "Jako spotřebitel si zachováváte všechna práva, která vám zákon závazně dává. Nic v těchto podmínkách je neomezuje.",
+        "Nejste-li ještě plnoletí, potřebujete k nákupu souhlas rodičů nebo zákonných zástupců."
+      ]
+    },
+    {
+      "titel": "Co aplikace dělá",
+      "absaetze": [
+        "S aplikací {app} zaznamenáváte předání a škody s údaji, fotografiemi a podpisy a předáváte je jako PDF. Můžete porovnávat dřívější stavy, vytvářet úkoly a nechat si je připomínat.",
+        "Vše je ve vašem zařízení. Neexistuje žádný účet ani náš server. K práci internet nepotřebujete, ke stažení aplikace, k nákupu plné verze a k odesílání ano."
+      ]
+    },
+    {
+      "titel": "Co aplikace nedělá",
+      "absaetze": [
+        "Aplikace neověřuje, zda údaje souhlasí. Nehodnotí škodu, příčinu, vinu, náklady ani odpovědnost. Nenahrazuje právní poradenství ani znalecký posudek.",
+        "Zda zprávu uzná soud, pojišťovna nebo druhá strana, rozhodují ony samy. Slíbit to nemůžeme.",
+        "Podpis na obrazovce není kvalifikovaný elektronický podpis. Vyžaduje-li zákon písemnou formu, nestačí. Aplikace také neověřuje, kdo podepisuje.",
+        "Časy pocházejí z vašeho zařízení nebo ze souboru obrázku. Jsou-li tam nesprávné, jsou nesprávné i ve zprávě.",
+        "Připomínky jsou pomůcka. Vaše zařízení je může zpozdit nebo potlačit. U důležitých lhůt se nespoléhejte jen na ně.",
+        "Zpráva je k dispozici ve více jazycích. Přeloženy jsou jen pevné texty aplikace, ne to, co sami zapíšete."
+      ]
+    },
+    {
+      "titel": "Co děláte vy",
+      "absaetze": [
+        "Vy rozhodujete, co je v případu uvedeno. Zkontrolujte údaje, než zprávu necháte podepsat, uzavřete ji nebo předáte.",
+        "Ukažte zprávu všem, než podepíší. Každá osoba podepisuje sama a dobrovolně.",
+        "O jiných zapisujte jen to, co je pro případ nutné, a dbejte na jejich práva, například při fotografování a předávání. Používáte-li aplikaci v práci, musíte plnit také povinnosti podle předpisů o ochraně osobních údajů.",
+        "Nepoužívejte aplikaci k tomu, abyste jiné klamali, například nepravdivými údaji nebo cizími podpisy."
+      ]
+    },
+    {
+      "titel": "Zálohování vašich dat",
+      "absaetze": [
+        "Nemáme žádnou kopii vašich případů a nemůžeme je obnovit. Pokud zařízení ztratíte, poškodí se nebo aplikaci odeberete, mohou být pryč.",
+        "Proto pravidelně vytvářejte zálohu v části „Nastavení“ a uchovávejte ji mimo své zařízení. Zkontrolujte, zda tam soubor dorazil. Bez hesla jej nelze otevřít, ani námi.",
+        "Zámek aplikace brání ostatním aplikaci otevřít. Vaše data nešifruje. Chraňte proto své zařízení kódem."
+      ]
+    },
+    {
+      "titel": "Co smíte s aplikací dělat",
+      "absaetze": [
+        "Aplikaci smíte používat po celém světě a bez časového omezení, soukromě i v práci, na všech zařízeních, na kterých to váš obchod dovoluje. Toto právo není výhradní, dáváme je tedy i jiným.",
+        "Aplikaci nesmíte prodávat, pronajímat ani předávat pozměněnou. Co vám dovoluje zákon, zůstává dovoleno. Pro dodané součásti třetích stran platí jejich licence.",
+        "K vašim zprávám a fotografiím nezískáváme žádná práva. Můžete je používat dál, i když aplikaci už nepoužíváte."
+      ]
+    },
+    {
+      "titel": "Cena, nákup a odstoupení",
+      "absaetze": [
+        "Jeden úplný případ můžete vyzkoušet zdarma, od vytvoření až po podepsané PDF. Patří k němu jeho úkoly a opravy jako nová verze. Koncept smíte zahodit a začít znovu. Případ zdarma je využitý, teprve když uzavřete první zprávu a ta je uložena. Smažete-li případ potom, zůstává využitý.",
+        "Pro každý další případ potřebujete plnou verzi. Platí to i pro vrácení nebo následnou kontrolu, protože to je nový případ s vlastní zprávou. Koupíte ji v aplikaci jednou, není to předplatné. Cenu vám ukáže obchod, než nakoupíte. Platbu a fakturu zajišťuje Apple nebo Google.",
+        "Co už existuje, můžete vždy bez nákupu prohlížet, upravovat, sdílet, zálohovat, obnovovat a mazat. Je-li případ zdarma využitý, potřebujete plnou verzi i k uzavření dalšího konceptu, například ze zálohy. Hotovou zprávu můžete vždy opravit.",
+        "Na novém zařízení platí nákup se stejným účtem obchodu. Mezi Applem a Googlem jej převést nelze. Dostanete-li peníze zpět, plná verze se může opět zamknout. Vaše stávající případy zůstanou použitelné.",
+        "Kupujete-li jako spotřebitel v EU, můžete od nákupu v zásadě do 14 dnů odstoupit bez udání důvodu. Toto právo může zaniknout dříve, pokud výslovně souhlasíte s okamžitým stažením a potvrdíte, že je tím ztrácíte. Zda tomu tak u vašeho nákupu je, vám ukáže obchod.",
+        "Od nákupu odstoupíte tam, kde jste nakoupili: u Applu v historii nákupů svého účtu, u Googlu přes nápovědu Google Play. Tam také požádáte o vrácení peněz. Pokud neuspějete, napište nám."
+      ]
+    },
+    {
+      "titel": "Když něco nefunguje",
+      "absaetze": [
+        "Napište nám, co se stalo, na jakém zařízení a v jaké verzi. Postaráme se o to.",
+        "Má-li koupená plná verze vadu, náleží vám jako spotřebiteli zákonná práva: Nejprve vadu bezplatně a v přiměřené době odstraníme. Pokud se to nepodaří, můžete podle zákona žádat slevu z ceny nebo smlouvu ukončit a dostat peníze zpět. Vedle toho může vzniknout nárok na náhradu škody, pro ten platí část „Za co odpovídáme“.",
+        "Tato práva se zpravidla promlčují nejdříve dva roky poté, co jste plnou verzi dostali. Projeví-li se vada v prvním roce, zpravidla se předpokládá, že existovala od začátku.",
+        "Našli jste bezpečnostní chybu? Nahlaste nám ji prosím ihned na {email}."
+      ]
+    },
+    {
+      "titel": "Aktualizace a změny aplikace",
+      "absaetze": [
+        "Aktualizace, i bezpečnostní, dostáváte přes obchod. Instalujte je brzy. Za vady, které vzniknou jen proto, že chybí nabízená aktualizace, za podmínek stanovených zákonem neodpovídáme.",
+        "Nové verze mohou měnit funkce, například kvůli bezpečnosti, novým operačním systémům, novým zákonům nebo lepšímu ovládání. Náklady vám tím nevznikají. Zhorší-li změna aplikaci pro vás citelně, platí vaše zákonná práva."
+      ]
+    },
+    {
+      "titel": "Když vy nebo my skončíme",
+      "absaetze": [
+        "Aplikaci můžete kdykoli odebrat. Předtím sdílejte zprávy, které ještě potřebujete, nebo vytvořte zálohu. O koupenou plnou verzi tím nepřijdete.",
+        "Pokud aplikaci jednou přestaneme nabízet, ve vašem zařízení nic nesmažeme. Můžete ji používat, dokud tam funguje. Nové operační systémy to mohou ukončit. Důležité zprávy proto včas sdílejte jako PDF. Vaše zákonná práva zůstávají."
+      ]
+    },
+    {
+      "titel": "Za co odpovídáme",
+      "absaetze": [
+        "Neomezeně odpovídáme za škody, které způsobíme úmyslně nebo hrubou nedbalostí, a za újmu na životě, těle nebo zdraví. Totéž platí podle německého zákona o odpovědnosti za výrobek (Produkthaftungsgesetz), pokud vadu lstivě zamlčíme a v rozsahu, v jakém poskytneme záruku.",
+        "Při prosté nedbalosti jinak odpovídáme, jen když porušíme podstatnou smluvní povinnost. To je povinnost, bez jejíhož splnění byste aplikaci nemohli používat podle dohody a na kterou se proto smíte spolehnout. V takovém případě nahradíme škodu, která je u takové smlouvy typická a předvídatelná. Nad tento rámec při prosté nedbalosti neodpovídáme.",
+        "Ztratí-li se v případě podle předchozího odstavce data, je zpravidla typickou škodou vynaložené úsilí na jejich obnovení z aktuální zálohy.",
+        "To vše platí i tehdy, když za nás někdo jedná, a pro jeho vlastní odpovědnost. Kdo má co prokázat, se tím nemění.",
+        "Odstranění vady, sleva z ceny, ukončení smlouvy a vaše právo na odstoupení nejsou těmito omezeními dotčeny."
+      ]
+    },
+    {
+      "titel": "Když aplikaci stáhnete od Applu",
+      "absaetze": [
+        "Tato smlouva je mezi vámi a námi, ne se společností Apple. Za aplikaci, její obsah, údržbu a pomoc odpovídáme my. Apple v tom nemá žádné povinnosti.",
+        "Aplikaci smíte používat na zařízeních Apple, která vám patří nebo o nichž rozhodujete, tak jak to dovolují pravidla užívání společnosti Apple, i přes Rodinné sdílení. Právo je nepřenosné.",
+        "Nesplní-li aplikace některý příslib, můžete se obrátit na Apple. Apple pak vrátí zaplacenou kupní cenu. Další povinnosti přitom Apple nemá, pokud to zákon připouští.",
+        "Nároky kvůli aplikaci uplatňujete u nás, například z odpovědnosti za výrobek, ochrany spotřebitele, ochrany údajů nebo porušení práv jiných.",
+        "Potvrzujete, že nejste v zemi, na kterou USA uvalily embargo nebo kterou označují za podporovatele terorismu, a že nejste na žádném sankčním seznamu USA.",
+        "Při užívání dbejte i na smlouvy s jinými, například se svým mobilním operátorem. Apple a jeho dceřiné společnosti smějí tyto podmínky vůči vám samy vymáhat."
+      ]
+    },
+    {
+      "titel": "Když aplikaci stáhnete z Google Play",
+      "absaetze": [
+        "Pro stažení a nákup platí navíc podmínky užívání Google Play. V EU je prodávajícím Google. Za aplikaci, její obsah a pomoc s ní jsme tu my.",
+        "Mají-li pravidla Google Play o vašem právu na užívání přednost před těmito podmínkami, platí ona."
+      ]
+    },
+    {
+      "titel": "Právo a spory",
+      "absaetze": [
+        "Platí německé právo. Bydlíte-li v jiné zemi, zachováváte si navíc ochranu, kterou vám dávají tamní závazné předpisy na ochranu spotřebitele.",
+        "Máte-li problém, napište prosím nejprve nám. Řízení před subjektem mimosoudního řešení spotřebitelských sporů se neúčastníme a nejsme k tomu povinni. Cesta k soudu vám zůstává otevřená."
+      ]
+    },
+    {
+      "titel": "Změny těchto podmínek",
+      "absaetze": [
+        "Pro vás platí znění, se kterým jste souhlasili. Nové platí, jen když s ním souhlasíte.",
+        "Je-li zde některá věta neplatná, platí na jejím místě zákon. Zbytek zůstává v platnosti.",
+        "Stav: prosinec 2026. Pokud se jazykové verze liší, platí německá verze, nestanoví-li kogentní právní předpisy jinak."
+      ]
+    }
+  ]
+}

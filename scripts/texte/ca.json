@@ -1,0 +1,281 @@
+{
+  "name": "Català",
+  "untertitel": "Habitatge, cotxe i danys, PDF",
+  "start": {
+    "titel": "FactNote: Acta de lliurament",
+    "beschreibung": "Documenta un habitatge, un vehicle o un dany punt per punt amb fotos, signa al mòbil i comparteix-ho en PDF. Sense compte, les dades es queden al teu dispositiu.",
+    "h1": "Deixa constància de com estava tot en el lliurament",
+    "lead": "Recorre l’habitatge o el vehicle amb el mòbil, fotografia el que et cridi l’atenció i fes signar tothom. Al final tens un informe en PDF acabat.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Punt de control «Terra» a l’aplicació, marcat amb incidència, amb una observació i dues fotos",
+      "seite": "Pàgina de l’informe en PDF amb les mateixes fotos",
+      "unterschrift": "Signatura amb el dit a l’aplicació",
+      "bericht": "Informe acabat a l’aplicació",
+      "vergleich": "Devolució a l’aplicació: l’esquerda anterior, anotada avui com a sense canvis",
+      "raum": "Punts de control de la cuina a l’aplicació, el terra està marcat amb incidència"
+    },
+    "bilderHinweis": "Imatges de l’aplicació. Tots els noms, llocs i fotos són inventats.",
+    "wegTitel": "Del recorregut a l’informe",
+    "weg": [
+      [
+        "Fes una foto",
+        "Les estances, els punts de control, els comptadors i les claus ja hi són. Toques el que està bé i fotografies el que et crida l’atenció."
+      ],
+      [
+        "Signar",
+        "Tothom veu l’informe abans de signar amb el dit. Després, aquesta versió ja no canvia."
+      ],
+      [
+        "Enviar",
+        "Comparteix el PDF per correu electrònic o missatgeria. Una correcció es converteix en una versió nova i l’antiga es conserva. Si el fitxer és massa gran per a la teva bústia, comparteix una edició compacta amb fotos més petites."
+      ]
+    ],
+    "vorlagenTitel": "Tres plantilles, a punt per començar",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Habitatge",
+        "Estança per estança, amb lectures de comptadors i claus. Per a entrades, sortides i administració de finques."
+      ],
+      [
+        "fahrzeug",
+        "Vehicle",
+        "Exterior, interior, quilometratge, dipòsit o bateria i accessoris. Per a lloguer, venda i cotxes d’empresa."
+      ],
+      [
+        "schaden",
+        "Dany",
+        "Què s’hi veia, qui diu què i què s’ha fet? Cada entrada amb la seva hora i les seves fotos."
+      ]
+    ],
+    "vergleichTitel": "En la devolució veus l’abans i l’ara",
+    "vergleichText": "Inicia la devolució des del lliurament anterior. FactNote et mostra per a cada punt què s’hi havia anotat, també les fotos. Al costat de la foto anterior pots fer de seguida la nova del mateix lloc. Anotes què continua igual i què ha canviat, i l’informe ho posa tot de costat.",
+    "kannTitel": "Què més hi ha",
+    "kann": [
+      [
+        "Extracte per a la reparació",
+        "Dones a l’empresa de reparacions només els punts i les fotos que necessita, sense signatures."
+      ],
+      [
+        "Tasques i terminis",
+        "Crea tasques amb persona de contacte i termini i fes una revisió més endavant. Si vols, el mòbil t’ho recorda. Per a cada objecte veus tots els casos i què queda pendent."
+      ],
+      [
+        "Plantilles pròpies",
+        "Desa les estances i els punts de control que fas servir sovint com a plantilla per al cas següent."
+      ],
+      [
+        "Còpia de seguretat i bloqueig de l’app",
+        "Desa els teus casos en un fitxer xifrat amb la teva contrasenya i bloqueja l’aplicació amb la cara, l’empremta o el codi del dispositiu."
+      ],
+      [
+        "44 idiomes",
+        "L’aplicació i l’informe poden tenir idiomes diferents. Així l’altra part rep un informe que pot llegir."
+      ],
+      [
+        "Redacció neutral",
+        "FactNote recull què s’hi veu i qui diu què. L’aplicació no valora la causa, la culpa ni la responsabilitat."
+      ]
+    ],
+    "datenTitel": "Els teus casos es queden al teu dispositiu",
+    "datenText": "Sense compte, sense servidor nostre, sense publicitat, sense seguiment. No podem veure les teves anotacions. L’aplicació només transmet el que tu comparteixes o deses en una còpia.",
+    "datenLink": "Llegeix la política de privadesa",
+    "gruenderTitel": "Qui hi ha al darrere",
+    "mehr": "Preguntes freqüents i contacte",
+    "preisZeile": "El primer cas és gratuït. Versió completa: pagament únic de 9,99 €, sense subscripció.",
+    "preis": {
+      "titel": "Primer prova-ho, després compra-ho una sola vegada",
+      "karten": [
+        [
+          "Primer cas",
+          "gratuït",
+          [
+            "Des de la creació fins al PDF signat",
+            "Amb fotos, tasques i correccions",
+            "Els informes acabats sempre es poden fer servir",
+            "Només compta amb el primer informe acabat"
+          ]
+        ],
+        [
+          "Versió completa",
+          "9,99 €, pagament únic",
+          [
+            "Tants casos més com vulguis",
+            "Devolucions i revisions posteriors",
+            "Sense subscripció"
+          ]
+        ]
+      ],
+      "hinweis": "En altres països i monedes el preu pot ser diferent. Val el preu que la botiga et mostra abans de comprar."
+    },
+    "preisOrt": "En altres països val el preu que t’hi mostra la botiga."
+  },
+  "support": {
+    "titel": "Ajuda per a FactNote",
+    "beschreibung": "Ajuda de FactNote: preguntes freqüents i contacte.",
+    "h1": "Ajuda",
+    "lead": "Aquí trobaràs respostes a preguntes freqüents. Si no hi és la teva, escriu-nos.",
+    "rolle": "Fundador · Sanus Consult",
+    "motivation": "Vull fer més senzills els lliuraments: mirar junts l’estat, recollir-lo amb fotos, signar allà mateix i compartir-lo en PDF. Així totes dues parts poden consultar més endavant com estava. Joc net des del principi.",
+    "email": "Correu electrònic",
+    "telefon": "Telèfon",
+    "land": "Alemanya",
+    "hinweis": "Si hi ha un error, ens ajuda saber el model del dispositiu, la versió del sistema operatiu i una breu descripció de quan passa. No ens enviïs informes ni fotos dels teus casos.",
+    "faqTitel": "Preguntes freqüents",
+    "faq": [
+      [
+        "Informe i signatura",
+        [
+          [
+            "Puc canviar un informe ja signat?",
+            "L’edició signada es queda com està. Amb «Corregeix» crees una versió nova que tothom torna a signar. L’anterior la pots continuar obrint."
+          ],
+          [
+            "I si algú no vol signar?",
+            "Pots tancar l’informe igualment. L’app et mostra abans de qui falta la signatura."
+          ],
+          [
+            "L’informe val com a prova?",
+            "No ho podem garantir. FactNote recull dades i fotos i no substitueix l’assessorament jurídic ni un peritatge. La signatura a la pantalla no és una signatura electrònica qualificada."
+          ],
+          [
+            "L’informe és massa gran per al meu correu. Què puc fer?",
+            "Obre l’informe acabat i tria «Compacta». L’aplicació redueix les fotos; el text i les signatures queden igual. La versió desada amb tota la qualitat no canvia. L’opció apareix quan l’informe és gran."
+          ]
+        ]
+      ],
+      [
+        "Dades",
+        [
+          [
+            "On són els meus casos?",
+            "Al teu dispositiu. No hi ha cap compte ni cap servidor nostre. A l’iPhone, la còpia d’iCloud del dispositiu pot contenir les dades de l’app."
+          ],
+          [
+            "Què passa si perdo el mòbil?",
+            "Amb una còpia de seguretat passes els teus casos a un dispositiu nou. Crea-la regularment a «Configuració» i desa el fitxer fora del mòbil, per exemple a l’ordinador. Sense còpia de seguretat, els teus casos es poden perdre."
+          ],
+          [
+            "I si oblido la contrasenya de la còpia de seguretat?",
+            "Aleshores el fitxer ja no es pot obrir. L’app no desa la contrasenya i nosaltres tampoc no la podem restablir. Si els teus casos encara són al mòbil, crea una còpia nova."
+          ],
+          [
+            "Què protegeix el bloqueig de l’app?",
+            "Impedeix que altres obrin FactNote, també quan el mòbil està desbloquejat. No xifra les teves dades. Per això, protegeix també el mòbil amb un codi."
+          ],
+          [
+            "Les fotos inclouen el lloc on es van fer?",
+            "En el que comparteixes, no. L’informe, l’extracte i la selecció de fotos contenen còpies tornades a dibuixar sense aquesta dada. L’original del teu dispositiu la pot contenir."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "En quins dispositius funciona FactNote?",
+            "A l’iPhone i l’iPad a partir d’iOS 16 i als dispositius Android a partir d’Android 8. Els teus casos no se sincronitzen automàticament entre dispositius."
+          ],
+          [
+            "L’altra persona també necessita l’app?",
+            "No. Signa al teu mòbil i rep l’informe en PDF, per exemple per correu electrònic."
+          ],
+          [
+            "Puc fer servir FactNote a la feina?",
+            "Sí, per exemple per a lloguers, administració de finques o lloguer de vehicles. En l’ús professional també has de complir les obligacions de protecció de dades."
+          ],
+          [
+            "Necessito internet?",
+            "No. Anotar, signar i crear l’informe funciona sense connexió. Per enviar-lo i per comprar la versió completa necessites connexió."
+          ],
+          [
+            "En quins idiomes hi ha FactNote?",
+            "En 44 idiomes, els mateixos que aquest lloc web. L’idioma del PDF es tria a part de l’idioma de l’aplicació."
+          ]
+        ]
+      ],
+      [
+        "Prova gratuïta i versió completa",
+        [
+          [
+            "Quant costa FactNote?",
+            "Un cas complet és gratuït, des de la creació fins al PDF signat. Fins al primer informe acabat pots descartar l’esborrany i tornar a començar. Per a més casos compres la versió completa una sola vegada, no és cap subscripció. La botiga et mostra el preu abans de comprar. Els informes acabats els pots consultar, corregir i compartir sempre sense comprar. A Alemanya costa 9,99 € en un pagament únic. En altres països i monedes el preu pot ser diferent. Val el preu que la botiga et mostra abans de comprar."
+          ],
+          [
+            "Necessito la versió completa per a la devolució?",
+            "Sí. Una devolució o una revisió posterior és un cas nou amb informe propi. Sense la versió completa, però, pots continuar consultant, corregint i compartint el teu primer cas."
+          ],
+          [
+            "Puc provar abans una devolució?",
+            "Sí, amb «Exemple: devolució» a la pàgina d’inici buida o a «Configuració». El cotxe és inventat. No es desa res i el teu cas gratuït continua disponible."
+          ],
+          [
+            "La compra també val en un mòbil nou?",
+            "Sí, amb el mateix compte d’Apple o de Google. No es pot traspassar d’Apple a Google ni al revés. Els teus casos els passes al mòbil nou amb una còpia de seguretat. Si hi falta la versió completa, toca «Restaura la compra»."
+          ],
+          [
+            "Em poden tornar els diners?",
+            "Adreça’t a la botiga on has comprat. Si allà no te’n surts, escriu-nos. Després d’un reemborsament la versió completa es pot tornar a bloquejar, però els casos que ja tens es poden continuar fent servir. Els teus drets en la compra són a les condicions d’ús."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Ajuda sobre",
+      "kauf": "Compra",
+      "sicherung": "Còpia de seguretat",
+      "kontakt": "Contacte"
+    }
+  },
+  "ort": "ca_ES",
+  "zumInhalt": "Ves al contingut",
+  "sprache": "Idioma",
+  "menue": "Pàgines",
+  "nav": {
+    "start": "Inici",
+    "support": "Ajuda",
+    "datenschutz": "Privadesa",
+    "impressum": "Avís legal",
+    "nutzung": "Condicions"
+  },
+  "datenschutz": {
+    "titel": "Política de privadesa de FactNote",
+    "beschreibung": "Política de privadesa de l’aplicació FactNote i d’aquest lloc web.",
+    "h1": "Política de privadesa",
+    "lead": "És vàlida per a l’aplicació FactNote i per a aquest lloc web."
+  },
+  "impressum": {
+    "titel": "Avís legal de FactNote",
+    "beschreibung": "Avís legal de l’aplicació FactNote i d’aquest lloc web.",
+    "h1": "Avís legal",
+    "lead": "És vàlid per a l’aplicació FactNote i per a aquest lloc web."
+  },
+  "webDatenschutz": {
+    "titel": "Aquest lloc web",
+    "absaetze": [
+      "El lloc web està allotjat a GitHub Pages, un servei de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, EUA. Quan obres una pàgina, GitHub tracta en registres les dades tècnicament necessàries, entre elles la teva adreça IP, el moment, la pàgina consultada, el navegador i el sistema operatiu.",
+      "Això és necessari per oferir el lloc web i fer-lo funcionar de manera segura. La base jurídica és el nostre interès legítim en aquest fi (art. 6, apt. 1, lletra f del RGPD). No tenim cap influència sobre l’abast ni la durada de conservació dels registres. En aquest procés es poden transmetre dades als EUA. Trobaràs més informació a la declaració de privadesa de GitHub (docs.github.com/site-policy). GitHub està certificat segons l’EU-US Data Privacy Framework, per al qual hi ha una decisió d’adequació de la Comissió Europea (art. 45 del RGPD).",
+      "El lloc web no posa galetes, no mesura les visites i no carrega tipus de lletra, imatges ni scripts d’altres proveïdors. Només quan toques un enllaç a una pàgina externa s’apliquen les condicions d’aquella pàgina."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Enllaços",
+    "absaetze": [
+      "Aquest lloc web conté enllaços a pàgines d’altres proveïdors, que són responsables dels seus continguts. Quan vam posar els enllaços no s’apreciava cap infracció legal. Si en sabem d’alguna, traurem l’enllaç."
+    ]
+  },
+  "fehlt": {
+    "titel": "Pàgina no trobada",
+    "text": "Aquesta pàgina no existeix (o ja no existeix).",
+    "link": "Ves a l’inici"
+  },
+  "storeApple": "Baixa FactNote a l’App Store",
+  "storeGoogle": "Baixa FactNote a Google Play",
+  "nutzung": {
+    "titel": "FactNote: Condicions d’ús",
+    "beschreibung": "FactNote: Condicions d’ús.",
+    "h1": "Condicions d’ús",
+    "lead": "S’apliquen a l’aplicació FactNote."
+  }
+}

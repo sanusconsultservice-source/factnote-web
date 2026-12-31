@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Tiedot Saksan digitaalisia palveluja koskevan lain (DDG) 5 §:n mukaan",
+      "absaetze": [
+        "{firma}\nOmistaja: {inhaber}\n{strasse}\n{ort}\nSaksa"
+      ]
+    },
+    {
+      "titel": "Yhteystiedot",
+      "absaetze": [
+        "Puhelin: {telefon}\nSähköposti: {email}"
+      ]
+    },
+    {
+      "titel": "Arvonlisävero",
+      "absaetze": [
+        "Arvonlisäverotunniste Saksan arvonlisäverolain 27 a §:n mukaan: {ustId}"
+      ]
+    },
+    {
+      "titel": "Sisällöstä vastaava Saksan mediasopimuksen (MStV) 18 §:n 2 momentin mukaan",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Kuluttajariitojen ratkaiseminen",
+      "absaetze": [
+        "Emme ole velvollisia osallistumaan riidanratkaisumenettelyyn kuluttajariitoja käsittelevässä toimielimessä emmekä myöskään osallistu siihen."
+      ]
+    },
+    {
+      "titel": "Mitä sovellus ei tee",
+      "absaetze": [
+        "{app} kirjaa sen, minkä kirjoitat ja kuvaat. Sovellus ei tarkista tietojasi eikä arvioi vahinkoa, syytä tai vastuuta. Se ei korvaa oikeudellista neuvontaa tai asiantuntijalausuntoa. Emme voi luvata, että raportti hyväksytään todisteeksi.",
+        "Käyttöehdoissa kerrotaan, mistä olemme vastuussa."
+      ]
+    },
+    {
+      "titel": "Tekijänoikeus",
+      "absaetze": [
+        "Sovelluksen tekstit, kuvat ja ohjelman osat on suojattu tekijänoikeudella. Jos haluat käyttää niitä laajemmin kuin laki sallii, tarvitset suostumuksemme. Mukana oleviin kolmansien osien käyttöön sovelletaan niiden lisenssejä.",
+        "Emme saa oikeuksia raportteihisi ja valokuviisi. Ota jakaessasi huomioon muiden oikeudet, esimerkiksi valokuviin ja henkilötietoihin."
+      ]
+    },
+    {
+      "titel": "Päivitetty",
+      "absaetze": [
+        "Joulukuu 2026. Jos kieliversiot poikkeavat toisistaan, sovelletaan saksankielistä versiota, ellei pakottavasta lainsäädännöstä muuta johdu."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Lyhyesti",
+      "absaetze": [
+        "{app} tallentaa tapauksesi, valokuvasi ja raporttisi laitteellesi. Tiliä ei ole, eikä meillä ole palvelinta. Emme voi nähdä tallennettuja tietojasi.",
+        "Sovellus luovuttaa eteenpäin vain sen, minkä itse jaat tai varmuuskopioit. Sovelluksessa ei ole mainoksia eikä analytiikkapalveluja."
+      ]
+    },
+    {
+      "titel": "Rekisterinpitäjä",
+      "absaetze": [
+        "{firma}\nOmistaja: {inhaber}\n{strasse}\n{ort}\nSaksa\nPuhelin: {telefon}\nSähköposti: {email}",
+        "Vastaamme käsittelystä, jonka teemme itse, esimerkiksi kun kirjoitat meille sähköpostia. Sovelluksen merkinnät ovat vain sinun hallussasi."
+      ]
+    },
+    {
+      "titel": "Mitä tietoja sovelluksessa on",
+      "absaetze": [
+        "Sovellus tallentaa sen, minkä kirjoitat, kuvaat tai valitset. Lisäksi se antaa tapausnumerot ja kirjaa, milloin jotain on luotu, muutettu tai allekirjoitettu.",
+        "Tapaukset: paikka tai ajoneuvo, päivämäärä, tarkastuskohdat, lukemat, avaimet, havainnot, avainsanat ja tehtävät yhteyshenkilöineen, määräpäivineen ja muistutuksineen. Sivu ”Päivät” näyttää vain sen, mikä on jo tapauksissasi.",
+        "Osapuolet: nimi, rooli, lausumat ja allekirjoitus ajankohtineen.",
+        "Valokuvat kuvateksteineen ja kuvausaikoineen sekä valmiit raportit. Lisäksi omat mallisi ja asetuksesi, esimerkiksi kieli, ulkoasu ja paperikoko. Myös merkintä siitä, onko ilmainen tapauksesi käytetty ja onko täysversio ostettu. Aloitetun syötön sovellus muistaa, kunnes tallennat tai hylkäät sen."
+      ]
+    },
+    {
+      "titel": "Tallennus laitteelle",
+      "absaetze": [
+        "Kaikki on sovelluksen suojatussa tallennustilassa. Sovellus ei siirrä siitä mitään meille tai kolmansille, ja se toimii ilman internetiä. Pääsy tähän tallennustilaan on välttämätön, jotta sovellus tekee sen, mitä haluat (Saksan TDDDG-lain 25 §:n 2 momentin 2 kohta).",
+        "iPhonessa laitteesi iCloud-varmuuskopio voi sisältää sovelluksen tiedot. Laitteen asetuksissa päätät, onko se käytössä, ja siihen sovelletaan Applen ehtoja. Androidissa sovellus on suljettu pois Google-tilin varmuuskopioinnista.",
+        "Kohdassa ”Asetukset” voit varmuuskopioida tapauksesi valokuvineen ja raportteineen sekä omat mallisi tiedostoon ja palauttaa ne siitä. Asetuksesi ja vioittuneet tapaukset eivät ole mukana. Tiedostoa emme saa me, vaan valitsemasi sovellus tai paikka. Se sisältää myös alkuperäiset valokuvat kuvauspaikkoineen, jos paikka on tallennettu niihin.",
+        "Tiedosto on salattu salasanallasi. Sovellus ei tallenna sitä, emmekä me tiedä sitä. Jos unohdat sen, tiedostoa ei voi enää avata, emme mekään. Ilman käyttökelpoista varmuuskopiota tapauksesi voivat kadota laitteen mukana.",
+        "Voit lukita sovelluksen asetuksissa Face ID:llä, Touch ID:llä, sormenjäljellä tai laitteen suojakoodilla. Tarkistuksen tekee käyttöjärjestelmä. Sovellus saa tietää vain, onnistuiko se. Lukitus estää muita avaamasta sovellusta. Se ei salaa tietojasi. Jos laitteessasi ei ole enää suojakoodia, sovellus pysyy suljettuna, kunnes asetat sen uudelleen. Tapauksesi säilyvät."
+      ]
+    },
+    {
+      "titel": "Allekirjoitukset",
+      "absaetze": [
+        "Allekirjoitukset tallennetaan piirrettyinä viivoina, jotta ne voidaan näyttää raportissa. Sovellus ei tallenna kirjoittamisen painetta tai nopeutta. Se ei vertaa allekirjoituksia eikä tunnista niistä ketään. Jokainen allekirjoitus kuuluu tarkalleen yhteen raportin versioon."
+      ]
+    },
+    {
+      "titel": "Kamera ja valokuvat",
+      "absaetze": [
+        "Valokuva tulee sovellukseen vain, kun itse otat tai valitset sen. Sovellus ei selaa valokuviasi.",
+        "Sovellus säilyttää alkuperäisen kuvan. Se voi sisältää kuvauspaikan ja tietoja kamerasta, jos laitteesi kirjoittaa ne siihen. Näyttämiseen, raporttiin ja jakamiseen sovellus käyttää uudelleen piirrettyjä kopioita ilman näitä tietoja. Alkuperäisestä se lukee vain kuvausajan.",
+        "Jos poistat valokuvan, sovellus poistaa myös alkuperäisen ja sen kopiot. Tiedostot poistuvat hetken kuluttua, jotta voit perua poiston heti. Jos valokuva kuuluu päätettyyn raporttiin, se säilyy raporttia varten, kunnes poistat tapauksen. Jos olet luonut tapauksesta palautuksen tai jälkitarkastuksen, siinä säilyvät siihen otetut tiedot ja valokuvat. Kuvakirjastosi kuviin tämä ei vaikuta."
+      ]
+    },
+    {
+      "titel": "Muita henkilöitä koskevat tiedot",
+      "absaetze": [
+        "Tapauksessa voi olla tietoja muista, esimerkiksi nimiä, lausumia, allekirjoituksia ja valokuvia heidän asunnostaan tai ajoneuvostaan. Kirjaa vain se, mikä on tapausta varten tarpeen. Näistä tiedoista päätät sinä, emme me.",
+        "Jos käytät sovellusta työssäsi, rekisterinpitäjä tietosuoja-asetuksen (GDPR) mukaan olet sinä tai yrityksesi. Siihen kuuluu osapuolten informoiminen ja heidän oikeuksiensa toteuttaminen.",
+        "Älä kuvaa ketään ilman suostumusta äläkä mitään luottamuksellista, joka ei kuulu asiaan."
+      ]
+    },
+    {
+      "titel": "Kun jaat jotain",
+      "absaetze": [
+        "Jakaessasi sovellus luovuttaa raportin, otteen tai valokuvat valitsemallesi sovellukselle, esimerkiksi sähköpostiohjelmalle. Siitä lähtien sovelletaan kyseisen palveluntarjoajan ja vastaanottajan ehtoja.",
+        "Täydellinen raportti sisältää nimet, lausumat ja allekirjoitukset. Ote korjausta varten ja valokuvien valinta sisältävät vain sen, minkä annat niihin käyttöön. Tehtäväraportti sisältää yhteystietokenttien nimet ja osoitteen vain, jos otat ne käyttöön. Kuvauksiin ja kommentteihin kirjoittamasi näkyy siinä.",
+        "Jakaessasi sovellus tallentaa kopion välimuistiinsa. Seuraava jakaminen korvaa sen. Jos kopio on yli päivän vanha, sovellus poistaa sen seuraavalla käynnistyskerralla. Myös ”Poista kaikki tiedot” poistaa sen."
+      ]
+    },
+    {
+      "titel": "Käyttöoikeudet ja ilmoitukset",
+      "absaetze": [
+        "Sovellus käyttää kameraa ja valokuvia vain, kun lisäät valokuvan. Se ei käytä sijaintia, mikrofonia tai yhteystietoja.",
+        "Sovellus kysyy lupaa ilmoituksiin vasta, kun otat muistutuksen käyttöön. Laitteesi ajastaa ne itse, ilman palvelinta. Ilmoituksessa lukee vain, että tehtävän määräpäivä on tullut."
+      ]
+    },
+    {
+      "titel": "Ei mainoksia, ei seurantaa",
+      "absaetze": [
+        "Sovelluksessa ei ole mainoksia, analytiikkapalveluja eikä tunnisteita, joiden avulla sinut voitaisiin tunnistaa uudelleen. Emme luo profiileja emmekä tee automaattisia päätöksiä."
+      ]
+    },
+    {
+      "titel": "App Store ja Google Play",
+      "absaetze": [
+        "Saat sovelluksen Applen App Storesta tai Google Playsta. Kun lataat, maksat ja päivität sovelluksen, kyseinen kauppa käsittelee tietoja, kuten asiakastiliäsi, maksutietoja ja ajankohtaa. Kauppa vastaa siitä itse. Sovelletaan Applen (apple.com/legal/privacy) ja Googlen (policies.google.com/privacy) tietosuojakäytäntöjä.",
+        "Täysversion ostat sovelluksessa Applen tai Googlen kautta. Käynnistettäessä, ostettaessa ja ostosta palautettaessa sovellus kysyy kaupalta, onko se ostettu. Kun sovellus on käynnissä, se ottaa vastaan myös kaupan ilmoituksia tästä, esimerkiksi kun maksu menee läpi tai hyvitetään. Laitteelle se tallentaa vain kyllä tai ei ja sen, onko ilmainen tapaus käytetty. Emme saa nimeäsi emmekä maksutietojasi, eikä tallennettuja tietojasi lähetetä kaupalle. Ilman internetiä pätee viimeisin vastaus. Kysely on välttämätön, jotta voit käyttää ostamaasi (Saksan TDDDG-lain 25 §:n 2 momentin 2 kohta, tietosuoja-asetuksen 6 artiklan 1 kohdan b alakohta).",
+        "Saamme Applelta ja Googlelta tilastoja siitä, kuinka usein sovellus on ladattu, ostettu tai hyvitetty, esimerkiksi maittain ja ajanjaksoittain. Ne eivät mainitse niissä nimeäsi. Jos kirjoitat arvostelun, näemme sen nimellä, jolla julkaiset sen, ja voimme vastata. Oikeusperuste on oikeutettu etumme hoitaa sovelluksen laskutus ja parantaa sovellusta (tietosuoja-asetuksen 6 artiklan 1 kohdan f alakohta), lakisääteisten tositevelvoitteiden osalta tietosuoja-asetuksen 6 artiklan 1 kohdan c alakohta.",
+        "Jonkin ajan kuluttua sovellus voi pyytää sinulta arviota. Ikkuna tulee Applelta tai Googlelta. Sovellus ei saa tietää, oletko antanut arvion. Se muistaa vain laitteella, milloin se on pyytänyt.",
+        "Jos olet sallinut laitteellasi diagnostiikkatietojen jakamisen sovelluskehittäjille, Apple ja Google antavat meille kaatumisraportteja. Ne sisältävät teknisiä tietoja, kuten laitemallin ja käyttöjärjestelmän version, mutta eivät tapauksia. Oikeusperuste on oikeutettu etumme virheettömään sovellukseen (tietosuoja-asetuksen 6 artiklan 1 kohdan f alakohta). Voit poistaa tämän käytöstä milloin tahansa laitteen asetuksissa."
+      ]
+    },
+    {
+      "titel": "Kun kirjoitat tai soitat meille",
+      "absaetze": [
+        "Jos kirjoitat tai soitat meille, käsittelemme yhteystietojasi ja asiaasi vastataksemme sinulle. Oikeusperuste on tietosuoja-asetuksen 6 artiklan 1 kohdan b alakohta, kun kyse on sopimuksesta kanssasi, muutoin 6 artiklan 1 kohdan f alakohta. Oikeutettu etumme on vastata tiedusteluihin ja parantaa sovellusta. Sinun ei ole pakko antaa meille tietoja, mutta ilman yhteystietoja emme voi vastata sinulle.",
+        "Asetusten palaute avaa sähköpostiohjelmasi, jossa on osoitteemme. Valmiiksi täytettyinä ovat vain sovelluksen versio, laitteesi järjestelmä ja kieli. Näet tämän ennen lähettämistä ja voit poistaa sen. Tapaukset ja valokuvat eivät ole mukana.",
+        "Postilaatikkomme on Googlella (Gmail). Tällöin tietoja voi siirtyä Yhdysvaltoihin. Google on sertifioitu EU:n ja Yhdysvaltojen tietosuojakehyksen (EU-US Data Privacy Framework) mukaisesti. Siitä on olemassa EU:n komission päätös tietosuojan riittävyydestä (tietosuoja-asetuksen 45 artikla). Lisätietoja on Googlen tietosuojakäytännössä (policies.google.com/privacy).",
+        "Poistamme viestit heti, kun emme enää tarvitse niitä eikä lakisääteinen säilytysvelvollisuus estä poistamista. Älä lähetä meille raportteja tai valokuvia tapauksistasi."
+      ]
+    },
+    {
+      "titel": "Kuinka kauan tiedot säilyvät",
+      "absaetze": [
+        "Tallennetut tietosi säilyvät laitteella, kunnes poistat ne tai kokonaisia tapauksia. Asetusten ”Poista kaikki tiedot” poistaa kaiken kerralla. Vain merkintä siitä, että ilmainen tapauksesi on käytetty, säilyy. Päätetyt raportit säilyvät, kunnes poistat tapauksen. Jos poistat sovelluksen, laitteesi poistaa myös sen tiedot. iPhonessa jäljelle jää vain merkintä siitä, että ilmainen tapauksesi on käytetty. Se on laitteen avainnipussa ja voi säilyä sovelluksen poistamisen jälkeen. Se ei sisällä tietoja sinusta tai tapauksistasi, eikä se lähde laitteelta sovelluksen kautta. Androidissa sama merkintä on laitteesi Google Play -palveluissa. Se säilyy sovelluksen poistamisen jälkeen vain, jos olet ottanut siellä käyttöön Googlen varmuuskopioinnin. Sovellus ei anna varmuuskopioida sitä pilveen.",
+        "Tämä ei koske jakamiasi tai varmuuskopioimiasi tiedostoja eikä laitteen varmuuskopioita."
+      ]
+    },
+    {
+      "titel": "Oikeutesi",
+      "absaetze": [
+        "Sinulla on oikeus saada pääsy tietoihin (GDPR:n 15 artikla), oikaista tiedot (16 artikla), poistaa tiedot (17 artikla), rajoittaa käsittelyä (18 artikla) ja siirtää tiedot järjestelmästä toiseen (20 artikla).",
+        "Sovellukseen tallennettuja tietojasi katsot, muutat ja poistat itse laitteellasi. Meillä niitä ei ole. Jos olet toisen henkilön raportissa, käänny hänen puoleensa. Kaikkeen muuhun riittää vapaamuotoinen viesti osoitteeseen {email}."
+      ]
+    },
+    {
+      "titel": "Vastustamisoikeus",
+      "absaetze": [
+        "Jos käsittelemme tietoja oikeutetun edun perusteella (GDPR:n 6 artiklan 1 kohdan f alakohta), voit milloin tahansa vastustaa käsittelyä henkilökohtaiseen erityiseen tilanteeseesi liittyvällä perusteella (GDPR:n 21 artikla). Vapaamuotoinen viesti osoitteeseen {email} riittää."
+      ]
+    },
+    {
+      "titel": "Valitusoikeus",
+      "absaetze": [
+        "Voit tehdä valituksen tietosuojaviranomaiselle, esimerkiksi siellä, missä asut tai työskentelet. Meitä valvoo Rheinland-Pfalzin osavaltion tietosuojavaltuutettu (Landesbeauftragter für den Datenschutz und die Informationsfreiheit Rheinland-Pfalz)."
+      ]
+    },
+    {
+      "titel": "Muutokset",
+      "absaetze": [
+        "Mukautamme tätä selostetta, kun sovellus tai oikeustila muuttuu. Voimassa oleva versio on aina täällä.",
+        "Päivitetty: joulukuu 2026. Jos kieliversiot poikkeavat toisistaan, sovelletaan saksankielistä versiota, ellei pakottavasta lainsäädännöstä muuta johdu."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Mistä on kyse",
+      "absaetze": [
+        "Nämä ehdot ovat voimassa sinun ja meidän välillä sovelluksesta {app}, riippumatta siitä, käytätkö sitä yksityisesti vai työssäsi.",
+        "{firma}\nOmistaja: {inhaber}\n{strasse}\n{ort}\nSaksa\nPuhelin: {telefon}\nSähköposti: {email}",
+        "Kuluttajana sinulla säilyvät kaikki oikeudet, jotka laki pakottavasti antaa sinulle. Mikään näissä ehdoissa ei rajoita niitä.",
+        "Jos et ole vielä täysi-ikäinen, tarvitset ostoon vanhempiesi tai huoltajasi suostumuksen."
+      ]
+    },
+    {
+      "titel": "Mitä sovellus tekee",
+      "absaetze": [
+        "Sovelluksella {app} kirjaat luovutuksia ja vahinkoja tietoineen, valokuvineen ja allekirjoituksineen ja annat ne eteenpäin PDF:nä. Voit verrata aiempia kuntoja, luoda tehtäviä ja saada muistutuksia.",
+        "Kaikki on laitteellasi. Tiliä ei ole, eikä meillä ole palvelinta. Käyttöön et tarvitse internetiä, mutta sovelluksen lataamiseen, täysversion ostamiseen ja lähettämiseen tarvitset."
+      ]
+    },
+    {
+      "titel": "Mitä sovellus ei tee",
+      "absaetze": [
+        "Sovellus ei tarkista, pitävätkö tiedot paikkansa. Se ei arvioi vahinkoa, syytä, syyllisyyttä, kustannuksia tai vastuuta. Se ei korvaa oikeudellista neuvontaa tai asiantuntijalausuntoa.",
+        "Tuomioistuin, vakuutusyhtiö tai toinen osapuoli päättää itse, hyväksyykö se raportin. Sitä emme voi luvata.",
+        "Allekirjoitus näytöllä ei ole hyväksytty sähköinen allekirjoitus. Jos laki vaatii kirjallisen muodon, se ei riitä. Sovellus ei myöskään tarkista, kuka allekirjoittaa.",
+        "Kellonajat ovat peräisin laitteestasi tai kuvatiedostosta. Jos ne ovat siellä väärin, ne ovat väärin myös raportissa.",
+        "Muistutukset ovat apuväline. Laitteesi voi viivästyttää niitä tai jättää ne näyttämättä. Älä luota tärkeissä määräajoissa pelkästään niihin.",
+        "Raportti on saatavilla useilla kielillä. Käännettyinä ovat vain sovelluksen omat tekstit, eivät itse kirjoittamasi."
+      ]
+    },
+    {
+      "titel": "Mitä sinä teet",
+      "absaetze": [
+        "Sinä päätät, mitä tapauksessa lukee. Tarkista tiedot ennen kuin annat allekirjoittaa raportin, päätät sen tai annat sen eteenpäin.",
+        "Näytä raportti kaikille ennen kuin he allekirjoittavat. Jokainen allekirjoittaa itse ja vapaaehtoisesti.",
+        "Kirjaa muista vain se, mikä on tapausta varten tarpeen, ja kunnioita heidän oikeuksiaan, esimerkiksi kuvatessasi ja jakaessasi. Jos käytät sovellusta työssäsi, sinun on täytettävä myös tietosuojavelvoitteet.",
+        "Älä käytä sovellusta muiden harhauttamiseen, esimerkiksi väärillä tiedoilla tai toisten allekirjoituksilla."
+      ]
+    },
+    {
+      "titel": "Varmuuskopioi tietosi",
+      "absaetze": [
+        "Meillä ei ole kopiota tapauksistasi, emmekä voi palauttaa niitä. Jos kadotat laitteesi, se rikkoutuu tai poistat sovelluksen, tapaukset voivat olla poissa.",
+        "Luo siksi säännöllisesti varmuuskopio kohdassa ”Asetukset” ja säilytä sitä muualla kuin laitteellasi. Tarkista, että tiedosto on tullut perille. Ilman salasanaa sitä ei voi avata, emme mekään.",
+        "Sovelluksen lukitus estää muita avaamasta sovellusta. Se ei salaa tietojasi. Suojaa siksi laitteesi suojakoodilla."
+      ]
+    },
+    {
+      "titel": "Mitä sovelluksella saa tehdä",
+      "absaetze": [
+        "Saat käyttää sovellusta maailmanlaajuisesti ja ilman aikarajaa, yksityisesti ja työssäsi, kaikilla laitteilla, joilla kauppasi sen sallii. Tämä oikeus ei ole yksinomainen, annamme sen siis myös muille.",
+        "Et saa myydä tai vuokrata sovellusta etkä antaa sitä eteenpäin muutettuna. Se, minkä laki sinulle sallii, on edelleen sallittua. Mukana oleviin kolmansien osiin sovelletaan niiden lisenssejä.",
+        "Emme saa oikeuksia raportteihisi ja valokuviisi. Voit käyttää niitä myös silloin, kun et enää käytä sovellusta."
+      ]
+    },
+    {
+      "titel": "Hinta, osto ja peruuttaminen",
+      "absaetze": [
+        "Voit kokeilla yhtä kokonaista tapausta ilmaiseksi, alusta allekirjoitettuun PDF:ään. Siihen kuuluvat sen tehtävät ja oikaisut uutena versiona. Saat hylätä luonnoksen ja aloittaa alusta. Ilmainen tapaus on käytetty vasta, kun päätät ensimmäisen raportin ja se on tallennettu. Jos poistat tapauksen sen jälkeen, se on edelleen käytetty.",
+        "Jokaista uutta tapausta varten tarvitset täysversion. Tämä koskee myös palautusta tai jälkitarkastusta, sillä se on uusi tapaus, jolla on oma raportti. Ostat täysversion kerran sovelluksessa, se ei ole tilaus. Kauppa näyttää hinnan ennen kuin ostat. Maksun ja laskun hoitaa Apple tai Google.",
+        "Olemassa olevaa voit aina katsoa, muokata, jakaa, varmuuskopioida, palauttaa ja poistaa ilman ostoa. Jos ilmainen tapaus on käytetty, tarvitset täysversion myös uuden luonnoksen päättämiseen, esimerkiksi varmuuskopiosta peräisin olevan. Valmiin raportin voit aina oikaista.",
+        "Uudella laitteella osto on voimassa samalla kauppatilillä. Siirto Applen ja Googlen välillä ei ole mahdollinen. Jos saat rahasi takaisin, täysversio voi lukittua uudelleen. Olemassa olevat tapauksesi säilyvät käytettävissä.",
+        "Jos ostat kuluttajana EU:ssa, voit lähtökohtaisesti peruuttaa oston 14 päivän kuluessa ilman perusteluja. Tämä oikeus voi päättyä aiemmin, jos nimenomaisesti suostut välittömään toimitukseen ja vahvistat, että menetät oikeuden sen vuoksi. Kauppa näyttää sinulle, koskeeko tämä ostoasi.",
+        "Oston peruutat siellä, missä ostit: Applella tilin ostohistoriassa, Googlella Google Playn ohjeen kautta. Myös hyvitystä pyydät sieltä. Jos asia ei siellä etene, kirjoita meille."
+      ]
+    },
+    {
+      "titel": "Jos jokin ei toimi",
+      "absaetze": [
+        "Kirjoita meille, mitä tapahtui, millä laitteella ja missä versiossa. Me hoidamme asian.",
+        "Jos ostetussa täysversiossa on virhe, sinulla on kuluttajana lain mukaiset oikeudet: ensin korjaamme virheen maksutta ja kohtuullisessa ajassa. Jos se ei onnistu, voit lain mukaan vaatia hinnanalennusta tai purkaa sopimuksen ja saada rahasi takaisin. Lisäksi voi tulla kyseeseen vahingonkorvaus, jota koskee jakso ”Mistä olemme vastuussa”.",
+        "Nämä oikeudet vanhenevat pääsääntöisesti aikaisintaan kahden vuoden kuluttua täysversion saamisesta. Jos virhe ilmenee ensimmäisen vuoden aikana, oletetaan pääsääntöisesti, että se oli olemassa alusta alkaen.",
+        "Jos olet löytänyt tietoturva-aukon, ilmoita siitä meille heti osoitteeseen {email}."
+      ]
+    },
+    {
+      "titel": "Päivitykset ja sovelluksen muutokset",
+      "absaetze": [
+        "Päivitykset, myös turvallisuuspäivitykset, saat kaupan kautta. Asenna ne pian. Emme vastaa virheistä, jotka johtuvat vain siitä, että tarjottu päivitys puuttuu, kun lain edellytykset täyttyvät.",
+        "Uudet versiot voivat muuttaa toimintoja, esimerkiksi turvallisuuden, uusien käyttöjärjestelmien, uusien lakien tai paremman käytettävyyden vuoksi. Sinulle ei aiheudu siitä kuluja. Jos muutos heikentää sovellusta kannaltasi merkittävästi, lakisääteiset oikeutesi ovat voimassa."
+      ]
+    },
+    {
+      "titel": "Kun sinä tai me lopetamme",
+      "absaetze": [
+        "Voit poistaa sovelluksen milloin tahansa. Jaa ensin raportit, joita vielä tarvitset, tai luo varmuuskopio. Ostettua täysversiota et menetä sen vuoksi.",
+        "Jos emme jonain päivänä enää tarjoa sovellusta, emme poista laitteeltasi mitään. Voit käyttää sitä niin kauan kuin se toimii siellä. Uudet käyttöjärjestelmät voivat lopettaa sen toiminnan. Jaa siksi tärkeät raportit ajoissa PDF:nä. Lakisääteiset oikeutesi säilyvät."
+      ]
+    },
+    {
+      "titel": "Mistä olemme vastuussa",
+      "absaetze": [
+        "Vastaamme rajoituksetta vahingoista, jotka aiheutamme tahallisesti tai törkeällä huolimattomuudella, sekä hengelle, ruumiille tai terveydelle aiheutuvista vahingoista. Sama koskee Saksan tuotevastuulakia (Produkthaftungsgesetz), tilannetta, jossa vilpillisesti salaamme virheen, sekä antamaamme takuuta.",
+        "Lievän huolimattomuuden osalta vastaamme muutoin vain, jos rikomme olennaista sopimusvelvoitetta. Sellainen on velvoite, joka on täytettävä, jotta voit käyttää sovellusta sovitulla tavalla, ja jonka täyttämiseen saat siksi luottaa. Silloin korvaamme vahingon, joka on tällaiselle sopimukselle tyypillinen ja ennakoitavissa. Tätä laajemmin emme vastaa lievästä huolimattomuudesta.",
+        "Jos tietoja katoaa edellisessä kohdassa tarkoitetussa tapauksessa, tyypillinen vahinko on pääsääntöisesti työ, joka tarvitaan niiden palauttamiseen ajantasaisesta varmuuskopiosta.",
+        "Kaikki tämä koskee myös tilannetta, jossa joku toimii puolestamme, sekä tämän henkilön omaa vastuuta. Se, kenen on todistettava mitäkin, ei muutu.",
+        "Nämä rajoitukset eivät vaikuta virheiden korjaamiseen, hinnanalennukseen, sopimuksen päättämiseen eivätkä peruuttamisoikeuteesi."
+      ]
+    },
+    {
+      "titel": "Jos lataat sovelluksen Applelta",
+      "absaetze": [
+        "Tämä sopimus on voimassa sinun ja meidän välillä, ei Applen kanssa. Vastaamme sovelluksesta, sen sisällöstä, ylläpidosta ja tuesta. Applella ei ole siihen liittyviä velvollisuuksia.",
+        "Saat käyttää sovellusta Apple-laitteilla, jotka omistat tai ovat hallinnassasi, siten kuin Applen käyttösäännöt sallivat, myös perhejaon kautta. Oikeutta ei voi siirtää.",
+        "Jos sovellus ei täytä jotain lupausta, voit kääntyä Applen puoleen. Apple palauttaa silloin maksetun ostohinnan. Muita velvollisuuksia Applella ei tältä osin ole, siltä osin kuin laki sen sallii.",
+        "Sovellusta koskevat vaatimukset osoitat meille, esimerkiksi kun ne koskevat tuotevastuuta, kuluttajansuojaa, tietosuojaa tai muiden oikeuksien loukkaamista.",
+        "Vahvistat, ettet ole maassa, jolle Yhdysvallat on asettanut kauppasaarron tai jonka se on luokitellut terrorismin tukijaksi, etkä ole millään Yhdysvaltojen estolistalla.",
+        "Noudata sovellusta käyttäessäsi myös sopimuksiasi muiden kanssa, esimerkiksi matkapuhelinoperaattorisi kanssa. Apple ja sen tytäryhtiöt saavat itse vedota näihin ehtoihin sinua kohtaan."
+      ]
+    },
+    {
+      "titel": "Jos lataat sovelluksen Google Playsta",
+      "absaetze": [
+        "Lataamiseen ja ostamiseen sovelletaan lisäksi Google Playn käyttöehtoja. EU:ssa myyjä on Google. Sovelluksesta, sen sisällöstä ja siihen liittyvästä tuesta vastaamme me.",
+        "Jos Google Playn säännöt ovat käyttöoikeutesi osalta ensisijaisia näihin ehtoihin nähden, sovelletaan niitä."
+      ]
+    },
+    {
+      "titel": "Sovellettava laki ja riidat",
+      "absaetze": [
+        "Sovelletaan Saksan lakia. Jos asut muussa maassa, sinulla säilyy lisäksi suoja, jonka siellä pakottavat kuluttajasäännökset sinulle antavat.",
+        "Kirjoita ensin meille, jos sinulla on ongelma. Emme osallistu menettelyihin kuluttajariitojen sovitteluelimessä, eikä meillä ole siihen velvollisuutta. Tie tuomioistuimeen on sinulle avoinna."
+      ]
+    },
+    {
+      "titel": "Näiden ehtojen muutokset",
+      "absaetze": [
+        "Sinua koskee laitos, jonka olet hyväksynyt. Uusi on voimassa vain, jos hyväksyt sen.",
+        "Jos jokin lause tässä on pätemätön, sen sijaan sovelletaan lakia. Muu jää voimaan.",
+        "Päivitetty: joulukuu 2026. Jos kieliversiot poikkeavat toisistaan, sovelletaan saksankielistä versiota, ellei pakottavasta lainsäädännöstä muuta johdu."
+      ]
+    }
+  ]
+}

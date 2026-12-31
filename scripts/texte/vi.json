@@ -1,0 +1,281 @@
+{
+  "name": "Tiếng Việt",
+  "untertitel": "Nhà, xe và hư hỏng dạng PDF",
+  "start": {
+    "titel": "FactNote: Biên bản bàn giao",
+    "beschreibung": "Ghi lại nhà ở, xe hoặc hư hỏng theo từng mục kèm ảnh, ký trên điện thoại và gửi dưới dạng PDF. Không cần tài khoản, dữ liệu nằm trên thiết bị của bạn.",
+    "h1": "Ghi lại tình trạng lúc bàn giao",
+    "lead": "Cầm điện thoại đi quanh nhà hoặc xe, chụp những gì đáng chú ý và mời mọi người ký. Cuối cùng bạn có một báo cáo PDF hoàn chỉnh.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Mục kiểm tra Sàn nhà trong ứng dụng, được đánh dấu có vấn đề, kèm nhận xét và hai ảnh",
+      "seite": "Trang báo cáo PDF với cùng các ảnh đó",
+      "unterschrift": "Ký bằng ngón tay trong ứng dụng",
+      "bericht": "Báo cáo hoàn chỉnh trong ứng dụng",
+      "vergleich": "Trả lại trong ứng dụng: vết nứt trước đây, hôm nay ghi là không thay đổi",
+      "raum": "Các mục kiểm tra của nhà bếp trong ứng dụng, sàn nhà được đánh dấu có vấn đề"
+    },
+    "bilderHinweis": "Ảnh từ ứng dụng. Mọi tên, địa điểm và ảnh đều là hư cấu.",
+    "wegTitel": "Từ lúc kiểm tra đến báo cáo",
+    "weg": [
+      [
+        "Chụp ảnh",
+        "Phòng, mục kiểm tra, đồng hồ và chìa khóa đã có sẵn. Bạn chạm vào những gì ổn và chụp những gì đáng chú ý."
+      ],
+      [
+        "Ký tên",
+        "Mọi người đều xem báo cáo trước khi ký bằng ngón tay. Sau đó phiên bản này không thay đổi nữa."
+      ],
+      [
+        "Gửi đi",
+        "Gửi PDF qua email hoặc ứng dụng nhắn tin. Chỉnh sửa sẽ tạo phiên bản mới, bản cũ vẫn được giữ lại. Nếu tệp quá lớn đối với hộp thư, bạn có thể gửi bản rút gọn với ảnh nhỏ hơn."
+      ]
+    ],
+    "vorlagenTitel": "Ba mẫu, dùng được ngay",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Nhà ở",
+        "Từng phòng một, kèm chỉ số đồng hồ và chìa khóa. Dùng khi vào ở, trả nhà và quản lý nhà cho thuê."
+      ],
+      [
+        "fahrzeug",
+        "Xe",
+        "Bên ngoài, bên trong, số km, bình xăng hoặc pin và phụ kiện. Dùng khi cho thuê, bán xe và quản lý xe công ty."
+      ],
+      [
+        "schaden",
+        "Hư hỏng",
+        "Đã thấy gì, ai nói gì, đã làm gì? Mỗi mục ghi có thời gian và ảnh riêng."
+      ]
+    ],
+    "vergleichTitel": "Khi trả lại, bạn thấy cả trước đây và bây giờ",
+    "vergleichText": "Bắt đầu việc trả lại từ lần bàn giao cũ. FactNote cho bạn thấy ở từng mục những gì đã ghi lúc đó, cả ảnh. Bên cạnh ảnh cũ, bạn có thể chụp ngay ảnh mới ở cùng vị trí. Bạn ghi lại điều gì vẫn như cũ và điều gì đã thay đổi, còn báo cáo đặt cả hai cạnh nhau.",
+    "kannTitel": "Còn có gì nữa",
+    "kann": [
+      [
+        "Bản trích sửa chữa",
+        "Bạn chỉ đưa cho bên sửa chữa những vị trí và ảnh họ cần, không kèm chữ ký."
+      ],
+      [
+        "Việc cần làm và thời hạn",
+        "Tạo việc cần làm với người liên hệ và thời hạn, rồi kiểm tra lại sau. Nếu muốn, điện thoại sẽ nhắc bạn. Với mỗi đối tượng, bạn thấy mọi hồ sơ và những gì còn bỏ ngỏ."
+      ],
+      [
+        "Mẫu riêng",
+        "Lưu các phòng và mục kiểm tra bạn hay dùng làm mẫu cho hồ sơ tiếp theo."
+      ],
+      [
+        "Sao lưu và khóa ứng dụng",
+        "Sao lưu hồ sơ vào một tệp được mã hóa bằng mật khẩu của bạn và khóa ứng dụng bằng khuôn mặt, vân tay hoặc mã thiết bị."
+      ],
+      [
+        "44 ngôn ngữ",
+        "Ứng dụng và báo cáo có thể dùng ngôn ngữ khác nhau. Nhờ vậy bên kia nhận được báo cáo mà họ đọc được."
+      ],
+      [
+        "Diễn đạt trung lập",
+        "FactNote ghi lại những gì nhìn thấy và ai nói gì. Ứng dụng không đánh giá nguyên nhân, lỗi hay trách nhiệm."
+      ]
+    ],
+    "datenTitel": "Hồ sơ của bạn nằm trên thiết bị của bạn",
+    "datenText": "Không tài khoản, không máy chủ của chúng tôi, không quảng cáo, không theo dõi. Chúng tôi không thể xem nội dung bạn nhập. Ứng dụng chỉ chuyển đi những gì bạn tự chia sẻ hoặc sao lưu.",
+    "datenLink": "Đọc chính sách quyền riêng tư",
+    "gruenderTitel": "Ai đứng sau ứng dụng",
+    "mehr": "Câu hỏi thường gặp và liên hệ",
+    "preisZeile": "Hồ sơ đầu tiên miễn phí. Bản đầy đủ thanh toán một lần 9,99 €, không thuê bao.",
+    "preis": {
+      "titel": "Dùng thử trước, rồi mua một lần",
+      "karten": [
+        [
+          "Hồ sơ đầu tiên",
+          "miễn phí",
+          [
+            "Từ lúc tạo đến PDF đã ký",
+            "Kèm ảnh, việc cần làm và chỉnh sửa",
+            "Báo cáo đã hoàn chỉnh luôn dùng được",
+            "Chỉ tính khi có báo cáo hoàn chỉnh đầu tiên"
+          ]
+        ],
+        [
+          "Bản đầy đủ",
+          "9,99 € một lần",
+          [
+            "Thêm bao nhiêu hồ sơ tùy ý",
+            "Trả lại và kiểm tra lại",
+            "Không thuê bao"
+          ]
+        ]
+      ],
+      "hinweis": "Ở quốc gia và loại tiền khác, giá có thể khác. Giá mà cửa hàng hiển thị trước khi mua là giá áp dụng."
+    },
+    "preisOrt": "Ở quốc gia khác, áp dụng giá mà cửa hàng tại đó hiển thị."
+  },
+  "support": {
+    "titel": "Hỗ trợ FactNote",
+    "beschreibung": "Trợ giúp về FactNote: câu hỏi thường gặp và liên hệ.",
+    "h1": "Hỗ trợ",
+    "lead": "Đây là câu trả lời cho các câu hỏi thường gặp. Nếu chưa có câu hỏi của bạn, hãy viết cho chúng tôi.",
+    "rolle": "Người sáng lập · Sanus Consult",
+    "motivation": "Tôi muốn việc bàn giao đơn giản hơn: cùng nhau xem tình trạng, ghi lại bằng ảnh, ký ngay tại chỗ và gửi dưới dạng PDF. Nhờ vậy cả hai bên đều có thể xem lại sau này nó đã như thế nào. Công bằng ngay từ đầu.",
+    "email": "Email",
+    "telefon": "Điện thoại",
+    "land": "Đức",
+    "hinweis": "Khi gặp lỗi, hãy cho chúng tôi biết kiểu thiết bị, phiên bản hệ điều hành và mô tả ngắn lỗi xảy ra khi nào. Vui lòng không gửi cho chúng tôi báo cáo hoặc ảnh từ hồ sơ của bạn.",
+    "faqTitel": "Câu hỏi thường gặp",
+    "faq": [
+      [
+        "Báo cáo và chữ ký",
+        [
+          [
+            "Tôi còn sửa được báo cáo đã ký không?",
+            "Bản đã ký vẫn giữ nguyên. Qua “Sửa lại” bạn tạo một phiên bản mới để mọi người ký lại. Bạn vẫn mở được phiên bản trước."
+          ],
+          [
+            "Nếu có người không muốn ký thì sao?",
+            "Bạn vẫn có thể hoàn tất báo cáo. Trước đó ứng dụng cho bạn biết còn thiếu chữ ký của ai."
+          ],
+          [
+            "Báo cáo có giá trị làm bằng chứng không?",
+            "Chúng tôi không thể cam kết điều đó. FactNote ghi lại thông tin và ảnh, không thay thế tư vấn pháp lý hay giám định. Chữ ký trên màn hình không phải là chữ ký điện tử đủ điều kiện (qualified electronic signature)."
+          ],
+          [
+            "Báo cáo quá lớn để gửi email. Tôi có thể làm gì?",
+            "Mở báo cáo hoàn chỉnh và chọn “Rút gọn”. Ứng dụng thu nhỏ ảnh, còn văn bản và chữ ký vẫn giữ nguyên. Phiên bản đã lưu với chất lượng đầy đủ không thay đổi. Lựa chọn này xuất hiện với báo cáo lớn."
+          ]
+        ]
+      ],
+      [
+        "Dữ liệu",
+        [
+          [
+            "Hồ sơ của tôi nằm ở đâu?",
+            "Trên thiết bị của bạn. Không có tài khoản và không có máy chủ của chúng tôi. Trên iPhone, bản sao lưu iCloud của thiết bị có thể chứa dữ liệu của ứng dụng."
+          ],
+          [
+            "Nếu tôi mất điện thoại thì sao?",
+            "Với bản sao lưu, bạn đưa hồ sơ sang thiết bị mới. Hãy tạo bản sao lưu thường xuyên trong “Cài đặt” và cất tệp ngoài điện thoại, ví dụ trên máy tính. Không có bản sao lưu, hồ sơ của bạn có thể bị mất."
+          ],
+          [
+            "Nếu tôi quên mật khẩu của bản sao lưu thì sao?",
+            "Khi đó không thể mở tệp nữa. Ứng dụng không lưu mật khẩu và chúng tôi cũng không thể đặt lại. Nếu hồ sơ vẫn còn trên điện thoại, hãy tạo bản sao lưu mới."
+          ],
+          [
+            "Khóa ứng dụng bảo vệ điều gì?",
+            "Khóa ngăn người khác mở FactNote, kể cả khi điện thoại của bạn đang mở khóa. Nó không mã hóa dữ liệu của bạn. Vì vậy hãy bảo vệ cả điện thoại bằng mã khóa."
+          ],
+          [
+            "Nơi chụp có nằm trong ảnh không?",
+            "Trong những gì bạn chia sẻ thì không. Báo cáo, bản trích và ảnh chọn lọc chứa các bản sao được vẽ lại, không có thông tin này. Ảnh gốc trên thiết bị của bạn có thể có."
+          ]
+        ]
+      ],
+      [
+        "Ứng dụng",
+        [
+          [
+            "FactNote chạy trên thiết bị nào?",
+            "Trên iPhone và iPad từ iOS 16 và trên thiết bị Android từ Android 8. Hồ sơ của bạn không tự động đồng bộ giữa các thiết bị."
+          ],
+          [
+            "Người kia có cần ứng dụng không?",
+            "Không. Người đó ký trên điện thoại của bạn và nhận báo cáo dưới dạng PDF, ví dụ qua email."
+          ],
+          [
+            "Tôi có thể dùng FactNote cho công việc không?",
+            "Có, ví dụ khi cho thuê nhà, quản lý tòa nhà hoặc cho thuê xe. Khi dùng cho công việc, bạn cũng phải thực hiện các nghĩa vụ theo luật bảo vệ dữ liệu."
+          ],
+          [
+            "Tôi có cần mạng không?",
+            "Không. Ghi nhận, ký và tạo báo cáo đều làm được khi không có mạng. Để gửi đi và để mua bản đầy đủ, bạn cần có kết nối."
+          ],
+          [
+            "FactNote có những ngôn ngữ nào?",
+            "44 ngôn ngữ, giống như trang web này. Ngôn ngữ của PDF được chọn riêng với ngôn ngữ của ứng dụng."
+          ]
+        ]
+      ],
+      [
+        "Dùng thử miễn phí và bản đầy đủ",
+        [
+          [
+            "FactNote giá bao nhiêu?",
+            "Một hồ sơ trọn vẹn là miễn phí, từ lúc tạo đến PDF đã ký. Trước khi có báo cáo hoàn chỉnh đầu tiên, bạn có thể hủy bản nháp và bắt đầu lại. Để có thêm hồ sơ, bạn mua bản đầy đủ một lần, đây không phải thuê bao. Cửa hàng hiển thị giá trước khi mua. Bạn luôn có thể xem, sửa và chia sẻ các báo cáo hoàn chỉnh mà không cần mua. Tại Đức, giá là 9,99 €, thanh toán một lần. Ở quốc gia và loại tiền khác, giá có thể khác. Giá mà cửa hàng hiển thị trước khi mua là giá áp dụng."
+          ],
+          [
+            "Để làm việc trả lại, tôi có cần bản đầy đủ không?",
+            "Có. Lần trả lại hoặc kiểm tra lại là một hồ sơ mới với báo cáo riêng. Dù không có bản đầy đủ, bạn vẫn có thể xem, sửa và chia sẻ hồ sơ đầu tiên."
+          ],
+          [
+            "Tôi có thể thử việc trả lại trước không?",
+            "Có, bằng “Ví dụ: trả lại” trên trang chủ trống hoặc trong “Cài đặt”. Chiếc xe trong đó là hư cấu. Không có gì được lưu, và hồ sơ miễn phí của bạn vẫn còn nguyên."
+          ],
+          [
+            "Giao dịch mua có dùng được trên điện thoại mới không?",
+            "Có, với cùng tài khoản Apple hoặc Google. Không thể chuyển từ Apple sang Google hoặc ngược lại. Bạn đưa hồ sơ sang điện thoại mới bằng một bản sao lưu. Nếu ở đó thiếu bản đầy đủ, hãy chạm vào “Khôi phục giao dịch mua”."
+          ],
+          [
+            "Tôi có được hoàn tiền không?",
+            "Hãy liên hệ cửa hàng nơi bạn đã mua. Nếu ở đó không giải quyết được, hãy viết cho chúng tôi. Sau khi hoàn tiền, bản đầy đủ có thể bị khóa lại, còn các hồ sơ đang có vẫn dùng được. Quyền của bạn khi mua được nêu trong điều khoản sử dụng."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Trợ giúp về",
+      "kauf": "Mua",
+      "sicherung": "Sao lưu",
+      "kontakt": "Liên hệ"
+    }
+  },
+  "ort": "vi_VN",
+  "zumInhalt": "Đến nội dung",
+  "sprache": "Ngôn ngữ",
+  "menue": "Các trang",
+  "nav": {
+    "start": "Trang chủ",
+    "support": "Hỗ trợ",
+    "datenschutz": "Quyền riêng tư",
+    "impressum": "Nhà cung cấp",
+    "nutzung": "Điều khoản"
+  },
+  "datenschutz": {
+    "titel": "Chính sách quyền riêng tư của FactNote",
+    "beschreibung": "Chính sách quyền riêng tư cho ứng dụng FactNote và trang web này.",
+    "h1": "Chính sách quyền riêng tư",
+    "lead": "Áp dụng cho ứng dụng FactNote và trang web này."
+  },
+  "impressum": {
+    "titel": "Thông tin nhà cung cấp FactNote",
+    "beschreibung": "Thông tin nhà cung cấp ứng dụng FactNote và trang web này.",
+    "h1": "Thông tin nhà cung cấp",
+    "lead": "Áp dụng cho ứng dụng FactNote và trang web này."
+  },
+  "webDatenschutz": {
+    "titel": "Trang web này",
+    "absaetze": [
+      "Trang web được đặt tại GitHub Pages, dịch vụ của GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Khi bạn mở một trang, GitHub xử lý trong nhật ký các dữ liệu cần thiết về mặt kỹ thuật, gồm địa chỉ IP của bạn, thời gian, trang đã mở, trình duyệt và hệ điều hành.",
+      "Điều này cần thiết để hiển thị trang web và vận hành an toàn. Cơ sở pháp lý là lợi ích chính đáng của chúng tôi (Điều 6 khoản 1 điểm f GDPR). Chúng tôi không có ảnh hưởng đến phạm vi nhật ký và thời gian lưu trữ. Dữ liệu có thể được chuyển sang Mỹ. Xem chi tiết trong tuyên bố về quyền riêng tư của GitHub (docs.github.com/site-policy). GitHub được chứng nhận theo EU-US Data Privacy Framework, khuôn khổ đã có quyết định về mức độ bảo vệ tương xứng của Ủy ban châu Âu (Điều 45 GDPR).",
+      "Trang web không dùng cookie, không đo lượt truy cập và không tải phông chữ, hình ảnh hay tập lệnh từ nhà cung cấp khác. Chỉ khi bạn chạm vào liên kết đến trang khác thì điều khoản của trang đó mới áp dụng."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Liên kết",
+    "absaetze": [
+      "Trang web này có liên kết đến trang của các nhà cung cấp khác. Các nhà cung cấp đó chịu trách nhiệm về nội dung của họ. Khi chúng tôi đặt liên kết, không thấy có vi phạm pháp luật nào. Nếu biết về vi phạm, chúng tôi sẽ gỡ liên kết."
+    ]
+  },
+  "fehlt": {
+    "titel": "Không tìm thấy trang",
+    "text": "Trang này không tồn tại (hoặc không còn nữa).",
+    "link": "Về trang chủ"
+  },
+  "storeApple": "Tải FactNote trên App Store",
+  "storeGoogle": "Tải FactNote trên Google Play",
+  "nutzung": {
+    "titel": "FactNote: Điều khoản sử dụng",
+    "beschreibung": "FactNote: Điều khoản sử dụng.",
+    "h1": "Điều khoản sử dụng",
+    "lead": "Áp dụng cho ứng dụng FactNote."
+  }
+}

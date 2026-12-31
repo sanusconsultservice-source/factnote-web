@@ -1,0 +1,281 @@
+{
+  "name": "Hrvatski",
+  "untertitel": "Stan, auto i šteta kao PDF",
+  "start": {
+    "titel": "FactNote: Zapisnik o predaji",
+    "beschreibung": "Zabilježi stan, vozilo ili štetu točku po točku s fotografijama, potpiši na mobitelu i podijeli kao PDF. Bez računa, podaci ostaju na tvojem uređaju.",
+    "h1": "Zabilježi kako je izgledalo pri primopredaji",
+    "lead": "Prođi stan ili vozilo s mobitelom, fotografiraj što upada u oči i neka svi potpišu. Na kraju imaš gotovo izvješće u PDF-u.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Kontrolna točka Pod u aplikaciji, označena s nedostatkom, s opažanjem i dvije fotografije",
+      "seite": "Stranica PDF izvješća s istim fotografijama",
+      "unterschrift": "Potpis prstom u aplikaciji",
+      "bericht": "Gotovo izvješće u aplikaciji",
+      "vergleich": "Povrat u aplikaciji: ranija pukotina, danas upisana kao nepromijenjena",
+      "raum": "Kontrolne točke kuhinje u aplikaciji, pod je označen s nedostatkom"
+    },
+    "bilderHinweis": "Slike iz aplikacije. Sva su imena, mjesta i fotografije izmišljeni.",
+    "wegTitel": "Od obilaska do izvješća",
+    "weg": [
+      [
+        "Snimi",
+        "Prostorije, kontrolne točke, brojila i ključevi već su pripremljeni. Dodirneš što je u redu, a fotografiraš što upada u oči."
+      ],
+      [
+        "Potpiši",
+        "Svi vide izvješće prije nego što ga potpišu prstom. Nakon toga se ta verzija više ne mijenja."
+      ],
+      [
+        "Proslijedi",
+        "Podijeli PDF e-poštom ili putem aplikacije za poruke. Ispravak postaje nova verzija, a stara ostaje sačuvana. Ako je datoteka prevelika za tvoj sandučić, podijeli sažeto izdanje s manjim fotografijama."
+      ]
+    ],
+    "vorlagenTitel": "Tri predloška, odmah spremna",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Stan",
+        "Prostorija po prostorija, sa stanjima brojila i ključevima. Za useljenje, iseljenje i upravljanje nekretninama."
+      ],
+      [
+        "fahrzeug",
+        "Vozilo",
+        "Izvana, iznutra, kilometraža, spremnik ili baterija i oprema. Za najam, prodaju i službena vozila."
+      ],
+      [
+        "schaden",
+        "Šteta",
+        "Što se vidjelo, tko što kaže i što je učinjeno? Svaki unos ima svoje vrijeme i svoje fotografije."
+      ]
+    ],
+    "vergleichTitel": "Pri povratu vidiš prije i danas",
+    "vergleichText": "Započni povrat iz stare primopredaje. FactNote ti uz svaku točku pokazuje što je tada upisano, i fotografije. Uz raniju fotografiju možeš odmah snimiti novu s istog mjesta. Zabilježiš što je ostalo isto, a što se promijenilo, i izvješće to stavlja jedno uz drugo.",
+    "kannTitel": "Što još ide uz to",
+    "kann": [
+      [
+        "Izvadak za popravak",
+        "Majstorima daješ samo mjesta i fotografije koje trebaju, bez potpisa."
+      ],
+      [
+        "Zadaci i rokovi",
+        "Dodaj zadatke s osobom za kontakt i rokom te ih kasnije provjeri. Ako želiš, mobitel te podsjeti. Uz svaki objekt vidiš sve slučajeve i što je još otvoreno."
+      ],
+      [
+        "Vlastiti predlošci",
+        "Spremi prostorije i kontrolne točke koje često trebaš kao predložak za sljedeći slučaj."
+      ],
+      [
+        "Sigurnosna kopija i zaključavanje aplikacije",
+        "Spremi svoje slučajeve u datoteku šifriranu tvojom lozinkom i zaključaj aplikaciju licem, otiskom prsta ili šifrom uređaja."
+      ],
+      [
+        "Jezika: 44",
+        "Aplikacija i izvješće mogu biti na različitim jezicima. Tako druga strana dobiva izvješće koje može pročitati."
+      ],
+      [
+        "Neutralno sročeno",
+        "FactNote bilježi što se vidi i tko što kaže. Aplikacija ne ocjenjuje uzrok, krivnju ni odgovornost."
+      ]
+    ],
+    "datenTitel": "Tvoji slučajevi ostaju na tvojem uređaju",
+    "datenText": "Bez računa, bez našeg poslužitelja, bez oglasa, bez praćenja. Ne možemo vidjeti tvoje unose. Aplikacija prosljeđuje samo ono što podijeliš ili spremiš u kopiju.",
+    "datenLink": "Pročitaj izjavu o zaštiti podataka",
+    "gruenderTitel": "Tko stoji iza toga",
+    "mehr": "Česta pitanja i kontakt",
+    "preisZeile": "Prvi je slučaj besplatan. Puna verzija jednokratno 9,99 €, bez pretplate.",
+    "preis": {
+      "titel": "Prvo isprobaj, zatim kupi jednom",
+      "karten": [
+        [
+          "Prvi slučaj",
+          "besplatno",
+          [
+            "Od otvaranja do potpisanog PDF-a",
+            "S fotografijama, zadacima i ispravcima",
+            "Gotova izvješća uvijek ostaju dostupna",
+            "Računa se tek s prvim gotovim izvješćem"
+          ]
+        ],
+        [
+          "Puna verzija",
+          "9,99 € jednokratno",
+          [
+            "Neograničen broj daljnjih slučajeva",
+            "Povrati i naknadne provjere",
+            "Bez pretplate"
+          ]
+        ]
+      ],
+      "hinweis": "U drugim zemljama i valutama cijena može biti drukčija. Vrijedi cijena koju ti trgovina pokaže prije kupnje."
+    },
+    "preisOrt": "U drugim zemljama vrijedi cijena koju ti ondje pokaže trgovina."
+  },
+  "support": {
+    "titel": "Podrška za FactNote",
+    "beschreibung": "Pomoć za FactNote: česta pitanja i kontakt.",
+    "h1": "Podrška",
+    "lead": "Ovdje su odgovori na česta pitanja. Ako tvojeg nema, piši nam.",
+    "rolle": "Osnivač · Sanus Consult",
+    "motivation": "Želim da primopredaje budu jednostavnije: zajedno pogledati stanje, zabilježiti ga fotografijama, potpisati odmah na licu mjesta i podijeliti kao PDF. Tako obje strane kasnije mogu provjeriti kako je bilo. Pošteno od samog početka.",
+    "email": "E-pošta",
+    "telefon": "Telefon",
+    "land": "Njemačka",
+    "hinweis": "Kod pogreške nam pomažu model uređaja, verzija operativnog sustava i kratak opis kada se pojavljuje. Molimo te da nam ne šalješ izvješća ni fotografije iz svojih slučajeva.",
+    "faqTitel": "Česta pitanja",
+    "faq": [
+      [
+        "Izvješće i potpis",
+        [
+          [
+            "Mogu li još promijeniti potpisano izvješće?",
+            "Potpisano izdanje ostaje kakvo jest. Pomoću „Ispravi” izrađuješ novu verziju koju svi još jednom potpisuju. Raniju verziju možeš i dalje otvoriti."
+          ],
+          [
+            "Što ako netko ne želi potpisati?",
+            "Izvješće možeš svejedno zaključiti. Aplikacija ti prije toga pokazuje čiji potpis nedostaje."
+          ],
+          [
+            "Vrijedi li izvješće kao dokaz?",
+            "To ne možemo obećati. FactNote bilježi podatke i fotografije i ne zamjenjuje pravni savjet ni vještačenje. Potpis na zaslonu nije kvalificirani elektronički potpis."
+          ],
+          [
+            "Izvješće je preveliko za moju e-poštu. Što mogu učiniti?",
+            "Otvori gotovo izvješće i odaberi „Sažeto”. Aplikacija smanjuje fotografije, a tekst i potpisi ostaju isti. Spremljena verzija u punoj kvaliteti time se ne mijenja. Izbor se pojavljuje kod velikih izvješća."
+          ]
+        ]
+      ],
+      [
+        "Podaci",
+        [
+          [
+            "Gdje su moji slučajevi?",
+            "Na tvojem uređaju. Nema računa i nema našeg poslužitelja. Na iPhoneu iCloud sigurnosna kopija uređaja može sadržavati podatke aplikacije."
+          ],
+          [
+            "Što ako izgubim mobitel?",
+            "Sigurnosnom kopijom prenosiš svoje slučajeve na novi uređaj. Izrađuj je redovito pod „Postavke” i datoteku spremi izvan mobitela, na primjer na računalo. Bez sigurnosne kopije tvoji slučajevi mogu biti izgubljeni."
+          ],
+          [
+            "Što ako zaboravim lozinku sigurnosne kopije?",
+            "Tada se datoteka više ne može otvoriti. Aplikacija ne sprema lozinku, a ni mi je ne možemo poništiti. Ako su tvoji slučajevi još na mobitelu, izradi novu sigurnosnu kopiju."
+          ],
+          [
+            "Što štiti zaključavanje aplikacije?",
+            "Sprječava druge da otvore FactNote, i kad je tvoj mobitel otključan. Ne šifrira tvoje podatke. Zato i mobitel zaštiti šifrom."
+          ],
+          [
+            "Stoji li mjesto snimanja u fotografijama?",
+            "U onome što dijeliš, ne. Izvješće, izvadak i odabir fotografija sadrže iznova nacrtane kopije bez tog podatka. Izvornik na tvojem uređaju može ga sadržavati."
+          ]
+        ]
+      ],
+      [
+        "Aplikacija",
+        [
+          [
+            "Na kojim uređajima radi FactNote?",
+            "Na iPhoneu i iPadu od iOS-a 16 i na Android uređajima od Androida 8. Tvoji se slučajevi ne usklađuju automatski među uređajima."
+          ],
+          [
+            "Treba li i druga osoba aplikaciju?",
+            "Ne. Potpisuje na tvojem mobitelu i dobiva izvješće kao PDF, na primjer e-poštom."
+          ],
+          [
+            "Mogu li FactNote koristiti za posao?",
+            "Da, na primjer za iznajmljivanje, upravljanje zgradama ili najam vozila. Pri poslovnoj uporabi moraš ispuniti i obveze iz propisa o zaštiti podataka."
+          ],
+          [
+            "Trebam li internet?",
+            "Ne. Bilježenje, potpisivanje i izrada izvješća rade bez veze. Za slanje i za kupnju pune verzije trebaš vezu."
+          ],
+          [
+            "Na kojim je jezicima dostupan FactNote?",
+            "Broj jezika: 44, isti kao na ovoj web-stranici. Jezik PDF-a biraš odvojeno od jezika aplikacije."
+          ]
+        ]
+      ],
+      [
+        "Besplatno isprobavanje i puna verzija",
+        [
+          [
+            "Koliko stoji FactNote?",
+            "Jedan potpuni slučaj je besplatan, od izrade do potpisanog PDF-a. Do prvog gotovog izvješća možeš odbaciti nacrt i početi iznova. Za daljnje slučajeve jednom kupuješ punu verziju, to nije pretplata. Cijenu ti trgovina pokazuje prije kupnje. Gotova izvješća uvijek možeš bez kupnje pregledati, ispraviti i podijeliti. U Njemačkoj stoji jednokratno 9,99 €. U drugim zemljama i valutama cijena može biti drukčija. Vrijedi cijena koju ti trgovina pokaže prije kupnje."
+          ],
+          [
+            "Trebam li za povrat punu verziju?",
+            "Da. Povrat ili naknadna provjera novi je slučaj s vlastitim izvješćem. Bez pune verzije svoj prvi slučaj ipak možeš i dalje pregledavati, ispravljati i dijeliti."
+          ],
+          [
+            "Mogu li povrat najprije isprobati?",
+            "Da, uz „Primjer: povrat” na praznoj početnoj stranici ili pod „Postavke”. Auto u primjeru je izmišljen. Ništa se ne sprema, a tvoj besplatni slučaj ostaje slobodan."
+          ],
+          [
+            "Vrijedi li kupnja i na novom mobitelu?",
+            "Da, s istim računom kod Applea ili Googlea. S Applea na Google ili obrnuto ne može se prenijeti. Svoje slučajeve prenosiš na novi mobitel sigurnosnom kopijom. Ako ondje nema pune verzije, dodirni „Obnovi kupnju”."
+          ],
+          [
+            "Mogu li dobiti novac natrag?",
+            "Obrati se trgovini u kojoj je obavljena kupnja. Ako ondje ne uspiješ, piši nam. Nakon povrata novca puna se verzija može ponovno zaključati, a tvoji postojeći slučajevi ostaju upotrebljivi. Tvoja prava pri kupnji stoje u uvjetima korištenja."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Pomoć za",
+      "kauf": "Kupnja",
+      "sicherung": "Sigurnosna kopija",
+      "kontakt": "Kontakt"
+    }
+  },
+  "ort": "hr_HR",
+  "zumInhalt": "Na sadržaj",
+  "sprache": "Jezik",
+  "menue": "Stranice",
+  "nav": {
+    "start": "Početna",
+    "support": "Podrška",
+    "datenschutz": "Privatnost",
+    "impressum": "Podaci o pružatelju",
+    "nutzung": "Uvjeti"
+  },
+  "datenschutz": {
+    "titel": "Zaštita podataka u aplikaciji FactNote",
+    "beschreibung": "Izjava o zaštiti podataka za aplikaciju FactNote i ovu web-stranicu.",
+    "h1": "Zaštita podataka",
+    "lead": "Vrijedi za aplikaciju FactNote i za ovu web-stranicu."
+  },
+  "impressum": {
+    "titel": "Podaci o pružatelju aplikacije FactNote",
+    "beschreibung": "Podaci o pružatelju aplikacije FactNote i ove web-stranice.",
+    "h1": "Podaci o pružatelju",
+    "lead": "Vrijede za aplikaciju FactNote i za ovu web-stranicu."
+  },
+  "webDatenschutz": {
+    "titel": "Ova web-stranica",
+    "absaetze": [
+      "Web-stranica je smještena na GitHub Pages, usluzi tvrtke GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, SAD. Kad otvoriš stranicu, GitHub u zapisnicima obrađuje tehnički nužne podatke, među njima tvoju IP adresu, vrijeme, otvorenu stranicu, preglednik i operativni sustav.",
+      "To je potrebno za prikaz i siguran rad web-stranice. Pravna je osnova naš legitimni interes (čl. 6. st. 1. toč. (f) GDPR-a). Na opseg i trajanje čuvanja zapisnika nemamo utjecaja. Pritom se podaci mogu prenijeti u SAD. Više piše u izjavi o privatnosti GitHuba (docs.github.com/site-policy). GitHub je certificiran prema okviru EU-US Data Privacy Framework, za koji postoji odluka Europske komisije o primjerenosti (čl. 45. GDPR-a).",
+      "Web-stranica ne postavlja kolačiće, ne mjeri posjete i ne učitava fontove, slike ni skripte drugih pružatelja. Tek kad dodirneš poveznicu na tuđu stranicu, vrijede njezini uvjeti."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Poveznice",
+    "absaetze": [
+      "Ova web-stranica sadrži poveznice na stranice drugih pružatelja. Za njihov su sadržaj odgovorni ti pružatelji. Kad smo postavili poveznice, nije bilo vidljivih povreda prava. Ako za neku saznamo, uklonit ćemo poveznicu."
+    ]
+  },
+  "fehlt": {
+    "titel": "Stranica nije pronađena",
+    "text": "Ova stranica (više) ne postoji.",
+    "link": "Na početnu"
+  },
+  "storeApple": "Preuzmi FactNote u App Storeu",
+  "storeGoogle": "Preuzmi FactNote na Google Playu",
+  "nutzung": {
+    "titel": "FactNote: Uvjeti korištenja",
+    "beschreibung": "FactNote: Uvjeti korištenja.",
+    "h1": "Uvjeti korištenja",
+    "lead": "Vrijede za aplikaciju FactNote."
+  }
+}

@@ -3,12 +3,15 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { ADRESSE, ANBIETER, APP_NAME, STORES } from './angaben.mjs';
 
 /** Neue Sprache: texte/<kürzel>.json, recht/<kürzel>.json und Bilder dazulegen, hier eintragen. */
-const SPRACHEN = ['de', 'en', 'es', 'fr', 'pt', 'it', 'nl', 'pl', 'tr', 'ru', 'ar', 'hi', 'id', 'zh', 'ja'];
+const SPRACHEN = [
+  'de', 'en', 'es', 'ca', 'fr', 'pt', 'it', 'nl', 'da', 'sv', 'nb', 'fi', 'pl', 'cs', 'sk', 'sl', 'hr', 'hu', 'ro', 'el', 'tr', 'ru', 'uk', 'ar', 'he', 'ur',
+  'hi', 'bn', 'gu', 'pa', 'mr', 'or', 'ta', 'te', 'kn', 'ml', 'th', 'vi', 'id', 'ms', 'zh', 'zh-Hant', 'ja', 'ko',
+];
 /** Kennung im HTML, wo sie vom Kürzel abweicht. */
 const KENNUNG = { pt: 'pt-BR', zh: 'zh-Hans' };
-const RECHTS_NACH_LINKS = ['ar'];
+const RECHTS_NACH_LINKS = ['ar', 'ur', 'he'];
 /** Fraunces kann nur Latein. Dort stehen auch Überschriften in der Textschrift (siehe style.css). */
-const OHNE_FRAUNCES = ['ru', 'ar', 'hi', 'zh', 'ja'];
+const OHNE_FRAUNCES = ['ru', 'uk', 'el', 'ar', 'ur', 'he', 'hi', 'bn', 'gu', 'pa', 'mr', 'or', 'ta', 'te', 'kn', 'ml', 'th', 'zh', 'zh-Hant', 'ja', 'ko'];
 const DATEI = { start: 'index.html', support: 'support.html', nutzung: 'terms.html', datenschutz: 'privacy.html', impressum: 'legal-notice.html' };
 const DATEI_DE = { start: DATEI.start, support: DATEI.support, nutzung: 'nutzungsbedingungen.html', datenschutz: 'datenschutz.html', impressum: 'impressum.html' };
 
@@ -23,13 +26,13 @@ const seitenVon = (s) => Object.keys(TEXTE[s].seiten);
 const mit = (seite) => SPRACHEN.filter((s) => TEXTE[s].seiten[seite]);
 const oeffentlich = (pfad) => ADRESSE + pfad.replace(/(^|\/)index\.html$/, '$1');
 
-/** Macht Adressen im Text antippbar. rtl: Zeilen ohne arabische Schrift behalten ihre Richtung, sonst stünde die Postleitzahl hinter dem Ort. */
+/** Macht Adressen im Text antippbar. rtl: Zeilen ohne arabische oder hebräische Schrift behalten ihre Richtung, sonst stünde die Postleitzahl hinter dem Ort. */
 const LINKS = ['apple.com/legal/privacy', 'policies.google.com/privacy', 'docs.github.com/site-policy'];
 const verlinkt = (s, rtl = false) => {
   let t = h(s).replaceAll(ANBIETER.email, `<a dir="ltr" href="mailto:${ANBIETER.email}">${ANBIETER.email}</a>`);
   t = t.replaceAll(ANBIETER.telefon, `<a dir="ltr" href="tel:${ANBIETER.telefon.replace(/ /g, '')}">${ANBIETER.telefon}</a>`);
   for (const l of LINKS) t = t.replaceAll(l, `<a dir="ltr" href="https://${l}" rel="noopener">${l}</a>`);
-  return t.split('\n').map((z) => (rtl && !/\p{Script=Arabic}/u.test(z) ? `<bdi dir="ltr">${z}</bdi>` : z)).join('<br>');
+  return t.split('\n').map((z) => (rtl && !/[\p{Script=Arabic}\p{Script=Hebrew}]/u.test(z) ? `<bdi dir="ltr">${z}</bdi>` : z)).join('<br>');
 };
 
 const SYMBOLE = {

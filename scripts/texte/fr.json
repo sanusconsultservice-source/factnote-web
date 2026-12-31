@@ -28,7 +28,7 @@
       ],
       [
         "Transmettre",
-        "Envoyez le PDF par e-mail ou messagerie. Une correction devient une nouvelle version, l’ancienne est conservée."
+        "Envoyez le PDF par e-mail ou messagerie. Une correction devient une nouvelle version, l’ancienne est conservée. Si le fichier est trop volumineux pour votre messagerie, partagez une version compacte avec des photos plus petites."
       ]
     ],
     "vorlagenTitel": "Trois modèles prêts à l’emploi",
@@ -50,7 +50,7 @@
       ]
     ],
     "vergleichTitel": "À la restitution, voyez avant et aujourd’hui",
-    "vergleichText": "Lancez la restitution à partir de la remise d’origine. Pour chaque point, FactNote vous montre ce qui avait été noté, photos comprises. Vous consignez ce qui n’a pas changé et ce qui a changé, et le rapport met les deux en regard.",
+    "vergleichText": "Lancez la restitution à partir de la remise d’origine. Pour chaque point, FactNote vous montre ce qui avait été noté, photos comprises. Vous consignez ce qui n’a pas changé et ce qui a changé, et le rapport met les deux en regard. À côté de l’ancienne photo, vous pouvez prendre aussitôt la nouvelle au même endroit.",
     "kannTitel": "Et aussi",
     "kann": [
       [
@@ -59,7 +59,7 @@
       ],
       [
         "Tâches et rendez-vous",
-        "Créez des tâches avec un contact et une échéance, puis contrôlez plus tard. Votre téléphone peut vous les rappeler."
+        "Créez des tâches avec un contact et une échéance, puis contrôlez plus tard. Votre téléphone peut vous les rappeler. Pour chaque objet, vous voyez tous les dossiers et ce qui reste ouvert."
       ],
       [
         "Modèles personnels",
@@ -70,7 +70,7 @@
         "Sauvegardez vos dossiers dans un fichier chiffré avec votre mot de passe et verrouillez l’application avec votre visage, votre empreinte ou le code de l’appareil."
       ],
       [
-        "15 langues",
+        "44 langues",
         "L’application et le rapport peuvent être dans des langues différentes. Votre interlocuteur reçoit ainsi un rapport qu’il peut lire."
       ],
       [
@@ -138,6 +138,10 @@
           [
             "Le rapport a-t-il valeur de preuve ?",
             "Nous ne pouvons pas le garantir. FactNote consigne des informations et des photos et ne remplace ni un conseil juridique ni une expertise. La signature à l’écran n’est pas une signature électronique qualifiée."
+          ],
+          [
+            "Le rapport est trop volumineux pour mon e-mail. Que puis-je faire ?",
+            "Ouvrez le rapport terminé et choisissez « Compacte ». L’app réduit les photos ; le texte et les signatures restent identiques. La version enregistrée en pleine qualité ne change pas. Ce choix apparaît pour les rapports volumineux."
           ]
         ]
       ],
@@ -186,8 +190,8 @@
             "Non. Consigner, signer et créer le rapport fonctionne hors ligne. Il faut une connexion pour l’envoyer et pour acheter la version complète."
           ],
           [
-            "Quelles langues sont disponibles ?",
-            "Français, allemand, anglais, espagnol, portugais, italien, néerlandais, polonais, turc, russe, indonésien, chinois, japonais, hindi et arabe."
+            "En quelles langues FactNote est-elle disponible ?",
+            "En 44 langues, les mêmes que ce site. La langue du PDF se choisit indépendamment de celle de l’app."
           ]
         ]
       ],
@@ -201,6 +205,10 @@
           [
             "Ai-je besoin de la version complète pour une restitution ?",
             "Oui. Une restitution ou un contrôle de suivi est un nouveau dossier avec son propre rapport. Sans la version complète, vous pouvez toujours consulter, corriger et partager votre premier dossier."
+          ],
+          [
+            "Puis-je d’abord essayer une restitution ?",
+            "Oui, avec « Exemple : restitution » sur l’accueil vide ou dans « Réglages ». La voiture de l’exemple est inventée. Rien n’est enregistré et votre dossier gratuit reste disponible."
           ],
           [
             "L’achat est-il valable sur un nouveau téléphone ?",

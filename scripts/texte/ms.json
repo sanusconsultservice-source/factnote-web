@@ -1,0 +1,281 @@
+{
+  "name": "Bahasa Melayu",
+  "untertitel": "Rumah, kereta, rosak dalam PDF",
+  "start": {
+    "titel": "FactNote: Laporan Serah Terima",
+    "beschreibung": "Rekod kediaman, kenderaan atau kerosakan satu demi satu dengan foto, tandatangan pada telefon dan kongsi sebagai PDF. Tanpa akaun, data kekal pada peranti anda.",
+    "h1": "Rekod keadaannya semasa serah terima",
+    "lead": "Periksa kediaman atau kenderaan dengan telefon, ambil foto perkara yang ketara dan minta semua orang menandatangani. Akhirnya anda ada laporan PDF yang siap.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Perkara semakan Lantai dalam aplikasi, ditandakan bermasalah, dengan pemerhatian dan dua foto",
+      "seite": "Halaman laporan PDF dengan foto yang sama",
+      "unterschrift": "Tandatangan dengan jari dalam aplikasi",
+      "bericht": "Laporan siap dalam aplikasi",
+      "vergleich": "Pemulangan dalam aplikasi: retakan terdahulu, hari ini direkodkan tidak berubah",
+      "raum": "Perkara semakan dapur dalam aplikasi, lantai ditandakan bermasalah"
+    },
+    "bilderHinweis": "Gambar daripada aplikasi. Semua nama, tempat dan foto adalah rekaan.",
+    "wegTitel": "Daripada pemeriksaan kepada laporan",
+    "weg": [
+      [
+        "Ambil foto",
+        "Bilik, perkara semakan, meter dan kunci sudah tersedia. Anda ketik apa yang elok dan ambil foto apa yang ketara."
+      ],
+      [
+        "Tandatangan",
+        "Semua orang melihat laporan sebelum menandatangani dengan jari. Selepas itu versi ini tidak berubah lagi."
+      ],
+      [
+        "Hantar",
+        "Kongsi PDF melalui e-mel atau aplikasi mesej. Pembetulan menjadi versi baharu, manakala yang lama kekal disimpan. Jika fail terlalu besar untuk peti mel anda, kongsi edisi ringkas dengan foto yang lebih kecil."
+      ]
+    ],
+    "vorlagenTitel": "Tiga templat, terus sedia digunakan",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Kediaman",
+        "Bilik demi bilik, dengan bacaan meter dan kunci. Untuk masuk, keluar dan pengurusan hartanah."
+      ],
+      [
+        "fahrzeug",
+        "Kenderaan",
+        "Luar, dalam, bacaan odometer, tangki atau bateri dan aksesori. Untuk sewaan, jualan dan kereta syarikat."
+      ],
+      [
+        "schaden",
+        "Kerosakan",
+        "Apa yang kelihatan, siapa kata apa dan apa yang dilakukan? Setiap catatan ada masa dan fotonya sendiri."
+      ]
+    ],
+    "vergleichTitel": "Semasa pemulangan, anda nampak dahulu dan sekarang",
+    "vergleichText": "Mulakan pemulangan daripada serah terima lama. FactNote menunjukkan untuk setiap perkara apa yang direkodkan dahulu, termasuk fotonya. Di sebelah foto terdahulu, anda boleh terus mengambil foto baharu tempat yang sama. Anda merekodkan apa yang kekal sama dan apa yang berubah, dan laporan meletakkan kedua-duanya bersebelahan.",
+    "kannTitel": "Apa lagi yang disertakan",
+    "kann": [
+      [
+        "Petikan untuk pembaikan",
+        "Anda memberi pihak pembaikan hanya tempat dan foto yang diperlukan, tanpa tandatangan."
+      ],
+      [
+        "Tugasan dan tarikh akhir",
+        "Cipta tugasan dengan orang untuk dihubungi dan tarikh akhir, kemudian semak semula. Jika anda mahu, telefon akan mengingatkan anda. Untuk setiap objek, anda nampak semua kes dan apa yang masih terbuka."
+      ],
+      [
+        "Templat sendiri",
+        "Simpan bilik dan perkara semakan yang kerap anda perlukan sebagai templat untuk kes seterusnya."
+      ],
+      [
+        "Sandaran dan kunci aplikasi",
+        "Sandarkan kes anda ke dalam fail yang disulitkan dengan kata laluan anda, dan kunci aplikasi dengan wajah, cap jari atau kod peranti."
+      ],
+      [
+        "44 bahasa",
+        "Aplikasi dan laporan boleh menggunakan bahasa yang berbeza. Dengan itu pihak lain mendapat laporan yang boleh dibacanya."
+      ],
+      [
+        "Ditulis secara neutral",
+        "FactNote merekodkan apa yang kelihatan dan siapa kata apa. Aplikasi tidak menilai punca, kesalahan atau liabiliti."
+      ]
+    ],
+    "datenTitel": "Kes anda kekal pada peranti anda",
+    "datenText": "Tiada akaun, tiada pelayan kami, tiada iklan, tiada penjejakan. Kami tidak dapat melihat catatan anda. Aplikasi hanya menghantar apa yang anda kongsi atau sandarkan sendiri.",
+    "datenLink": "Baca dasar privasi",
+    "gruenderTitel": "Siapa di sebaliknya",
+    "mehr": "Soalan lazim dan hubungi kami",
+    "preisZeile": "Kes pertama percuma. Versi penuh sekali bayar €9.99, tiada langganan.",
+    "preis": {
+      "titel": "Cuba dahulu, kemudian beli sekali",
+      "karten": [
+        [
+          "Kes pertama",
+          "percuma",
+          [
+            "Daripada mula hingga PDF yang ditandatangani",
+            "Dengan foto, tugasan dan pembetulan",
+            "Laporan yang siap sentiasa boleh digunakan",
+            "Dikira hanya dengan laporan siap yang pertama"
+          ]
+        ],
+        [
+          "Versi penuh",
+          "€9.99 sekali bayar",
+          [
+            "Seberapa banyak kes lagi",
+            "Pemulangan dan pemeriksaan susulan",
+            "Tiada langganan"
+          ]
+        ]
+      ],
+      "hinweis": "Di negara dan mata wang lain, harga mungkin berbeza. Harga yang ditunjukkan oleh gedung sebelum pembelian adalah yang terpakai."
+    },
+    "preisOrt": "Di negara lain, harga yang ditunjukkan oleh gedung di sana terpakai."
+  },
+  "support": {
+    "titel": "Sokongan untuk FactNote",
+    "beschreibung": "Bantuan untuk FactNote: soalan lazim dan hubungan.",
+    "h1": "Sokongan",
+    "lead": "Di sini terdapat jawapan kepada soalan lazim. Jika soalan anda tiada, tulis kepada kami.",
+    "rolle": "Pengasas · Sanus Consult",
+    "motivation": "Saya mahu memudahkan serah terima: melihat keadaan bersama-sama, merekodkannya dengan foto, menandatangani di tempat itu juga dan berkongsinya sebagai PDF. Dengan itu kedua-dua pihak boleh menyemak kemudian bagaimana keadaannya. Adil sejak mula.",
+    "email": "E-mel",
+    "telefon": "Telefon",
+    "land": "Jerman",
+    "hinweis": "Jika berlaku ralat, model peranti anda, versi sistem pengendalian dan penerangan ringkas tentang bila ia berlaku akan membantu kami. Sila jangan hantar laporan atau foto daripada kes anda kepada kami.",
+    "faqTitel": "Soalan lazim",
+    "faq": [
+      [
+        "Laporan dan tandatangan",
+        [
+          [
+            "Bolehkah saya mengubah laporan yang telah ditandatangani?",
+            "Edisi yang ditandatangani kekal seperti sedia ada. Melalui “Betulkan” anda membuat versi baharu yang ditandatangani semula oleh semua orang. Versi terdahulu masih boleh anda buka."
+          ],
+          [
+            "Bagaimana jika seseorang tidak mahu menandatangani?",
+            "Anda tetap boleh menyelesaikan laporan. Aplikasi menunjukkan terlebih dahulu tandatangan siapa yang tiada."
+          ],
+          [
+            "Adakah laporan ini diterima sebagai bukti?",
+            "Kami tidak dapat menjanjikannya. FactNote merekodkan maklumat dan foto dan tidak menggantikan nasihat undang-undang atau laporan pakar. Tandatangan pada skrin bukan tandatangan elektronik berkelayakan (qualified electronic signature)."
+          ],
+          [
+            "Laporan terlalu besar untuk e-mel saya. Apa yang boleh saya buat?",
+            "Buka laporan yang siap dan pilih “Ringkas”. Aplikasi mengecilkan foto, manakala teks dan tandatangan kekal sama. Versi berkualiti penuh yang disimpan tidak berubah. Pilihan ini muncul untuk laporan yang besar."
+          ]
+        ]
+      ],
+      [
+        "Data",
+        [
+          [
+            "Di manakah kes saya?",
+            "Pada peranti anda. Tiada akaun dan tiada pelayan kami. Pada iPhone, sandaran iCloud peranti anda mungkin mengandungi data aplikasi."
+          ],
+          [
+            "Apa yang berlaku jika saya kehilangan telefon?",
+            "Dengan sandaran, anda membawa kes ke peranti baharu. Buat sandaran dengan kerap di bawah “Tetapan” dan simpan fail di luar telefon, contohnya pada komputer. Tanpa sandaran, kes anda mungkin hilang."
+          ],
+          [
+            "Bagaimana jika saya terlupa kata laluan sandaran?",
+            "Fail itu tidak dapat dibuka lagi. Aplikasi tidak menyimpan kata laluan dan kami juga tidak dapat menetapkannya semula. Jika kes anda masih ada pada telefon, buat sandaran baharu."
+          ],
+          [
+            "Apa yang dilindungi oleh kunci aplikasi?",
+            "Ia menghalang orang lain daripada membuka FactNote, walaupun telefon anda tidak berkunci. Ia tidak menyulitkan data anda. Oleh itu lindungi juga telefon anda dengan kod."
+          ],
+          [
+            "Adakah lokasi foto terdapat dalam foto?",
+            "Dalam apa yang anda kongsi, tidak. Laporan, petikan dan pilihan foto mengandungi salinan yang dilukis semula tanpa maklumat ini. Foto asal pada peranti anda mungkin mengandunginya."
+          ]
+        ]
+      ],
+      [
+        "Aplikasi",
+        [
+          [
+            "Pada peranti apakah FactNote berfungsi?",
+            "Pada iPhone dan iPad mulai iOS 16 dan pada peranti Android mulai Android 8. Kes anda tidak disegerakkan secara automatik antara peranti."
+          ],
+          [
+            "Adakah orang yang satu lagi memerlukan aplikasi ini?",
+            "Tidak. Dia menandatangani pada telefon anda dan menerima laporan sebagai PDF, contohnya melalui e-mel."
+          ],
+          [
+            "Bolehkah saya menggunakan FactNote untuk kerja?",
+            "Ya, contohnya untuk sewaan, pengurusan bangunan atau penyewaan kenderaan. Jika digunakan untuk kerja, anda juga perlu memenuhi kewajipan di bawah undang-undang perlindungan data."
+          ],
+          [
+            "Adakah saya memerlukan Internet?",
+            "Tidak. Merekod, menandatangani dan membuat laporan boleh dilakukan di luar talian. Untuk menghantar dan membeli versi penuh, anda memerlukan sambungan."
+          ],
+          [
+            "Dalam bahasa apakah FactNote tersedia?",
+            "Dalam 44 bahasa, sama seperti laman web ini. Bahasa PDF dipilih berasingan daripada bahasa aplikasi."
+          ]
+        ]
+      ],
+      [
+        "Percubaan percuma dan versi penuh",
+        [
+          [
+            "Berapakah harga FactNote?",
+            "Satu kes lengkap adalah percuma, daripada membuatnya hingga PDF yang ditandatangani. Sehingga laporan pertama siap, anda boleh membuang draf dan bermula semula. Untuk kes lain anda membeli versi penuh sekali, ia bukan langganan. Gedung menunjukkan harga sebelum pembelian. Laporan yang siap sentiasa boleh anda lihat, betulkan dan kongsi tanpa pembelian. Di Jerman harganya €9.99 sekali bayar. Di negara dan mata wang lain, harga mungkin berbeza. Harga yang ditunjukkan oleh gedung sebelum pembelian adalah yang terpakai."
+          ],
+          [
+            "Adakah saya memerlukan versi penuh untuk pemulangan?",
+            "Ya. Pemulangan atau pemeriksaan susulan ialah kes baharu dengan laporan sendiri. Tanpa versi penuh, anda masih boleh melihat, membetulkan dan mengongsi kes pertama anda."
+          ],
+          [
+            "Bolehkah saya mencuba pemulangan dahulu?",
+            "Ya, dengan “Contoh: pemulangan” pada halaman utama yang kosong atau di bawah “Tetapan”. Kereta di dalamnya adalah rekaan. Tiada apa-apa disimpan, dan kes percuma anda masih ada."
+          ],
+          [
+            "Adakah pembelian sah pada telefon baharu?",
+            "Ya, dengan akaun Apple atau Google yang sama. Ia tidak dapat dipindahkan dari Apple ke Google atau sebaliknya. Kes anda dibawa ke telefon baharu dengan sandaran. Jika versi penuh tiada di situ, ketik “Pulihkan pembelian”."
+          ],
+          [
+            "Bolehkah saya mendapatkan wang saya semula?",
+            "Hubungi gedung tempat anda membeli. Jika tidak berjaya di situ, tulis kepada kami. Selepas bayaran balik, versi penuh mungkin dikunci semula, tetapi kes sedia ada anda kekal boleh digunakan. Hak anda berkaitan pembelian terdapat dalam terma penggunaan."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Bantuan tentang",
+      "kauf": "Pembelian",
+      "sicherung": "Sandaran",
+      "kontakt": "Hubungan"
+    }
+  },
+  "ort": "ms_MY",
+  "zumInhalt": "Langkau ke kandungan",
+  "sprache": "Bahasa",
+  "menue": "Halaman",
+  "nav": {
+    "start": "Laman utama",
+    "support": "Sokongan",
+    "datenschutz": "Privasi",
+    "impressum": "Maklumat penyedia",
+    "nutzung": "Terma"
+  },
+  "datenschutz": {
+    "titel": "Dasar privasi FactNote",
+    "beschreibung": "Dasar privasi untuk aplikasi FactNote dan laman web ini.",
+    "h1": "Dasar privasi",
+    "lead": "Dasar ini terpakai untuk aplikasi FactNote dan laman web ini."
+  },
+  "impressum": {
+    "titel": "Maklumat penyedia FactNote",
+    "beschreibung": "Maklumat penyedia untuk aplikasi FactNote dan laman web ini.",
+    "h1": "Maklumat penyedia",
+    "lead": "Maklumat ini terpakai untuk aplikasi FactNote dan laman web ini."
+  },
+  "webDatenschutz": {
+    "titel": "Laman web ini",
+    "absaetze": [
+      "Laman web ini dihoskan di GitHub Pages, perkhidmatan GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Amerika Syarikat. Apabila anda membuka halaman, GitHub memproses data yang perlu dari segi teknikal dalam log, termasuk alamat IP anda, masa, halaman yang dibuka, pelayar dan sistem pengendalian.",
+      "Ini perlu untuk memaparkan laman web dan mengendalikannya dengan selamat. Asas undang-undang ialah kepentingan sah kami (Perkara 6(1)(f) GDPR). Kami tidak mempunyai pengaruh terhadap skop dan tempoh penyimpanan log. Data mungkin dipindahkan ke Amerika Syarikat. Maklumat lanjut terdapat dalam kenyataan privasi GitHub (docs.github.com/site-policy). GitHub diperakui di bawah EU-US Data Privacy Framework, yang mempunyai keputusan kecukupan daripada Suruhanjaya Eropah (Perkara 45 GDPR).",
+      "Laman web ini tidak menetapkan kuki, tidak mengukur lawatan dan tidak memuatkan fon, gambar atau skrip daripada penyedia lain. Hanya apabila anda mengetik pautan ke halaman luar, syarat halaman itu terpakai."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Pautan",
+    "absaetze": [
+      "Laman web ini mengandungi pautan ke halaman penyedia lain. Penyedia tersebut bertanggungjawab atas kandungannya. Ketika kami meletakkan pautan itu, tiada pelanggaran undang-undang yang dapat dikesan. Jika kami mengetahui ada pelanggaran, kami membuang pautan itu."
+    ]
+  },
+  "fehlt": {
+    "titel": "Halaman tidak ditemui",
+    "text": "Halaman ini tidak (lagi) wujud.",
+    "link": "Ke laman utama"
+  },
+  "storeApple": "Muat turun FactNote di App Store",
+  "storeGoogle": "Muat turun FactNote di Google Play",
+  "nutzung": {
+    "titel": "FactNote: Terma penggunaan",
+    "beschreibung": "FactNote: Terma penggunaan.",
+    "h1": "Terma penggunaan",
+    "lead": "Ia terpakai untuk aplikasi FactNote."
+  }
+}

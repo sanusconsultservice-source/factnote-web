@@ -28,7 +28,7 @@
       ],
       [
         "Bagikan",
-        "Kirim PDF lewat email atau aplikasi pesan. Koreksi menjadi versi baru, dan versi lama tetap disimpan."
+        "Kirim PDF lewat email atau aplikasi pesan. Koreksi menjadi versi baru, dan versi lama tetap disimpan. Jika file terlalu besar untuk kotak surat Anda, bagikan versi ringkas dengan foto yang lebih kecil."
       ]
     ],
     "vorlagenTitel": "Tiga templat siap pakai",
@@ -50,7 +50,7 @@
       ]
     ],
     "vergleichTitel": "Saat pengembalian, lihat dulu dan sekarang",
-    "vergleichText": "Mulai pengembalian dari serah terima awal. Untuk setiap butir, FactNote menampilkan apa yang dicatat saat itu, termasuk foto. Anda mencatat apa yang tetap sama dan apa yang berubah, dan laporan menyandingkan keduanya.",
+    "vergleichText": "Mulai pengembalian dari serah terima awal. Untuk setiap butir, FactNote menampilkan apa yang dicatat saat itu, termasuk foto. Anda mencatat apa yang tetap sama dan apa yang berubah, dan laporan menyandingkan keduanya. Di samping foto sebelumnya, Anda bisa langsung mengambil foto baru dari tempat yang sama.",
     "kannTitel": "Yang juga tersedia",
     "kann": [
       [
@@ -59,7 +59,7 @@
       ],
       [
         "Tugas dan jadwal",
-        "Buat tugas dengan narahubung dan tenggat, lalu periksa lagi nanti. Jika mau, ponsel akan mengingatkan Anda."
+        "Buat tugas dengan narahubung dan tenggat, lalu periksa lagi nanti. Jika mau, ponsel akan mengingatkan Anda. Untuk setiap objek, Anda melihat semua kasus dan apa yang masih terbuka."
       ],
       [
         "Templat sendiri",
@@ -70,7 +70,7 @@
         "Simpan kasus Anda ke file yang dienkripsi dengan kata sandi Anda, dan kunci aplikasi dengan wajah, sidik jari, atau kode sandi perangkat."
       ],
       [
-        "15 bahasa",
+        "44 bahasa",
         "Bahasa aplikasi dan bahasa laporan boleh berbeda. Dengan begitu, pihak lain menerima laporan yang bisa dibaca."
       ],
       [
@@ -138,6 +138,10 @@
           [
             "Apakah laporan berlaku sebagai bukti?",
             "Kami tidak dapat menjanjikannya. FactNote mencatat keterangan dan foto, dan tidak menggantikan nasihat hukum atau laporan ahli. Tanda tangan di layar bukan tanda tangan elektronik berkualifikasi."
+          ],
+          [
+            "Laporan terlalu besar untuk email saya. Apa yang bisa saya lakukan?",
+            "Buka laporan yang sudah selesai dan pilih “Ringkas”. Aplikasi memperkecil foto, sedangkan teks dan tanda tangan tetap sama. Versi tersimpan dengan kualitas penuh tidak berubah. Pilihan ini muncul pada laporan yang besar."
           ]
         ]
       ],
@@ -186,8 +190,8 @@
             "Tidak. Mencatat, menandatangani, dan membuat laporan bisa dilakukan offline. Untuk mengirim dan membeli versi lengkap, Anda perlu koneksi."
           ],
           [
-            "Bahasa apa saja yang tersedia?",
-            "Indonesia, Jerman, Inggris, Spanyol, Prancis, Portugis, Italia, Belanda, Polandia, Turki, Rusia, Tionghoa, Jepang, Hindi, dan Arab."
+            "FactNote tersedia dalam bahasa apa saja?",
+            "Dalam 44 bahasa, sama seperti situs web ini. Bahasa PDF dipilih terpisah dari bahasa aplikasi."
           ]
         ]
       ],
@@ -201,6 +205,10 @@
           [
             "Apakah saya perlu versi lengkap untuk pengembalian?",
             "Ya. Pengembalian atau pemeriksaan lanjutan adalah kasus baru dengan laporannya sendiri. Tanpa versi lengkap, Anda tetap dapat melihat, mengoreksi, dan membagikan kasus pertama Anda."
+          ],
+          [
+            "Bisakah saya mencoba pengembalian dulu?",
+            "Ya, dengan “Contoh: pengembalian” di beranda yang kosong atau di “Pengaturan”. Mobil di dalamnya rekaan. Tidak ada yang disimpan, dan kasus gratis Anda tetap tersedia."
           ],
           [
             "Apakah pembelian juga berlaku di ponsel baru?",

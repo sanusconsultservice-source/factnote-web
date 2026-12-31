@@ -1,0 +1,281 @@
+{
+  "name": "Suomi",
+  "untertitel": "Asunto, auto, vauriot PDF:nä",
+  "start": {
+    "titel": "FactNote: Luovutuspöytäkirja",
+    "beschreibung": "Kirjaa asunto, ajoneuvo tai vahinko kohta kohdalta valokuvin, allekirjoita puhelimella ja jaa PDF-tiedostona. Ilman tiliä, tiedot pysyvät laitteellasi.",
+    "h1": "Kirjaa, miltä luovutuksessa näytti",
+    "lead": "Kierrä asunto tai ajoneuvo puhelimen kanssa, kuvaa huomiota herättävät kohdat ja pyydä kaikkien allekirjoitukset. Lopuksi sinulla on valmis PDF-raportti.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Tarkastuskohta Lattia sovelluksessa, merkitty huomautettavaksi, mukana havainto ja kaksi valokuvaa",
+      "seite": "PDF-raportin sivu, jossa on samat valokuvat",
+      "unterschrift": "Allekirjoitus sormella sovelluksessa",
+      "bericht": "Valmis raportti sovelluksessa",
+      "vergleich": "Palautus sovelluksessa: aiempi halkeama, tänään kirjattu muuttumattomaksi",
+      "raum": "Keittiön tarkastuskohdat sovelluksessa, lattia on merkitty huomautettavaksi"
+    },
+    "bilderHinweis": "Kuvia sovelluksesta. Kaikki nimet, paikat ja valokuvat ovat keksittyjä.",
+    "wegTitel": "Kierroksesta raportiksi",
+    "weg": [
+      [
+        "Ota kuva",
+        "Huoneet, tarkastuskohdat, mittarit ja avaimet ovat valmiina. Napautat, mikä on kunnossa, ja kuvaat, mikä herättää huomiota."
+      ],
+      [
+        "Allekirjoitus",
+        "Kaikki näkevät raportin ennen kuin allekirjoittavat sen sormella. Sen jälkeen tämä versio ei enää muutu."
+      ],
+      [
+        "Lähetä eteenpäin",
+        "Jaa PDF sähköpostilla tai viestisovelluksella. Korjauksesta syntyy uusi versio, ja vanha säilyy. Jos tiedosto on liian suuri sähköpostiisi, jaa tiivis laitos, jossa on pienemmät valokuvat."
+      ]
+    ],
+    "vorlagenTitel": "Kolme mallia, heti valmiina",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Asunto",
+        "Huone huoneelta, mittarilukemat ja avaimet mukaan lukien. Sisäänmuuttoon, poismuuttoon ja isännöintiin."
+      ],
+      [
+        "fahrzeug",
+        "Ajoneuvo",
+        "Ulkoa, sisältä, mittarilukema, tankki tai akku ja varusteet. Vuokraukseen, myyntiin ja työsuhdeautoille."
+      ],
+      [
+        "schaden",
+        "Vahinko",
+        "Mitä näkyi, kuka sanoo mitä ja mitä tehtiin? Jokaisella merkinnällä on oma aika ja omat valokuvat."
+      ]
+    ],
+    "vergleichTitel": "Palautuksessa näet ennen ja nyt",
+    "vergleichText": "Aloita palautus vanhasta luovutuksesta. FactNote näyttää jokaisesta kohdasta, mitä silloin kirjattiin, myös valokuvat. Aiemman kuvan vieressä voit heti ottaa uuden samasta paikasta. Kirjaat, mikä on ennallaan ja mikä on muuttunut, ja raportti asettaa ne rinnakkain.",
+    "kannTitel": "Mitä muuta siihen kuuluu",
+    "kann": [
+      [
+        "Ote korjausta varten",
+        "Annat korjaajalle vain ne kohdat ja valokuvat, joita hän tarvitsee, ilman allekirjoituksia."
+      ],
+      [
+        "Tehtävät ja määräajat",
+        "Luo tehtäviä, joilla on yhteyshenkilö ja määräaika, ja tarkista ne myöhemmin. Halutessasi puhelin muistuttaa sinua. Näet jokaisesta kohteesta kaikki tapaukset ja sen, mikä on vielä avoinna."
+      ],
+      [
+        "Omat mallit",
+        "Tallenna usein tarvitsemasi huoneet ja tarkastuskohdat malliksi seuraavaa tapausta varten."
+      ],
+      [
+        "Varmuuskopio ja sovelluksen lukitus",
+        "Varmuuskopioi tapauksesi salasanallasi salattuun tiedostoon ja lukitse sovellus kasvoilla, sormenjäljellä tai laitteen koodilla."
+      ],
+      [
+        "44 kieltä",
+        "Sovelluksella ja raportilla voi olla eri kielet. Näin toinen osapuoli saa raportin, jota hän osaa lukea."
+      ],
+      [
+        "Puolueeton sanamuoto",
+        "FactNote kirjaa, mitä näkyy ja kuka sanoo mitä. Sovellus ei arvioi syytä, syyllisyyttä eikä vastuuta."
+      ]
+    ],
+    "datenTitel": "Tapauksesi pysyvät laitteellasi",
+    "datenText": "Ei tiliä, ei omaa palvelinta meillä, ei mainoksia, ei seurantaa. Emme näe merkintöjäsi. Sovellus välittää eteenpäin vain sen, minkä itse jaat tai varmuuskopioit.",
+    "datenLink": "Lue tietosuojaseloste",
+    "gruenderTitel": "Kuka tämän takana on",
+    "mehr": "Usein kysyttyä ja yhteystiedot",
+    "preisZeile": "Ensimmäinen tapaus on ilmainen. Täysversio kertamaksulla 9,99 €, ei tilausta.",
+    "preis": {
+      "titel": "Kokeile ensin, osta sitten kerran",
+      "karten": [
+        [
+          "Ensimmäinen tapaus",
+          "ilmainen",
+          [
+            "Luomisesta allekirjoitettuun PDF-tiedostoon",
+            "Valokuvat, tehtävät ja korjaukset mukana",
+            "Valmiit raportit ovat aina käytettävissä",
+            "Lasketaan vasta ensimmäisestä valmiista raportista"
+          ]
+        ],
+        [
+          "Täysversio",
+          "9,99 € kertamaksu",
+          [
+            "Niin monta uutta tapausta kuin haluat",
+            "Palautukset ja jälkitarkastukset",
+            "Ei tilausta"
+          ]
+        ]
+      ],
+      "hinweis": "Muissa maissa ja valuutoissa hinta voi olla toinen. Voimassa on hinta, jonka kauppa näyttää ennen ostoa."
+    },
+    "preisOrt": "Muissa maissa pätee hinta, jonka kauppa siellä näyttää."
+  },
+  "support": {
+    "titel": "FactNoten tuki",
+    "beschreibung": "Apua FactNoten käyttöön: usein kysytyt kysymykset ja yhteystiedot.",
+    "h1": "Tuki",
+    "lead": "Täältä löydät vastauksia usein kysyttyihin kysymyksiin. Jos omaasi ei ole, kirjoita meille.",
+    "rolle": "Perustaja · Sanus Consult",
+    "motivation": "Haluan tehdä luovutuksista helpompia: katsotaan kunto yhdessä, kirjataan se valokuvin, allekirjoitetaan heti paikan päällä ja jaetaan PDF-tiedostona. Näin molemmat osapuolet voivat myöhemmin tarkistaa, miten asiat olivat. Reilua alusta alkaen.",
+    "email": "Sähköposti",
+    "telefon": "Puhelin",
+    "land": "Saksa",
+    "hinweis": "Virhetilanteessa meitä auttavat laitteesi malli, käyttöjärjestelmän versio ja lyhyt kuvaus siitä, milloin virhe ilmenee. Älä lähetä meille raportteja tai valokuvia tapauksistasi.",
+    "faqTitel": "Usein kysyttyä",
+    "faq": [
+      [
+        "Raportti ja allekirjoitus",
+        [
+          [
+            "Voinko vielä muuttaa allekirjoitettua raporttia?",
+            "Allekirjoitettu laitos säilyy ennallaan. Valinnalla ”Oikaise” luot uuden version, jonka kaikki allekirjoittavat uudelleen. Aiemman voit avata edelleen."
+          ],
+          [
+            "Entä jos joku ei halua allekirjoittaa?",
+            "Voit silti päättää raportin. Sovellus näyttää sinulle ensin, kenen allekirjoitus puuttuu."
+          ],
+          [
+            "Käykö raportti todisteeksi?",
+            "Sitä emme voi luvata. FactNote kirjaa tietoja ja valokuvia, eikä se korvaa oikeudellista neuvontaa tai asiantuntijalausuntoa. Allekirjoitus näytöllä ei ole hyväksytty sähköinen allekirjoitus."
+          ],
+          [
+            "Raportti on liian suuri sähköpostiini. Mitä voin tehdä?",
+            "Avaa valmis raportti ja valitse ”Tiivis”. Sovellus pienentää valokuvat, mutta teksti ja allekirjoitukset pysyvät ennallaan. Tallennettu täysilaatuinen versio ei muutu. Valinta näkyy suurissa raporteissa."
+          ]
+        ]
+      ],
+      [
+        "Tiedot",
+        [
+          [
+            "Missä tapaukseni ovat?",
+            "Laitteellasi. Tiliä ei ole, eikä meillä ole palvelinta. iPhonessa laitteesi iCloud-varmuuskopio voi sisältää sovelluksen tiedot."
+          ],
+          [
+            "Entä jos kadotan puhelimeni?",
+            "Varmuuskopion avulla siirrät tapauksesi uuteen laitteeseen. Luo se säännöllisesti kohdassa ”Asetukset” ja säilytä tiedostoa muualla kuin puhelimessa, esimerkiksi tietokoneella. Ilman varmuuskopiota tapauksesi voivat olla menetettyjä."
+          ],
+          [
+            "Entä jos unohdan varmuuskopion salasanan?",
+            "Silloin tiedostoa ei voi enää avata. Sovellus ei tallenna salasanaa, emmekä mekään voi palauttaa sitä. Jos tapauksesi ovat vielä puhelimessa, luo uusi varmuuskopio."
+          ],
+          [
+            "Mitä sovelluksen lukitus suojaa?",
+            "Se estää muita avaamasta sovellusta FactNote, vaikka puhelimesi lukitus olisi avattu. Se ei salaa tietojasi. Suojaa siksi myös puhelin suojakoodilla."
+          ],
+          [
+            "Näkyykö valokuvissa kuvauspaikka?",
+            "Ei siinä, minkä jaat. Raportti, ote ja valokuvien valinta sisältävät uudelleen piirrettyjä kopioita ilman tätä tietoa. Laitteellasi oleva alkuperäinen kuva voi sisältää sen."
+          ]
+        ]
+      ],
+      [
+        "Sovellus",
+        [
+          [
+            "Millä laitteilla FactNote toimii?",
+            "iPhonessa ja iPadissa iOS 16:sta alkaen ja Android-laitteissa Android 8:sta alkaen. Tapauksesi eivät synkronoidu automaattisesti laitteiden välillä."
+          ],
+          [
+            "Tarvitseeko toinenkin henkilö sovelluksen?",
+            "Ei. Hän allekirjoittaa sinun puhelimellasi ja saa raportin PDF:nä, esimerkiksi sähköpostitse."
+          ],
+          [
+            "Voinko käyttää sovellusta FactNote työssäni?",
+            "Kyllä, esimerkiksi vuokrauksessa, isännöinnissä tai autovuokrauksessa. Jos käytät sovellusta työssäsi, sinun on täytettävä myös tietosuojavelvoitteet."
+          ],
+          [
+            "Tarvitsenko internetiä?",
+            "Et. Kirjaaminen, allekirjoittaminen ja raportin luominen toimivat ilman yhteyttä. Lähettämiseen ja täysversion ostamiseen tarvitset yhteyden."
+          ],
+          [
+            "Millä kielillä FactNote on saatavilla?",
+            "44 kielellä, samoilla kuin tämä sivusto. PDF-tiedoston kielen valitset erikseen sovelluksen kielestä."
+          ]
+        ]
+      ],
+      [
+        "Ilmainen kokeilu ja täysversio",
+        [
+          [
+            "Mitä FactNote maksaa?",
+            "Yksi kokonainen tapaus on ilmainen, alusta allekirjoitettuun PDF:ään. Ensimmäiseen valmiiseen raporttiin asti voit hylätä luonnoksen ja aloittaa alusta. Uusia tapauksia varten ostat täysversion kerran, se ei ole tilaus. Kauppa näyttää hinnan ennen ostoa. Valmiita raportteja voit aina katsoa, oikaista ja jakaa ilman ostoa. Saksassa se maksaa kertamaksuna 9,99 €. Muissa maissa ja valuutoissa hinta voi olla toinen. Voimassa on hinta, jonka kauppa näyttää ennen ostoa."
+          ],
+          [
+            "Tarvitsenko palautusta varten täysversion?",
+            "Kyllä. Palautus tai jälkitarkastus on uusi tapaus, jolla on oma raportti. Ilman täysversiota voit silti katsoa, oikaista ja jakaa ensimmäistä tapaustasi."
+          ],
+          [
+            "Voinko kokeilla palautusta ensin?",
+            "Kyllä, valitsemalla ”Esimerkki: palautus” tyhjällä aloitussivulla tai kohdassa ”Asetukset”. Esimerkin auto on keksitty. Mitään ei tallenneta, ja ilmainen tapauksesi säilyy käyttämättömänä."
+          ],
+          [
+            "Onko osto voimassa myös uudessa puhelimessa?",
+            "Kyllä, samalla Apple- tai Google-tilillä. Siirto Applelta Googlelle tai toisin päin ei ole mahdollinen. Tapauksesi siirrät uuteen puhelimeen varmuuskopion avulla. Jos täysversio puuttuu sieltä, napauta ”Palauta ostos”."
+          ],
+          [
+            "Saanko rahani takaisin?",
+            "Ota yhteyttä kauppaan, josta ostit. Jos asia ei siellä etene, kirjoita meille. Hyvityksen jälkeen täysversio voi lukittua uudelleen, mutta olemassa olevat tapauksesi säilyvät käytettävissä. Oikeutesi ostossa kerrotaan käyttöehdoissa."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Apua aiheesta",
+      "kauf": "Osto",
+      "sicherung": "Varmuuskopio",
+      "kontakt": "Yhteystiedot"
+    }
+  },
+  "ort": "fi_FI",
+  "zumInhalt": "Siirry sisältöön",
+  "sprache": "Kieli",
+  "menue": "Sivut",
+  "nav": {
+    "start": "Etusivu",
+    "support": "Tuki",
+    "datenschutz": "Tietosuoja",
+    "impressum": "Julkaisijan tiedot",
+    "nutzung": "Ehdot"
+  },
+  "datenschutz": {
+    "titel": "FactNoten tietosuojaseloste",
+    "beschreibung": "FactNote-sovelluksen ja tämän sivuston tietosuojaseloste.",
+    "h1": "Tietosuojaseloste",
+    "lead": "Se koskee FactNote-sovellusta ja tätä sivustoa."
+  },
+  "impressum": {
+    "titel": "FactNoten julkaisijan tiedot",
+    "beschreibung": "FactNote-sovelluksen ja tämän sivuston julkaisijan tiedot.",
+    "h1": "Julkaisijan tiedot",
+    "lead": "Ne koskevat FactNote-sovellusta ja tätä sivustoa."
+  },
+  "webDatenschutz": {
+    "titel": "Tämä sivusto",
+    "absaetze": [
+      "Sivusto sijaitsee GitHub Pages -palvelussa, jonka tarjoaa GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Yhdysvallat. Kun avaat sivun, GitHub käsittelee lokeissa teknisesti välttämättömiä tietoja, kuten IP-osoitteesi, ajankohdan, avatun sivun, selaimen ja käyttöjärjestelmän.",
+      "Tämä on tarpeen sivuston näyttämiseksi ja turvalliseksi ylläpitämiseksi. Oikeusperusteena on oikeutettu etumme (yleisen tietosuoja-asetuksen 6 artiklan 1 kohdan f alakohta). Emme voi vaikuttaa lokien laajuuteen emmekä säilytysaikaan. Tällöin tietoja voi siirtyä Yhdysvaltoihin. Lisätietoja on GitHubin tietosuojaselosteessa (docs.github.com/site-policy). GitHub on sertifioitu EU-US Data Privacy Framework -järjestelyn mukaisesti, ja siitä on Euroopan komission tietosuojan riittävyyttä koskeva päätös (tietosuoja-asetuksen 45 artikla).",
+      "Sivusto ei aseta evästeitä, ei mittaa käyntejä eikä lataa fontteja, kuvia tai skriptejä muilta palveluntarjoajilta. Vasta kun napautat linkkiä vieraalle sivulle, sovelletaan sen ehtoja."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Linkit",
+    "absaetze": [
+      "Tällä sivustolla on linkkejä muiden palveluntarjoajien sivuille. Niiden sisällöstä vastaavat kyseiset palveluntarjoajat. Kun lisäsimme linkit, lainvastaisuuksia ei ollut havaittavissa. Jos saamme tietää sellaisesta, poistamme linkin."
+    ]
+  },
+  "fehlt": {
+    "titel": "Sivua ei löytynyt",
+    "text": "Tätä sivua ei (enää) ole.",
+    "link": "Etusivulle"
+  },
+  "storeApple": "Lataa FactNote App Storesta",
+  "storeGoogle": "Lataa FactNote Google Playsta",
+  "nutzung": {
+    "titel": "FactNote: Käyttöehdot",
+    "beschreibung": "FactNote: Käyttöehdot.",
+    "h1": "Käyttöehdot",
+    "lead": "Ne koskevat FactNote-sovellusta."
+  }
+}

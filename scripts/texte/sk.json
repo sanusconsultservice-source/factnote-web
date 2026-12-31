@@ -1,0 +1,281 @@
+{
+  "name": "Slovenčina",
+  "untertitel": "Byt, auto a škody v PDF",
+  "start": {
+    "titel": "FactNote: Preberací protokol",
+    "beschreibung": "Zaznamenaj byt, vozidlo alebo škodu bod po bode s fotkami, podpíš na mobile a pošli ako PDF. Bez účtu, údaje zostávajú v tvojom zariadení.",
+    "h1": "Zachyť, ako to pri odovzdaní vyzeralo",
+    "lead": "Prejdi byt alebo vozidlo s mobilom, odfoť, čo ti udrie do očí, a nechaj všetkých podpísať. Na konci máš hotovú správu v PDF.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Kontrolný bod Podlaha v aplikácii, označený s nedostatkom, s popisom a dvoma fotkami",
+      "seite": "Strana zo správy v PDF s rovnakými fotkami",
+      "unterschrift": "Podpis prstom v aplikácii",
+      "bericht": "Hotová správa v aplikácii",
+      "vergleich": "Vrátenie v aplikácii: skoršia prasklina, dnes zapísaná ako nezmenená",
+      "raum": "Kontrolné body kuchyne v aplikácii, podlaha je označená s nedostatkom"
+    },
+    "bilderHinweis": "Obrázky z aplikácie. Všetky mená, miesta a fotky sú vymyslené.",
+    "wegTitel": "Od obhliadky k správe",
+    "weg": [
+      [
+        "Odfotiť",
+        "Miestnosti, kontrolné body, merače a kľúče sú už pripravené. Ťukneš na to, čo je v poriadku, a odfotíš, čo ti udrie do očí."
+      ],
+      [
+        "Podpis",
+        "Všetci uvidia správu skôr, než ju prstom podpíšu. Potom sa táto verzia už nezmení."
+      ],
+      [
+        "Odovzdať",
+        "Zdieľaj PDF e-mailom alebo cez messenger. Z opravy vznikne nová verzia, stará zostane zachovaná. Ak je súbor pre tvoju schránku priveľký, zdieľaj kompaktné znenie s menšími fotkami."
+      ]
+    ],
+    "vorlagenTitel": "Tri šablóny, hneď pripravené",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Byt",
+        "Miestnosť po miestnosti, so stavmi meračov a kľúčmi. Na nasťahovanie, vysťahovanie aj správu nehnuteľností."
+      ],
+      [
+        "fahrzeug",
+        "Vozidlo",
+        "Zvonku, zvnútra, stav tachometra, nádrž alebo batéria a príslušenstvo. Pre požičovne, predaj aj firemné autá."
+      ],
+      [
+        "schaden",
+        "Škoda",
+        "Čo bolo vidieť, kto čo hovorí a čo sa urobilo? Každý záznam má vlastný čas a vlastné fotky."
+      ]
+    ],
+    "vergleichTitel": "Pri vrátení vidíš predtým aj dnes",
+    "vergleichText": "Začni vrátenie zo starého odovzdania. FactNote ti pri každom bode ukáže, čo bolo vtedy zapísané, aj s fotkami. Pri skoršej fotke môžeš hneď urobiť novú z toho istého miesta. Zaznamenáš, čo zostalo rovnaké a čo sa zmenilo, a správa oboje postaví vedľa seba.",
+    "kannTitel": "Čo k tomu ešte patrí",
+    "kann": [
+      [
+        "Výpis na opravu",
+        "Remeselníkom dáš len miesta a fotky, ktoré potrebujú, bez podpisov."
+      ],
+      [
+        "Úlohy a termíny",
+        "Založ úlohy s kontaktnou osobou a termínom a neskôr ich skontroluj. Ak chceš, mobil ti ich pripomenie. Pri každom objekte vidíš všetky prípady a čo je ešte otvorené."
+      ],
+      [
+        "Vlastné šablóny",
+        "Ulož si miestnosti a kontrolné body, ktoré často potrebuješ, ako šablónu na ďalší prípad."
+      ],
+      [
+        "Záloha a zámka aplikácie",
+        "Zálohuj svoje prípady do súboru zašifrovaného tvojím heslom a zamkni aplikáciu tvárou, odtlačkom prsta alebo kódom zariadenia."
+      ],
+      [
+        "44 jazykov",
+        "Aplikácia a správa môžu mať rôzne jazyky. Druhá strana tak dostane správu, ktorú si vie prečítať."
+      ],
+      [
+        "Neutrálne formulované",
+        "FactNote zachytáva, čo je vidieť a kto čo hovorí. Príčinu, vinu ani zodpovednosť aplikácia nehodnotí."
+      ]
+    ],
+    "datenTitel": "Tvoje prípady zostávajú v tvojom zariadení",
+    "datenText": "Žiadny účet, žiadny náš server, žiadna reklama, žiadne sledovanie. Tvoje záznamy nevidíme. Aplikácia odovzdá len to, čo zdieľaš alebo zálohuješ.",
+    "datenLink": "Prečítať zásady ochrany osobných údajov",
+    "gruenderTitel": "Kto za tým stojí",
+    "mehr": "Časté otázky a kontakt",
+    "preisZeile": "Prvý prípad je zadarmo. Plná verzia jednorazovo za 9,99 €, žiadne predplatné.",
+    "preis": {
+      "titel": "Najprv vyskúšať, potom raz kúpiť",
+      "karten": [
+        [
+          "Prvý prípad",
+          "zadarmo",
+          [
+            "Od založenia po podpísané PDF",
+            "S fotkami, úlohami a opravami",
+            "Hotové správy zostávajú vždy použiteľné",
+            "Počíta sa až s prvou hotovou správou"
+          ]
+        ],
+        [
+          "Plná verzia",
+          "9,99 € jednorazovo",
+          [
+            "Ľubovoľný počet ďalších prípadov",
+            "Vrátenia a následné kontroly",
+            "Žiadne predplatné"
+          ]
+        ]
+      ],
+      "hinweis": "V iných krajinách a menách sa cena môže líšiť. Platí cena, ktorú ti obchod ukáže pred nákupom."
+    },
+    "preisOrt": "V iných krajinách platí cena, ktorú ti tam ukáže obchod."
+  },
+  "support": {
+    "titel": "Podpora pre FactNote",
+    "beschreibung": "Pomoc k aplikácii FactNote: časté otázky a kontakt.",
+    "h1": "Podpora",
+    "lead": "Tu nájdeš odpovede na časté otázky. Ak medzi nimi tá tvoja nie je, napíš nám.",
+    "rolle": "Zakladateľ · Sanus Consult",
+    "motivation": "Chcem, aby bolo odovzdávanie jednoduchšie: spoločne si pozrieť stav, zachytiť ho na fotkách, hneď na mieste podpísať a poslať ako PDF. Obe strany si tak môžu neskôr overiť, ako to bolo. Férovosť od začiatku.",
+    "email": "E-mail",
+    "telefon": "Telefón",
+    "land": "Nemecko",
+    "hinweis": "Pri chybe nám pomôže model zariadenia, verzia operačného systému a krátky opis, kedy sa vyskytuje. Neposielaj nám, prosím, správy ani fotky zo svojich prípadov.",
+    "faqTitel": "Časté otázky",
+    "faq": [
+      [
+        "Správa a podpis",
+        [
+          [
+            "Môžem podpísanú správu ešte zmeniť?",
+            "Podpísané znenie zostane, ako je. Cez „Opraviť“ vytvoríš novú verziu, ktorú všetci podpíšu znova. Skoršiu verziu môžeš naďalej otvoriť."
+          ],
+          [
+            "Čo ak niekto nechce podpísať?",
+            "Správu môžeš napriek tomu uzavrieť. Aplikácia ti vopred ukáže, čí podpis chýba."
+          ],
+          [
+            "Platí správa ako dôkaz?",
+            "To sľúbiť nemôžeme. FactNote zaznamenáva údaje a fotografie a nenahrádza právne poradenstvo ani znalecký posudok. Podpis na obrazovke nie je kvalifikovaný elektronický podpis."
+          ],
+          [
+            "Správa je pre môj e-mail priveľká. Čo môžem urobiť?",
+            "Otvor hotovú správu a zvoľ „Kompaktné“. Aplikácia zmenší fotky, text a podpisy zostanú rovnaké. Uložená verzia v plnej kvalite sa tým nezmení. Voľba sa zobrazí pri veľkých správach."
+          ]
+        ]
+      ],
+      [
+        "Dáta",
+        [
+          [
+            "Kde sú moje prípady?",
+            "V tvojom zariadení. Neexistuje žiadny účet ani náš server. Na iPhone môže záloha zariadenia na iCloude obsahovať dáta aplikácie."
+          ],
+          [
+            "Čo sa stane, keď stratím telefón?",
+            "Pomocou zálohy prenesieš svoje prípady do nového zariadenia. Vytváraj ju pravidelne v časti „Nastavenia“ a súbor ukladaj mimo telefónu, napríklad do počítača. Bez zálohy môžeš o svoje prípady prísť."
+          ],
+          [
+            "Čo ak zabudnem heslo zálohy?",
+            "Potom sa súbor už nedá otvoriť. Aplikácia heslo neukladá a ani my ho nemôžeme obnoviť. Ak sú tvoje prípady ešte v telefóne, vytvor novú zálohu."
+          ],
+          [
+            "Čo chráni zámka aplikácie?",
+            "Bráni ostatným otvoriť FactNote, aj keď je tvoj telefón odomknutý. Tvoje dáta nešifruje. Chráň preto telefón aj kódom."
+          ],
+          [
+            "Je vo fotografiách miesto odfotenia?",
+            "V tom, čo zdieľaš, nie. Správa, výpis a výber fotografií obsahujú nanovo vykreslené kópie bez tohto údaja. Originál v tvojom zariadení ho obsahovať môže."
+          ]
+        ]
+      ],
+      [
+        "Aplikácia",
+        [
+          [
+            "Na akých zariadeniach FactNote funguje?",
+            "Na iPhone a iPade od iOS 16 a na zariadeniach Android od verzie Android 8. Tvoje prípady sa medzi zariadeniami automaticky nesynchronizujú."
+          ],
+          [
+            "Potrebuje aplikáciu aj druhá osoba?",
+            "Nie. Podpíše sa na tvojom telefóne a správu dostane ako PDF, napríklad e-mailom."
+          ],
+          [
+            "Môžem FactNote používať v práci?",
+            "Áno, napríklad pri prenájme, správe domov alebo požičiavaní vozidiel. Pri pracovnom použití musíš plniť aj povinnosti podľa predpisov o ochrane osobných údajov."
+          ],
+          [
+            "Potrebujem internet?",
+            "Nie. Zaznamenávanie, podpisovanie aj vytvorenie správy funguje offline. Na odoslanie a na nákup plnej verzie potrebuješ pripojenie."
+          ],
+          [
+            "V akých jazykoch je FactNote?",
+            "Počet jazykov: 44, rovnaké ako na tejto webovej stránke. Jazyk PDF si vyberáš nezávisle od jazyka aplikácie."
+          ]
+        ]
+      ],
+      [
+        "Vyskúšanie zadarmo a plná verzia",
+        [
+          [
+            "Koľko FactNote stojí?",
+            "Jeden úplný prípad je zadarmo, od vytvorenia až po podpísané PDF. Až do prvej hotovej správy môžeš koncept zahodiť a začať znova. Na ďalšie prípady si raz kúpiš plnú verziu, nie je to predplatné. Cenu ti pred nákupom ukáže obchod. Hotové správy môžeš vždy bez nákupu prezerať, opravovať a zdieľať. V Nemecku stojí jednorazovo 9,99 €. V iných krajinách a menách sa cena môže líšiť. Platí cena, ktorú ti obchod ukáže pred nákupom."
+          ],
+          [
+            "Potrebujem na vrátenie plnú verziu?",
+            "Áno. Vrátenie alebo následná kontrola je nový prípad s vlastnou správou. Bez plnej verzie však môžeš svoj prvý prípad naďalej prezerať, opravovať a zdieľať."
+          ],
+          [
+            "Môžem si vrátenie najprv vyskúšať?",
+            "Áno, cez „Príklad: vrátenie“ na prázdnej úvodnej stránke alebo v časti „Nastavenia“. Auto v ukážke je vymyslené. Nič sa neuloží a tvoj bezplatný prípad zostane voľný."
+          ],
+          [
+            "Platí nákup aj na novom telefóne?",
+            "Áno, s tým istým účtom v Apple alebo Google. Z Apple do Google ani naopak sa preniesť nedá. Svoje prípady prenesieš do nového telefónu pomocou zálohy. Ak tam plná verzia chýba, ťukni na „Obnoviť nákup“."
+          ],
+          [
+            "Môžem dostať peniaze späť?",
+            "Obráť sa na obchod, cez ktorý prebehol nákup. Ak tam neuspeješ, napíš nám. Po vrátení peňazí sa plná verzia môže opäť uzamknúť, tvoje existujúce prípady zostanú použiteľné. Tvoje práva pri nákupe sú v podmienkach používania."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Pomoc k téme",
+      "kauf": "Nákup",
+      "sicherung": "Záloha",
+      "kontakt": "Kontakt"
+    }
+  },
+  "ort": "sk_SK",
+  "zumInhalt": "Prejsť na obsah",
+  "sprache": "Jazyk",
+  "menue": "Stránky",
+  "nav": {
+    "start": "Úvod",
+    "support": "Podpora",
+    "datenschutz": "Súkromie",
+    "impressum": "Údaje o prevádzkovateľovi",
+    "nutzung": "Podmienky"
+  },
+  "datenschutz": {
+    "titel": "Ochrana osobných údajov v aplikácii FactNote",
+    "beschreibung": "Zásady ochrany osobných údajov pre aplikáciu FactNote a túto webovú stránku.",
+    "h1": "Ochrana osobných údajov",
+    "lead": "Platia pre aplikáciu FactNote a pre túto webovú stránku."
+  },
+  "impressum": {
+    "titel": "Údaje o prevádzkovateľovi aplikácie FactNote",
+    "beschreibung": "Údaje o prevádzkovateľovi aplikácie FactNote a tejto webovej stránky.",
+    "h1": "Údaje o prevádzkovateľovi",
+    "lead": "Platia pre aplikáciu FactNote a pre túto webovú stránku."
+  },
+  "webDatenschutz": {
+    "titel": "Táto webová stránka",
+    "absaetze": [
+      "Webová stránka je umiestnená na GitHub Pages, službe spoločnosti GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Keď otvoríš stránku, GitHub spracúva v protokoloch technicky potrebné údaje, okrem iného tvoju IP adresu, čas, otvorenú stránku, prehliadač a operačný systém.",
+      "Je to potrebné na zobrazenie webovej stránky a jej bezpečnú prevádzku. Právnym základom je náš oprávnený záujem (čl. 6 ods. 1 písm. f) GDPR). Rozsah ani dobu uchovávania protokolov nevieme ovplyvniť. Údaje sa pritom môžu preniesť do USA. Viac sa dočítaš vo vyhlásení o ochrane súkromia spoločnosti GitHub (docs.github.com/site-policy). GitHub je certifikovaný podľa EU-US Data Privacy Framework, pre ktorý existuje rozhodnutie Európskej komisie o primeranosti (čl. 45 GDPR).",
+      "Webová stránka neukladá súbory cookie, nemeria návštevy a nenačítava písma, obrázky ani skripty od iných poskytovateľov. Až keď ťukneš na odkaz na cudziu stránku, platia jej podmienky."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Odkazy",
+    "absaetze": [
+      "Táto webová stránka obsahuje odkazy na stránky iných poskytovateľov. Za ich obsah zodpovedajú títo poskytovatelia. V čase vloženia odkazov nebolo vidieť žiadne porušenie práva. Ak sa o nejakom dozvieme, odkaz odstránime."
+    ]
+  },
+  "fehlt": {
+    "titel": "Stránka sa nenašla",
+    "text": "Táto stránka (už) neexistuje.",
+    "link": "Na úvodnú stránku"
+  },
+  "storeApple": "Stiahnuť FactNote z App Store",
+  "storeGoogle": "Stiahnuť FactNote z Google Play",
+  "nutzung": {
+    "titel": "FactNote: Podmienky používania",
+    "beschreibung": "FactNote: Podmienky používania.",
+    "h1": "Podmienky používania",
+    "lead": "Platia pre aplikáciu FactNote."
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "name": "Magyar",
+  "untertitel": "Lakás, autó, kár PDF-ben",
+  "start": {
+    "titel": "FactNote: Átadási jegyzőkönyv",
+    "beschreibung": "Rögzítse a lakás, a jármű vagy a kár állapotát pontról pontra fényképekkel, írja alá telefonon, és adja tovább PDF-ként. Fiók nélkül, az adatok az Ön készülékén maradnak.",
+    "h1": "Rögzítse, hogyan nézett ki minden az átadáskor",
+    "lead": "Járja végig telefonnal a lakást vagy a járművet, fényképezze le, ami feltűnik, és írassa alá mindenkivel. A végén kész PDF-jelentése van.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "A Padló ellenőrzési pont az alkalmazásban, hibásként megjelölve, megfigyeléssel és két fényképpel",
+      "seite": "A PDF-jelentés egy oldala ugyanazokkal a fényképekkel",
+      "unterschrift": "Aláírás ujjal az alkalmazásban",
+      "bericht": "Kész jelentés az alkalmazásban",
+      "vergleich": "Visszaadás az alkalmazásban: a korábbi repedés, ma változatlanként rögzítve",
+      "raum": "A konyha ellenőrzési pontjai az alkalmazásban, a padló hibásként van megjelölve"
+    },
+    "bilderHinweis": "Képek az alkalmazásból. Minden név, hely és fénykép kitalált.",
+    "wegTitel": "A bejárástól a jelentésig",
+    "weg": [
+      [
+        "Fényképezés",
+        "A helyiségek, ellenőrzési pontok, mérőórák és kulcsok már készen állnak. Megérinti, ami rendben van, és lefényképezi, ami feltűnik."
+      ],
+      [
+        "Aláírás",
+        "Mindenki látja a jelentést, mielőtt ujjal aláírja. Utána ez a verzió már nem változik."
+      ],
+      [
+        "Továbbítás",
+        "Ossza meg a PDF-et e-mailben vagy üzenetküldőn. A javításból új verzió lesz, a régi megmarad. Ha a fájl túl nagy a postafiókjához, ossza meg a tömör változatot kisebb fényképekkel."
+      ]
+    ],
+    "vorlagenTitel": "Három sablon, azonnal használható",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Lakás",
+        "Helyiségről helyiségre, mérőállásokkal és kulcsokkal. Beköltözéshez, kiköltözéshez és ingatlankezeléshez."
+      ],
+      [
+        "fahrzeug",
+        "Jármű",
+        "Kívül, belül, kilométeróra-állás, tank vagy akkumulátor és tartozékok. Kölcsönzéshez, eladáshoz és céges autókhoz."
+      ],
+      [
+        "schaden",
+        "Kár",
+        "Mi látszott, ki mit mond, és mi történt? Minden bejegyzésnek saját időpontja és saját fényképei vannak."
+      ]
+    ],
+    "vergleichTitel": "Visszaadáskor látja a korábbi és a mai állapotot",
+    "vergleichText": "Indítsa a visszaadást a régi átadásból. A FactNote minden pontnál megmutatja, mit rögzítettek akkor, a fényképekkel együtt. A korábbi fénykép mellett rögtön elkészítheti az újat ugyanarról a helyről. Rögzíti, mi maradt változatlan és mi változott, a jelentés pedig egymás mellé állítja a kettőt.",
+    "kannTitel": "Ami még hozzátartozik",
+    "kann": [
+      [
+        "Kivonat javításhoz",
+        "A szakembernek csak azokat a helyeket és fényképeket adja át, amelyekre szüksége van, aláírások nélkül."
+      ],
+      [
+        "Feladatok és határidők",
+        "Hozzon létre feladatokat kapcsolattartóval és határidővel, majd később ellenőrizze őket. Kérésre a telefonja emlékezteti. Minden tárgynál látja az összes ügyet, és azt is, mi van még nyitva."
+      ],
+      [
+        "Saját sablonok",
+        "Mentse a gyakran használt helyiségeket és ellenőrzési pontokat sablonként a következő ügyhöz."
+      ],
+      [
+        "Biztonsági mentés és alkalmazászár",
+        "Mentse ügyeit a jelszavával titkosított fájlba, és zárolja az alkalmazást arccal, ujjlenyomattal vagy az eszköz kódjával."
+      ],
+      [
+        "44 nyelv",
+        "Az alkalmazás és a jelentés nyelve eltérő lehet. Így a másik fél olyan jelentést kap, amelyet el tud olvasni."
+      ],
+      [
+        "Semleges megfogalmazás",
+        "A FactNote azt rögzíti, mi látható és ki mit mond. Az okot, a vétkességet és a felelősséget az alkalmazás nem értékeli."
+      ]
+    ],
+    "datenTitel": "Az ügyei az Ön készülékén maradnak",
+    "datenText": "Nincs fiók, nincs saját szerverünk, nincs reklám, nincs követés. Nem látjuk, amit beír. Az alkalmazás csak azt adja tovább, amit Ön megoszt vagy biztonsági mentésbe tesz.",
+    "datenLink": "Az adatvédelmi nyilatkozat elolvasása",
+    "gruenderTitel": "Ki áll mögötte",
+    "mehr": "Gyakori kérdések és kapcsolat",
+    "preisZeile": "Az első ügy ingyenes. A teljes verzió egyszeri 9,99 €, nincs előfizetés.",
+    "preis": {
+      "titel": "Előbb kipróbálni, aztán egyszer megvenni",
+      "karten": [
+        [
+          "Első ügy",
+          "ingyenes",
+          [
+            "A létrehozástól az aláírt PDF-ig",
+            "Fényképekkel, feladatokkal és javításokkal",
+            "A kész jelentések mindig használhatók maradnak",
+            "Csak az első kész jelentéssel számít felhasználtnak"
+          ]
+        ],
+        [
+          "Teljes verzió",
+          "9,99 €, egyszeri",
+          [
+            "Tetszőleges számú további ügy",
+            "Visszaadások és utóellenőrzések",
+            "Nincs előfizetés"
+          ]
+        ]
+      ],
+      "hinweis": "Más országokban és pénznemekben az ár eltérhet. Az az ár érvényes, amelyet az áruház a vásárlás előtt mutat."
+    },
+    "preisOrt": "Más országokban az az ár érvényes, amelyet ott az áruház mutat."
+  },
+  "support": {
+    "titel": "FactNote segítség",
+    "beschreibung": "Segítség a FactNote alkalmazáshoz: gyakori kérdések és kapcsolat.",
+    "h1": "Segítség",
+    "lead": "Itt találja a gyakori kérdésekre adott válaszokat. Ha az Öné nincs közöttük, írjon nekünk.",
+    "rolle": "Alapító · Sanus Consult",
+    "motivation": "Szeretném egyszerűbbé tenni az átadásokat: közösen megnézni az állapotot, fényképekkel rögzíteni, rögtön a helyszínen aláírni és PDF-ként továbbadni. Így később mindkét fél megnézheti, milyen volt. Korrektül az első perctől.",
+    "email": "E-mail",
+    "telefon": "Telefon",
+    "land": "Németország",
+    "hinweis": "Hiba esetén segít nekünk a készülék modellje, az operációs rendszer verziója és egy rövid leírás arról, mikor jelentkezik. Kérjük, ne küldjön nekünk jelentéseket vagy fényképeket az ügyeiből.",
+    "faqTitel": "Gyakori kérdések",
+    "faq": [
+      [
+        "Jelentés és aláírás",
+        [
+          [
+            "Módosíthatok még egy aláírt jelentést?",
+            "Az aláírt változat olyan marad, amilyen. A „Kijavítás” gombbal új verziót hoz létre, amelyet mindenki újra aláír. A korábbi verziót továbbra is megnyithatja."
+          ],
+          [
+            "Mi van, ha valaki nem szeretne aláírni?",
+            "A jelentést ennek ellenére lezárhatja. Az alkalmazás előtte megmutatja, kinek az aláírása hiányzik."
+          ],
+          [
+            "Bizonyítéknak számít a jelentés?",
+            "Ezt nem ígérhetjük. A(z) FactNote adatokat és fényképeket rögzít, és nem helyettesíti a jogi tanácsadást vagy a szakértői véleményt. A képernyőn tett aláírás nem minősített elektronikus aláírás."
+          ],
+          [
+            "A jelentés túl nagy az e-mailemhez. Mit tehetek?",
+            "Nyissa meg a kész jelentést, és válassza a „Tömör” lehetőséget. Az alkalmazás kicsinyíti a fényképeket, a szöveg és az aláírások változatlanok maradnak. A teljes minőségű mentett verzió nem változik. A lehetőség nagy jelentéseknél jelenik meg."
+          ]
+        ]
+      ],
+      [
+        "Adatok",
+        [
+          [
+            "Hol vannak az ügyeim?",
+            "Az Ön eszközén. Nincs fiók, és nincs saját szerverünk. iPhone-on az eszköz iCloud-mentése tartalmazhatja az alkalmazás adatait."
+          ],
+          [
+            "Mi történik, ha elveszítem a telefonomat?",
+            "Biztonsági mentéssel új eszközre viheti az ügyeit. Készítse rendszeresen a „Beállítások” alatt, és a fájlt a telefonján kívül tárolja, például számítógépen. Mentés nélkül az ügyei elveszhetnek."
+          ],
+          [
+            "Mi van, ha elfelejtem a mentés jelszavát?",
+            "Akkor a fájl már nem nyitható meg. Az alkalmazás nem tárolja a jelszót, és mi sem tudjuk visszaállítani. Ha az ügyei még a telefonon vannak, készítsen új mentést."
+          ],
+          [
+            "Mit véd az alkalmazászár?",
+            "Megakadályozza, hogy mások megnyissák ezt: FactNote, akkor is, ha a telefonja fel van oldva. Az adatait nem titkosítja. Ezért a telefonját is védje kóddal."
+          ],
+          [
+            "Szerepel a fényképekben a készítés helye?",
+            "Abban, amit megoszt, nem. A jelentés, a kivonat és a fényképválogatás újrarajzolt másolatokat tartalmaz ezen adat nélkül. Az eszközén lévő eredeti tartalmazhatja."
+          ]
+        ]
+      ],
+      [
+        "Alkalmazás",
+        [
+          [
+            "Milyen készülékeken fut a FactNote?",
+            "iPhone-on és iPaden iOS 16-tól, Android-eszközökön Android 8-tól. Az ügyei nem szinkronizálódnak automatikusan az eszközök között."
+          ],
+          [
+            "A másik személynek is kell az alkalmazás?",
+            "Nem. Az Ön telefonján ír alá, és a jelentést PDF-ként kapja meg, például e-mailben."
+          ],
+          [
+            "Használhatom munkára a következőt: FactNote?",
+            "Igen, például bérbeadáshoz, társasházkezeléshez vagy járműkölcsönzéshez. Munkahelyi használat esetén az adatvédelmi jogszabályokból eredő kötelezettségeket is teljesítenie kell."
+          ],
+          [
+            "Szükségem van internetre?",
+            "Nem. A rögzítés, az aláírás és a jelentés elkészítése offline is működik. Az elküldéshez és a teljes verzió megvásárlásához kapcsolat szükséges."
+          ],
+          [
+            "Milyen nyelveken érhető el a FactNote?",
+            "44 nyelven, ugyanazokon, mint ez a weboldal. A PDF nyelve az alkalmazás nyelvétől külön választható."
+          ]
+        ]
+      ],
+      [
+        "Ingyenes kipróbálás és teljes verzió",
+        [
+          [
+            "Mennyibe kerül a következő: FactNote?",
+            "Egy teljes ügy ingyenes, a létrehozástól az aláírt PDF-ig. Az első kész jelentésig elvetheti a vázlatot, és újrakezdheti. További ügyekhez egyszer megveszi a teljes verziót, ez nem előfizetés. Az árat az áruház a vásárlás előtt megmutatja. A kész jelentéseket vásárlás nélkül is mindig megtekintheti, javíthatja és megoszthatja. Németországban egyszeri 9,99 €-ba kerül. Más országokban és pénznemekben az ár eltérhet. Az az ár érvényes, amelyet az áruház a vásárlás előtt mutat."
+          ],
+          [
+            "Szükségem van a visszaadáshoz a teljes verzióra?",
+            "Igen. A visszaadás vagy utóellenőrzés új ügy, saját jelentéssel. Teljes verzió nélkül is megtekintheti, javíthatja és megoszthatja azonban továbbra is az első ügyét."
+          ],
+          [
+            "Kipróbálhatom előbb a visszaadást?",
+            "Igen, a „Példa: visszaadás” segítségével az üres kezdőlapon vagy a „Beállítások” alatt. A benne szereplő autó kitalált. Semmi nem kerül mentésre, és az ingyenes ügye megmarad."
+          ],
+          [
+            "Új telefonon is érvényes a vásárlás?",
+            "Igen, ugyanazzal az Apple- vagy Google-fiókkal. Apple-ről Google-re vagy fordítva nem vihető át. Az ügyeit biztonsági mentéssel viszi át az új telefonra. Ha ott hiányzik a teljes verzió, koppintson erre: „Vásárlás visszaállítása”."
+          ],
+          [
+            "Visszakaphatom a pénzemet?",
+            "Forduljon ahhoz az áruházhoz, ahol vásárolt. Ha ott nem jut előbbre, írjon nekünk. Visszatérítés után a teljes verzió ismét zárolható, a meglévő ügyei használhatók maradnak. A vásárlással kapcsolatos jogai a felhasználási feltételekben olvashatók."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Segítség ehhez",
+      "kauf": "Vásárlás",
+      "sicherung": "Biztonsági mentés",
+      "kontakt": "Kapcsolat"
+    }
+  },
+  "ort": "hu_HU",
+  "zumInhalt": "Ugrás a tartalomhoz",
+  "sprache": "Nyelv",
+  "menue": "Oldalak",
+  "nav": {
+    "start": "Kezdőlap",
+    "support": "Segítség",
+    "datenschutz": "Adatvédelem",
+    "impressum": "Impresszum",
+    "nutzung": "Feltételek"
+  },
+  "datenschutz": {
+    "titel": "A FactNote adatvédelmi nyilatkozata",
+    "beschreibung": "Adatvédelmi nyilatkozat a FactNote alkalmazáshoz és ehhez a webhelyhez.",
+    "h1": "Adatvédelmi nyilatkozat",
+    "lead": "A FactNote alkalmazásra és erre a webhelyre érvényes."
+  },
+  "impressum": {
+    "titel": "A FactNote impresszuma",
+    "beschreibung": "A FactNote alkalmazás és e webhely impresszuma.",
+    "h1": "Impresszum",
+    "lead": "A FactNote alkalmazásra és erre a webhelyre érvényes."
+  },
+  "webDatenschutz": {
+    "titel": "Ez a webhely",
+    "absaetze": [
+      "A webhelyet a GitHub Pages szolgálja ki, a GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA szolgáltatása. Amikor megnyit egy oldalt, a GitHub naplókban kezeli a műszakilag szükséges adatokat, köztük az IP-címét, az időpontot, a megnyitott oldalt, a böngészőt és az operációs rendszert.",
+      "Ez a webhely megjelenítéséhez és biztonságos működtetéséhez szükséges. A jogalap az ehhez fűződő jogos érdekünk (GDPR 6. cikk (1) bekezdés f) pont). A naplók terjedelmére és megőrzési idejére nincs befolyásunk. Eközben adatok kerülhetnek az USA-ba. Részletek a GitHub adatvédelmi nyilatkozatában (docs.github.com/site-policy). A GitHub az EU-US Data Privacy Framework szerint tanúsított, amelyre vonatkozóan az Európai Bizottság megfelelőségi határozatot hozott (GDPR 45. cikk).",
+      "A webhely nem használ sütiket, nem méri a látogatásokat, és nem tölt be betűtípust, képet vagy szkriptet más szolgáltatótól. Csak akkor érvényesek egy másik oldal feltételei, ha rákoppint egy oda vezető linkre."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Linkek",
+    "absaetze": [
+      "Ez a webhely más szolgáltatók oldalaira mutató linkeket tartalmaz. A tartalmukért ezek a szolgáltatók felelnek. A linkek elhelyezésekor nem volt felismerhető jogsértés. Ha tudomást szerzünk ilyenről, eltávolítjuk a linket."
+    ]
+  },
+  "fehlt": {
+    "titel": "Az oldal nem található",
+    "text": "Ez az oldal nem létezik (vagy már nem létezik).",
+    "link": "A kezdőlapra"
+  },
+  "storeApple": "A FactNote letöltése az App Store-ból",
+  "storeGoogle": "A FactNote letöltése a Google Playről",
+  "nutzung": {
+    "titel": "FactNote: Felhasználási feltételek",
+    "beschreibung": "FactNote: Felhasználási feltételek.",
+    "h1": "Felhasználási feltételek",
+    "lead": "A FactNote alkalmazásra vonatkoznak."
+  }
+}

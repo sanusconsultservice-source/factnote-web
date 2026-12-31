@@ -28,7 +28,7 @@
       ],
       [
         "Paylaşın",
-        "PDF’yi e-posta veya mesajla gönderin. Düzeltme yeni bir sürüm olur, eskisi saklanır."
+        "PDF’yi e-posta veya mesajla gönderin. Düzeltme yeni bir sürüm olur, eskisi saklanır. PDF posta kutunuz için çok büyükse daha küçük fotoğraflı kompakt sürümü paylaşabilirsiniz."
       ]
     ],
     "vorlagenTitel": "Kullanıma hazır üç şablon",
@@ -50,7 +50,7 @@
       ]
     ],
     "vergleichTitel": "İadede önceki ve bugünkü durumu görün",
-    "vergleichText": "İadeyi ilk teslimden başlatın. FactNote her maddede o zaman ne kaydedildiğini fotoğraflarla birlikte gösterir. Siz neyin aynı kaldığını ve neyin değiştiğini kaydedersiniz, rapor ikisini yan yana koyar.",
+    "vergleichText": "İadeyi ilk teslimden başlatın. FactNote her maddede o zaman ne kaydedildiğini fotoğraflarla birlikte gösterir. Siz neyin aynı kaldığını ve neyin değiştiğini kaydedersiniz, rapor ikisini yan yana koyar. Önceki fotoğrafın yanında aynı yerin yenisini hemen çekebilirsiniz.",
     "kannTitel": "Başka neler var",
     "kann": [
       [
@@ -59,7 +59,7 @@
       ],
       [
         "Görevler ve randevular",
-        "İlgili kişi ve tarih içeren görevler oluşturun ve daha sonra yeniden kontrol edin. İsterseniz telefonunuz size hatırlatır."
+        "İlgili kişi ve tarih içeren görevler oluşturun ve daha sonra yeniden kontrol edin. İsterseniz telefonunuz size hatırlatır. Her nesne için tüm dosyaları ve hâlâ açık olanları görürsünüz."
       ],
       [
         "Kendi şablonlarınız",
@@ -70,7 +70,7 @@
         "Dosyalarınızı parolanızla şifrelenen bir yedeğe kaydedin ve uygulamayı yüzünüz, parmak iziniz veya cihaz şifrenizle kilitleyin."
       ],
       [
-        "15 dil",
+        "44 dil",
         "Uygulama ve rapor farklı dillerde olabilir. Böylece karşı taraf okuyabileceği bir rapor alır."
       ],
       [
@@ -138,6 +138,10 @@
           [
             "Rapor kanıt sayılır mı?",
             "Bunun sözünü veremeyiz. FactNote bilgileri ve fotoğrafları kaydeder, hukuki danışmanlığın veya bilirkişi raporunun yerini tutmaz. Ekrandaki imza nitelikli elektronik imza değildir."
+          ],
+          [
+            "Rapor e-postam için çok büyük. Ne yapabilirim?",
+            "Hazır raporu açın ve “Kompakt” seçeneğini seçin. Uygulama fotoğrafları küçültür, metin ve imzalar aynı kalır. Tam kalitede kaydedilen sürüm değişmez. Seçenek, büyük raporlarda görünür."
           ]
         ]
       ],
@@ -186,8 +190,8 @@
             "Hayır. Kaydetme, imzalama ve rapor oluşturma çevrimdışı çalışır. Göndermek ve tam sürümü satın almak için bağlantı gerekir."
           ],
           [
-            "Hangi diller var?",
-            "Türkçe, Almanca, İngilizce, İspanyolca, Fransızca, Portekizce, İtalyanca, Felemenkçe, Lehçe, Rusça, Endonezce, Çince, Japonca, Hintçe ve Arapça."
+            "FactNote hangi dillerde var?",
+            "44 dilde, bu web sitesiyle aynı dillerde. PDF’nin dilini uygulamanın dilinden ayrı seçersiniz."
           ]
         ]
       ],
@@ -201,6 +205,10 @@
           [
             "İade için tam sürüm gerekli mi?",
             "Evet. İade veya sonraki kontrol, kendi raporu olan yeni bir dosyadır. Tam sürüm olmadan da ilk dosyanızı görüntüleyebilir, düzeltebilir ve paylaşabilirsiniz."
+          ],
+          [
+            "İadeyi önce deneyebilir miyim?",
+            "Evet, boş ana sayfada ya da “Ayarlar” altında “Örnek: iade” ile. Örnekteki araba kurgudur. Hiçbir şey kaydedilmez ve ücretsiz dosyanız kullanılmamış kalır."
           ],
           [
             "Satın alma yeni bir telefonda da geçerli mi?",

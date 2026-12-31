@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Maklumat menurut seksyen 5 Akta Perkhidmatan Digital Jerman (DDG)",
+      "absaetze": [
+        "{firma}\nPemilik: {inhaber}\n{strasse}\n{ort}\nJerman"
+      ]
+    },
+    {
+      "titel": "Hubungan",
+      "absaetze": [
+        "Telefon: {telefon}\nE-mel: {email}"
+      ]
+    },
+    {
+      "titel": "Cukai nilai tambah",
+      "absaetze": [
+        "Nombor pengenalan cukai nilai tambah menurut seksyen 27 a Akta Cukai Jualan Jerman: {ustId}"
+      ]
+    },
+    {
+      "titel": "Bertanggungjawab atas kandungan menurut seksyen 18 perenggan 2 Perjanjian Media Negeri-negeri Jerman (MStV)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Penyelesaian pertikaian pengguna",
+      "absaetze": [
+        "Kami tidak diwajibkan untuk menyertai prosiding penyelesaian pertikaian di hadapan badan penimbang tara pengguna dan kami juga tidak menyertainya."
+      ]
+    },
+    {
+      "titel": "Apa yang aplikasi tidak lakukan",
+      "absaetze": [
+        "{app} merekodkan apa yang anda isi dan fotokan. Aplikasi tidak memeriksa maklumat anda dan tidak menilai kerosakan, punca atau liabiliti. Ia tidak menggantikan nasihat undang-undang atau laporan pakar. Kami tidak dapat menjanjikan bahawa sesuatu laporan akan diiktiraf sebagai bukti.",
+        "Liabiliti kami dinyatakan dalam terma penggunaan."
+      ]
+    },
+    {
+      "titel": "Hak cipta",
+      "absaetze": [
+        "Teks, gambar dan bahagian program aplikasi dilindungi hak cipta. Sesiapa yang ingin menggunakannya melebihi apa yang dibenarkan undang-undang memerlukan persetujuan kami. Bagi komponen pihak lain yang disertakan, lesen mereka terpakai.",
+        "Kami tidak memperoleh apa-apa hak ke atas laporan dan foto anda. Apabila menyerahkannya, hormati hak orang lain, contohnya ke atas foto dan maklumat peribadi."
+      ]
+    },
+    {
+      "titel": "Tarikh",
+      "absaetze": [
+        "Disember 2026. Jika versi bahasa berbeza antara satu sama lain, versi bahasa Jerman terpakai, melainkan undang-undang mandatori menetapkan sebaliknya."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Secara ringkas",
+      "absaetze": [
+        "{app} menyimpan kes, foto dan laporan anda pada peranti anda. Tiada akaun dan tiada pelayan kami. Kami tidak dapat melihat entri anda.",
+        "Aplikasi hanya menyerahkan apa yang anda sendiri kongsi atau sandarkan. Aplikasi tidak mengandungi iklan dan tiada perkhidmatan analitik."
+      ]
+    },
+    {
+      "titel": "Pihak yang bertanggungjawab",
+      "absaetze": [
+        "{firma}\nPemilik: {inhaber}\n{strasse}\n{ort}\nJerman\nTelefon: {telefon}\nE-mel: {email}",
+        "Kami bertanggungjawab atas pemprosesan yang kami lakukan sendiri, contohnya apabila anda menulis e-mel kepada kami. Catatan dalam aplikasi hanya berada pada anda."
+      ]
+    },
+    {
+      "titel": "Data yang ada dalam aplikasi",
+      "absaetze": [
+        "Aplikasi menyimpan apa yang anda isi, ambil atau pilih. Selain itu ia memberikan nombor kes dan merekodkan bila sesuatu dibuat, diubah atau ditandatangani.",
+        "Kes: tempat atau kenderaan, tarikh, perkara semakan, bacaan meter, kunci, pemerhatian, kata kunci dan tugasan dengan orang untuk dihubungi, tarikh akhir dan peringatan. Halaman “Tarikh” hanya menunjukkan apa yang sudah ada dalam kes anda.",
+        "Pihak terlibat: nama, peranan, kenyataan dan tandatangan dengan masanya.",
+        "Foto dengan kapsyen dan masa diambil, serta laporan yang siap. Selain itu templat sendiri dan tetapan anda, seperti bahasa, paparan dan saiz kertas. Juga catatan sama ada kes percuma anda telah digunakan dan sama ada versi penuh telah dibeli. Isian yang belum siap diingati aplikasi sehingga anda menyimpan atau membuangnya."
+      ]
+    },
+    {
+      "titel": "Penyimpanan pada peranti anda",
+      "absaetze": [
+        "Semuanya berada dalam ruang simpanan aplikasi yang dilindungi. Aplikasi tidak menghantar apa-apa daripadanya kepada kami atau pihak ketiga dan berfungsi tanpa Internet. Akses kepada ruang simpanan ini diperlukan supaya aplikasi melakukan apa yang anda mahukan daripadanya (seksyen 25 perenggan 2 nombor 2 undang-undang Jerman TDDDG).",
+        "Pada iPhone, sandaran iCloud peranti anda mungkin mengandungi data aplikasi. Anda menentukan dalam tetapan peranti sama ada ia dihidupkan, dan syarat Apple terpakai. Pada Android, aplikasi dikecualikan daripada sandaran dalam akaun Google.",
+        "Di bawah “Tetapan” anda boleh menyandarkan kes bersama foto dan laporan serta templat sendiri ke dalam fail dan memulihkannya daripada fail itu. Tetapan anda dan kes yang rosak tidak disertakan. Fail itu tidak sampai kepada kami, tetapi kepada aplikasi atau tempat yang anda pilih. Ia juga mengandungi foto asal bersama lokasi foto, jika lokasi itu ada di dalamnya.",
+        "Fail disulitkan dengan kata laluan anda. Aplikasi tidak menyimpannya dan kami tidak mengetahuinya. Jika anda terlupa, fail tidak dapat dibuka lagi, termasuk oleh kami. Tanpa sandaran yang boleh digunakan, kes anda juga boleh hilang bersama peranti.",
+        "Anda boleh mengunci aplikasi dalam tetapan dengan Face ID, Touch ID, cap jari atau kod peranti anda. Pemeriksaan dibuat oleh sistem pengendalian. Aplikasi hanya mengetahui sama ada ia berjaya. Kunci menghalang orang lain daripada membuka aplikasi. Ia tidak menyulitkan data anda. Jika peranti anda tidak lagi mempunyai kod, aplikasi kekal tertutup sehingga anda menetapkannya semula. Kes anda kekal tersimpan."
+      ]
+    },
+    {
+      "titel": "Tandatangan",
+      "absaetze": [
+        "Tandatangan disimpan sebagai garisan yang dilukis supaya muncul dalam laporan. Tekanan dan kelajuan menulis tidak direkodkan oleh aplikasi. Aplikasi tidak membandingkan tandatangan dan tidak mengenali sesiapa melaluinya. Setiap tandatangan dimiliki oleh satu versi laporan sahaja."
+      ]
+    },
+    {
+      "titel": "Kamera dan foto",
+      "absaetze": [
+        "Foto hanya masuk ke dalam aplikasi jika anda sendiri mengambil atau memilihnya. Aplikasi tidak menggeledah foto anda.",
+        "Aplikasi menyimpan foto asal. Foto asal mungkin mengandungi lokasi foto dan maklumat kamera jika peranti anda menulisnya. Untuk paparan, laporan dan penyerahan, aplikasi menggunakan salinan yang dilukis semula tanpa maklumat ini. Daripada foto asal ia hanya membaca masa foto diambil.",
+        "Jika anda memadam foto, aplikasi turut memadam foto asal dan salinannya. Fail hilang tidak lama selepas itu supaya anda boleh membatalkan pemadaman dengan segera. Jika foto itu milik laporan yang selesai, ia kekal disimpan untuk laporan itu sehingga anda memadam kes. Jika anda telah membuat pemulangan atau pemeriksaan susulan daripada kes itu, kes baharu mengekalkan maklumat dan foto yang diambil alih. Gambar dalam koleksi foto anda tidak terjejas."
+      ]
+    },
+    {
+      "titel": "Butiran tentang orang lain",
+      "absaetze": [
+        "Dalam sesuatu kes mungkin terdapat maklumat tentang orang lain, seperti nama, kenyataan, tandatangan dan foto kediaman atau kenderaan mereka. Isikan hanya apa yang perlu untuk kes. Andalah yang menentukan maklumat ini, bukan kami.",
+        "Jika anda menggunakan aplikasi untuk kerja, anda atau syarikat anda bertanggungjawab menurut GDPR. Ini termasuk memaklumkan pihak terlibat dan memenuhi hak mereka.",
+        "Jangan ambil foto sesiapa tanpa persetujuan dan jangan ambil foto perkara sulit yang bukan sebahagian daripada kes."
+      ]
+    },
+    {
+      "titel": "Apabila anda berkongsi sesuatu",
+      "absaetze": [
+        "Semasa berkongsi, aplikasi menyerahkan laporan, petikan atau foto kepada aplikasi yang anda pilih, contohnya program e-mel. Mulai saat itu, peraturan penyedia tersebut dan penerima terpakai.",
+        "Laporan lengkap mengandungi nama, kenyataan dan tandatangan. Petikan untuk pembaikan dan pilihan foto hanya mengandungi apa yang anda benarkan. Laporan tugasan mengandungi nama daripada ruang hubungan dan alamat hanya jika anda menghidupkannya. Apa yang anda tulis dalam huraian dan catatan terdapat di dalamnya.",
+        "Untuk berkongsi, aplikasi meletakkan salinan dalam simpanan sementaranya. Salinan itu diganti pada perkongsian berikutnya. Jika lebih lama daripada sehari, aplikasi memadamnya pada permulaan berikutnya. “Padam semua data” juga membuangnya."
+      ]
+    },
+    {
+      "titel": "Kebenaran dan pemberitahuan",
+      "absaetze": [
+        "Kamera dan foto hanya digunakan apabila anda menambah foto. Aplikasi tidak mengakses lokasi, mikrofon dan kenalan.",
+        "Aplikasi hanya meminta kebenaran pemberitahuan apabila anda menghidupkan peringatan. Peranti anda menjadualkannya sendiri, tanpa pelayan. Pemberitahuan hanya menyatakan bahawa satu tugasan sudah sampai tarikhnya."
+      ]
+    },
+    {
+      "titel": "Tiada iklan, tiada penjejakan",
+      "absaetze": [
+        "Aplikasi ini tidak mengandungi iklan, perkhidmatan analisis atau pengecam untuk mengenali anda semula. Kami tidak membuat profil dan tidak membuat keputusan secara automatik."
+      ]
+    },
+    {
+      "titel": "App Store dan Google Play",
+      "absaetze": [
+        "Anda mendapatkan aplikasi ini dari App Store milik Apple atau dari Google Play. Semasa memuat turun, membayar dan mengemas kini, gedung berkenaan memproses data, seperti akaun pelanggan anda, butiran pembayaran dan masa. Gedung itu sendiri bertanggungjawab atasnya. Dasar privasi Apple (apple.com/legal/privacy) dan Google (policies.google.com/privacy) terpakai.",
+        "Versi penuh anda beli dalam aplikasi melalui Apple atau Google. Semasa dimulakan, semasa pembelian dan apabila anda memulihkan pembelian, aplikasi bertanya kepada gedung sama ada ia telah dibeli. Selagi aplikasi berjalan, ia juga menerima makluman gedung tentangnya, contohnya apabila bayaran berjaya atau dikembalikan. Pada peranti ia hanya mengingati ya atau tidak dan sama ada kes percuma telah digunakan. Kami tidak menerima nama dan data pembayaran anda, dan entri anda tidak sampai ke gedung. Tanpa Internet, jawapan terakhir terpakai. Pertanyaan ini diperlukan supaya anda boleh menggunakan apa yang anda beli (seksyen 25 perenggan 2 nombor 2 undang-undang Jerman TDDDG, Perkara 6(1)(b) GDPR).",
+        "Daripada Apple dan Google kami menerima statistik tentang berapa kerap aplikasi dimuat turun, dibeli atau dibayar balik, contohnya mengikut negara dan tempoh. Nama anda tidak disebut di dalamnya. Jika anda menulis ulasan, kami melihatnya dengan nama yang anda gunakan untuk menerbitkannya dan boleh membalas. Asas undang-undang ialah kepentingan sah kami untuk mengira hasil aplikasi dan menambah baiknya (Perkara 6(1)(f) GDPR), dan bagi kewajipan rekod menurut undang-undang, Perkara 6(1)(c) GDPR.",
+        "Selepas beberapa lama, aplikasi mungkin meminta ulasan daripada anda. Tetingkap itu datang daripada Apple atau Google. Aplikasi tidak mengetahui sama ada anda memberi ulasan. Ia hanya mengingati pada peranti bila ia bertanya.",
+        "Jika anda membenarkan pada peranti anda perkongsian data diagnostik dengan pembangun aplikasi, Apple dan Google memberikan laporan ranap kepada kami. Laporan itu mengandungi maklumat teknikal seperti model peranti dan versi sistem pengendalian, tetapi tiada kes. Asas undang-undang ialah kepentingan sah kami terhadap aplikasi tanpa ralat (Perkara 6(1)(f) GDPR). Anda boleh mematikannya pada bila-bila masa dalam tetapan peranti."
+      ]
+    },
+    {
+      "titel": "Apabila anda menulis atau menelefon kami",
+      "absaetze": [
+        "Jika anda menulis atau menelefon kami, kami memproses maklumat hubungan dan perkara yang anda ajukan untuk menjawab anda. Asas undang-undang ialah Perkara 6(1)(b) GDPR jika ia berkaitan kontrak dengan anda, jika tidak Perkara 6(1)(f) GDPR. Kepentingan sah kami ialah menjawab pertanyaan dan menambah baik aplikasi. Anda tidak perlu memberitahu kami apa-apa, tetapi tanpa maklumat hubungan kami tidak dapat menjawab anda.",
+        "Maklum balas dalam tetapan membuka program e-mel anda dengan alamat kami. Yang sudah diisi hanyalah versi aplikasi, sistem peranti anda dan bahasa. Anda melihatnya sebelum menghantar dan boleh memadamnya. Kes dan foto tidak disertakan.",
+        "Peti mel kami berada di Google (Gmail). Dengan itu data mungkin dihantar ke Amerika Syarikat. Google diperakui di bawah Rangka Kerja Privasi Data EU-AS (EU-US Data Privacy Framework). Baginya terdapat keputusan kecukupan Suruhanjaya Eropah (Perkara 45 GDPR). Butiran lanjut terdapat dalam dasar privasi Google (policies.google.com/privacy).",
+        "Kami memadam mesej sebaik sahaja kami tidak memerlukannya lagi dan tiada tempoh simpanan menurut undang-undang yang menghalangnya. Sila jangan hantar laporan atau foto daripada kes anda kepada kami."
+      ]
+    },
+    {
+      "titel": "Berapa lama data disimpan",
+      "absaetze": [
+        "Entri anda kekal pada peranti sehingga anda memadamnya atau memadam keseluruhan kes. “Padam semua data” dalam tetapan membuang semuanya sekali gus. Hanya catatan bahawa kes percuma anda telah digunakan yang kekal. Laporan yang selesai kekal sehingga anda memadam kes. Jika anda membuang aplikasi, peranti anda turut memadam datanya. Pada iPhone hanya tinggal catatan bahawa kes percuma anda telah digunakan. Catatan itu berada dalam rantai kunci peranti anda dan mungkin kekal selepas aplikasi dipadam. Ia tidak mengandungi maklumat tentang anda atau kes anda dan tidak meninggalkan peranti melalui aplikasi. Pada Android, catatan yang sama berada di perkhidmatan Google Play pada peranti anda. Ia kekal selepas aplikasi dipadam hanya jika anda menghidupkan sandaran Google di situ. Aplikasi tidak membenarkannya disandarkan ke awan.",
+        "Ini tidak melibatkan fail yang telah anda kongsi atau sandarkan, dan sandaran peranti."
+      ]
+    },
+    {
+      "titel": "Hak anda",
+      "absaetze": [
+        "Anda mempunyai hak untuk mengakses (Artikel 15 GDPR), membetulkan (Artikel 16), memadamkan (Artikel 17), menyekat pemprosesan (Artikel 18) dan memindahkan data (Artikel 20).",
+        "Entri anda dalam aplikasi anda lihat, ubah dan padam sendiri pada peranti anda. Kami tidak memilikinya. Jika anda disebut dalam laporan orang lain, hubungi orang itu. Untuk hal lain, mesej ringkas kepada {email} sudah memadai."
+      ]
+    },
+    {
+      "titel": "Hak membantah",
+      "absaetze": [
+        "Jika kami memproses data atas asas kepentingan sah (Artikel 6 perenggan 1 huruf f GDPR), anda boleh membantahnya pada bila-bila masa atas sebab yang timbul daripada keadaan khusus anda (Artikel 21 GDPR). Mesej tidak formal kepada {email} sudah memadai."
+      ]
+    },
+    {
+      "titel": "Hak membuat aduan",
+      "absaetze": [
+        "Anda boleh membuat aduan kepada pihak berkuasa perlindungan data, contohnya di tempat anda tinggal atau bekerja. Pihak yang berkuasa ke atas kami ialah Pesuruhjaya Perlindungan Data Negeri Rhineland-Palatinate (Landesbeauftragter für den Datenschutz und die Informationsfreiheit Rheinland-Pfalz)."
+      ]
+    },
+    {
+      "titel": "Perubahan",
+      "absaetze": [
+        "Kami menyesuaikan pernyataan ini apabila aplikasi atau keadaan undang-undang berubah. Edisi semasa terdapat di sini.",
+        "Tarikh: Disember 2026. Jika versi bahasa berbeza antara satu sama lain, versi bahasa Jerman terpakai, melainkan undang-undang mandatori menetapkan sebaliknya."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Perkara yang diliputi",
+      "absaetze": [
+        "Terma ini terpakai antara anda dengan kami untuk aplikasi {app}, sama ada anda menggunakannya secara peribadi atau untuk kerja.",
+        "{firma}\nPemilik: {inhaber}\n{strasse}\n{ort}\nJerman\nTelefon: {telefon}\nE-mel: {email}",
+        "Sebagai pengguna, anda mengekalkan semua hak yang diberikan undang-undang secara mandatori. Tiada apa-apa dalam terma ini mengehadkannya.",
+        "Jika anda belum dewasa, anda memerlukan persetujuan ibu bapa atau penjaga untuk membuat pembelian."
+      ]
+    },
+    {
+      "titel": "Apa yang aplikasi lakukan",
+      "absaetze": [
+        "Dengan {app} anda merekodkan serah terima dan kerosakan bersama maklumat, foto dan tandatangan serta menyerahkannya sebagai PDF. Anda boleh membandingkan keadaan terdahulu, membuat tugasan dan menerima peringatan.",
+        "Semuanya berada pada peranti anda. Tiada akaun atau pelayan kami. Untuk bekerja anda tidak memerlukan Internet, tetapi anda memerlukannya untuk memuat turun aplikasi, membeli versi penuh dan menghantar."
+      ]
+    },
+    {
+      "titel": "Apa yang aplikasi tidak lakukan",
+      "absaetze": [
+        "Aplikasi tidak memeriksa sama ada maklumat itu betul. Ia tidak menilai kerosakan, punca, kesalahan, kos atau liabiliti. Ia tidak menggantikan nasihat undang-undang atau laporan pakar.",
+        "Sama ada mahkamah, syarikat insurans atau pihak yang satu lagi mengiktiraf sesuatu laporan, mereka sendiri yang menentukannya. Kami tidak dapat menjanjikannya.",
+        "Tandatangan pada skrin bukan tandatangan elektronik berkelayakan (qualified electronic signature). Jika undang-undang menuntut bentuk bertulis, ia tidak mencukupi. Aplikasi juga tidak memeriksa siapa yang menandatangani.",
+        "Waktu diambil daripada peranti anda atau fail gambar. Jika salah di situ, ia juga salah dalam laporan.",
+        "Peringatan hanyalah bantuan. Peranti anda boleh melewatkan atau menyekatnya. Bagi tarikh penting, jangan bergantung kepadanya semata-mata.",
+        "Laporan terdapat dalam beberapa bahasa. Hanya teks tetap aplikasi yang diterjemahkan, bukan apa yang anda isi sendiri."
+      ]
+    },
+    {
+      "titel": "Apa yang anda lakukan",
+      "absaetze": [
+        "Anda menentukan apa yang tertera dalam sesuatu kes. Semak maklumat sebelum meminta laporan ditandatangani, menyelesaikannya atau menyerahkannya.",
+        "Tunjukkan laporan kepada semua orang sebelum mereka menandatangani. Setiap orang menandatangani sendiri dan secara sukarela.",
+        "Tentang orang lain, isikan hanya apa yang perlu untuk kes dan hormati hak mereka, contohnya semasa mengambil foto dan menyerahkannya. Jika anda menggunakan aplikasi untuk kerja, anda juga perlu memenuhi kewajipan di bawah undang-undang perlindungan data.",
+        "Jangan gunakan aplikasi untuk menipu orang lain, contohnya dengan maklumat palsu atau tandatangan orang lain."
+      ]
+    },
+    {
+      "titel": "Menyandarkan data anda",
+      "absaetze": [
+        "Kami tidak mempunyai salinan kes anda dan tidak dapat mendapatkannya semula. Jika peranti anda hilang atau rosak atau anda membuang aplikasi, kes itu mungkin hilang.",
+        "Oleh itu buat sandaran dengan kerap di bawah “Tetapan” dan simpan di luar peranti anda. Semak sama ada fail telah sampai di situ. Tanpa kata laluan ia tidak dapat dibuka, termasuk oleh kami.",
+        "Kunci aplikasi menghalang orang lain daripada membuka aplikasi. Ia tidak menyulitkan data anda. Oleh itu lindungi peranti anda dengan kod."
+      ]
+    },
+    {
+      "titel": "Apa yang boleh anda lakukan dengan aplikasi",
+      "absaetze": [
+        "Anda boleh menggunakan aplikasi di seluruh dunia dan tanpa had masa, secara peribadi dan untuk kerja, pada semua peranti yang dibenarkan oleh gedung anda. Hak ini tidak eksklusif, iaitu kami juga memberikannya kepada orang lain.",
+        "Anda tidak boleh menjual atau menyewakan aplikasi atau menyerahkannya dalam bentuk yang diubah. Apa yang dibenarkan undang-undang kepada anda tetap dibenarkan. Bagi komponen pihak lain yang disertakan, lesen mereka terpakai.",
+        "Kami tidak memperoleh apa-apa hak ke atas laporan dan foto anda. Anda juga boleh terus menggunakannya apabila anda tidak lagi menggunakan aplikasi."
+      ]
+    },
+    {
+      "titel": "Harga, pembelian dan pembatalan",
+      "absaetze": [
+        "Satu kes lengkap boleh anda cuba secara percuma, daripada membuatnya hingga PDF yang ditandatangani. Tugasannya dan pembetulan sebagai versi baharu turut termasuk. Anda boleh membuang draf dan bermula semula. Kes percuma hanya dikira telah digunakan apabila anda menyelesaikan laporan pertama dan laporan itu disimpan. Jika anda memadam kes selepas itu, ia tetap dikira telah digunakan.",
+        "Untuk setiap kes lagi anda memerlukan versi penuh. Ini juga terpakai bagi pemulangan atau pemeriksaan susulan, kerana ia ialah kes baharu dengan laporan sendiri. Anda membelinya sekali dalam aplikasi, ia bukan langganan. Gedung menunjukkan harga sebelum anda membeli. Bayaran dan invois diuruskan melalui Apple atau Google.",
+        "Apa yang sudah ada sentiasa boleh anda lihat, sunting, kongsi, sandarkan, pulihkan dan padam tanpa pembelian. Jika kes percuma telah digunakan, anda juga memerlukan versi penuh untuk menyelesaikan draf lain, contohnya draf daripada sandaran. Laporan yang siap sentiasa boleh anda betulkan.",
+        "Pada peranti baharu, pembelian sah dengan akaun gedung yang sama. Ia tidak dapat dipindahkan antara Apple dengan Google. Jika anda menerima wang anda semula, versi penuh mungkin dikunci semula. Kes sedia ada anda kekal boleh digunakan.",
+        "Jika anda membeli sebagai pengguna di EU, pada dasarnya anda boleh membatalkan pembelian dalam tempoh 14 hari tanpa memberi sebab. Hak ini boleh berakhir lebih awal jika anda bersetuju secara nyata dengan pembekalan serta-merta dan mengesahkan bahawa anda kehilangan hak itu kerananya. Gedung menunjukkan sama ada ini terpakai bagi pembelian anda.",
+        "Anda membatalkan pembelian di tempat anda membelinya: di Apple dalam sejarah pembelian akaun anda, di Google melalui bantuan Google Play. Bayaran balik juga dimohon di situ. Jika tidak berjaya, tulis kepada kami."
+      ]
+    },
+    {
+      "titel": "Apabila sesuatu tidak berfungsi",
+      "absaetze": [
+        "Tulis kepada kami apa yang berlaku, dengan peranti dan versi mana. Kami akan menguruskannya.",
+        "Jika versi penuh yang dibeli mempunyai kecacatan, anda sebagai pengguna mempunyai hak menurut undang-undang: mula-mula kami membaiki kecacatan secara percuma dan dalam masa yang munasabah. Jika itu tidak berjaya, menurut undang-undang anda boleh mengurangkan harga atau menamatkan kontrak dan mendapatkan wang anda semula. Selain itu mungkin ada ganti rugi, dan bahagian “Liabiliti kami” terpakai baginya.",
+        "Hak ini lazimnya luput had masa paling awal dua tahun selepas anda menerima versi penuh. Jika kecacatan muncul dalam tahun pertama, lazimnya dianggap bahawa ia sudah ada sejak awal.",
+        "Jika anda menemui kelemahan keselamatan, sila laporkan kepada kami dengan segera di {email}."
+      ]
+    },
+    {
+      "titel": "Kemas kini dan perubahan aplikasi",
+      "absaetze": [
+        "Kemas kini, termasuk untuk keselamatan, anda terima melalui gedung. Pasang dengan segera. Bagi kecacatan yang timbul semata-mata kerana kemas kini yang ditawarkan tidak dipasang, kami tidak bertanggungjawab mengikut syarat undang-undang.",
+        "Versi baharu boleh mengubah fungsi, contohnya kerana keselamatan, sistem pengendalian baharu, undang-undang baharu atau penggunaan yang lebih baik. Anda tidak menanggung kos kerananya. Jika sesuatu perubahan menjadikan aplikasi jelas lebih buruk bagi anda, hak anda menurut undang-undang terpakai."
+      ]
+    },
+    {
+      "titel": "Apabila anda atau kami berhenti",
+      "absaetze": [
+        "Anda boleh membuang aplikasi pada bila-bila masa. Sebelum itu, kongsi laporan yang masih anda perlukan atau buat sandaran. Anda tidak kehilangan versi penuh yang telah dibeli kerananya.",
+        "Jika suatu hari kami tidak lagi menawarkan aplikasi, kami tidak memadam apa-apa pada peranti anda. Anda boleh menggunakannya selagi ia berfungsi di situ. Sistem pengendalian baharu boleh menamatkannya. Oleh itu kongsi laporan penting sebagai PDF tepat pada masanya. Hak anda menurut undang-undang kekal."
+      ]
+    },
+    {
+      "titel": "Liabiliti kami",
+      "absaetze": [
+        "Kami bertanggungjawab tanpa had atas kerugian yang kami sebabkan dengan sengaja atau kerana kecuaian melampau, dan atas kecederaan nyawa, tubuh atau kesihatan. Perkara yang sama terpakai menurut Akta Liabiliti Produk Jerman (Produkthaftungsgesetz), jika kami menyembunyikan kecacatan secara menipu dan setakat jaminan yang kami berikan.",
+        "Bagi kecuaian ringan, selain itu kami hanya bertanggungjawab jika kami melanggar kewajipan kontrak yang penting. Itu ialah kewajipan yang jika tidak dipenuhi, anda tidak dapat menggunakan aplikasi seperti yang dipersetujui dan oleh itu anda boleh bergantung kepadanya. Dalam hal itu kami menanggung kerugian yang lazim dan boleh dijangka bagi kontrak sedemikian. Melebihi itu, kami tidak bertanggungjawab bagi kecuaian ringan.",
+        "Jika data hilang dalam hal perenggan sebelum ini, kerugian lazim biasanya ialah usaha memulihkannya daripada sandaran terkini.",
+        "Semua ini juga terpakai apabila seseorang bertindak bagi pihak kami, dan bagi liabiliti orang itu sendiri. Siapa yang perlu membuktikan apa tidak berubah kerananya.",
+        "Pembaikan kecacatan, pengurangan harga, penamatan kontrak dan hak pembatalan anda tidak terjejas oleh had ini."
+      ]
+    },
+    {
+      "titel": "Jika anda memuat turun aplikasi daripada Apple",
+      "absaetze": [
+        "Kontrak ini wujud antara anda dengan kami, bukan dengan Apple. Kami bertanggungjawab atas aplikasi, kandungannya, penyelenggaraan dan bantuan. Apple tidak mempunyai apa-apa kewajipan baginya.",
+        "Anda boleh menggunakan aplikasi pada peranti Apple yang anda miliki atau kawal, seperti yang dibenarkan oleh peraturan penggunaan Apple, termasuk melalui Perkongsian Keluarga. Hak ini tidak boleh dipindah milik.",
+        "Jika aplikasi tidak memenuhi sesuatu jaminan, anda boleh menghubungi Apple. Apple kemudian mengembalikan harga pembelian yang telah dibayar. Apple tidak mempunyai kewajipan lain dalam hal ini, setakat yang dibenarkan undang-undang.",
+        "Tuntutan berkaitan aplikasi anda tujukan kepada kami, contohnya mengenai liabiliti produk, perlindungan pengguna, perlindungan data atau pelanggaran hak orang lain.",
+        "Anda mengesahkan bahawa anda tidak berada di negara yang dikenakan embargo oleh Amerika Syarikat atau yang digolongkannya sebagai penyokong keganasan, dan bahawa anda tidak tersenarai dalam mana-mana senarai larangan Amerika Syarikat.",
+        "Semasa menggunakannya, patuhi juga kontrak dengan pihak lain, contohnya dengan penyedia telefon mudah alih anda. Apple dan anak syarikatnya boleh menguatkuasakan sendiri terma ini terhadap anda."
+      ]
+    },
+    {
+      "titel": "Jika anda memuat turun aplikasi daripada Google Play",
+      "absaetze": [
+        "Untuk memuat turun dan membeli, terma penggunaan Google Play turut terpakai. Di EU, Google ialah penjualnya. Untuk aplikasi, kandungannya dan bantuan berkaitan, kami yang bertanggungjawab.",
+        "Jika peraturan Google Play tentang hak penggunaan anda mengatasi terma ini, peraturan itulah yang terpakai."
+      ]
+    },
+    {
+      "titel": "Undang-undang dan pertikaian",
+      "absaetze": [
+        "Undang-undang Jerman terpakai. Jika anda tinggal di negara lain, anda turut mengekalkan perlindungan yang diberikan oleh peraturan pengguna mandatori di sana.",
+        "Jika ada masalah, sila tulis kepada kami dahulu. Kami tidak mengambil bahagian dalam prosiding di badan penyelesaian pertikaian pengguna dan tidak diwajibkan berbuat demikian. Jalan anda ke mahkamah tetap terbuka."
+      ]
+    },
+    {
+      "titel": "Perubahan terma ini",
+      "absaetze": [
+        "Bagi anda, edisi yang anda persetujui terpakai. Edisi baharu hanya terpakai jika anda bersetuju dengannya.",
+        "Jika satu ayat di sini tidak sah, undang-undang terpakai sebagai gantinya. Selebihnya kekal berkuat kuasa.",
+        "Tarikh: Disember 2026. Jika versi bahasa berbeza antara satu sama lain, versi bahasa Jerman terpakai, melainkan undang-undang mandatori menetapkan sebaliknya."
+      ]
+    }
+  ]
+}

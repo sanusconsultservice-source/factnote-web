@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Thông tin theo § 5 DDG (Luật Dịch vụ số của Đức)",
+      "absaetze": [
+        "{firma}\nChủ sở hữu: {inhaber}\n{strasse}\n{ort}\nĐức"
+      ]
+    },
+    {
+      "titel": "Liên hệ",
+      "absaetze": [
+        "Điện thoại: {telefon}\nEmail: {email}"
+      ]
+    },
+    {
+      "titel": "Thuế giá trị gia tăng",
+      "absaetze": [
+        "Mã số thuế giá trị gia tăng theo § 27 a Luật Thuế giá trị gia tăng của Đức: {ustId}"
+      ]
+    },
+    {
+      "titel": "Người chịu trách nhiệm nội dung theo § 18 khoản 2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Giải quyết tranh chấp với người tiêu dùng",
+      "absaetze": [
+        "Chúng tôi không có nghĩa vụ và không tham gia thủ tục giải quyết tranh chấp tại cơ quan hòa giải người tiêu dùng."
+      ]
+    },
+    {
+      "titel": "Những gì ứng dụng không làm",
+      "absaetze": [
+        "{app} ghi lại những gì bạn nhập và chụp. Ứng dụng không kiểm tra thông tin của bạn và không đánh giá hư hỏng, nguyên nhân hay trách nhiệm. Ứng dụng không thay thế tư vấn pháp lý hay giám định. Chúng tôi không thể cam kết rằng một báo cáo sẽ được công nhận làm bằng chứng.",
+        "Chúng tôi chịu trách nhiệm về điều gì được nêu trong điều khoản sử dụng."
+      ]
+    },
+    {
+      "titel": "Bản quyền",
+      "absaetze": [
+        "Văn bản, hình ảnh và các phần chương trình của ứng dụng được bảo hộ quyền tác giả. Ai muốn sử dụng vượt quá mức luật cho phép cần có sự đồng ý của chúng tôi. Với các thành phần đi kèm của bên khác, giấy phép của họ được áp dụng.",
+        "Chúng tôi không nhận bất kỳ quyền nào đối với báo cáo và ảnh của bạn. Khi chuyển cho người khác, hãy tôn trọng quyền của người khác, ví dụ đối với ảnh và thông tin cá nhân."
+      ]
+    },
+    {
+      "titel": "Cập nhật lần cuối",
+      "absaetze": [
+        "Tháng 12 năm 2026. Nếu các bản ngôn ngữ khác nhau, bản tiếng Đức được áp dụng, trừ khi luật bắt buộc quy định khác."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Tóm tắt",
+      "absaetze": [
+        "{app} lưu hồ sơ, ảnh và báo cáo của bạn trên thiết bị của bạn. Không có tài khoản và không có máy chủ của chúng tôi. Chúng tôi không thể xem nội dung bạn ghi.",
+        "Ứng dụng chỉ chuyển đi những gì chính bạn chia sẻ hoặc sao lưu. Ứng dụng không có quảng cáo và không có dịch vụ phân tích."
+      ]
+    },
+    {
+      "titel": "Bên chịu trách nhiệm",
+      "absaetze": [
+        "{firma}\nChủ sở hữu: {inhaber}\n{strasse}\n{ort}\nĐức\nĐiện thoại: {telefon}\nEmail: {email}",
+        "Chúng tôi chịu trách nhiệm về việc xử lý do chính chúng tôi thực hiện, ví dụ khi bạn gửi email cho chúng tôi. Nội dung trong ứng dụng chỉ nằm ở phía bạn."
+      ]
+    },
+    {
+      "titel": "Ứng dụng chứa những dữ liệu nào",
+      "absaetze": [
+        "Ứng dụng lưu những gì bạn nhập, chụp hoặc chọn. Ngoài ra, ứng dụng cấp số hồ sơ và ghi lại khi nào một nội dung được tạo, thay đổi hoặc ký.",
+        "Hồ sơ: địa điểm hoặc xe, ngày, mục kiểm tra, chỉ số công tơ, chìa khóa, quan sát, từ khóa và việc cần làm có người liên hệ, thời hạn và nhắc nhở. Trang “Lịch hẹn” chỉ hiển thị những gì đã có trong hồ sơ của bạn.",
+        "Người tham gia: tên, vai trò, lời trình bày và chữ ký kèm thời điểm.",
+        "Ảnh kèm chú thích và thời gian chụp, cùng các báo cáo hoàn chỉnh. Ngoài ra còn có mẫu riêng và cài đặt của bạn, như ngôn ngữ, giao diện và khổ giấy. Cả ghi chú về việc hồ sơ miễn phí đã được dùng chưa và bản đầy đủ đã được mua chưa. Ứng dụng nhớ nội dung đang nhập dở cho đến khi bạn lưu hoặc bỏ đi."
+      ]
+    },
+    {
+      "titel": "Lưu trữ trên thiết bị",
+      "absaetze": [
+        "Mọi thứ nằm trong vùng lưu trữ được bảo vệ của ứng dụng. Ứng dụng không chuyển bất cứ điều gì trong đó cho chúng tôi hay bên thứ ba và hoạt động không cần mạng. Việc truy cập vùng lưu trữ này là cần thiết để ứng dụng làm điều bạn muốn (§ 25 khoản 2 số 2 luật TDDDG của Đức).",
+        "Trên iPhone, bản sao lưu iCloud của thiết bị có thể chứa dữ liệu của ứng dụng. Bạn quyết định có bật hay không trong phần cài đặt của thiết bị, và điều khoản của Apple được áp dụng. Trên Android, ứng dụng không nằm trong bản sao lưu của tài khoản Google.",
+        "Trong “Cài đặt”, bạn có thể sao lưu hồ sơ cùng ảnh và báo cáo cũng như các mẫu riêng vào một tệp và khôi phục từ đó. Các cài đặt của bạn và hồ sơ bị hỏng không được đưa vào. Tệp không đến chỗ chúng tôi mà đến ứng dụng hoặc nơi bạn chọn. Tệp cũng chứa ảnh gốc kèm nơi chụp, nếu có ghi trong ảnh.",
+        "Tệp được mã hóa bằng mật khẩu của bạn. Ứng dụng không lưu mật khẩu và chúng tôi không biết mật khẩu đó. Nếu bạn quên, không thể mở tệp nữa, kể cả chúng tôi. Không có bản sao lưu dùng được, hồ sơ của bạn cũng có thể mất theo thiết bị.",
+        "Bạn có thể khóa ứng dụng trong phần cài đặt bằng Face ID, Touch ID, vân tay hoặc mã khóa của thiết bị. Việc kiểm tra do hệ điều hành thực hiện. Ứng dụng chỉ biết kiểm tra có đạt hay không. Khóa ngăn người khác mở ứng dụng. Nó không mã hóa dữ liệu của bạn. Nếu thiết bị không còn mã khóa, ứng dụng đóng cho đến khi bạn đặt lại mã. Hồ sơ của bạn được giữ nguyên."
+      ]
+    },
+    {
+      "titel": "Chữ ký",
+      "absaetze": [
+        "Chữ ký được lưu dưới dạng các nét vẽ để hiển thị trong báo cáo. Ứng dụng không ghi lại lực ấn và tốc độ viết. Ứng dụng không so sánh chữ ký và không nhận diện ai qua chữ ký. Mỗi chữ ký thuộc về đúng một phiên bản của một báo cáo."
+      ]
+    },
+    {
+      "titel": "Máy ảnh và ảnh",
+      "absaetze": [
+        "Ảnh chỉ vào ứng dụng khi chính bạn chụp hoặc chọn. Ứng dụng không lục tìm ảnh của bạn.",
+        "Ứng dụng giữ ảnh gốc. Ảnh gốc có thể chứa nơi chụp và thông tin về camera nếu thiết bị của bạn ghi vào. Để hiển thị, làm báo cáo và chuyển đi, ứng dụng dùng các bản sao được vẽ lại, không có những thông tin này. Từ ảnh gốc, ứng dụng chỉ đọc thời gian chụp.",
+        "Khi bạn xóa một ảnh, ứng dụng cũng xóa ảnh gốc và các bản sao. Các tệp biến mất sau đó một chút để bạn có thể hoàn tác ngay. Nếu ảnh thuộc một báo cáo đã hoàn tất, ảnh vẫn được lưu cho báo cáo đó đến khi bạn xóa hồ sơ. Nếu bạn đã tạo lần trả lại hoặc kiểm tra lại từ hồ sơ, phần đó giữ các thông tin và ảnh đã mang theo. Ảnh trong thư viện ảnh của bạn không bị ảnh hưởng."
+      ]
+    },
+    {
+      "titel": "Thông tin về người khác",
+      "absaetze": [
+        "Một hồ sơ có thể chứa thông tin về người khác, như tên, lời trình bày, chữ ký và ảnh nhà ở hoặc xe của họ. Chỉ ghi những gì cần cho hồ sơ. Bạn quyết định về những thông tin này, không phải chúng tôi.",
+        "Nếu bạn dùng ứng dụng cho công việc, bạn hoặc công ty của bạn là bên chịu trách nhiệm theo GDPR. Điều đó bao gồm thông báo cho những người tham gia và thực hiện các quyền của họ.",
+        "Đừng chụp ảnh ai khi chưa có sự đồng ý và đừng chụp nội dung bí mật không thuộc hồ sơ."
+      ]
+    },
+    {
+      "titel": "Khi bạn chia sẻ",
+      "absaetze": [
+        "Khi chia sẻ, ứng dụng chuyển báo cáo, bản trích hoặc ảnh cho ứng dụng bạn chọn, ví dụ một chương trình email. Từ lúc đó, quy định của nhà cung cấp ấy và của người nhận được áp dụng.",
+        "Báo cáo đầy đủ chứa tên, lời trình bày và chữ ký. Bản trích để sửa chữa và ảnh chọn lọc chỉ chứa những gì bạn cho phép. Báo cáo về việc cần làm chỉ chứa tên từ các ô liên hệ và địa chỉ khi bạn bật chúng. Những gì bạn viết trong mô tả và nhận xét đều có trong đó.",
+        "Để chia sẻ, ứng dụng đặt một bản sao vào bộ nhớ tạm. Bản sao được thay ở lần chia sẻ tiếp theo. Nếu cũ hơn một ngày, ứng dụng xóa nó ở lần khởi động tiếp theo. “Xóa mọi dữ liệu” cũng xóa bản sao này."
+      ]
+    },
+    {
+      "titel": "Quyền truy cập và thông báo",
+      "absaetze": [
+        "Ứng dụng chỉ dùng camera và ảnh khi bạn thêm ảnh. Ứng dụng không truy cập vị trí, micrô và danh bạ.",
+        "Ứng dụng chỉ xin phép thông báo khi bạn bật nhắc nhở. Thiết bị của bạn tự lên lịch, không cần máy chủ. Thông báo chỉ ghi rằng có một việc đến hạn."
+      ]
+    },
+    {
+      "titel": "Không quảng cáo, không theo dõi",
+      "absaetze": [
+        "Ứng dụng không có quảng cáo, dịch vụ phân tích hay mã nhận dạng có thể dùng để nhận ra bạn. Chúng tôi không lập hồ sơ và không đưa ra quyết định tự động."
+      ]
+    },
+    {
+      "titel": "App Store và Google Play",
+      "absaetze": [
+        "Bạn nhận ứng dụng qua App Store của Apple hoặc Google Play. Khi tải xuống, thanh toán và cập nhật, đơn vị vận hành xử lý các dữ liệu như tài khoản khách hàng, thông tin thanh toán và thời điểm. Đơn vị đó tự chịu trách nhiệm về việc này. Chính sách quyền riêng tư của Apple (apple.com/legal/privacy) và Google (policies.google.com/privacy) được áp dụng.",
+        "Bạn mua bản đầy đủ trong ứng dụng qua Apple hoặc Google. Khi khởi động, khi mua và khi bạn khôi phục giao dịch mua, ứng dụng hỏi cửa hàng xem bản đầy đủ đã được mua chưa. Trong khi chạy, ứng dụng cũng nhận tin của cửa hàng về việc này, ví dụ khi thanh toán thành công hoặc được hoàn lại. Trên thiết bị, ứng dụng chỉ nhớ có hoặc không và hồ sơ miễn phí đã được dùng chưa. Chúng tôi không nhận được tên và dữ liệu thanh toán của bạn, và nội dung bạn ghi không đến cửa hàng. Khi không có mạng, câu trả lời gần nhất được áp dụng. Việc hỏi này là cần thiết để bạn dùng được những gì đã mua (§ 25 khoản 2 số 2 luật TDDDG của Đức, Điều 6 khoản 1 điểm b GDPR).",
+        "Từ Apple và Google, chúng tôi nhận số liệu thống kê về số lần ứng dụng được tải, mua hoặc hoàn tiền, ví dụ theo quốc gia và khoảng thời gian. Họ không nêu tên bạn trong đó. Nếu bạn viết đánh giá, chúng tôi thấy đánh giá cùng tên mà bạn dùng để đăng và có thể trả lời. Cơ sở pháp lý là lợi ích hợp pháp của chúng tôi trong việc quyết toán và cải thiện ứng dụng (Điều 6 khoản 1 điểm f GDPR), còn với nghĩa vụ lưu sổ sách theo luật là Điều 6 khoản 1 điểm c GDPR.",
+        "Sau một thời gian, ứng dụng có thể mời bạn đánh giá. Cửa sổ này do Apple hoặc Google cung cấp. Ứng dụng không biết bạn có đánh giá hay không. Ứng dụng chỉ nhớ trên thiết bị khi nào đã hỏi.",
+        "Nếu bạn đã cho phép thiết bị chia sẻ dữ liệu chẩn đoán với nhà phát triển ứng dụng, Apple và Google cung cấp cho chúng tôi báo cáo sự cố. Chúng chứa thông tin kỹ thuật như mẫu thiết bị và phiên bản hệ điều hành, nhưng không có hồ sơ. Cơ sở pháp lý là lợi ích hợp pháp của chúng tôi trong việc có một ứng dụng không lỗi (Điều 6 khoản 1 điểm f GDPR). Bạn có thể tắt bất cứ lúc nào trong phần cài đặt của thiết bị."
+      ]
+    },
+    {
+      "titel": "Khi bạn viết hoặc gọi cho chúng tôi",
+      "absaetze": [
+        "Khi bạn viết hoặc gọi cho chúng tôi, chúng tôi xử lý thông tin liên hệ và yêu cầu của bạn để trả lời. Cơ sở pháp lý là Điều 6 khoản 1 điểm b GDPR nếu liên quan đến hợp đồng với bạn, nếu không thì là Điều 6 khoản 1 điểm f GDPR. Lợi ích hợp pháp của chúng tôi là trả lời yêu cầu và cải thiện ứng dụng. Bạn không bắt buộc phải cho chúng tôi biết điều gì, nhưng không có thông tin liên hệ thì chúng tôi không thể trả lời bạn.",
+        "Phần góp ý trong cài đặt mở chương trình email của bạn với địa chỉ của chúng tôi. Chỉ có sẵn phiên bản ứng dụng, hệ điều hành của thiết bị và ngôn ngữ. Bạn thấy nội dung này trước khi gửi và có thể xóa. Hồ sơ và ảnh không được kèm theo.",
+        "Hộp thư của chúng tôi đặt tại Google (Gmail). Qua đó dữ liệu có thể được chuyển sang Hoa Kỳ. Google được chứng nhận theo Khung bảo mật dữ liệu EU-Hoa Kỳ (EU-US Data Privacy Framework). Về khung này đã có quyết định về mức độ bảo vệ đầy đủ của Ủy ban Châu Âu (Điều 45 GDPR). Chi tiết có trong chính sách quyền riêng tư của Google (policies.google.com/privacy).",
+        "Chúng tôi xóa tin nhắn ngay khi không còn cần và không có thời hạn lưu giữ theo luật nào ngăn cản. Xin đừng gửi cho chúng tôi báo cáo hoặc ảnh từ hồ sơ của bạn."
+      ]
+    },
+    {
+      "titel": "Dữ liệu được giữ bao lâu",
+      "absaetze": [
+        "Nội dung bạn ghi nằm trên thiết bị cho đến khi bạn xóa chúng hoặc xóa cả hồ sơ. “Xóa mọi dữ liệu” trong phần cài đặt xóa tất cả cùng lúc. Chỉ còn lại ghi chú rằng hồ sơ miễn phí của bạn đã được dùng. Báo cáo đã hoàn tất được giữ cho đến khi bạn xóa hồ sơ. Khi bạn gỡ ứng dụng, thiết bị cũng xóa dữ liệu của ứng dụng. Trên iPhone chỉ còn lại một ghi chú rằng hồ sơ miễn phí của bạn đã được dùng. Ghi chú này nằm trong chuỗi khóa của thiết bị và có thể còn lại sau khi xóa ứng dụng. Nó không chứa thông tin về bạn hay hồ sơ của bạn và không rời thiết bị qua ứng dụng. Trên Android, ghi chú đó nằm ở dịch vụ Google Play trên thiết bị của bạn. Nó chỉ còn lại sau khi xóa ứng dụng nếu bạn đã bật bản sao lưu Google ở đó. Ứng dụng không cho sao lưu ghi chú này lên đám mây.",
+        "Điều này không áp dụng cho các tệp bạn đã chia sẻ hoặc sao lưu và các bản sao lưu của thiết bị."
+      ]
+    },
+    {
+      "titel": "Quyền của bạn",
+      "absaetze": [
+        "Bạn có quyền truy cập (Điều 15 GDPR), chỉnh sửa (Điều 16), xóa (Điều 17), hạn chế xử lý (Điều 18) và chuyển dữ liệu (Điều 20).",
+        "Bạn tự xem, sửa và xóa nội dung mình ghi trong ứng dụng ngay trên thiết bị. Chúng tôi không có những nội dung đó. Nếu bạn được nêu trong báo cáo của người khác, hãy liên hệ người đó. Với mọi việc khác, chỉ cần gửi một tin nhắn đơn giản tới {email}."
+      ]
+    },
+    {
+      "titel": "Quyền phản đối",
+      "absaetze": [
+        "Nếu chúng tôi xử lý dữ liệu dựa trên lợi ích chính đáng (Điều 6 khoản 1 điểm f GDPR), bạn có thể phản đối bất cứ lúc nào vì lý do xuất phát từ hoàn cảnh riêng của bạn (Điều 21 GDPR). Chỉ cần gửi một tin nhắn tự do đến {email}."
+      ]
+    },
+    {
+      "titel": "Quyền khiếu nại",
+      "absaetze": [
+        "Bạn có thể khiếu nại với cơ quan bảo vệ dữ liệu, ví dụ ở nơi bạn sống hoặc làm việc. Cơ quan phụ trách chúng tôi là Ủy viên bang về Bảo vệ dữ liệu và Tự do thông tin Rheinland-Pfalz, Đức."
+      ]
+    },
+    {
+      "titel": "Thay đổi",
+      "absaetze": [
+        "Chúng tôi điều chỉnh tuyên bố này khi ứng dụng hoặc quy định pháp luật thay đổi. Bản hiện hành có tại đây.",
+        "Cập nhật lần cuối: tháng 12 năm 2026. Nếu các bản ngôn ngữ khác nhau, bản tiếng Đức được áp dụng, trừ khi luật bắt buộc quy định khác."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Nội dung điều khoản",
+      "absaetze": [
+        "Các điều khoản này áp dụng giữa bạn và chúng tôi cho ứng dụng {app}, dù bạn dùng cho mục đích cá nhân hay công việc.",
+        "{firma}\nChủ sở hữu: {inhaber}\n{strasse}\n{ort}\nĐức\nĐiện thoại: {telefon}\nEmail: {email}",
+        "Là người tiêu dùng, bạn giữ mọi quyền mà luật bắt buộc dành cho bạn. Không điều gì trong các điều khoản này hạn chế những quyền đó.",
+        "Nếu bạn chưa đủ tuổi thành niên, bạn cần sự đồng ý của cha mẹ hoặc người giám hộ để mua."
+      ]
+    },
+    {
+      "titel": "Những gì ứng dụng làm",
+      "absaetze": [
+        "Với {app}, bạn ghi lại các lần bàn giao và hư hỏng bằng thông tin, ảnh và chữ ký rồi chuyển đi dưới dạng PDF. Bạn có thể so sánh với tình trạng trước đây, tạo việc cần làm và đặt nhắc nhở.",
+        "Mọi thứ nằm trên thiết bị của bạn. Không có tài khoản hay máy chủ của chúng tôi. Bạn không cần mạng để làm việc, nhưng cần mạng để tải ứng dụng, mua bản đầy đủ và gửi đi."
+      ]
+    },
+    {
+      "titel": "Những gì ứng dụng không làm",
+      "absaetze": [
+        "Ứng dụng không kiểm tra thông tin có đúng hay không. Ứng dụng không đánh giá hư hỏng, nguyên nhân, lỗi, chi phí hay trách nhiệm. Ứng dụng không thay thế tư vấn pháp lý hay giám định.",
+        "Tòa án, công ty bảo hiểm hoặc phía bên kia có công nhận một báo cáo hay không là do họ tự quyết định. Chúng tôi không thể cam kết điều đó.",
+        "Chữ ký trên màn hình không phải là chữ ký điện tử đủ điều kiện (qualified electronic signature). Nếu luật yêu cầu hình thức văn bản, chữ ký này không đủ. Ứng dụng cũng không kiểm tra ai là người ký.",
+        "Giờ được lấy từ thiết bị của bạn hoặc từ tệp ảnh. Nếu ở đó sai thì trong báo cáo cũng sai.",
+        "Nhắc nhở chỉ là phần hỗ trợ. Thiết bị của bạn có thể làm chậm hoặc chặn nhắc nhở. Với những thời hạn quan trọng, đừng chỉ dựa vào chúng.",
+        "Báo cáo có nhiều ngôn ngữ. Chỉ các văn bản cố định của ứng dụng được dịch, không phải những gì bạn tự nhập."
+      ]
+    },
+    {
+      "titel": "Phần việc của bạn",
+      "absaetze": [
+        "Bạn quyết định nội dung của hồ sơ. Hãy kiểm tra thông tin trước khi đưa báo cáo cho người khác ký, hoàn tất hoặc chuyển đi.",
+        "Hãy cho mọi người xem báo cáo trước khi ký. Mỗi người tự ký và tự nguyện.",
+        "Về người khác, chỉ ghi những gì cần cho hồ sơ và tôn trọng quyền của họ, ví dụ khi chụp ảnh và chuyển đi. Nếu dùng ứng dụng cho công việc, bạn cũng phải thực hiện các nghĩa vụ theo luật bảo vệ dữ liệu.",
+        "Đừng dùng ứng dụng để lừa dối người khác, ví dụ bằng thông tin sai hoặc chữ ký của người khác."
+      ]
+    },
+    {
+      "titel": "Sao lưu dữ liệu của bạn",
+      "absaetze": [
+        "Chúng tôi không có bản sao hồ sơ của bạn và không thể lấy lại chúng. Nếu thiết bị bị mất hoặc hỏng, hoặc bạn gỡ ứng dụng, hồ sơ có thể mất.",
+        "Vì vậy hãy thường xuyên tạo bản sao lưu trong “Cài đặt” và cất ngoài thiết bị. Hãy kiểm tra xem tệp đã đến nơi chưa. Không có mật khẩu thì không mở được tệp, kể cả chúng tôi.",
+        "Khóa ứng dụng ngăn người khác mở ứng dụng. Nó không mã hóa dữ liệu của bạn. Vì vậy hãy bảo vệ thiết bị bằng mã khóa."
+      ]
+    },
+    {
+      "titel": "Bạn được làm gì với ứng dụng",
+      "absaetze": [
+        "Bạn được dùng ứng dụng trên toàn thế giới và không giới hạn thời gian, cho mục đích cá nhân và công việc, trên mọi thiết bị mà cửa hàng của bạn cho phép. Quyền này không độc quyền, nghĩa là chúng tôi cũng trao cho người khác.",
+        "Bạn không được bán, cho thuê hoặc chuyển đi bản đã sửa đổi của ứng dụng. Điều gì luật cho phép bạn thì vẫn được phép. Với các thành phần đi kèm của bên khác, giấy phép của họ được áp dụng.",
+        "Chúng tôi không nhận bất kỳ quyền nào đối với báo cáo và ảnh của bạn. Bạn vẫn có thể dùng chúng khi không còn dùng ứng dụng."
+      ]
+    },
+    {
+      "titel": "Giá, mua và rút lại giao dịch",
+      "absaetze": [
+        "Bạn có thể dùng thử miễn phí một hồ sơ trọn vẹn, từ lúc tạo đến PDF đã ký. Việc cần làm của hồ sơ và các bản sửa thành phiên bản mới cũng thuộc phần này. Bạn được hủy bản nháp và bắt đầu lại. Hồ sơ miễn phí chỉ được coi là đã dùng khi bạn hoàn tất báo cáo đầu tiên và báo cáo được lưu. Nếu sau đó bạn xóa hồ sơ, nó vẫn được coi là đã dùng.",
+        "Mỗi hồ sơ tiếp theo cần bản đầy đủ. Điều này cũng áp dụng cho lần trả lại hoặc kiểm tra lại, vì đó là một hồ sơ mới với báo cáo riêng. Bạn mua một lần trong ứng dụng, đây không phải thuê bao. Cửa hàng hiển thị giá trước khi bạn mua. Việc thanh toán và hóa đơn do Apple hoặc Google thực hiện.",
+        "Những gì đã có, bạn luôn có thể xem, chỉnh sửa, chia sẻ, sao lưu, khôi phục và xóa mà không cần mua. Nếu hồ sơ miễn phí đã được dùng, bạn cũng cần bản đầy đủ để hoàn tất một bản nháp khác, ví dụ từ bản sao lưu. Bạn luôn có thể sửa một báo cáo hoàn chỉnh.",
+        "Trên thiết bị mới, giao dịch mua có hiệu lực với cùng tài khoản cửa hàng. Không thể chuyển giữa Apple và Google. Nếu bạn được hoàn tiền, bản đầy đủ có thể bị khóa lại. Các hồ sơ đang có của bạn vẫn dùng được.",
+        "Nếu bạn mua với tư cách người tiêu dùng trong EU, về nguyên tắc bạn có thể rút lại giao dịch mua trong vòng 14 ngày mà không cần nêu lý do. Quyền này có thể chấm dứt sớm hơn nếu bạn đồng ý rõ ràng với việc cung cấp ngay và xác nhận rằng bạn vì vậy mất quyền đó. Cửa hàng cho bạn biết giao dịch của bạn có thuộc trường hợp này không.",
+        "Bạn rút lại giao dịch ở nơi đã mua: với Apple trong lịch sử mua hàng của tài khoản, với Google qua phần trợ giúp của Google Play. Việc hoàn tiền cũng được yêu cầu ở đó. Nếu không giải quyết được, hãy viết cho chúng tôi."
+      ]
+    },
+    {
+      "titel": "Khi có gì đó không hoạt động",
+      "absaetze": [
+        "Hãy viết cho chúng tôi biết điều gì đã xảy ra, trên thiết bị nào và phiên bản nào. Chúng tôi sẽ xử lý.",
+        "Nếu bản đầy đủ đã mua có lỗi, bạn với tư cách người tiêu dùng có các quyền theo luật: trước hết chúng tôi khắc phục lỗi miễn phí và trong thời gian hợp lý. Nếu không được, theo luật bạn có thể giảm giá mua hoặc chấm dứt hợp đồng và nhận lại tiền. Ngoài ra có thể có bồi thường thiệt hại, khi đó áp dụng mục “Chúng tôi chịu trách nhiệm về điều gì”.",
+        "Các quyền này thường hết thời hiệu sớm nhất là hai năm sau khi bạn nhận được bản đầy đủ. Nếu lỗi xuất hiện trong năm đầu tiên, thông thường được suy đoán là lỗi đã có từ đầu.",
+        "Nếu bạn phát hiện lỗ hổng bảo mật, hãy báo ngay cho chúng tôi qua {email}."
+      ]
+    },
+    {
+      "titel": "Cập nhật và thay đổi ứng dụng",
+      "absaetze": [
+        "Bạn nhận các bản cập nhật, kể cả cập nhật bảo mật, qua cửa hàng. Hãy sớm cài đặt. Với những lỗi chỉ phát sinh vì thiếu một bản cập nhật đã được cung cấp, chúng tôi không chịu trách nhiệm theo các điều kiện luật định.",
+        "Phiên bản mới có thể thay đổi chức năng, ví dụ vì lý do bảo mật, hệ điều hành mới, luật mới hoặc để dễ dùng hơn. Bạn không phải chịu chi phí vì điều này. Nếu một thay đổi làm ứng dụng kém đi đáng kể với bạn, các quyền theo luật của bạn được áp dụng."
+      ]
+    },
+    {
+      "titel": "Khi bạn hoặc chúng tôi dừng lại",
+      "absaetze": [
+        "Bạn có thể gỡ ứng dụng bất cứ lúc nào. Trước đó hãy chia sẻ các báo cáo bạn còn cần hoặc tạo bản sao lưu. Bạn không mất bản đầy đủ đã mua vì điều này.",
+        "Nếu một ngày chúng tôi không cung cấp ứng dụng nữa, chúng tôi không xóa gì trên thiết bị của bạn. Bạn có thể dùng chừng nào ứng dụng còn chạy ở đó. Hệ điều hành mới có thể khiến ứng dụng ngừng chạy. Vì vậy hãy kịp thời chia sẻ các báo cáo quan trọng dưới dạng PDF. Các quyền theo luật của bạn vẫn còn."
+      ]
+    },
+    {
+      "titel": "Chúng tôi chịu trách nhiệm về điều gì",
+      "absaetze": [
+        "Chúng tôi chịu trách nhiệm không giới hạn đối với thiệt hại do chúng tôi gây ra một cách cố ý hoặc do sơ suất nghiêm trọng, và đối với tổn hại về tính mạng, thân thể hoặc sức khỏe. Điều tương tự áp dụng theo Luật trách nhiệm sản phẩm của Đức (Produkthaftungsgesetz), khi chúng tôi gian dối che giấu một lỗi và trong phạm vi chúng tôi có bảo đảm.",
+        "Với sơ suất nhẹ, ngoài ra chúng tôi chỉ chịu trách nhiệm khi vi phạm một nghĩa vụ hợp đồng cơ bản. Đó là nghĩa vụ mà nếu không được thực hiện, bạn không thể dùng ứng dụng như đã thỏa thuận và vì vậy bạn có quyền tin cậy. Khi đó chúng tôi bồi thường thiệt hại điển hình và có thể lường trước với loại hợp đồng này. Vượt quá mức đó, chúng tôi không chịu trách nhiệm khi sơ suất nhẹ.",
+        "Nếu trong trường hợp của đoạn trên có dữ liệu bị mất, thiệt hại điển hình thường là công sức khôi phục từ một bản sao lưu mới.",
+        "Tất cả điều này cũng áp dụng khi có người hành động thay cho chúng tôi và cho trách nhiệm riêng của người đó. Ai phải chứng minh điều gì không thay đổi vì điều này.",
+        "Việc khắc phục lỗi, giảm giá, chấm dứt hợp đồng và quyền rút lại giao dịch của bạn không bị các giới hạn này ảnh hưởng."
+      ]
+    },
+    {
+      "titel": "Nếu bạn tải ứng dụng từ Apple",
+      "absaetze": [
+        "Hợp đồng này là giữa bạn và chúng tôi, không phải với Apple. Chúng tôi chịu trách nhiệm về ứng dụng, nội dung, bảo trì và hỗ trợ. Apple không có nghĩa vụ gì về việc này.",
+        "Bạn được dùng ứng dụng trên các thiết bị Apple thuộc về bạn hoặc do bạn kiểm soát, như quy định sử dụng của Apple cho phép, kể cả qua Chia sẻ trong gia đình. Quyền này không thể chuyển nhượng.",
+        "Nếu ứng dụng không đáp ứng một bảo đảm, bạn có thể liên hệ Apple. Khi đó Apple hoàn lại giá mua đã trả. Apple không có nghĩa vụ nào khác trong việc này, trong phạm vi luật cho phép.",
+        "Các yêu cầu liên quan đến ứng dụng, bạn gửi cho chúng tôi, ví dụ về trách nhiệm sản phẩm, bảo vệ người tiêu dùng, bảo vệ dữ liệu hoặc xâm phạm quyền của người khác.",
+        "Bạn xác nhận rằng bạn không ở quốc gia bị Hoa Kỳ cấm vận hoặc bị Hoa Kỳ xếp là nước hỗ trợ khủng bố, và bạn không có tên trong danh sách cấm nào của Hoa Kỳ.",
+        "Khi sử dụng, hãy tuân thủ cả các hợp đồng với bên khác, ví dụ với nhà mạng di động của bạn. Apple và các công ty con của Apple có quyền tự mình thực thi các điều khoản này đối với bạn."
+      ]
+    },
+    {
+      "titel": "Nếu bạn tải ứng dụng từ Google Play",
+      "absaetze": [
+        "Với việc tải và mua, điều khoản sử dụng của Google Play cũng được áp dụng. Trong EU, Google là bên bán. Về ứng dụng, nội dung và hỗ trợ, bạn liên hệ chúng tôi.",
+        "Nếu quy định của Google Play về quyền sử dụng của bạn được ưu tiên hơn các điều khoản này thì những quy định đó được áp dụng."
+      ]
+    },
+    {
+      "titel": "Luật áp dụng và tranh chấp",
+      "absaetze": [
+        "Luật Đức được áp dụng. Nếu bạn sống ở nước khác, bạn còn được hưởng sự bảo vệ của các quy định bắt buộc về người tiêu dùng tại đó.",
+        "Khi có vấn đề, xin hãy viết cho chúng tôi trước. Chúng tôi không tham gia thủ tục tại cơ quan hòa giải tranh chấp người tiêu dùng và không có nghĩa vụ phải tham gia. Bạn vẫn có thể ra tòa."
+      ]
+    },
+    {
+      "titel": "Thay đổi các điều khoản này",
+      "absaetze": [
+        "Với bạn, bản mà bạn đã đồng ý được áp dụng. Bản mới chỉ có hiệu lực khi bạn đồng ý.",
+        "Nếu một câu ở đây không có hiệu lực, luật sẽ được áp dụng thay thế. Phần còn lại vẫn có hiệu lực.",
+        "Cập nhật lần cuối: tháng 12 năm 2026. Nếu các bản ngôn ngữ khác nhau, bản tiếng Đức được áp dụng, trừ khi luật bắt buộc quy định khác."
+      ]
+    }
+  ]
+}

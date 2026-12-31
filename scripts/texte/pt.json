@@ -28,7 +28,7 @@
       ],
       [
         "Compartilhar",
-        "Envie o PDF por e-mail ou mensagem. Uma correção vira uma nova versão, e a anterior é mantida."
+        "Envie o PDF por e-mail ou mensagem. Uma correção vira uma nova versão, e a anterior é mantida. Se o arquivo for grande demais para o seu e-mail, compartilhe uma versão compacta com fotos menores."
       ]
     ],
     "vorlagenTitel": "Três modelos prontos para usar",
@@ -50,7 +50,7 @@
       ]
     ],
     "vergleichTitel": "Na devolução, você vê antes e hoje",
-    "vergleichText": "Inicie a devolução a partir da entrega original. Em cada item, o FactNote mostra o que foi registrado na época, inclusive as fotos. Você anota o que continua igual e o que mudou, e o relatório coloca os dois lado a lado.",
+    "vergleichText": "Inicie a devolução a partir da entrega original. Em cada item, o FactNote mostra o que foi registrado na época, inclusive as fotos. Você anota o que continua igual e o que mudou, e o relatório coloca os dois lado a lado. Ao lado da foto anterior, você já pode tirar a nova do mesmo lugar.",
     "kannTitel": "O que mais está incluído",
     "kann": [
       [
@@ -59,7 +59,7 @@
       ],
       [
         "Tarefas e datas",
-        "Crie tarefas com pessoa de contato e prazo e faça depois uma nova verificação. Se quiser, seu celular lembra você."
+        "Crie tarefas com pessoa de contato e prazo e faça depois uma nova verificação. Se quiser, seu celular lembra você. Para cada objeto, você vê todos os casos e o que ainda está em aberto."
       ],
       [
         "Modelos próprios",
@@ -70,7 +70,7 @@
         "Salve seus casos em um arquivo criptografado com a sua senha e bloqueie o aplicativo com o rosto, a impressão digital ou o código do aparelho."
       ],
       [
-        "15 idiomas",
+        "44 idiomas",
         "O aplicativo e o relatório podem estar em idiomas diferentes. Assim, a outra pessoa recebe um relatório que consegue ler."
       ],
       [
@@ -138,6 +138,10 @@
           [
             "O relatório vale como prova?",
             "Não podemos garantir isso. O FactNote registra informações e fotos e não substitui orientação jurídica nem laudo técnico. A assinatura na tela não é uma assinatura eletrônica qualificada."
+          ],
+          [
+            "O relatório é grande demais para o meu e-mail. O que posso fazer?",
+            "Abra o relatório pronto e escolha “Compacta”. O app reduz as fotos; o texto e as assinaturas continuam iguais. A versão salva em qualidade total não muda. A opção aparece em relatórios grandes."
           ]
         ]
       ],
@@ -186,8 +190,8 @@
             "Não. Registrar, assinar e criar o relatório funciona offline. Para enviar e para comprar a versão completa, é preciso ter conexão."
           ],
           [
-            "Quais idiomas estão disponíveis?",
-            "Português, alemão, inglês, espanhol, francês, italiano, holandês, polonês, turco, russo, indonésio, chinês, japonês, hindi e árabe."
+            "Em quais idiomas o FactNote está disponível?",
+            "Em 44 idiomas, os mesmos deste site. O idioma do PDF é escolhido separadamente do idioma do app."
           ]
         ]
       ],
@@ -201,6 +205,10 @@
           [
             "Preciso da versão completa para uma devolução?",
             "Sim. Uma devolução ou verificação posterior é um caso novo com relatório próprio. Sem a versão completa, você ainda pode ver, corrigir e compartilhar seu primeiro caso."
+          ],
+          [
+            "Posso testar uma devolução antes?",
+            "Sim, com “Exemplo: devolução” na tela inicial vazia ou em “Ajustes”. O carro do exemplo é fictício. Nada é salvo e o seu caso gratuito continua disponível."
           ],
           [
             "A compra também vale em um celular novo?",

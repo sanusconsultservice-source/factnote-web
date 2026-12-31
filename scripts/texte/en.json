@@ -28,7 +28,7 @@
       ],
       [
         "Share",
-        "Send the PDF by email or messenger. A correction becomes a new version, and the old one is kept."
+        "Send the PDF by email or messenger. A correction becomes a new version, and the old one is kept. If the file is too large for your mailbox, share a compact version with smaller photos."
       ]
     ],
     "vorlagenTitel": "Three templates, ready to go",
@@ -50,7 +50,7 @@
       ]
     ],
     "vergleichTitel": "On return, see then and now",
-    "vergleichText": "Start the return from the original handover. For each item, FactNote shows you what was recorded back then, including the photos. You note what has stayed the same and what has changed, and the report sets the two side by side.",
+    "vergleichText": "Start the return from the original handover. For each item, FactNote shows you what was recorded back then, including the photos. You note what has stayed the same and what has changed, and the report sets the two side by side. Next to the earlier photo, you can take the new one of the same spot straight away.",
     "kannTitel": "What else is included",
     "kann": [
       [
@@ -59,7 +59,7 @@
       ],
       [
         "Tasks and dates",
-        "Create tasks with a contact and a due date, and follow up later. Your phone can remind you if you like."
+        "Create tasks with a contact and a due date, and follow up later. Your phone can remind you if you like. For each property or vehicle, you see all cases and what is still open."
       ],
       [
         "Your own templates",
@@ -70,7 +70,7 @@
         "Back up your cases to a file encrypted with your password, and lock the app with your face, fingerprint or device passcode."
       ],
       [
-        "15 languages",
+        "44 languages",
         "The app and the report can be in different languages, so the other person gets a report they can read."
       ],
       [
@@ -138,6 +138,10 @@
           [
             "Does the report count as evidence?",
             "We cannot promise that. FactNote records details and photos and does not replace legal advice or an expert report. The signature on the screen is not a qualified electronic signature."
+          ],
+          [
+            "The report is too large for my email. What can I do?",
+            "Open the finished report and choose “Compact”. The app makes the photos smaller, while text and signatures stay the same. The saved version in full quality does not change. The choice appears for large reports."
           ]
         ]
       ],
@@ -186,8 +190,8 @@
             "No. Recording, signing and creating the report work offline. You need a connection to send it and to buy the full version."
           ],
           [
-            "Which languages are available?",
-            "English, German, Spanish, French, Portuguese, Italian, Dutch, Polish, Turkish, Russian, Indonesian, Chinese, Japanese, Hindi and Arabic."
+            "Which languages does FactNote support?",
+            "44, the same ones as this website. You can choose the PDF language separately from the app language."
           ]
         ]
       ],
@@ -201,6 +205,10 @@
           [
             "Do I need the full version for a return?",
             "Yes. A return or follow-up inspection is a new case with its own report. Without the full version, you can still view, correct and share your first case."
+          ],
+          [
+            "Can I try out a return first?",
+            "Yes, with “Example: return” on the empty home screen or under “Settings”. The car in it is made up. Nothing is saved, and your free case stays available."
           ],
           [
             "Is the purchase also valid on a new phone?",

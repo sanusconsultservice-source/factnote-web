@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Informació segons l’article 5 de la Llei alemanya de serveis digitals (DDG)",
+      "absaetze": [
+        "{firma}\nTitular: {inhaber}\n{strasse}\n{ort}\nAlemanya"
+      ]
+    },
+    {
+      "titel": "Contacte",
+      "absaetze": [
+        "Telèfon: {telefon}\nCorreu electrònic: {email}"
+      ]
+    },
+    {
+      "titel": "Impost sobre el valor afegit",
+      "absaetze": [
+        "Número d’identificació a efectes de l’IVA segons l’article 27 a de la Llei alemanya de l’IVA: {ustId}"
+      ]
+    },
+    {
+      "titel": "Responsable del contingut segons l’article 18, apartat 2, del Tractat estatal alemany de mitjans (MStV)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Resolució de litigis de consum",
+      "absaetze": [
+        "No estem obligats a participar en un procediment de resolució de litigis davant d’una entitat de resolució de litigis de consum, ni hi participem."
+      ]
+    },
+    {
+      "titel": "Què no fa l’app",
+      "absaetze": [
+        "{app} recull el que hi anotes i fotografies. L’app no comprova les teves dades i no valora ni els danys, ni la causa ni la responsabilitat. No substitueix l’assessorament jurídic ni un peritatge. No podem garantir que un informe s’accepti com a prova.",
+        "De què som responsables consta a les condicions d’ús."
+      ]
+    },
+    {
+      "titel": "Drets d’autor",
+      "absaetze": [
+        "Els textos, les imatges i les parts del programa de l’app estan protegits pels drets d’autor. Qui els vulgui fer servir més enllà del que permet la llei necessita el nostre consentiment. Per als components d’altres que s’hi inclouen valen les seves llicències.",
+        "No obtenim cap dret sobre els teus informes i fotos. En compartir-los, respecta els drets dels altres, per exemple sobre fotos i dades personals."
+      ]
+    },
+    {
+      "titel": "Data",
+      "absaetze": [
+        "Desembre de 2026. Si les versions lingüístiques difereixen, val la versió alemanya, llevat que el dret imperatiu disposi una altra cosa."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "En poques paraules",
+      "absaetze": [
+        "{app} desa els teus casos, fotos i informes al teu dispositiu. No hi ha cap compte ni cap servidor nostre. No podem veure les teves anotacions.",
+        "L’app només transmet el que comparteixes o deses tu en una còpia. L’app no conté publicitat ni serveis d’anàlisi."
+      ]
+    },
+    {
+      "titel": "Responsable",
+      "absaetze": [
+        "{firma}\nTitular: {inhaber}\n{strasse}\n{ort}\nAlemanya\nTelèfon: {telefon}\nCorreu electrònic: {email}",
+        "Som responsables dels tractaments que fem nosaltres mateixos, per exemple quan ens escrius un correu. Les entrades de l’aplicació només les tens tu."
+      ]
+    },
+    {
+      "titel": "Quines dades hi ha a l’aplicació",
+      "absaetze": [
+        "L’app desa el que hi escrius, fotografies o tries. A més, assigna números de cas i registra quan s’ha creat, canviat o signat alguna cosa.",
+        "Casos: lloc o vehicle, data, punts de control, lectures de comptadors, claus, observacions, etiquetes i tasques amb persona de contacte, termini i recordatori. La pàgina «Cites» només mostra el que ja consta als teus casos.",
+        "Participants: nom, rol, declaracions i signatura amb el moment en què s’ha fet.",
+        "Fotos amb peu i hora, i els informes acabats. També les teves plantilles i la configuració, per exemple idioma, aspecte i format de paper. A més, una anotació de si el teu cas gratuït està gastat i de si s’ha comprat la versió completa. L’app recorda una entrada començada fins que la deses o la descartes."
+      ]
+    },
+    {
+      "titel": "Emmagatzematge al teu dispositiu",
+      "absaetze": [
+        "Tot és a l’espai d’emmagatzematge protegit de l’app. L’app no ens en transmet res, ni a nosaltres ni a tercers, i funciona sense internet. L’accés a aquest espai és necessari perquè l’app faci el que vols que faci (article 25, apartat 2, punt 2, de la llei alemanya TDDDG).",
+        "A l’iPhone, la còpia d’iCloud del teu dispositiu pot contenir les dades de l’app. A la configuració del dispositiu decideixes si està activada, i valen les condicions d’Apple. A l’Android, l’app està exclosa de la còpia de seguretat del compte de Google.",
+        "A «Configuració» pots desar en un fitxer els teus casos amb fotos i informes i les teves plantilles i restaurar-los des d’allà. La configuració i els casos malmesos no s’hi inclouen. El fitxer no el rebem nosaltres, sinó l’app o el lloc que triïs. També conté les fotos originals amb el lloc on es van fer, si hi consta.",
+        "El fitxer està xifrat amb la teva contrasenya. L’app no la desa i nosaltres no la coneixem. Si l’oblides, el fitxer ja no es pot obrir, nosaltres tampoc. Sense una còpia de seguretat utilitzable, els teus casos es poden perdre amb el dispositiu.",
+        "Pots bloquejar l’app a la configuració amb Face ID, Touch ID, empremta digital o el codi del dispositiu. La comprovació la fa el sistema operatiu. L’app només sap si s’ha superat. El bloqueig impedeix que altres obrin l’app. No xifra les teves dades. Si el teu dispositiu ja no té codi, l’app es queda tancada fins que en tornis a definir un. Els teus casos es conserven."
+      ]
+    },
+    {
+      "titel": "Signatures",
+      "absaetze": [
+        "Les signatures es desen com a línies dibuixades perquè surtin a l’informe. L’app no registra la pressió ni la velocitat en escriure. No compara signatures ni hi reconeix ningú. Cada signatura pertany exactament a una versió d’un informe."
+      ]
+    },
+    {
+      "titel": "Càmera i fotos",
+      "absaetze": [
+        "Una foto només entra a l’app si la fas o la tries tu. L’app no examina les teves fotos.",
+        "L’app conserva l’original. Pot contenir el lloc on es va fer i dades de la càmera, si el teu dispositiu les hi escriu. Per mostrar, per a l’informe i per compartir, l’app fa servir còpies tornades a dibuixar sense aquestes dades. De l’original només en llegeix l’hora en què es va fer.",
+        "Si elimines una foto, l’app també n’elimina l’original i les còpies. Els fitxers desapareixen poc després, perquè puguis desfer l’eliminació de seguida. Si la foto pertany a un informe tancat, es conserva per a aquest informe fins que eliminis el cas. Si has creat una devolució o una revisió posterior a partir del cas, aquesta conserva les dades i fotos que s’hi han passat. Les imatges de la teva fototeca no en queden afectades."
+      ]
+    },
+    {
+      "titel": "Dades d’altres persones",
+      "absaetze": [
+        "Un cas pot contenir dades d’altres persones, com ara noms, declaracions, signatures i fotos del seu habitatge o vehicle. Anota-hi només el que calgui per al cas. Sobre aquestes dades decideixes tu, no nosaltres.",
+        "Si fas servir l’app a la feina, el responsable del tractament segons el RGPD ets tu o la teva empresa. Això inclou informar els participants i atendre els seus drets.",
+        "No fotografiïs ningú sense el seu consentiment ni res confidencial que no pertanyi al cas."
+      ]
+    },
+    {
+      "titel": "Quan comparteixes alguna cosa",
+      "absaetze": [
+        "En compartir, l’app lliura l’informe, l’extracte o les fotos a l’app que triïs, per exemple un programa de correu. A partir d’aquell moment valen les condicions d’aquell proveïdor i del destinatari.",
+        "L’informe complet conté noms, declaracions i signatures. L’extracte per a la reparació i la selecció de fotos només contenen el que hi permetis. Un informe de tasques només conté els noms dels camps de contacte i l’adreça si els actives. El que hagis escrit en descripcions i comentaris hi surt.",
+        "Per compartir, l’app desa una còpia a la memòria cau. La vegada següent que comparteixes, se substitueix. Si té més d’un dia, l’app l’elimina la propera vegada que s’obre. «Elimina totes les dades» també l’esborra."
+      ]
+    },
+    {
+      "titel": "Permisos i notificacions",
+      "absaetze": [
+        "L’app només fa servir la càmera i les fotos quan afegeixes una foto. No accedeix a la ubicació, al micròfon ni als contactes.",
+        "L’app no demana permís per a les notificacions fins que no actives un recordatori. El teu dispositiu els programa sol, sense servidor. A la notificació només diu que venç una tasca."
+      ]
+    },
+    {
+      "titel": "Sense publicitat ni seguiment",
+      "absaetze": [
+        "L’aplicació no conté publicitat, ni serveis d’anàlisi, ni identificadors per reconèixer-te. No creem perfils i no prenem decisions automatitzades."
+      ]
+    },
+    {
+      "titel": "App Store i Google Play",
+      "absaetze": [
+        "Obtens l’aplicació a l’App Store d’Apple o a Google Play. En descarregar, pagar i actualitzar, la botiga corresponent tracta dades, com ara el teu compte de client, les dades de pagament i el moment. D’això n’és responsable la botiga. Hi valen les polítiques de privadesa d’Apple (apple.com/legal/privacy) i de Google (policies.google.com/privacy).",
+        "La versió completa la compres a l’app a través d’Apple o Google. En obrir-se, en comprar i quan restaures una compra, l’app pregunta a la botiga si està comprada. Mentre està en marxa també rep avisos de la botiga sobre això, per exemple quan un pagament es completa o es reemborsa. Al dispositiu només desa sí o no i si el cas gratuït està gastat. No rebem el teu nom ni les teves dades de pagament, i les teves anotacions no van a la botiga. Sense internet val l’última resposta. La consulta és necessària perquè puguis fer servir el que has comprat (article 25, apartat 2, punt 2, de la llei alemanya TDDDG; article 6, apartat 1, lletra b, del RGPD).",
+        "D’Apple i Google rebem estadístiques de quantes vegades s’ha descarregat, comprat o reemborsat l’app, per exemple per país i període. No hi indiquen el teu nom. Si escrius una valoració, la veiem amb el nom amb què la publiques i hi podem respondre. La base jurídica és el nostre interès legítim a facturar i millorar l’app (article 6, apartat 1, lletra f, del RGPD) i, en el cas d’obligacions legals de registre, l’article 6, apartat 1, lletra c, del RGPD.",
+        "Al cap d’un temps, l’app et pot demanar una valoració. La finestra ve d’Apple o Google. L’app no sap si has fet una valoració. Només recorda al dispositiu quan ho ha demanat.",
+        "Si al teu dispositiu has permès compartir dades de diagnòstic amb els desenvolupadors d’apps, Apple i Google ens faciliten informes d’errors. Contenen dades tècniques com el model del dispositiu i la versió del sistema operatiu, però cap cas. La base jurídica és el nostre interès legítim en una app sense errors (article 6, apartat 1, lletra f, del RGPD). Ho pots desactivar en qualsevol moment a la configuració del dispositiu."
+      ]
+    },
+    {
+      "titel": "Quan ens escrius o ens truques",
+      "absaetze": [
+        "Si ens escrius o ens truques, tractem les teves dades de contacte i la teva consulta per respondre’t. La base jurídica és l’article 6, apartat 1, lletra b, del RGPD quan es tracta d’un contracte amb tu; en els altres casos, l’article 6, apartat 1, lletra f, del RGPD. El nostre interès legítim és respondre consultes i millorar l’app. No estàs obligat a comunicar-nos res, però sense dades de contacte no et podem respondre.",
+        "Els comentaris de la configuració obren el teu programa de correu amb la nostra adreça. Només hi consten d’entrada la versió de l’app, el sistema del teu dispositiu i l’idioma. Ho veus abans d’enviar-ho i ho pots esborrar. Els casos i les fotos no s’hi inclouen.",
+        "La nostra bústia és a Google (Gmail). Això pot comportar la transmissió de dades als EUA. Google està certificada d’acord amb el Marc de Privacitat de Dades UE-EUA (EU-US Data Privacy Framework). Hi ha una decisió d’adequació de la Comissió Europea sobre això (article 45 del RGPD). Trobaràs més informació a la política de privadesa de Google (policies.google.com/privacy).",
+        "Eliminem els missatges quan ja no els necessitem i no hi ha cap termini legal de conservació que ho impedeixi. No ens enviïs informes ni fotos dels teus casos."
+      ]
+    },
+    {
+      "titel": "Quant de temps es conserven les dades",
+      "absaetze": [
+        "Les teves anotacions es queden al dispositiu fins que les eliminis o eliminis casos sencers. «Elimina totes les dades», a la configuració, ho esborra tot de cop. Només es conserva l’anotació que el teu cas gratuït està gastat. Els informes tancats es conserven fins que eliminis el cas. Si desinstal·les l’app, el dispositiu n’elimina també les dades. A l’iPhone només en queda l’anotació que el teu cas gratuït està gastat. És al clauer del dispositiu i pot continuar existint després d’eliminar l’app. No conté cap dada sobre tu ni sobre els teus casos i no surt del dispositiu a través de l’app. A l’Android, la mateixa anotació és als serveis de Google Play del teu dispositiu. Només es conserva després d’eliminar l’app si hi has activat la còpia de seguretat de Google. L’app no permet que es copiï al núvol.",
+        "Això no afecta els fitxers que has compartit o desat com a còpia ni les còpies de seguretat del dispositiu."
+      ]
+    },
+    {
+      "titel": "Els teus drets",
+      "absaetze": [
+        "Tens dret d’accés (article 15 RGPD), de rectificació (article 16), de supressió (article 17), de limitació del tractament (article 18) i a la portabilitat de les dades (article 20).",
+        "Les teves anotacions a l’app les veus, canvies i elimines tu mateix al dispositiu. Nosaltres no les tenim. Si surts a l’informe d’una altra persona, adreça’t a ella. Per a tota la resta n’hi ha prou amb un missatge informal a {email}."
+      ]
+    },
+    {
+      "titel": "Dret d’oposició",
+      "absaetze": [
+        "Si tractem dades sobre la base d’un interès legítim (article 6, apartat 1, lletra f, RGPD), t’hi pots oposar en qualsevol moment per motius relacionats amb la teva situació particular (article 21 RGPD). N’hi ha prou amb un missatge informal a {email}."
+      ]
+    },
+    {
+      "titel": "Dret de reclamació",
+      "absaetze": [
+        "Pots presentar una reclamació davant d’una autoritat de protecció de dades, per exemple on vius o treballes. L’autoritat competent per a nosaltres és el comissionat de protecció de dades de l’estat federat de Renània-Palatinat (Landesbeauftragter für den Datenschutz und die Informationsfreiheit Rheinland-Pfalz)."
+      ]
+    },
+    {
+      "titel": "Canvis",
+      "absaetze": [
+        "Adaptem aquesta declaració quan canvia l’app o la situació legal. La versió actual la trobaràs aquí.",
+        "Data: desembre de 2026. Si les versions lingüístiques difereixen, val la versió alemanya, llevat que el dret imperatiu disposi una altra cosa."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "De què es tracta",
+      "absaetze": [
+        "Aquestes condicions valen entre tu i nosaltres per a l’app {app}, tant si la fas servir en privat com a la feina.",
+        "{firma}\nTitular: {inhaber}\n{strasse}\n{ort}\nAlemanya\nTelèfon: {telefon}\nCorreu electrònic: {email}",
+        "Com a persona consumidora conserves tots els drets que la llei et garanteix de manera imperativa. Res d’aquestes condicions no els limita.",
+        "Si encara no ets major d’edat, per comprar necessites el consentiment dels teus pares o tutors."
+      ]
+    },
+    {
+      "titel": "Què fa l’app",
+      "absaetze": [
+        "Amb {app} deixes constància de lliuraments i danys amb dades, fotos i signatures i els comparteixes en PDF. Pots comparar estats anteriors, crear tasques i rebre recordatoris.",
+        "Tot és al teu dispositiu. No hi ha cap compte ni cap servidor nostre. Per treballar no necessites internet; per descarregar l’app, comprar la versió completa i enviar, sí."
+      ]
+    },
+    {
+      "titel": "Què no fa l’app",
+      "absaetze": [
+        "L’app no comprova si les dades són certes. No valora els danys, la causa, la culpa, els costos ni la responsabilitat. No substitueix l’assessorament jurídic ni un peritatge.",
+        "Si un tribunal, una asseguradora o l’altra part accepta un informe ho decideixen ells mateixos. No ho podem garantir.",
+        "La signatura a la pantalla no és una signatura electrònica qualificada. Si la llei exigeix la forma escrita, no és suficient. L’app tampoc no comprova qui signa.",
+        "Les hores provenen del teu dispositiu o del fitxer de la imatge. Si allà són incorrectes, també ho són a l’informe.",
+        "Els recordatoris són una ajuda. El teu dispositiu els pot endarrerir o no mostrar-los. En terminis importants, no hi confiïs exclusivament.",
+        "L’informe està disponible en diversos idiomes. Només estan traduïts els textos fixos de l’app, no el que hi escrius tu."
+      ]
+    },
+    {
+      "titel": "Què fas tu",
+      "absaetze": [
+        "Tu decideixes què consta en un cas. Revisa les dades abans de fer signar un informe, tancar-lo o compartir-lo.",
+        "Mostra l’informe a tothom abans que signin. Cada persona signa ella mateixa i voluntàriament.",
+        "Sobre altres persones, anota-hi només el que calgui per al cas i respecta els seus drets, per exemple en fotografiar i compartir. Si fas servir l’app a la feina, també has de complir les obligacions de protecció de dades.",
+        "No facis servir l’app per enganyar altres persones, per exemple amb dades falses o signatures d’altri."
+      ]
+    },
+    {
+      "titel": "Fes una còpia de les teves dades",
+      "absaetze": [
+        "No tenim cap còpia dels teus casos i no els podem recuperar. Si perds el dispositiu, s’espatlla o desinstal·les l’app, es poden haver perdut.",
+        "Per això, crea regularment una còpia de seguretat a «Configuració» i guarda-la fora del dispositiu. Comprova que el fitxer hi hagi arribat. Sense la contrasenya no es pot obrir, nosaltres tampoc.",
+        "El bloqueig de l’app impedeix que altres obrin l’app. No xifra les teves dades. Per això, protegeix el dispositiu amb un codi."
+      ]
+    },
+    {
+      "titel": "Què pots fer amb l’app",
+      "absaetze": [
+        "Pots fer servir l’app a tot el món i sense límit de temps, en privat i a la feina, en tots els dispositius en què la teva botiga ho permeti. Aquest dret no és exclusiu, és a dir, també el concedim a altres.",
+        "No pots vendre ni llogar l’app ni distribuir-la modificada. El que la llei et permet continua permès. Per als components d’altres que s’hi inclouen valen les seves llicències.",
+        "No obtenim cap dret sobre els teus informes i fotos. Els pots continuar fent servir encara que ja no facis servir l’app."
+      ]
+    },
+    {
+      "titel": "Preu, compra i desistiment",
+      "absaetze": [
+        "Pots provar gratuïtament un cas complet, des de la creació fins al PDF signat. Les seves tasques i les correccions com a versió nova hi estan incloses. Pots descartar l’esborrany i tornar a començar. El cas gratuït no es gasta fins que tanques el primer informe i queda desat. Si elimines el cas després, continua gastat.",
+        "Per a cada cas més necessites la versió completa. Això també val per a una devolució o una revisió posterior, perquè és un cas nou amb informe propi. La compres una sola vegada a l’app, no és cap subscripció. La botiga et mostra el preu abans de comprar. El pagament i la factura es fan a través d’Apple o Google.",
+        "El que ja tens ho pots consultar, editar, compartir, desar en una còpia, restaurar i eliminar sempre sense comprar. Si el cas gratuït està gastat, també necessites la versió completa per tancar un altre esborrany, per exemple un d’una còpia de seguretat. Un informe acabat el pots corregir sempre.",
+        "En un dispositiu nou, la compra val amb el mateix compte de la botiga. No es pot traspassar entre Apple i Google. Si et tornen els diners, la versió completa es pot tornar a bloquejar. Els casos que ja tens es poden continuar fent servir.",
+        "Si compres com a persona consumidora a la UE, en principi pots desistir d’una compra en un termini de 14 dies sense indicar-ne el motiu. Aquest dret es pot extingir abans si acceptes expressament que el subministrament comenci immediatament i confirmes que així el perds. La botiga t’indica si és el cas de la teva compra.",
+        "Desisteixes d’una compra allà on l’has feta: a Apple, a l’historial de compres del teu compte; a Google, a través de l’ajuda de Google Play. També hi demanes el reemborsament. Si no te’n surts, escriu-nos."
+      ]
+    },
+    {
+      "titel": "Si alguna cosa no funciona",
+      "absaetze": [
+        "Escriu-nos què ha passat, amb quin dispositiu i quina versió. Ens n’ocuparem.",
+        "Si la versió completa comprada té un defecte, com a persona consumidora tens els drets que estableix la llei: primer corregim el defecte gratuïtament i en un termini raonable. Si no és possible, d’acord amb la llei pots reduir el preu o resoldre el contracte i recuperar els diners. A més, hi pot haver indemnització per danys i perjudicis, per a la qual val l’apartat «De què som responsables».",
+        "Aquests drets prescriuen, per regla general, com a molt aviat dos anys després d’haver rebut la versió completa. Si el defecte es manifesta durant el primer any, per regla general es presumeix que ja hi era des del començament.",
+        "Si has trobat una vulnerabilitat de seguretat, comunica’ns-ho de seguida a {email}."
+      ]
+    },
+    {
+      "titel": "Actualitzacions i canvis de l’app",
+      "absaetze": [
+        "Les actualitzacions, també les de seguretat, les reps a través de la botiga. Instal·la-les aviat. Dels defectes que només es produeixen perquè falta una actualització oferta no en responem, si es compleixen els requisits legals.",
+        "Les versions noves poden canviar funcions, per exemple per seguretat, per nous sistemes operatius, per noves lleis o per millorar-ne l’ús. Això no et genera cap cost. Si un canvi empitjora l’app per a tu de manera apreciable, valen els teus drets legals."
+      ]
+    },
+    {
+      "titel": "Si tu o nosaltres ho deixem",
+      "absaetze": [
+        "Pots desinstal·lar l’app en qualsevol moment. Abans, comparteix els informes que encara necessitis o crea una còpia de seguretat. No perds per això la versió completa comprada.",
+        "Si algun dia deixem d’oferir l’app, no eliminarem res del teu dispositiu. La pots fer servir mentre hi funcioni. Els nous sistemes operatius poden posar-hi fi. Per això, comparteix a temps els informes importants en PDF. Els teus drets legals es mantenen."
+      ]
+    },
+    {
+      "titel": "De què som responsables",
+      "absaetze": [
+        "Responem sense limitació dels danys que causem intencionadament o per negligència greu i dels danys a la vida, a la integritat física o a la salut. El mateix val segons la llei alemanya de responsabilitat per productes defectuosos (Produkthaftungsgesetz), si ocultem dolosament un defecte i en la mesura en què donem una garantia.",
+        "En cas de negligència lleu, d’altra banda, només responem si incomplim una obligació contractual essencial. És una obligació sense el compliment de la qual no podries fer servir l’app tal com s’ha acordat i en la qual, per tant, pots confiar. En aquest cas rescabalem el dany típic i previsible en un contracte d’aquest tipus. Més enllà d’això, no responem en cas de negligència lleu.",
+        "Si en un cas del paràgraf anterior es perden dades, el dany típic és, per regla general, l’esforç de restaurar-les a partir d’una còpia de seguretat actual.",
+        "Tot això també val quan algú actua per a nosaltres i per a la responsabilitat pròpia d’aquesta persona. No canvia qui ha de provar què.",
+        "La correcció de defectes, la reducció del preu, la fi del contracte i el teu dret de desistiment no queden afectats per aquests límits."
+      ]
+    },
+    {
+      "titel": "Si descarregues l’app d’Apple",
+      "absaetze": [
+        "Aquest contracte és entre tu i nosaltres, no amb Apple. De l’app, del contingut, del manteniment i de l’ajuda en som responsables nosaltres. Apple no hi té cap obligació.",
+        "Pots fer servir l’app en dispositius Apple que siguin teus o que controlis, tal com ho permeten les normes d’ús d’Apple, també mitjançant Compartir en Família. Aquest dret no es pot transferir.",
+        "Si l’app no compleix una garantia, et pots adreçar a Apple. En aquest cas, Apple reemborsa el preu de compra pagat. Apple no hi té cap altra obligació, en la mesura en què la llei ho permeti.",
+        "Les reclamacions relatives a l’app les adreces a nosaltres, per exemple sobre responsabilitat per productes, protecció de consumidors, protecció de dades o drets vulnerats d’altres.",
+        "Confirmes que no ets en un país sotmès a embargament pels EUA o que els EUA classifiquen com a promotor del terrorisme, i que no figures a cap llista de persones vetades dels EUA.",
+        "En fer servir l’app, respecta també els contractes amb altres, per exemple amb el teu operador de telefonia mòbil. Apple i les seves filials poden fer valer aquestes condicions directament davant teu."
+      ]
+    },
+    {
+      "titel": "Si descarregues l’app de Google Play",
+      "absaetze": [
+        "Per a la descàrrega i la compra valen, a més, les condicions d’ús de Google Play. A la UE, el venedor és Google. De l’app, del contingut i de l’ajuda ens n’encarreguem nosaltres.",
+        "Si les normes de Google Play sobre el teu dret d’ús prevalen sobre aquestes condicions, valen aquelles."
+      ]
+    },
+    {
+      "titel": "Dret aplicable i litigis",
+      "absaetze": [
+        "Val el dret alemany. Si vius en un altre país, conserves a més la protecció que t’ofereixen les normes imperatives de consum d’allà.",
+        "Si tens un problema, escriu-nos primer. No participem en procediments davant d’una entitat de resolució alternativa de litigis de consum ni hi estem obligats. Sempre pots acudir als tribunals."
+      ]
+    },
+    {
+      "titel": "Canvis d’aquestes condicions",
+      "absaetze": [
+        "Per a tu val la versió que has acceptat. Una de nova només val si l’acceptes.",
+        "Si alguna frase d’aquí no és vàlida, en el seu lloc val la llei. La resta es manté.",
+        "Data: desembre de 2026. Si les versions lingüístiques difereixen, val la versió alemanya, llevat que el dret imperatiu disposi una altra cosa."
+      ]
+    }
+  ]
+}
