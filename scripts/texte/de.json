@@ -28,7 +28,7 @@
       ],
       [
         "Weitergeben",
-        "Teile das PDF per E-Mail oder Messenger. Eine Korrektur wird eine neue Version, die alte bleibt erhalten."
+        "Teile das PDF per E-Mail oder Messenger. Eine Korrektur wird eine neue Version, die alte bleibt erhalten. Ist die Datei zu groß für dein Postfach, teilst du eine kompakte Fassung mit kleineren Fotos."
       ]
     ],
     "vorlagenTitel": "Drei Vorlagen, gleich startklar",
@@ -50,7 +50,7 @@
       ]
     ],
     "vergleichTitel": "Bei der Rückgabe siehst du früher und heute",
-    "vergleichText": "Starte die Rückgabe aus der alten Übergabe. FactNote zeigt dir zu jedem Punkt, was damals eingetragen war, auch die Fotos. Du hältst fest, was gleich geblieben ist und was sich verändert hat, und der Bericht stellt beides gegenüber.",
+    "vergleichText": "Starte die Rückgabe aus der alten Übergabe. FactNote zeigt dir zu jedem Punkt, was damals eingetragen war, auch die Fotos. Du hältst fest, was gleich geblieben ist und was sich verändert hat, und der Bericht stellt beides gegenüber. Beim früheren Foto nimmst du gleich das neue von derselben Stelle auf.",
     "kannTitel": "Was noch dazugehört",
     "kann": [
       [
@@ -59,7 +59,7 @@
       ],
       [
         "Aufgaben und Termine",
-        "Lege Aufgaben mit Ansprechperson und Termin an und kontrolliere später nach. Auf Wunsch erinnert dich dein Handy."
+        "Lege Aufgaben mit Ansprechperson und Termin an und kontrolliere später nach. Auf Wunsch erinnert dich dein Handy. Zu jedem Objekt siehst du alle Fälle und was noch offen ist."
       ],
       [
         "Eigene Vorlagen",
@@ -138,6 +138,10 @@
           [
             "Gilt der Bericht als Beweis?",
             "Das können wir nicht zusagen. FactNote hält Angaben und Fotos fest und ersetzt keine Rechtsberatung und kein Gutachten. Die Unterschrift auf dem Bildschirm ist keine qualifizierte elektronische Signatur."
+          ],
+          [
+            "Der Bericht ist zu groß für meine E-Mail. Was kann ich tun?",
+            "Öffne den fertigen Bericht und wähle „Kompakt“. Die App verkleinert die Fotos, Text und Unterschriften bleiben gleich. Die gespeicherte Fassung in voller Qualität ändert sich dadurch nicht. Die Auswahl erscheint bei großen Berichten."
           ]
         ]
       ],
@@ -201,6 +205,10 @@
           [
             "Brauche ich für die Rückgabe die Vollversion?",
             "Ja. Eine Rückgabe oder Nachkontrolle ist ein neuer Fall mit eigenem Bericht. Ohne Vollversion kannst du deinen ersten Fall aber weiter ansehen, korrigieren und teilen."
+          ],
+          [
+            "Kann ich eine Rückgabe vorher ausprobieren?",
+            "Ja, mit „Beispiel: Rückgabe“ auf der leeren Startseite oder unter „Einstellungen“. Das Auto darin ist erfunden. Es wird nichts gespeichert, und dein kostenloser Fall bleibt frei."
           ],
           [
             "Gilt der Kauf auch auf einem neuen Handy?",
