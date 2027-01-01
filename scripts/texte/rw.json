@@ -1,0 +1,281 @@
+{
+  "name": "Ikinyarwanda",
+  "untertitel": "Ihererekanya n’ibyangiritse muri PDF",
+  "start": {
+    "titel": "FactNote: ihererekanya n’ibyangiritse n’amafoto",
+    "beschreibung": "Andika inzu, ikinyabiziga cyangwa ibyangiritse ingingo ku yindi n’amafoto, ushyireho umukono kuri telefoni usangize nka PDF. Nta konti, amakuru aguma ku gikoresho cyawe.",
+    "h1": "Bika uko byari bimeze mu ihererekanya",
+    "lead": "Nyura mu nzu cyangwa uzenguruke imodoka ufite telefoni yawe, ufotore ibigaragara usinyishe buri wese. Ku musozo ufite raporo ya PDF yarangiye.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Ingingo “Hasi” muri porogaramu, yashyizweho akamenyetso ko ifite ikibazo, hamwe n’icyabonetse kimwe n’amafoto abiri",
+      "seite": "Ipaji ya raporo ya PDF ifite amafoto amwe",
+      "unterschrift": "Umukono ushyirwaho n’urutoki muri porogaramu",
+      "bericht": "Raporo yarangiye muri porogaramu",
+      "vergleich": "Isubizwa muri porogaramu: umusate wa mbere, uyu munsi wanditswe ko utahindutse",
+      "raum": "Ingingo z’igikoni muri porogaramu, hasi hashyizweho akamenyetso ko hafite ikibazo"
+    },
+    "bilderHinweis": "Amashusho ava muri porogaramu. Amazina yose, ahantu hose n’amafoto yose ni ibihimbano.",
+    "wegTitel": "Kuva ku igenzura kugeza kuri raporo",
+    "weg": [
+      [
+        "Fata ifoto",
+        "Ibice, ingingo zo kugenzura, mubazi n’imfunguzo byarateguwe. Ukanda ibimeze neza ugafotora ibigaragara."
+      ],
+      [
+        "Shyiraho umukono",
+        "Buri wese abona raporo mbere yo gusinyisha urutoki. Nyuma yaho iyo verisiyo ntiyongera guhinduka."
+      ],
+      [
+        "Ohereza",
+        "Sangiza PDF kuri imeyili cyangwa mu butumwa. Ikosora riba verisiyo nshya, iya kera igumaho. Niba fayili ari nini cyane kuri porogaramu yawe ya imeyili, sangiza verisiyo nto ifite amafoto mato."
+      ]
+    ],
+    "vorlagenTitel": "Inyandikorugero eshatu, ziteguye kuva mu ntangiriro",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Inzu",
+        "Icyumba ku kindi, hamwe n’ibyo mubazi zerekana n’imfunguzo. Ni iz’abinjira, abasohoka n’abacunga amazu."
+      ],
+      [
+        "fahrzeug",
+        "Ikinyabiziga",
+        "Inyuma, imbere, kilometero, lisansi cyangwa bateri n’ibindi biyirimo. Ni iz’ubukode, igurisha n’imodoka z’ikigo."
+      ],
+      [
+        "schaden",
+        "Ibyangiritse",
+        "Ni iki cyabonetse, ni nde uvuga iki kandi ni iki cyakozwe? Buri cyanditswe gifite igihe cyacyo n’amafoto yacyo."
+      ]
+    ],
+    "vergleichTitel": "Mu isubizwa ubona mbere n’ubu",
+    "vergleichText": "Tangira isubizwa uhereye ku ihererekanya rya mbere. Kuri buri ngingo FactNote ikwereka ibyanditswe icyo gihe n’amafoto. Wandika ibyagumye uko byari n’ibyahindutse, raporo ikabishyira iruhande rw’ikindi. Iruhande rw’ifoto ya kera ushobora gufatira inshya ahantu hamwe.",
+    "kannTitel": "Ibindi ubona",
+    "kann": [
+      [
+        "Inshamake yo gusana",
+        "Igaraje ribona gusa ingingo n’amafoto rikeneye, nta mikono."
+      ],
+      [
+        "Ibikorwa n’amatariki",
+        "Kora ibikorwa bifite uwo kuvugana na we n’itariki ntarengwa uzasuzume nyuma ibyakozwe. Niba ubishaka, telefoni yawe irakwibutsa. Kuri buri kintu ubona dosiye zose n’ibitararangira."
+      ],
+      [
+        "Inyandikorugero zanjye",
+        "Bika ibice n’ingingo zo kugenzura ukoresha kenshi nk’inyandikorugero ya dosiye ikurikira."
+      ],
+      [
+        "Kopi yo kubika no gufunga",
+        "Bika dosiye zawe muri fayili irinzwe n’ijambo ryawe ry’ibanga, ufungishe porogaramu isura, igikumwe cyangwa kode y’igikoresho."
+      ],
+      [
+        "Indimi 98",
+        "Porogaramu na raporo bishobora kuba mu ndimi zitandukanye. Bityo urundi ruhande rubona raporo rushobora gusoma."
+      ],
+      [
+        "Imvugo itabogama",
+        "FactNote yandika ibigaragara n’uvuga iki. Porogaramu ntisuzuma impamvu, ikosa cyangwa uburyozwe."
+      ]
+    ],
+    "datenTitel": "Dosiye zawe ziguma ku gikoresho cyawe",
+    "datenText": "Nta konti, nta seriveri dufite, nta matangazo yamamaza, nta gukurikiranwa. Ntidushobora kubona ibyo wandika. Porogaramu itanga gusa ibyo wowe ubwawe usangije cyangwa ubitse.",
+    "datenLink": "Soma politiki y’ibanga",
+    "gruenderTitel": "Uri inyuma yabyo",
+    "mehr": "Ibibazo bikunze kubazwa no kutwandikira",
+    "preisZeile": "Dosiye ya mbere ni ubuntu. Verisiyo yuzuye igura 9,99 € rimwe gusa, nta fatabuguzi.",
+    "preis": {
+      "titel": "Banza ugerageze, hanyuma ugure rimwe gusa",
+      "karten": [
+        [
+          "Dosiye ya mbere",
+          "ubuntu",
+          [
+            "Kuva ku bisobanuro kugeza kuri PDF yashyizweho umukono",
+            "Hamwe n’amafoto, ibikorwa n’ikosora",
+            "Raporo zarangiye zikomeza kugufungukira",
+            "Ibarwa gusa iyo raporo ya mbere irangiye"
+          ]
+        ],
+        [
+          "Verisiyo yuzuye",
+          "9,99 € rimwe gusa",
+          [
+            "Dosiye uko ushaka kose",
+            "Isubizwa n’igenzura rikurikira",
+            "Nta fatabuguzi"
+          ]
+        ]
+      ],
+      "hinweis": "Mu bindi bihugu no mu yandi mafaranga, igiciro gishobora kuba ikindi. Hakurikizwa igiciro iduka rikwereka mbere y’uko ugura."
+    },
+    "preisOrt": "Mu bindi bihugu hakurikizwa igiciro cyerekanwa n’iduka ryawe."
+  },
+  "support": {
+    "titel": "Ubufasha bwa FactNote",
+    "beschreibung": "Ubufasha bwa FactNote: ibibazo bikunze kubazwa n’aho wadusanga.",
+    "h1": "Ubufasha",
+    "lead": "Hano urahasanga ibisubizo by’ibibazo bikunze kubazwa. Niba icyawe kibura, twandikire.",
+    "rolle": "Uwashinze · Sanus Consult",
+    "motivation": "Ndashaka koroshya ihererekanya: kureba hamwe uko bimeze, kubibika n’amafoto, gusinyira aho nyine no kubitanga nka PDF. Bityo impande zombi zishobora kureba nyuma uko byari bimeze. Ubutabera kuva mu ntangiriro.",
+    "email": "Imeyili",
+    "telefon": "Telefoni",
+    "land": "Ubudage",
+    "hinweis": "Niba hari ikosa, bidufasha kumenya ubwoko bw’igikoresho, verisiyo ya sisitemu n’ibisobanuro bigufi by’igihe ribonekera. Ntutwoherereze raporo cyangwa amafoto ya dosiye zawe.",
+    "faqTitel": "Ibibazo bikunze kubazwa",
+    "faq": [
+      [
+        "Raporo n’umukono",
+        [
+          [
+            "Ndacyashobora guhindura raporo yashyizweho umukono?",
+            "Verisiyo yashyizweho umukono iguma uko iri. Kanda “Kosora” ukore verisiyo nshya, buri wese yongera gushyiraho umukono. Ushobora gukomeza gufungura verisiyo ya mbere."
+          ],
+          [
+            "Bigenda bite iyo umuntu adashaka gushyiraho umukono?",
+            "Ushobora gusoza raporo uko byagenda kose. Porogaramu ibanza kukwereka ubura umukono."
+          ],
+          [
+            "Ese raporo ifatwa nk’ikimenyetso mu mategeko?",
+            "Ibyo ntidushobora kubisezeranya. FactNote ibika ibisobanuro n’amafoto kandi ntisimbura inama z’amategeko cyangwa raporo y’impuguke. Umukono wo ku ekara si umukono w’ikoranabuhanga wemewe mu buryo bwuzuye."
+          ],
+          [
+            "Raporo ni nini cyane kuri porogaramu yanjye ya imeyili. Nkore iki?",
+            "Fungura raporo yarangiye uhitemo “Ntoya”. Porogaramu igabanya ingano y’amafoto, inyandiko n’imikono bikaguma uko biri. Verisiyo yabitswe ifite ubwiza bwuzuye ntihinduka. Aya mahitamo agaragara kuri raporo nini."
+          ]
+        ]
+      ],
+      [
+        "Amakuru",
+        [
+          [
+            "Dosiye zanjye zibikwa he?",
+            "Ku gikoresho cyawe. Nta konti ihari kandi nta seriveri dufite. Kuri iPhone, kopi ya iCloud y’igikoresho cyawe ishobora kubamo amakuru ya porogaramu."
+          ],
+          [
+            "Bigenda bite iyo ntakaje telefoni?",
+            "Ufite kopi yo kubika, ushobora kwimurira dosiye zawe ku gikoresho gishya. Yikore buri gihe muri “Igenamiterere” ubike fayili ahandi hatari kuri telefoni yawe, urugero kuri mudasobwa. Nta kopi yo kubika, dosiye zawe zishobora gutakara."
+          ],
+          [
+            "Bigenda bite iyo nibagiwe ijambo ry’ibanga rya kopi yo kubika?",
+            "Icyo gihe fayili ntishobora kongera gufungurwa. Porogaramu ntibika ijambo ry’ibanga, kandi natwe ntidushobora kurihindura. Niba dosiye zawe zikiri kuri telefoni, kora kopi nshya yo kubika."
+          ],
+          [
+            "Gufunga porogaramu birinda iki?",
+            "Bibuza abandi gufungura FactNote, nubwo telefoni yawe yaba ifunguye. Ntibihisha amakuru yawe mu ibanga ry’imibare. Ni yo mpamvu ugomba kurinda na telefoni yawe ukoresheje kode."
+          ],
+          [
+            "Ese amafoto arimo aho yafatiwe?",
+            "Si mu byo usangiza. Raporo, inshamake n’amafoto yatoranyijwe birimo kopi zakozwe bushya zitabirimo. Ifoto y’umwimerere iri ku gikoresho cyawe ishobora kubirimo."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "FactNote ikora ku bihe bikoresho?",
+            "Kuri iPhone na iPad bifite iOS 16 cyangwa iyisumbuye no ku bikoresho bya Android bifite Android 8 cyangwa iyisumbuye. Dosiye zawe ntizihita zijya hagati y’ibikoresho."
+          ],
+          [
+            "Ese uwundi muntu na we akeneye porogaramu?",
+            "Oya. Ashyira umukono kuri telefoni yawe akabona raporo nka PDF, urugero kuri imeyili."
+          ],
+          [
+            "Nshobora gukoresha FactNote mu kazi?",
+            "Yego, urugero mu gukodesha amazu, kuyacunga cyangwa gukodesha imodoka. Niba uyikoresha mu kazi, ugomba no kubahiriza inshingano zawe mu mategeko yo kurinda amakuru."
+          ],
+          [
+            "Nkeneye interineti?",
+            "Oya. Kwandika, gushyiraho umukono no gukora raporo bikora nta interineti. Urayikeneye kugira ngo uyohereze no kugira ngo ugure verisiyo yuzuye."
+          ],
+          [
+            "FactNote iboneka mu zihe ndimi?",
+            "Mu ndimi 98, ari na zo ziri kuri uru rubuga. Ururimi rwa PDF uruhitamo utitaye ku rurimi rwa porogaramu."
+          ]
+        ]
+      ],
+      [
+        "Kugerageza ku buntu na verisiyo yuzuye",
+        [
+          [
+            "FactNote igura angahe?",
+            "Dosiye imwe yuzuye ni ubuntu, kuva ikozwe kugeza kuri PDF yashyizweho umukono. Kugeza raporo ya mbere irangiye, ushobora kujugunya inyandiko itarangiye ukongera ugatangira. Ku zindi dosiye ugura verisiyo yuzuye rimwe gusa. Si ifatabuguzi. Iduka rikwereka igiciro mbere y’uko ugura. Raporo zarangiye ushobora igihe cyose kuzireba, kuzikosora no kuzisangiza nta cyo uguze. Mu Budage igura 9,99 € rimwe gusa. Mu bindi bihugu no mu yandi mafaranga, igiciro gishobora kuba ikindi. Hakurikizwa igiciro iduka rikwereka mbere y’uko ugura."
+          ],
+          [
+            "Nkeneye verisiyo yuzuye ku isubizwa?",
+            "Yego. Isubizwa cyangwa igenzura rikurikira ni dosiye nshya ifite raporo yayo. Nta verisiyo yuzuye, ushobora gukomeza kureba, gukosora no gusangiza dosiye yawe ya mbere."
+          ],
+          [
+            "Nshobora kubanza kugerageza isubizwa?",
+            "Yego, ukoresheje “Urugero: isubizwa” ku ipaji y’itangiriro ikirimo ubusa cyangwa muri “Igenamiterere”. Imodoka ni impimbano. Nta kibikwa, kandi dosiye yawe y’ubuntu igumaho."
+          ],
+          [
+            "Ese ibyo naguze bikora no kuri telefoni nshya?",
+            "Yego, ukoresheje konti imwe ya Apple cyangwa Google. Ntibishobora kwimurwa kuva kuri Apple bijya kuri Google cyangwa bivuyeyo. Dosiye zawe uzimurira kuri telefoni nshya ukoresheje kopi yo kubika. Niba verisiyo yuzuye ibuzeyo, kanda “Garura ibyaguzwe”."
+          ],
+          [
+            "Nshobora gusubizwa amafaranga yanjye?",
+            "Vugana n’iduka waguriyemo. Niba bihagamyeyo, twandikire. Nyuma yo gusubizwa amafaranga, verisiyo yuzuye ishobora kongera gufungwa, ariko dosiye usanganywe zikomeza gukoreshwa. Uburenganzira bwawe mu kugura buri mu Mabwiriza y’ikoreshwa."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Ingingo z’ubufasha",
+      "kauf": "Kugura",
+      "sicherung": "Kopi yo kubika",
+      "kontakt": "Kutwandikira"
+    }
+  },
+  "ort": "rw_RW",
+  "zumInhalt": "Jya ku birimo",
+  "sprache": "Ururimi",
+  "menue": "Amapaji",
+  "nav": {
+    "start": "Ahabanza",
+    "support": "Ubufasha",
+    "datenschutz": "Ibanga",
+    "impressum": "Itangazo ry’amategeko",
+    "nutzung": "Amabwiriza"
+  },
+  "datenschutz": {
+    "titel": "Politiki y’ibanga ya FactNote",
+    "beschreibung": "Politiki y’ibanga ya porogaramu ya FactNote n’iy’uru rubuga.",
+    "h1": "Politiki y’ibanga",
+    "lead": "Ikurikizwa kuri porogaramu ya FactNote no kuri uru rubuga."
+  },
+  "impressum": {
+    "titel": "Itangazo ry’amategeko rya FactNote",
+    "beschreibung": "Itangazo ry’amategeko rya porogaramu ya FactNote n’iry’uru rubuga.",
+    "h1": "Itangazo ry’amategeko",
+    "lead": "Rikurikizwa kuri porogaramu ya FactNote no kuri uru rubuga."
+  },
+  "webDatenschutz": {
+    "titel": "Uru rubuga",
+    "absaetze": [
+      "Uru rubuga ruri kuri GitHub Pages, serivisi ya GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Iyo ufunguye ipaji, GitHub itunganya mu byanditswe bya seriveri amakuru akenewe mu buryo bwa tekiniki, harimo aderesi yawe ya IP, igihe, ipaji yafunguwe, mucukumbuzi na sisitemu.",
+      "Ibi birakenewe kugira ngo urubuga ruboneke kandi rube rwizewe. Ishingiro mu mategeko ni inyungu zacu zemewe kuri ibyo (Art. 6 (1) (f) GDPR). Nta bubasha dufite ku ngano cyangwa igihe by’ibyo byanditswe. Amakuru ashobora koherezwa muri USA. Ibindi biri muri politiki y’ibanga ya GitHub (docs.github.com/site-policy). GitHub yemejwe muri EU-US Data Privacy Framework, ifite icyemezo cya Komisiyo y’Uburayi cy’uko uburinzi bwayo buhagije (Art. 45 GDPR).",
+      "Uru rubuga nta cookie rushyiraho, ntirubara abarusura kandi nta nyuguti, amashusho cyangwa kode by’abandi batanga serivisi rukurura. Amabwiriza y’urundi rubuga akurikizwa gusa iyo ukanze ihuza rijya ku ipaji yo hanze."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Amahuza",
+    "absaetze": [
+      "Uru rubuga rurimo amahuza ajya ku mapaji y’abandi batanga serivisi. Ni bo bashinzwe ibiri kuri ayo mapaji. Ubwo amahuza yashyirwagaho, nta guhonyora amategeko kwagaragaraga. Nitubimenya, tuzakuraho iryo huza."
+    ]
+  },
+  "fehlt": {
+    "titel": "Ipaji ntiyabonetse",
+    "text": "Iyi paji ntiriho cyangwa ntikiriho.",
+    "link": "Jya ku ipaji y’itangiriro"
+  },
+  "storeApple": "Vana FactNote kuri App Store",
+  "storeGoogle": "Vana FactNote kuri Google Play",
+  "nutzung": {
+    "titel": "FactNote: Amabwiriza y’ikoreshwa",
+    "beschreibung": "FactNote: Amabwiriza y’ikoreshwa.",
+    "h1": "Amabwiriza y’ikoreshwa",
+    "lead": "Akurikizwa kuri porogaramu ya FactNote."
+  }
+}

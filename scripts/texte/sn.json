@@ -1,0 +1,281 @@
+{
+  "name": "chiShona",
+  "untertitel": "Kugamuchidzana nezvakakuvara muPDF",
+  "start": {
+    "titel": "FactNote: kugamuchidzana nezvakakuvara nemifananidzo",
+    "beschreibung": "Nyorai imba, motokari kana zvakakuvara chinhu nechinhu nemifananidzo, sainai pafoni mogovera sePDF. Hapana akaunti, data rinosara pamudziyo wenyu.",
+    "h1": "Chengetai mamiriro aivapo pakugamuchidzana",
+    "lead": "Fambai neimba kana kutenderera motokari nefoni yenyu, torai mifananidzo yezvinooneka uye itai kuti munhu wese asaine. Pakupedzisira mune mushumo wePDF wapera.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Chinhu “Pasi” muapp, chakamakwa kuti chine dambudziko, chine chimwe chakaonekwa nemifananidzo miviri",
+      "seite": "Peji remushumo wePDF rine mifananidzo imwe chete",
+      "unterschrift": "Siginecha nemunwe muapp",
+      "bericht": "Mushumo wapera muapp",
+      "vergleich": "Kudzosera muapp: mutsemu wekare, nhasi wanyorwa seusina kuchinja",
+      "raum": "Zvinhu zvemukicheni muapp, pasi pakamakwa kuti pane dambudziko"
+    },
+    "bilderHinweis": "Mifananidzo inobva muapp. Mazita ose, nzvimbo dzose nemifananidzo ndezvekufungidzira.",
+    "wegTitel": "Kubva pakutarisa kusvika pamushumo",
+    "weg": [
+      [
+        "Tora mufananidzo",
+        "Nzvimbo, zvinhu zvekutarisa, mamita nemakiyi zvakagadzirwa kare. Munobata zvakanaka motora mifananidzo yezvinooneka."
+      ],
+      [
+        "Saina",
+        "Munhu wese anoona mushumo asati asaina nemunwe. Mushure mazvo vhezheni iyoyo haichachinji."
+      ],
+      [
+        "Tumira",
+        "Goverai PDF neimeiri kana nemeseji. Kururamisa kunova vhezheni itsva, yekare inosara. Kana faira rakakurisa app yenyu yeimeiri, goverai vhezheni diki ine mifananidzo midiki."
+      ]
+    ],
+    "vorlagenTitel": "Matembureti matatu, akagadzirira kubva pakutanga",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Imba",
+        "Kamuri nekamuri, nezviri pamamita nemakiyi. Yevanopinda, vanobuda nevanotarisira dzimba."
+      ],
+      [
+        "fahrzeug",
+        "Motokari",
+        "Kunze, mukati, makiromita, peturu kana bhatiri nezvimwe zvirimo. Yekurendesa, kutengesa nemotokari dzekambani."
+      ],
+      [
+        "schaden",
+        "Zvakakuvara",
+        "Chii chakaonekwa, ndiani anoti chii uye chii chakaitwa? Chimwe nechimwe chakanyorwa chine nguva yacho nemifananidzo yacho."
+      ]
+    ],
+    "vergleichTitel": "Pakudzosera munoona zvekare nezvino",
+    "vergleichText": "Tangai kudzosera kubva pakugamuchidza kwekare. Pachinhu chimwe nechimwe FactNote inokuratidzai zvakanyorwa panguva iyoyo nemifananidzo. Munonyora zvakafanana nezvakachinja, mushumo wozoisa zvose parutivi perumwe. Padivi pemufananidzo wekare munogona kutora mutsva makamira panzvimbo imwe chete.",
+    "kannTitel": "Zvimwe zvamunowana",
+    "kann": [
+      [
+        "Zvidimbu zvekugadzirisa",
+        "Garaji rinowana zvinhu nemifananidzo yarinoda chete, pasina masiginecha."
+      ],
+      [
+        "Mabasa nemazuva",
+        "Gadzirai mabasa ane wekutaura naye nezuva rekupedzisira motarisa gare gare zvaitwa. Kana muchida, foni yenyu inokuyeuchidzai. Pachinhu chimwe nechimwe munoona nyaya dzose nezvichakavhurika."
+      ],
+      [
+        "Matembureti angu",
+        "Chengetai nzvimbo nezvinhu zvekutarisa zvamunowanzoshandisa setembureti yenyaya inotevera."
+      ],
+      [
+        "Kopi yekuchengetedza nekiyi",
+        "Chengetai nyaya dzenyu mufaira rakavharwa nepasiwedhi yenyu, uye kiyai app nechiso, chigunwe kana kodhi yemudziyo."
+      ],
+      [
+        "Mitauro 98",
+        "App nemushumo zvinogona kunge zviri mumitauro yakasiyana. Saizvozvo rimwe divi rinowana mushumo warinogona kuverenga."
+      ],
+      [
+        "Mutauro usina divi",
+        "FactNote inonyora zvinoonekwa uye kuti ndiani anoti chii. App haiongorori chikonzero, mhaka kana mutoro."
+      ]
+    ],
+    "datenTitel": "Nyaya dzenyu dzinosara pamudziyo wenyu",
+    "datenText": "Hapana akaunti, hatina sevha, hapana zvishambadziro, hapana kutevedzerwa. Hatigoni kuona zvamunonyora. App inopa vamwe chete zvamunogovera kana zvamunochengetedza mega.",
+    "datenLink": "Verengai mutemo wezvakavanzika",
+    "gruenderTitel": "Ari shure kwayo",
+    "mehr": "Mibvunzo inowanzobvunzwa nekutitaurira",
+    "preisZeile": "Nyaya yekutanga ndeyemahara. Vhezheni yakazara inoita 9,99 € kamwe chete, hapana kubhadhara pamwedzi.",
+    "preis": {
+      "titel": "Tangai maedza, mozotenga kamwe chete",
+      "karten": [
+        [
+          "Nyaya yekutanga",
+          "pemahara",
+          [
+            "Kubva pazvizere kusvika paPDF yakasainwa",
+            "Nemifananidzo, mabasa nekururamisa",
+            "Mishumo yapera inoramba yakavhurikira imi",
+            "Inoverengwa chete kana mushumo wekutanga wapera"
+          ]
+        ],
+        [
+          "Vhezheni yakazara",
+          "9,99 € kamwe chete",
+          [
+            "Nyaya chero dzakawanda sei",
+            "Kudzosera neongororo dzinotevera",
+            "Hapana kubhadhara pamwedzi"
+          ]
+        ]
+      ],
+      "hinweis": "Mune dzimwe nyika nemari, mutengo unogona kusiyana. Panoshanda mutengo wamunoratidzwa nechitoro musati matenga."
+    },
+    "preisOrt": "Mune dzimwe nyika panoshanda mutengo unoratidzwa muchitoro chenyu."
+  },
+  "support": {
+    "titel": "Rubatsiro rweFactNote",
+    "beschreibung": "Rubatsiro rweFactNote: mibvunzo inowanzobvunzwa nekwamungatitaurira.",
+    "h1": "Rubatsiro",
+    "lead": "Pano munowana mhinduro dzemibvunzo inowanzobvunzwa. Kana wenyu usipo, tinyorerei.",
+    "rolle": "Muvambi · Sanus Consult",
+    "motivation": "Ndinoda kuita kuti kugamuchidzana kuve nyore: kutarisa mamiriro pamwe chete, kuachengeta nemifananidzo, kusaina ipapo nekuapa vamwe sePDF. Saizvozvo mativi ose ari maviri anogona kuzoona gare gare kuti zvaiva zvakadii. Kururama kubva pakutanga.",
+    "email": "Imeiri",
+    "telefon": "Foni",
+    "land": "Germany",
+    "hinweis": "Kana paine dambudziko, zvinotibatsira kuziva mhando yemudziyo, vhezheni yesisitimu uye tsananguro pfupi yekuti rinobuda riini. Ndapota musatitumira mishumo kana mifananidzo yenyaya dzenyu.",
+    "faqTitel": "Mibvunzo inowanzobvunzwa",
+    "faq": [
+      [
+        "Mushumo nesiginecha",
+        [
+          [
+            "Ndichiri kugona kuchinja mushumo wakasainwa here?",
+            "Vhezheni yakasainwa inoramba yakadaro. Batai “Ruramisa” kuti mugadzire vhezheni itsva, inosainwa zvakare nemunhu wese. Munoramba muchigona kuvhura vhezheni yekare."
+          ],
+          [
+            "Ko kana mumwe munhu asingadi kusaina?",
+            "Munogona kupedzisa mushumo zvakadaro. App inotanga yakuratidzai kuti siginecha yaani isipo."
+          ],
+          [
+            "Mushumo unotorwa seuchapupu here?",
+            "Hatigoni kuvimbisa izvozvo. FactNote inochengeta zvizere nemifananidzo uye haitsivi zano remutemo kana mushumo wenyanzvi. Siginecha yepachiso chemudziyo haisi siginecha yemagetsi ine mvumo yakakwana yemutemo."
+          ],
+          [
+            "Mushumo wakakurisa app yangu yeimeiri. Ndoita sei?",
+            "Vhurai mushumo wapera mosarudza “Diki”. App inoita kuti mifananidzo ive midiki, mashoko nemasiginecha zvinoramba zvakadaro. Vhezheni yakachengetwa yemhando yakazara haichinji. Sarudzo iyi inobuda pamishumo mikuru."
+          ]
+        ]
+      ],
+      [
+        "Data",
+        [
+          [
+            "Nyaya dzangu dzakachengetwa kupi?",
+            "Pamudziyo wenyu. Hapana akaunti uye hatina sevha. PaiPhone, kopi yeiCloud yemudziyo wenyu inogona kusanganisira data reapp."
+          ],
+          [
+            "Chii chinoitika ndikarasikirwa nefoni yangu?",
+            "Nekopi yekuchengetedza munogona kuendesa nyaya dzenyu kumudziyo mutsva. Gadzirai imwe nguva nenguva pana “Marongero” mochengeta faira pane imwe nzvimbo isiri foni yenyu, semuenzaniso pakombiyuta. Pasina kopi yekuchengetedza, nyaya dzenyu dzinogona kurasika."
+          ],
+          [
+            "Ko ndikakanganwa pasiwedhi yekopi yekuchengetedza?",
+            "Faira racho rinenge risisavhuriki. App haichengeti pasiwedhi, uye isu hatigoniwo kuidzorera. Kana nyaya dzenyu dzichiri pafoni, gadzirai kopi itsva yekuchengetedza."
+          ],
+          [
+            "Kiyi yeapp inodzivirira chii?",
+            "Inodzivisa vamwe kuvhura FactNote, kunyange foni yenyu yakavhurika. Haivharidziri data renyu nekodhi. Saka dzivirirai foni yenyuwo nekodhi."
+          ],
+          [
+            "Mifananidzo ine nzvimbo yayakatorerwa here?",
+            "Kwete mune zvamunogovera. Mushumo, zvidimbu nemifananidzo yakasarudzwa zvine makopi akagadzirwa patsva asina izvozvo. Mufananidzo wekutanga uri pamudziyo wenyu unogona kunge uinayo."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "FactNote inoshanda pamidziyo ipi?",
+            "PaiPhone neiPad zvine iOS 16 kana itsva uye pamidziyo yeAndroid ine Android 8 kana itsva. Nyaya dzenyu hadzifambi dzega pakati pemidziyo."
+          ],
+          [
+            "Mumwe munhu wacho anodawo app here?",
+            "Kwete. Anosaina pafoni yenyu ogamuchira mushumo sePDF, semuenzaniso neimeiri."
+          ],
+          [
+            "Ndinogona kushandisa FactNote pabasa here?",
+            "Hongu, semuenzaniso pakurendesa dzimba, kutarisira zvivakwa kana kurendesa motokari. Kana muchiishandisa pabasa, munofanirawo kuzadzisa zvamunosungirwa nemutemo wekuchengetedzwa kwedata."
+          ],
+          [
+            "Ndinoda indaneti here?",
+            "Kwete. Kunyora, kusaina nekugadzira mushumo zvinoshanda pasina indaneti. Munoida kuutumira nekutenga vhezheni yakazara."
+          ],
+          [
+            "FactNote iripo mumitauro ipi?",
+            "Mumitauro 98, mimwe chete neiri pawebhusaiti ino. Mutauro wePDF munousarudza zvakasiyana nemutauro weapp."
+          ]
+        ]
+      ],
+      [
+        "Kuyedza pemahara nevhezheni yakazara",
+        [
+          [
+            "FactNote inoita marii?",
+            "Nyaya imwe yakazara ndeyemahara, kubva pakuigadzira kusvika paPDF yakasainwa. Kusvika mushumo wekutanga wapera, munogona kurasa dhirafuti motanga zvakare. Pane dzimwe nyaya munotenga vhezheni yakazara kamwe chete. Hapana kubhadhara pamwedzi. Chitoro chinokuratidzai mutengo musati matenga. Mishumo yapera munogona nguva dzose kuiona, kuiruramisa nekuigovera pasina kutenga chinhu. MuGermany inoita 9,99 € kamwe chete. Mune dzimwe nyika nemari, mutengo unogona kusiyana. Panoshanda mutengo wamunoratidzwa nechitoro musati matenga."
+          ],
+          [
+            "Ndinoda vhezheni yakazara here pakudzosera?",
+            "Hongu. Kudzosera kana ongororo inotevera inyaya itsva ine mushumo wayo. Pasina vhezheni yakazara munoramba muchigona kuona, kururamisa nekugovera nyaya yenyu yekutanga."
+          ],
+          [
+            "Ndinogona kutanga ndaedza kudzosera here?",
+            "Hongu, ne“Muenzaniso: kudzosera” papeji rekutanga risina chinhu kana pana “Marongero”. Motokari yacho ndeyekufungidzira. Hapana chinochengetwa, uye nyaya yenyu yemahara inoramba iripo."
+          ],
+          [
+            "Zvandakatenga zvinoshandawo pafoni itsva here?",
+            "Hongu, neakaunti imwe chete yeApple kana yeGoogle. Hazvigoni kufambiswa kubva kuApple kuenda kuGoogle kana kudzoka. Nyaya dzenyu munodziendesa kufoni itsva nekopi yekuchengetedza. Kana vhezheni yakazara isipo ikoko, batai “Dzosai zvakatengwa”."
+          ],
+          [
+            "Ndinogona kudzorerwa mari yangu here?",
+            "Ndapota taurai nechitoro chamakatengera. Kana zvikaramba ikoko, tinyorerei. Mushure mekudzorerwa mari vhezheni yakazara inogona kukiyiwa zvakare, asi nyaya dzamunadzo dzinoramba dzichishanda. Kodzero dzenyu pakutenga dziri muMitemo yekushandisa."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Misoro yerubatsiro",
+      "kauf": "Kutenga",
+      "sicherung": "Kopi yekuchengetedza",
+      "kontakt": "Kutitaurira"
+    }
+  },
+  "ort": "sn_ZW",
+  "zumInhalt": "Pfuurirai kune zviri mukati",
+  "sprache": "Mutauro",
+  "menue": "Mapeji",
+  "nav": {
+    "start": "Kumba",
+    "support": "Rubatsiro",
+    "datenschutz": "Zvakavanzika",
+    "impressum": "Chiziviso chepamutemo",
+    "nutzung": "Mitemo"
+  },
+  "datenschutz": {
+    "titel": "Mutemo wezvakavanzika weFactNote",
+    "beschreibung": "Mutemo wezvakavanzika weapp yeFactNote newewebhusaiti ino.",
+    "h1": "Mutemo wezvakavanzika",
+    "lead": "Unoshanda paapp yeFactNote nepawebhusaiti ino."
+  },
+  "impressum": {
+    "titel": "Chiziviso chepamutemo cheFactNote",
+    "beschreibung": "Chiziviso chepamutemo cheapp yeFactNote nechewebhusaiti ino.",
+    "h1": "Chiziviso chepamutemo",
+    "lead": "Chinoshanda paapp yeFactNote nepawebhusaiti ino."
+  },
+  "webDatenschutz": {
+    "titel": "Webhusaiti ino",
+    "absaetze": [
+      "Webhusaiti ino iri kuGitHub Pages, basa reGitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Pamunovhura peji, GitHub inoshandisa mumarogi data rinodiwa nehunyanzvi, kusanganisira kero yenyu yeIP, nguva, peji rakavhurwa, bhurawuza nesisitimu.",
+      "Izvi zvinodiwa kuti webhusaiti ivepo uye ive yakachengeteka. Hwaro hwemutemo chido chedu chiri pamutemo cheizvi (Art. 6 (1) (f) GDPR). Hatina simba pamusoro pehukuru kana nguva yemarogi aya. Data rinogona kuendeswa kuUSA. Zvimwe zviri mumutemo wezvakavanzika weGitHub (docs.github.com/site-policy). GitHub yakasimbiswa pasi peEU-US Data Privacy Framework, iyo ine sarudzo yeEuropean Commission yekuti dziviriro yacho yakakwana (Art. 45 GDPR).",
+      "Webhusaiti ino haiisi macookie, haiverengi vashanyi uye hairodhi mafondi, mifananidzo kana zvinyorwa zvekodhi zvevamwe vapi. Mitemo yerimwe peji inoshanda chete kana mukabata linki inoenda kupeji rekunze."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Malinki",
+    "absaetze": [
+      "Webhusaiti ino ine malinki anoenda kumapeji evamwe vapi. Vapi ivavo ndivo vane mutoro wezviri mukati mawo. Pakaiswa malinki, hapana kutyorwa kwemutemo kwaionekwa. Kana tikaziva nezvazvo, tinobvisa linki yacho."
+    ]
+  },
+  "fehlt": {
+    "titel": "Peji harina kuwanikwa",
+    "text": "Peji iri haripo kana harichisipo.",
+    "link": "Enda kupeji rekutanga"
+  },
+  "storeApple": "Dhawunirodha FactNote paApp Store",
+  "storeGoogle": "Dhawunirodha FactNote paGoogle Play",
+  "nutzung": {
+    "titel": "FactNote: Mitemo yekushandisa",
+    "beschreibung": "FactNote: Mitemo yekushandisa.",
+    "h1": "Mitemo yekushandisa",
+    "lead": "Inoshanda paapp yeFactNote."
+  }
+}

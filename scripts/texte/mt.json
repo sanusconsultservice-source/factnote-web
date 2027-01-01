@@ -1,0 +1,281 @@
+{
+  "name": "Malti",
+  "untertitel": "Kunsinni u ħsarat bħala PDF",
+  "start": {
+    "titel": "FactNote: kunsinni u ħsarat bir-ritratti",
+    "beschreibung": "Irreġistra appartament, karozza jew ħsara punt b’punt b’ritratti, ħalliha tiġi ffirmata fuq it-telefown u aqsamha bħala PDF. L-ebda kont, id-data tibqa’ fuq l-apparat tiegħek.",
+    "h1": "Irreġistra kif kien fil-kunsinna",
+    "lead": "Għaddi mill-appartament jew dur mal-karozza bit-telefown, ħu ritratti ta’ dak li tinnota u ħalli lil kulħadd jiffirma. Fl-aħħar ikollok rapport ċar bħala PDF.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Il-punt “Art” fl-app, immarkat bi problema, b’konstatazzjoni waħda u żewġ ritratti",
+      "seite": "Paġna tar-rapport PDF bl-istess ritratti",
+      "unterschrift": "Firma bis-saba’ fl-app",
+      "bericht": "Rapport lest fl-app",
+      "vergleich": "Ritorn fl-app: il-qasma ta’ dak iż-żmien, imdaħħla llum bħala mhux mibdula",
+      "raum": "Punti tal-kċina fl-app, l-art hija mmarkata bi problema"
+    },
+    "bilderHinweis": "Stampi mill-app. L-ismijiet, il-postijiet u r-ritratti kollha huma ivvintati.",
+    "wegTitel": "Mid-dawra sar-rapport",
+    "weg": [
+      [
+        "Ħu ritratt",
+        "Żoni, punti, miters u ċwievet huma diġà lesti. Timmarka dak li hu tajjeb u tieħu ritratti ta’ dak li tinnota."
+      ],
+      [
+        "Ħalliha tiġi ffirmata",
+        "Kulħadd jara r-rapport qabel jiffirma b’subgħajh. Wara dan din il-verżjoni ma tinbidilx aktar."
+      ],
+      [
+        "Ibgħat",
+        "Aqsam il-PDF bl-email jew b’messaġġ. Korrezzjoni ssir verżjoni ġdida, u l-antika tinżamm. Jekk il-fajl huwa kbir wisq għall-email tiegħek, aqsam verżjoni kumpatta b’ritratti iżgħar."
+      ]
+    ],
+    "vorlagenTitel": "Tliet mudelli, lesti mill-bidu",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Dar",
+        "Kamra b’kamra, b’qari tal-miters u ċwievet. Għal dħul, ħruġ u amministrazzjoni ta’ appartamenti."
+      ],
+      [
+        "fahrzeug",
+        "Vettura",
+        "Minn barra, minn ġewwa, kilometraġġ, tank jew batterija u aċċessorji. Għal kiri, bejgħ u karozzi tal-kumpanija."
+      ],
+      [
+        "schaden",
+        "Ħsara",
+        "X’kien jidher, min jgħid xiex, u x’sar? Kull entrata għandha l-ħin u r-ritratti tagħha."
+      ]
+    ],
+    "vergleichTitel": "Fir-ritorn tara dak iż-żmien u llum",
+    "vergleichText": "Ibda ritorn mill-kunsinna ta’ qabel. Għal kull punt FactNote turi x’kien imdaħħal dak iż-żmien u r-ritratti tiegħu. Iddaħħal x’baqa’ l-istess u x’inbidel, u r-rapport ipoġġi t-tnejn ħdejn xulxin. Ħdejn ir-ritratt il-qadim mill-ewwel tieħu wieħed ġdid tal-istess post.",
+    "kannTitel": "X’iktar tikseb",
+    "kann": [
+      [
+        "Estratt għat-tiswija",
+        "Il-garaxx jew il-ħaddiem jirċievi biss il-punti u r-ritratti li għandu bżonn, mingħajr firem."
+      ],
+      [
+        "Kompiti u dati",
+        "Oħloq kompiti b’persuna ta’ kuntatt u data mistennija, u aktar tard iċċekkja x’sar. Jekk trid, it-telefown ifakkrek. Għal kull oġġett tara l-każijiet kollha u x’għad fadal."
+      ],
+      [
+        "Il-mudelli tiegħi",
+        "Issejvja żoni u punti li tuża spiss bħala mudell għall-każ li jmiss."
+      ],
+      [
+        "Kopja ta’ riżerva u lokk",
+        "Issejvja l-każijiet tiegħek f’fajl kriptat bil-password tiegħek, u sakkar l-app bil-wiċċ, bil-marka tas-saba’ jew b’kodiċi."
+      ],
+      [
+        "98 lingwa",
+        "L-app u r-rapport jistgħu jkunu b’lingwi differenti. Hekk il-parti l-oħra tirċievi rapport li tista’ taqra."
+      ],
+      [
+        "Lingwa newtrali",
+        "FactNote tirreġistra x’jidher u min jgħid xiex. L-app ma tevalwax kawża, ħtija jew responsabbiltà."
+      ]
+    ],
+    "datenTitel": "Il-każijiet tiegħek jibqgħu fuq l-apparat tiegħek",
+    "datenText": "L-ebda kont, l-ebda server tagħna, l-ebda reklamar, l-ebda traċċar. Ma nistgħux naraw id-data tiegħek. L-app tgħaddi biss dak li taqsam jew tagħmel kopja ta’ riżerva tiegħu int stess.",
+    "datenLink": "Aqra l-politika tal-privatezza",
+    "gruenderTitel": "Min hemm warajha",
+    "mehr": "Mistoqsijiet frekwenti u kuntatt",
+    "preisZeile": "L-ewwel każ huwa bla ħlas. Verżjoni sħiħa €9.99 darba, mingħajr abbonament.",
+    "preis": {
+      "titel": "L-ewwel ipprova, imbagħad ixtri darba",
+      "karten": [
+        [
+          "L-ewwel każ",
+          "bla ħlas",
+          [
+            "Mid-dettalji sal-PDF iffirmat",
+            "B’ritratti, kompiti u korrezzjonijiet",
+            "Ir-rapporti lesti dejjem jibqgħu jidhru",
+            "Jgħodd biss meta l-ewwel rapport ikun lest"
+          ]
+        ],
+        [
+          "Verżjoni sħiħa",
+          "€9.99 darba",
+          [
+            "Kemm trid każijiet",
+            "Ritorni u spezzjonijiet ta’ segwitu",
+            "Mingħajr abbonament"
+          ]
+        ]
+      ],
+      "hinweis": "F’pajjiżi u muniti oħra l-prezz jista’ jvarja. Japplika l-prezz li jurik il-ħanut qabel ma tixtri."
+    },
+    "preisOrt": "F’pajjiżi oħra japplika l-prezz li juri l-ħanut tiegħek."
+  },
+  "support": {
+    "titel": "Għajnuna għal FactNote",
+    "beschreibung": "Għajnuna għal FactNote: mistoqsijiet frekwenti u kuntatt.",
+    "h1": "Għajnuna",
+    "lead": "Hawn issib risposti għal mistoqsijiet frekwenti. Jekk il-mistoqsija tiegħek mhijiex hawn, iktbilna.",
+    "rolle": "Fundatur · Sanus Consult",
+    "motivation": "Irrid nagħmel il-kunsinni aktar faċli: inħarsu flimkien lejn il-kundizzjoni, nirreġistrawha b’ritratti, niffirmaw mill-ewwel u ngħadduha bħala PDF. Hekk iż-żewġ naħat jistgħu aktar tard jiċċekkjaw kif kien. Ġust mill-bidu.",
+    "email": "Email",
+    "telefon": "Telefown",
+    "land": "Il-Ġermanja",
+    "hinweis": "F’każ ta’ żball, jgħinuna l-mudell tal-apparat, il-verżjoni tas-sistema operattiva u deskrizzjoni qasira ta’ meta jseħħ l-iżball. Jekk jogħġbok tibgħatilniex rapporti jew ritratti mill-każijiet tiegħek.",
+    "faqTitel": "Mistoqsijiet frekwenti",
+    "faq": [
+      [
+        "Rapport u firma",
+        [
+          [
+            "Nista’ nbiddel rapport iffirmat?",
+            "Il-verżjoni ffirmata tibqa’ kif inhi. Miss “Ikkoreġi” biex toħloq verżjoni ġdida, li kulħadd jerġa’ jiffirma. Xorta tista’ tiftaħ il-verżjoni ta’ qabel."
+          ],
+          [
+            "X’jiġri jekk xi ħadd ma jridx jiffirma?",
+            "Xorta tista’ tlesti r-rapport. L-app l-ewwel turik il-firma ta’ min hija nieqsa."
+          ],
+          [
+            "Ir-rapport jgħodd bħala prova?",
+            "Dan ma nistgħux inwegħduh. FactNote tirreġistra dettalji u ritratti u ma tiħux post parir legali jew rapport ta’ espert. Il-firma fuq l-iskrin mhijiex firma elettronika kwalifikata."
+          ],
+          [
+            "Ir-rapport huwa kbir wisq għall-email tiegħi. X’nista’ nagħmel?",
+            "Iftaħ ir-rapport lest u agħżel “Kompatta”. L-app iċċekken ir-ritratti; it-test u l-firem jibqgħu kif inhuma. Il-verżjoni ssejvjata bi kwalità sħiħa ma tinbidilx. L-għażla tidher fir-rapporti kbar."
+          ]
+        ]
+      ],
+      [
+        "Data",
+        [
+          [
+            "Fejn jinħażnu l-każijiet tiegħi?",
+            "Fuq l-apparat tiegħek. M’hemm l-ebda kont u l-ebda server tagħna. Fuq iPhone, il-kopja ta’ riżerva iCloud tal-apparat tiegħek tista’ tinkludi d-data tal-app."
+          ],
+          [
+            "X’jiġri jekk nitlef it-telefown?",
+            "B’kopja ta’ riżerva, tista’ ċċaqlaq il-każijiet tiegħek fuq apparat ġdid. Oħloq waħda regolarment taħt “Settings” u żomm il-fajl xi mkien ieħor barra t-telefown, pereżempju fuq kompjuter. Mingħajr kopja ta’ riżerva, il-każijiet tiegħek jistgħu jintilfu."
+          ],
+          [
+            "X’jiġri jekk ninsa l-password tal-kopja ta’ riżerva?",
+            "Il-fajl imbagħad ma jistax jinfetaħ aktar. L-app ma taħżinx il-password, u lanqas aħna ma nistgħu nirrisettjawha. Jekk il-każijiet tiegħek għadhom fuq it-telefown, oħloq kopja ta’ riżerva ġdida."
+          ],
+          [
+            "X’jipproteġi l-lokk tal-app?",
+            "Iżomm lil oħrajn milli jiftħu FactNote, anke meta t-telefown tiegħek ikun miftuħ. Ma jikkriptax id-data tiegħek. Għalhekk ipproteġi t-telefown tiegħek ukoll b’kodiċi."
+          ],
+          [
+            "Ir-ritratti fihom il-post fejn ittieħdu?",
+            "Mhux f’dak li taqsam. Ir-rapport, l-estratt u l-għażla ta’ ritratti fihom kopji maħluqa mill-ġdid mingħajru. L-oriġinal fuq l-apparat tiegħek jista’ jkun fih."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Fuq liema apparati taħdem FactNote?",
+            "Fuq iPhone u iPad b’iOS 16 jew aktar ġdid u fuq apparati Android b’Android 8 jew aktar ġdid. Il-każijiet tiegħek ma jiġux issinkronizzati awtomatikament bejn l-apparati."
+          ],
+          [
+            "Il-persuna l-oħra għandha bżonn l-app ukoll?",
+            "Le. Il-persuna tiffirma fuq it-telefown tiegħek u tirċievi r-rapport bħala PDF, pereżempju bl-email."
+          ],
+          [
+            "Nista’ nuża FactNote għax-xogħol?",
+            "Iva, pereżempju għall-kiri ta’ proprjetà, l-amministrazzjoni tal-proprjetà jew il-kiri ta’ vetturi. Jekk tużaha għax-xogħol, trid ukoll tissodisfa l-obbligi tiegħek skont il-liġi dwar il-protezzjoni tad-data."
+          ],
+          [
+            "Għandi bżonn l-internet?",
+            "Le. Ir-reġistrazzjoni, l-iffirmar u l-ħolqien tar-rapport jaħdmu offline. Għandek bżonn konnessjoni biex tibagħtu u biex tixtri l-verżjoni sħiħa."
+          ],
+          [
+            "B’liema lingwi hija disponibbli FactNote?",
+            "Bi 98 lingwa, l-istess bħal fuq dan is-sit. Il-lingwa tal-PDF tagħżilha separatament mill-lingwa tal-app."
+          ]
+        ]
+      ],
+      [
+        "Prova bla ħlas u verżjoni sħiħa",
+        [
+          [
+            "Kemm tiswa FactNote?",
+            "Każ sħiħ wieħed huwa bla ħlas, mill-ħolqien sal-PDF iffirmat. Sakemm l-ewwel rapport ikun lest, tista’ tarmi l-abbozz u terġa’ tibda. Għal aktar każijiet, tixtri l-verżjoni sħiħa darba. Mhijiex abbonament. Il-ħanut jurik il-prezz qabel ma tixtri. Dejjem tista’ tara, tikkoreġi u taqsam rapporti lesti mingħajr ma tixtri xejn. Fil-Ġermanja tiswa €9.99 darba. F’pajjiżi u muniti oħra l-prezz jista’ jvarja. Japplika l-prezz li jurik il-ħanut qabel ma tixtri."
+          ],
+          [
+            "Għandi bżonn il-verżjoni sħiħa għal ritorn?",
+            "Iva. Ritorn jew spezzjoni ta’ segwitu huwa każ ġdid bir-rapport tiegħu. Mingħajr il-verżjoni sħiħa, xorta tista’ tara, tikkoreġi u taqsam l-ewwel każ tiegħek."
+          ],
+          [
+            "Nista’ l-ewwel nipprova ritorn?",
+            "Iva, b’“Eżempju: ritorn” fil-paġna ewlenija vojta jew f’“Settings”. Il-karozza hija ivvintata. Ma jiġi ssejvjat xejn, u l-każ bla ħlas tiegħek jibqa’."
+          ],
+          [
+            "Ix-xirja tgħodd ukoll fuq telefown ġdid?",
+            "Iva, bl-istess kont ta’ Apple jew Google. Ma tistax tiġi ttrasferita minn Apple għal Google jew bil-maqlub. Il-każijiet tiegħek iċċaqlaqhom fuq it-telefown il-ġdid b’kopja ta’ riżerva. Jekk il-verżjoni sħiħa tkun nieqsa hemm, miss “Irkupra x-xirja”."
+          ],
+          [
+            "Nista’ nieħu flusi lura?",
+            "Jekk jogħġbok ikkuntattja l-ħanut minn fejn għamilt ix-xirja. Jekk teħel hemm, iktbilna. Wara rifużjoni, il-verżjoni sħiħa tista’ terġa’ tissakkar, iżda l-każijiet eżistenti tiegħek jibqgħu jistgħu jintużaw. Id-drittijiet tiegħek meta tixtri huma stabbiliti fit-termini tal-użu."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Suġġetti tal-għajnuna",
+      "kauf": "Xiri",
+      "sicherung": "Kopja ta’ riżerva",
+      "kontakt": "Kuntatt"
+    }
+  },
+  "ort": "mt_MT",
+  "zumInhalt": "Mur għall-kontenut",
+  "sprache": "Lingwa",
+  "menue": "Paġni",
+  "nav": {
+    "start": "Bidu",
+    "support": "Għajnuna",
+    "datenschutz": "Privatezza",
+    "impressum": "Avviż legali",
+    "nutzung": "Termini"
+  },
+  "datenschutz": {
+    "titel": "Politika tal-privatezza ta’ FactNote",
+    "beschreibung": "Politika tal-privatezza għall-app FactNote u dan is-sit.",
+    "h1": "Politika tal-privatezza",
+    "lead": "Tapplika għall-app FactNote u għal dan is-sit."
+  },
+  "impressum": {
+    "titel": "Avviż legali ta’ FactNote",
+    "beschreibung": "Avviż legali għall-app FactNote u dan is-sit.",
+    "h1": "Avviż legali",
+    "lead": "Japplika għall-app FactNote u għal dan is-sit."
+  },
+  "webDatenschutz": {
+    "titel": "Dan is-sit",
+    "absaetze": [
+      "Is-sit huwa ospitat minn GitHub Pages, servizz ta’ GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, l-Istati Uniti. Meta tiftaħ paġna, GitHub jipproċessa fil-logs tas-server tiegħu data teknikament meħtieġa, bħall-indirizz IP tiegħek, il-ħin, il-paġna miftuħa, il-browser u s-sistema operattiva.",
+      "Dan huwa meħtieġ biex is-sit ikun disponibbli u sigur. Il-bażi legali hija l-interess leġittimu tagħna f’dan (l-Artikolu 6(1)(f) GDPR). M’għandniex influwenza fuq l-ambitu u ż-żmien taż-żamma ta’ dawn il-logs. Id-data tista’ tiġi ttrasferita lejn l-Istati Uniti. Aktar dwar dan hemm fil-politika tal-privatezza ta’ GitHub (docs.github.com/site-policy). GitHub huwa ċċertifikat skont il-Qafas ta’ Privatezza tad-Data bejn l-UE u l-Istati Uniti. Il-Kummissjoni Ewropea adottat deċiżjoni ta’ adegwatezza għal dan (l-Artikolu 45 GDPR).",
+      "Is-sit ma jpoġġix cookies, ma jkejjilx iż-żjarat u ma jgħabbix fonts, stampi jew skripts minn fornituri oħra. Biss meta tmiss link għal paġna esterna japplikaw ir-regoli ta’ dik il-paġna."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Links",
+    "absaetze": [
+      "Fuq dan is-sit hemm links għal paġni ta’ fornituri oħra. Huma stess responsabbli għall-kontenut tagħhom. Meta tpoġġew il-links, ma kien jidher l-ebda ksur tal-liġi. Jekk insiru nafu b’wieħed, inneħħu l-link."
+    ]
+  },
+  "fehlt": {
+    "titel": "Il-paġna ma nstabitx",
+    "text": "Din il-paġna ma teżistix, jew ma għadhiex teżisti.",
+    "link": "Lejn il-paġna ewlenija"
+  },
+  "storeApple": "Niżżel FactNote mill-App Store",
+  "storeGoogle": "Niżżel FactNote minn Google Play",
+  "nutzung": {
+    "titel": "FactNote: Termini tal-użu",
+    "beschreibung": "FactNote: Termini tal-użu.",
+    "h1": "Termini tal-użu",
+    "lead": "Tapplika għall-app FactNote."
+  }
+}

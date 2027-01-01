@@ -1,0 +1,281 @@
+{
+  "name": "Lietuvių",
+  "untertitel": "Perdavimai ir žala PDF formatu",
+  "start": {
+    "titel": "FactNote: perdavimai ir žala su nuotraukomis",
+    "beschreibung": "Fiksuokite būstą, transporto priemonę ar žalą punktas po punkto su nuotraukomis, pasirašykite telefone ir bendrinkite PDF. Be paskyros, duomenys lieka jūsų įrenginyje.",
+    "h1": "Užfiksuokite, kaip viskas atrodė perdavimo metu",
+    "lead": "Pereikite su telefonu per būstą ar apie automobilį, nufotografuokite, kas krinta į akis, ir gaukite visų parašus. Pabaigoje turite paruoštą PDF ataskaitą.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Punktas „Grindys“ programėlėje, pažymėtas kaip pastebėtas, su pastaba ir dviem nuotraukomis",
+      "seite": "PDF ataskaitos puslapis su tomis pačiomis nuotraukomis",
+      "unterschrift": "Parašas pirštu programėlėje",
+      "bericht": "Paruošta ataskaita programėlėje",
+      "vergleich": "Grąžinimas programėlėje: ankstesnis įtrūkis, šiandien įrašytas kaip nepakitęs",
+      "raum": "Virtuvės punktai programėlėje, grindys pažymėtos kaip pastebėtos"
+    },
+    "bilderHinweis": "Vaizdai iš programėlės. Visi vardai, vietos ir nuotraukos išgalvoti.",
+    "wegTitel": "Nuo apžiūros iki ataskaitos",
+    "weg": [
+      [
+        "Fotografuoti",
+        "Patalpos, punktai, skaitikliai ir raktai jau sukurti. Bakstelite, kas tvarkinga, ir nufotografuojate, kas krinta į akis."
+      ],
+      [
+        "Pasirašykite",
+        "Visi pamato ataskaitą prieš pasirašydami pirštu. Po to ši versija nebesikeičia."
+      ],
+      [
+        "Išsiųskite",
+        "Bendrinkite PDF el. paštu ar žinute. Pataisa tampa nauja versija, o senoji išlieka. Jei failas per didelis jūsų pašto dėžutei, bendrinkite kompaktišką versiją su mažesnėmis nuotraukomis."
+      ]
+    ],
+    "vorlagenTitel": "Trys šablonai, paruošti iš karto",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Būstas",
+        "Patalpa po patalpos, su skaitiklių rodmenimis ir raktais. Įsikraustymui, išsikraustymui ir turto administravimui."
+      ],
+      [
+        "fahrzeug",
+        "Transporto priemonė",
+        "Išorė, vidus, rida, bakas ar baterija ir priedai. Nuomai, pardavimui ir tarnybiniams automobiliams."
+      ],
+      [
+        "schaden",
+        "Žala",
+        "Kas buvo matyti, kas ką sako ir kas padaryta? Kiekvienas įrašas turi savo laiką ir savo nuotraukas."
+      ]
+    ],
+    "vergleichTitel": "Grąžindami matote tada ir dabar",
+    "vergleichText": "Pradėkite grąžinimą nuo ankstesnio perdavimo. Prie kiekvieno punkto FactNote parodo, kas tada buvo įrašyta, taip pat ir nuotraukas. Pažymite, kas liko taip pat ir kas pasikeitė, o ataskaita sugretina abu. Prie ankstesnės nuotraukos iškart padarote naują iš tos pačios vietos.",
+    "kannTitel": "Kas dar yra",
+    "kann": [
+      [
+        "Ištrauka remontui",
+        "Remonto įmonei duodate tik tas vietas ir nuotraukas, kurių jai reikia, be parašų."
+      ],
+      [
+        "Užduotys ir terminai",
+        "Kurkite užduotis su kontaktiniu asmeniu ir terminu, o vėliau patikrinkite. Jei norite, telefonas primena. Prie kiekvieno objekto matote visus atvejus ir kas dar neatlikta."
+      ],
+      [
+        "Mano šablonai",
+        "Dažnai reikalingas patalpas ir punktus išsaugokite kaip šabloną kitam atvejui."
+      ],
+      [
+        "Atsarginė kopija ir užraktas",
+        "Išsaugokite atvejus jūsų slaptažodžiu užšifruotame faile ir rakinkite programėlę veidu, piršto atspaudu ar įrenginio kodu."
+      ],
+      [
+        "98 kalbos",
+        "Programėlė ir ataskaita gali būti skirtingomis kalbomis. Taip kita pusė gauna ataskaitą, kurią gali perskaityti."
+      ],
+      [
+        "Neutralios formuluotės",
+        "FactNote užrašo, kas matoma ir kas ką sako. Programėlė nevertina priežasties, kaltės ar atsakomybės."
+      ]
+    ],
+    "datenTitel": "Jūsų atvejai lieka jūsų įrenginyje",
+    "datenText": "Be paskyros, be mūsų serverio, be reklamos, be sekimo. Mes negalime matyti jūsų įrašų. Programėlė perduoda tik tai, ką patys bendrinate ar išsaugote kaip atsarginę kopiją.",
+    "datenLink": "Skaityti privatumo pareiškimą",
+    "gruenderTitel": "Kas už to stovi",
+    "mehr": "Dažni klausimai ir kontaktai",
+    "preisZeile": "Pirmasis atvejis nemokamas. Pilnoji versija – 9,99 € vieną kartą, be prenumeratos.",
+    "preis": {
+      "titel": "Pirmiausia išbandykite, tada pirkite vieną kartą",
+      "karten": [
+        [
+          "Pirmasis atvejis",
+          "nemokamai",
+          [
+            "Nuo sukūrimo iki pasirašyto PDF",
+            "Su nuotraukomis, užduotimis ir pataisomis",
+            "Paruoštos ataskaitos visada lieka prieinamos",
+            "Skaičiuojama tik užbaigus pirmąją ataskaitą"
+          ]
+        ],
+        [
+          "Pilnoji versija",
+          "9,99 € vieną kartą",
+          [
+            "Kiek norite kitų atvejų",
+            "Grąžinimai ir pakartotiniai patikrinimai",
+            "Be prenumeratos"
+          ]
+        ]
+      ],
+      "hinweis": "Kitose šalyse ir kitomis valiutomis kaina gali skirtis. Galioja kaina, kurią parduotuvė parodo prieš perkant."
+    },
+    "preisOrt": "Kitose šalyse galioja jūsų parduotuvės rodoma kaina."
+  },
+  "support": {
+    "titel": "FactNote pagalba",
+    "beschreibung": "FactNote pagalba: dažni klausimai ir kontaktai.",
+    "h1": "Pagalba",
+    "lead": "Čia rasite atsakymus į dažnus klausimus. Jei jūsiškio nėra, parašykite mums.",
+    "rolle": "Įkūrėjas · Sanus Consult",
+    "motivation": "Noriu palengvinti perdavimus: kartu apžiūrėti būklę, užfiksuoti ją nuotraukomis, pasirašyti vietoje ir perduoti PDF formatu. Taip abi pusės vėliau gali pasitikrinti, kaip buvo. Sąžiningai nuo pat pradžių.",
+    "email": "El. paštas",
+    "telefon": "Telefonas",
+    "land": "Vokietija",
+    "hinweis": "Įvykus klaidai mums padeda įrenginio modelis, operacinės sistemos versija ir trumpas aprašymas, kada ji pasireiškia. Prašome nesiųsti mums savo atvejų ataskaitų ar nuotraukų.",
+    "faqTitel": "Dažni klausimai",
+    "faq": [
+      [
+        "Ataskaita ir parašas",
+        [
+          [
+            "Ar dar galiu pakeisti pasirašytą ataskaitą?",
+            "Pasirašyta versija lieka tokia, kokia yra. Bakstelėkite „Pataisyti“, kad sukurtumėte naują versiją, kurią visi pasirašo iš naujo. Ankstesnę versiją vis tiek galite atidaryti."
+          ],
+          [
+            "O jei kas nors nenori pasirašyti?",
+            "Ataskaitą vis tiek galite užbaigti. Programėlė prieš tai parodo, kieno parašo trūksta."
+          ],
+          [
+            "Ar ataskaita laikoma įrodymu?",
+            "To pažadėti negalime. FactNote užfiksuoja duomenis ir nuotraukas ir nepakeičia teisinės konsultacijos ar ekspertizės. Parašas ekrane nėra kvalifikuotas elektroninis parašas."
+          ],
+          [
+            "Ataskaita per didelė mano el. paštui. Ką galiu daryti?",
+            "Atverkite paruoštą ataskaitą ir pasirinkite „Kompaktiška“. Programėlė sumažina nuotraukas, o tekstas ir parašai lieka tokie patys. Išsaugota visos kokybės versija nesikeičia. Pasirinkimas rodomas prie didelių ataskaitų."
+          ]
+        ]
+      ],
+      [
+        "Duomenys",
+        [
+          [
+            "Kur yra mano atvejai?",
+            "Jūsų įrenginyje. Nėra nei paskyros, nei mūsų serverio. „iPhone“ įrenginio „iCloud“ atsarginėje kopijoje gali būti programėlės duomenų."
+          ],
+          [
+            "Kas bus, jei pamesiu telefoną?",
+            "Turėdami atsarginę kopiją, atvejus galite perkelti į naują įrenginį. Reguliariai kurkite ją skiltyje „Nustatymai“ ir failą laikykite ne telefone, pvz., kompiuteryje. Be atsarginės kopijos atvejai gali būti prarasti."
+          ],
+          [
+            "O jei pamiršiu atsarginės kopijos slaptažodį?",
+            "Tada failo atidaryti nebegalima. Programėlė slaptažodžio neišsaugo, o ir mes jo atkurti negalime. Jei atvejai dar yra telefone, sukurkite naują atsarginę kopiją."
+          ],
+          [
+            "Ką apsaugo programėlės užraktas?",
+            "Jis neleidžia kitiems atidaryti FactNote, net kai telefonas atrakintas. Jūsų duomenų jis nešifruoja. Todėl kodu apsaugokite ir telefoną."
+          ],
+          [
+            "Ar nuotraukose yra vieta?",
+            "Tame, ką bendrinate, ne. Ataskaitoje, išraše ir nuotraukų atrankoje yra iš naujo sukurtos kopijos be jos. Originale jūsų įrenginyje ji gali būti."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Kuriuose įrenginiuose veikia FactNote?",
+            "„iPhone“ ir „iPad“ su „iOS 16“ ar naujesne versija ir „Android“ įrenginiuose su „Android 8“ ar naujesne versija. Jūsų atvejai tarp įrenginių automatiškai nesinchronizuojami."
+          ],
+          [
+            "Ar programėlės reikia ir kitai šaliai?",
+            "Ne. Ji pasirašo jūsų telefone ir gauna ataskaitą kaip PDF, pvz., el. paštu."
+          ],
+          [
+            "Ar galiu naudoti FactNote darbui?",
+            "Taip, pvz., nuomai, turto valdymui ar automobilių nuomai. Jei naudojate ją darbui, turite vykdyti ir savo pareigas pagal duomenų apsaugos teisę."
+          ],
+          [
+            "Ar man reikia interneto?",
+            "Ne. Užfiksuoti, pasirašyti ir parengti ataskaitą galima be ryšio. Ryšio reikia siunčiant ir perkant pilnąją versiją."
+          ],
+          [
+            "Kokiomis kalbomis veikia FactNote?",
+            "98 kalbomis – tomis pačiomis kaip ši svetainė. PDF kalbą renkatės atskirai nuo programėlės kalbos."
+          ]
+        ]
+      ],
+      [
+        "Nemokamas bandymas ir pilnoji versija",
+        [
+          [
+            "Kiek kainuoja FactNote?",
+            "Vienas visas atvejis nemokamas, nuo sukūrimo iki pasirašyto PDF. Kol pirmoji ataskaita neužbaigta, galite atmesti juodraštį ir pradėti iš naujo. Kitiems atvejams pilnąją versiją perkate vieną kartą. Tai ne prenumerata. Kainą parduotuvė parodo prieš perkant. Užbaigtas ataskaitas visada galite peržiūrėti, taisyti ir bendrinti, ir nepirkę. Vokietijoje kaina – 9,99 € vieną kartą. Kitose šalyse ir kitomis valiutomis kaina gali skirtis. Galioja kaina, kurią parduotuvė parodo prieš perkant."
+          ],
+          [
+            "Ar grąžinimui reikia pilnosios versijos?",
+            "Taip. Grąžinimas ar pakartotinė patikra yra naujas atvejis su atskira ataskaita. Be pilnosios versijos savo pirmąjį atvejį vis tiek galite peržiūrėti, taisyti ir bendrinti."
+          ],
+          [
+            "Ar galiu pirmiausia išbandyti grąžinimą?",
+            "Taip, per „Pavyzdys: grąžinimas“ tuščiame pradžios puslapyje arba skiltyje „Nustatymai“. Automobilis išgalvotas. Niekas neišsaugoma, o jūsų nemokamas atvejis lieka nepanaudotas."
+          ],
+          [
+            "Ar pirkinys galioja ir naujame telefone?",
+            "Taip, su ta pačia „Apple“ ar „Google“ paskyra. Iš „Apple“ į „Google“ ar atvirkščiai jo perkelti negalima. Atvejus į naują telefoną perkeliate su atsargine kopija. Jei ten trūksta pilnosios versijos, bakstelėkite „Atkurti pirkinį“."
+          ],
+          [
+            "Ar galiu atgauti pinigus?",
+            "Kreipkitės į parduotuvę, kurioje pirkote. Jei ten nepavyksta, parašykite mums. Grąžinus pinigus pilnoji versija gali būti vėl užrakinta, bet esami atvejai lieka naudojami. Jūsų, kaip pirkėjo, teisės nurodytos naudojimo sąlygose."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Pagalbos temos",
+      "kauf": "Pirkimas",
+      "sicherung": "Atsarginė kopija",
+      "kontakt": "Kontaktai"
+    }
+  },
+  "ort": "lt_LT",
+  "zumInhalt": "Pereiti prie turinio",
+  "sprache": "Kalba",
+  "menue": "Puslapiai",
+  "nav": {
+    "start": "Pradžia",
+    "support": "Pagalba",
+    "datenschutz": "Privatumas",
+    "impressum": "Leidėjo duomenys",
+    "nutzung": "Sąlygos"
+  },
+  "datenschutz": {
+    "titel": "FactNote privatumo pareiškimas",
+    "beschreibung": "Programėlės FactNote ir šios svetainės privatumo pareiškimas.",
+    "h1": "Privatumo politika",
+    "lead": "Jis taikomas programėlei FactNote ir šiai svetainei."
+  },
+  "impressum": {
+    "titel": "FactNote teisinė informacija",
+    "beschreibung": "Programėlės FactNote ir šios svetainės teisinė informacija.",
+    "h1": "Leidėjo duomenys",
+    "lead": "Ji taikoma programėlei FactNote ir šiai svetainei."
+  },
+  "webDatenschutz": {
+    "titel": "Ši svetainė",
+    "absaetze": [
+      "Svetainė talpinama „GitHub Pages“, tai GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, JAV, paslauga. Kai atveriate puslapį, „GitHub“ žurnaluose tvarko techniškai būtinus duomenis, tarp jų jūsų IP adresą, laiką, atvertą puslapį, naršyklę ir operacinę sistemą.",
+      "Tai būtina, kad svetainė būtų pasiekiama ir veiktų saugiai. Teisinis pagrindas – mūsų teisėtas interesas tai užtikrinti (BDAR 6 str. 1 d. f p.). Žurnalų apimčiai ir saugojimo trukmei įtakos neturime. Duomenys gali būti perduoti į JAV. Daugiau apie tai rašoma „GitHub“ privatumo pareiškime (docs.github.com/site-policy). „GitHub“ sertifikuota pagal EU-US Data Privacy Framework, dėl kurios Europos Komisija priėmė sprendimą dėl tinkamumo (BDAR 45 str.).",
+      "Svetainė nenaudoja slapukų, nematuoja apsilankymų ir neįkelia kitų teikėjų šriftų, vaizdų ar scenarijų. Tik bakstelėjus nuorodą į išorinį puslapį galioja to puslapio sąlygos."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Nuorodos",
+    "absaetze": [
+      "Šioje svetainėje yra nuorodų į kitų teikėjų puslapius. Už jų turinį atsako tie teikėjai. Dedant nuorodas teisės pažeidimų nebuvo matyti. Sužinoję apie pažeidimą, nuorodą pašalinsime."
+    ]
+  },
+  "fehlt": {
+    "titel": "Puslapis nerastas",
+    "text": "Tokio puslapio nėra arba jo nebėra.",
+    "link": "Į pradžios puslapį"
+  },
+  "storeApple": "Atsisiųskite FactNote iš „App Store“",
+  "storeGoogle": "Atsisiųskite FactNote iš „Google Play“",
+  "nutzung": {
+    "titel": "FactNote: Naudojimo sąlygos",
+    "beschreibung": "FactNote: Naudojimo sąlygos.",
+    "h1": "Naudojimo sąlygos",
+    "lead": "Jos taikomos programėlei FactNote."
+  }
+}

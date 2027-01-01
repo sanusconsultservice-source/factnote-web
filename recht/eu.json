@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Informazioa, Alemaniako zerbitzu digitalen legearen (DDG) 5. artikuluaren arabera",
+      "absaetze": [
+        "{firma}\nJabea: {inhaber}\n{strasse}\n{ort}\nAlemania"
+      ]
+    },
+    {
+      "titel": "Harremanetarako",
+      "absaetze": [
+        "Telefonoa: {telefon}\nPosta elektronikoa: {email}"
+      ]
+    },
+    {
+      "titel": "BEZa",
+      "absaetze": [
+        "BEZaren identifikazio-zenbakia, Alemaniako BEZari buruzko legearen (UStG) 27 a artikuluaren arabera: {ustId}"
+      ]
+    },
+    {
+      "titel": "Edukiaren arduraduna, Alemaniako MStV hitzarmenaren 18. artikuluko 2. paragrafoaren arabera",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Kontsumo-gatazken ebazpena",
+      "absaetze": [
+        "Ez gaude kontsumo-arbitrajeko erakunde baten aurreko gatazkak ebazteko prozeduretan parte hartzera behartuta, ezta prest ere."
+      ]
+    },
+    {
+      "titel": "Aplikazioak zer egiten ez duen",
+      "absaetze": [
+        "{app} aplikazioak sartzen eta argazkiratzen duzuna jasotzen du. Aplikazioak ez ditu zure datuak egiaztatzen, eta ez ditu kalteak, arrazoia edo erantzukizuna baloratzen. Ez du aholkularitza juridikorik edo perituaren txostenik ordezten. Ezin dugu agindu txosten bat froga gisa onartuko denik.",
+        "Zeren gaineko erantzukizuna dugun erabilera-baldintzetan dago zehaztuta."
+      ]
+    },
+    {
+      "titel": "Egile-eskubideak",
+      "absaetze": [
+        "Aplikazioko testuak, irudiak eta programa-kodea egile-eskubideek babesten dituzte. Legeak baimentzen duenetik haratago erabili nahi dituenak gure baimena behar du. Barne hartutako beste batzuen osagaiek beren lizentziak dituzte.",
+        "Ez dugu eskubiderik hartzen zure txosten eta argazkien gainean. Besteei ematean, errespetatu haien eskubideak, adibidez argazkietan eta datu pertsonaletan."
+      ]
+    },
+    {
+      "titel": "Azken eguneratzea",
+      "absaetze": [
+        "2026ko abendua. Hizkuntza-bertsioak desberdinak badira, alemanezko bertsioak balio du, nahitaezko legeak besterik esaten ez badu."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Laburbilduz",
+      "absaetze": [
+        "{app} aplikazioak zure kasuak, argazkiak eta txostenak zure gailuan gordetzen ditu. Ez dago konturik ezta gure zerbitzaririk ere. Ezin dugu zure daturik ikusi.",
+        "Aplikazioak zuk zeuk partekatzen edo segurtasun-kopian gordetzen duzuna bakarrik ematen du. Aplikazioak ez du iragarkirik ezta analisi-tresnarik ere."
+      ]
+    },
+    {
+      "titel": "Tratamenduaren arduraduna",
+      "absaetze": [
+        "{firma}\nJabea: {inhaber}\n{strasse}\n{ort}\nAlemania\nTelefonoa: {telefon}\nPosta elektronikoa: {email}",
+        "Guk geuk egiten dugun tratamenduaren arduradunak gara, adibidez mezu elektroniko bat idazten diguzunean. Aplikazioko datuak zure esku bakarrik daude."
+      ]
+    },
+    {
+      "titel": "Zein datu dauden aplikazioan",
+      "absaetze": [
+        "Aplikazioak sartzen, argazkiratzen edo aukeratzen duzuna gordetzen du. Gainera, kasu-zenbakiak ematen ditu eta zerbait noiz sortu, aldatu edo sinatu den jasotzen du.",
+        "Kasuak: tokia edo ibilgailua, data, puntuak, kontagailuen irakurketak, giltzak, oharpenak, etiketak, eta zereginak harremanetarako pertsonarekin, epearekin eta gogorarazpenarekin. «Datak» orriak zure kasuetan lehendik dagoena bakarrik erakusten du.",
+        "Parte-hartzaileak: izena, eginkizuna, adierazpenak eta sinadura, haren orduarekin.",
+        "Argazkiak, oinarekin eta ateratze-orduarekin, eta amaitutako txostenak. Zure txantiloiak eta ezarpenak ere bai, adibidez hizkuntza, itxura eta paper-tamaina. Bai eta ohar bat ere, doako kasua erabili den eta bertsio osoa erosi den adierazten duena. Aplikazioak hasitako sarrera bat gogoratzen du, gorde edo baztertu arte."
+      ]
+    },
+    {
+      "titel": "Gordetzea zure gailuan",
+      "absaetze": [
+        "Dena aplikazioaren biltegiratze babestuan dago. Aplikazioak ez digu horietatik ezer bidaltzen, ezta hirugarrenei ere, eta Internetik gabe funtzionatzen du. Biltegiratze horretara sartzea beharrezkoa da aplikazioak eskatzen diozuna egiteko (Alemaniako TDDDG legearen 25. artikuluko 2. paragrafoaren 2. zenbakia).",
+        "iPhonean, gailuaren iCloud segurtasun-kopiak aplikazioaren datuak izan ditzake. Gailuaren ezarpenetan erabakitzen duzu kopia hori egiten den, eta Appleren baldintzak aplikatzen dira. Androiden, aplikazioa Google kontuko segurtasun-kopiatik kanpo dago.",
+        "«Ezarpenak» atalean, zure kasuak argazki eta txostenekin, eta zure txantiloiak, fitxategi batean gorde eta handik leheneratu ditzakezu. Ezarpenak eta hondatutako kasuak ez daude barne. Guk ez dugu fitxategi hori jasotzen. Zuk aukeratutako aplikaziora edo tokira doa. Jatorrizko argazkiak ere baditu, kokalekua barne, haietan gordeta badago.",
+        "Fitxategia zure pasahitzarekin zifratuta dago. Aplikazioak ez du pasahitza gordetzen, eta guk ez dugu ezagutzen. Ahazten baduzu, ezin da fitxategia gehiago ireki, ezta guk ere. Erabiltzeko moduko segurtasun-kopiarik gabe, gailua galtzeak kasuak galtzea ekar dezake.",
+        "Aplikazioa blokea dezakezu ezarpenetan, Face ID, Touch ID, hatz-marka edo gailuaren kodearekin. Sistema eragileak egiten du egiaztapena. Aplikazioak emaitza bakarrik jakiten du. Blokeoak beste batzuek aplikazioa irekitzea eragozten du. Ez ditu zure datuak zifratzen. Gailuak koderik ez badu jada, aplikazioa blokeatuta geratzen da berriro bat ezarri arte. Zure kasuak gorde egiten dira."
+      ]
+    },
+    {
+      "titel": "Sinadurak",
+      "absaetze": [
+        "Sinadurak marraztutako lerro gisa gordetzen dira, txostenean ager daitezen. Aplikazioak ez du presiorik edo abiadurarik jasotzen sinatzean. Ez ditu sinadurak alderatzen, eta ez du inor haien bidez identifikatzen. Bakoitza txosten baten bertsio bakar bati dagokio."
+      ]
+    },
+    {
+      "titel": "Kamera eta argazkiak",
+      "absaetze": [
+        "Argazki bat aplikaziora iristen da zuk zeuk ateratzen edo aukeratzen baduzu bakarrik. Aplikazioak ez ditu zure argazkiak arakatzen.",
+        "Aplikazioak jatorrizkoa gordetzen du. Kokalekua eta kameraren datuak izan ditzake, zure gailuak fitxategian idazten baditu. Erakusteko, txostenetarako eta partekatzeko, aplikazioak berriro marraztutako kopiak erabiltzen ditu, datu horiek gabe. Jatorrizkotik ateratze-ordua bakarrik irakurtzen du.",
+        "Argazki bat ezabatzen baduzu, aplikazioak jatorrizkoa eta kopiak ere ezabatzen ditu. Fitxategiak handik gutxira desagertzen dira, ezabaketa berehala desegin ahal izateko. Argazkia amaitutako txosten batena bada, txosten horretarako gordetzen da kasua ezabatu arte. Kasu horretatik itzulketa edo jarraipen-ikuskapen bat sortu baduzu, horrek hartutako datuak eta argazkiak gordetzen ditu. Zure argazki-liburutegiko irudiei ez die eragiten."
+      ]
+    },
+    {
+      "titel": "Beste pertsonei buruzko datuak",
+      "absaetze": [
+        "Kasu batek beste pertsona batzuei buruzko datuak izan ditzake, adibidez izenak, adierazpenak, sinadurak eta haien etxebizitzaren edo ibilgailuaren argazkiak. Sartu kasuak behar duena bakarrik. Zuk erabakitzen duzu datu horiei buruz, ez guk.",
+        "Aplikazioa lanerako erabiltzen baduzu, zu edo zure enpresa zarete datu horien arduradunak DBEOren arabera. Horrek barne hartzen du eragindako pertsonei informazioa ematea eta haien eskubideak errespetatzea.",
+        "Ez atera inoren argazkirik haren baimenik gabe, ezta kasuari ez dagokion ezer konfidentzialik ere."
+      ]
+    },
+    {
+      "titel": "Zerbait partekatzen duzunean",
+      "absaetze": [
+        "Partekatzean, aplikazioak txostena, laburpena edo argazkiak zuk aukeratutako aplikazioari ematen dizkio, adibidez posta-programa bati. Hortik aurrera, hornitzaile horren eta hartzailearen baldintzak aplikatzen dira.",
+        "Txosten osoak izenak, adierazpenak eta sinadurak ditu. Konponketarako laburpenak eta argazki-hautaketak zuk horretarako baimentzen duzuna bakarrik dute. Zereginen txosten batek harremanetarako eremuetako izenak eta helbidea aktibatzen badituzu bakarrik ditu. Deskribapenetan eta oharretan idatzi duzuna barne dago.",
+        "Partekatzeko, aplikazioak kopia bat jartzen du bere cachean. Hurrengo aldiz partekatzean ordezten da. Egun bat baino gehiago badu, aplikazioak ezabatu egiten du hurrengo abiaraztean. «Ezabatu datu guztiak» aukerak ere kentzen du."
+      ]
+    },
+    {
+      "titel": "Baimenak eta jakinarazpenak",
+      "absaetze": [
+        "Aplikazioak kamera eta argazkiak erabiltzen ditu argazki bat gehitzen duzunean bakarrik. Ez du sarbiderik kokalekura, mikrofonora edo kontaktuetara.",
+        "Aplikazioak jakinarazpenak bidaltzeko baimena eskatzen du gogorarazpen bat aktibatzen duzunean bakarrik. Gailuak berak programatzen du, zerbitzaririk gabe. Jakinarazpenak zeregin baten epea iritsi dela bakarrik dio."
+      ]
+    },
+    {
+      "titel": "Iragarkirik gabe, jarraipenik gabe",
+      "absaetze": [
+        "Aplikazioak ez du iragarkirik, analisi-tresnarik edo zu berriro ezagutzeko balio duen identifikatzailerik. Ez dugu profilik sortzen, eta ez dugu erabaki automatizaturik hartzen."
+      ]
+    },
+    {
+      "titel": "App Store eta Google Play",
+      "absaetze": [
+        "Aplikazioa Appleren App Storetik edo Google Playtik jasotzen duzu. Deskargatzean, ordaintzean eta eguneratzean, dendaren kudeatzaileak datuak tratatzen ditu, adibidez zure bezero-kontua, ordainketa-datuak eta ordua. Kudeatzailea da horren arduraduna. Appleren (apple.com/legal/privacy) eta Googleren (policies.google.com/privacy) pribatutasun-politikak aplikatzen dira.",
+        "Bertsio osoa aplikazioan erosten duzu, Appleren edo Googleren bidez. Abiaraztean, erostean eta erosketa bat leheneratzean, aplikazioak dendari galdetzen dio bertsio osoa erosi den. Aplikazioa martxan dagoen bitartean, horri buruzko mezuak ere jasotzen ditu dendatik, adibidez ordainketa bat egiten edo itzultzen denean. Gailuan bai edo ez bakarrik gogoratzen du, eta doako kasua erabili den. Guk ez dugu horrela zure izenik edo ordainketa-daturik jasotzen, eta zure datuak ez dira dendara bidaltzen. Internetik gabe, azken erantzunak balio du. Kontsulta hori beharrezkoa da erosi duzuna erabili ahal izateko (Alemaniako TDDDG legearen 25. artikuluko 2. paragrafoaren 2. zenbakia, DBEOren 6. artikuluko 1. paragrafoaren b) letra).",
+        "Applek eta Googlek estatistikak ematen dizkigute aplikazioa zenbat aldiz deskargatu, erosi edo itzuli den, adibidez herrialdearen eta aldiaren arabera. Ez digute zure izenik ematen. Balorazio bat idazten baduzu, argitaratzeko erabiltzen duzun izenarekin ikusten dugu, eta erantzun dezakegu. Oinarri juridikoa aplikazioaren kontuak egiteko eta aplikazioa hobetzeko dugun interes legitimoa da (DBEOren 6. artikuluko 1. paragrafoaren f) letra), eta DBEOren 6. artikuluko 1. paragrafoaren c) letra, legeak agiriak gordetzera behartzen gaituenean.",
+        "Denbora baten ondoren, aplikazioak balorazio bat eska diezazuke. Horretarako leihoa Applerena edo Googlerena da. Aplikazioak ez du jakiten baloraziorik utzi duzun. Noiz galdetu duen bakarrik gogoratzen du gailuan.",
+        "Gailuari diagnostiko-datuak aplikazioen garatzaileekin partekatzeko baimena eman badiozu, Applek eta Googlek hutsegite-txostenak ematen dizkigute. Datu teknikoak dituzte, adibidez gailuaren modeloa eta sistema eragilearen bertsioa, baina ez kasurik. Oinarri juridikoa behar bezala dabilen aplikazio bat izateko dugun interes legitimoa da (DBEOren 6. artikuluko 1. paragrafoaren f) letra). Hori edozein unetan desaktiba dezakezu gailuaren ezarpenetan."
+      ]
+    },
+    {
+      "titel": "Guri idazten edo deitzen diguzunean",
+      "absaetze": [
+        "Idazten edo deitzen badiguzu, zure harremanetarako datuak eta eskaera tratatzen ditugu erantzuteko. Oinarri juridikoa DBEOren 6. artikuluko 1. paragrafoaren b) letra da zurekin dugun kontratu bati buruzkoa bada; bestela, DBEOren 6. artikuluko 1. paragrafoaren f) letra. Gure interes legitimoa kontsultei erantzutea eta aplikazioa hobetzea da. Ez duzu ezer esan beharrik, baina harremanetarako daturik gabe ezin dugu erantzun.",
+        "Ezarpenetako iritzi-aukerak zure posta-aplikazioa irekitzen du gure helbidearekin. Aplikazioaren bertsioa, gailuaren sistema eta hizkuntza bakarrik daude beteta. Hori bidali aurretik ikusten duzu, eta ezaba dezakezu. Kasuak eta argazkiak ez daude barne.",
+        "Gure postontzia Googlek (Gmail) ostatatzen du. Datuak AEBetara transferitu daitezke. Google EBren eta AEBen arteko Datuen Pribatutasun Esparruan ziurtatuta dago. EBko Batzordeak egokitasun-erabaki bat hartu du horretarako (DBEOren 45. artikulua). Xehetasunak Googleren pribatutasun-politikan daude (policies.google.com/privacy).",
+        "Mezuak ezabatzen ditugu behar ez ditugunean eta legezko gordetze-eperik aplikatzen ez denean. Ez bidali guri zure kasuetako txostenik edo argazkirik, mesedez."
+      ]
+    },
+    {
+      "titel": "Zenbat denbora gordetzen diren datuak",
+      "absaetze": [
+        "Zure datuak gailuan geratzen dira haiek edo kasu osoak ezabatu arte. Ezarpenetako «Ezabatu datu guztiak» aukerak dena batera kentzen du. Doako kasua erabili dela dioen oharra bakarrik gordetzen da. Amaitutako txostenak kasua ezabatu arte geratzen dira. Aplikazioa kentzen baduzu, gailuak haren datuak ere ezabatzen ditu. iPhone batean, doako kasua erabili dela dioen ohar bat bakarrik geratzen da. Gailuaren giltzatakoan gordetzen da, eta aplikazioa ezabatu ondoren ere iraun dezake. Ez du zuri edo zure kasuei buruzko informaziorik, eta aplikazioak ez du inora bidaltzen. Androiden, Google Playren zerbitzuek gordetzen dute ohar bera zure gailuan. Han Googleren segurtasun-kopia aktibatuta badaukazu bakarrik irauten du aplikazioa ezabatu ondoren. Aplikazioak ez du hodeian gordearazten.",
+        "Partekatu edo segurtasun-kopian gorde dituzun fitxategiei eta gailuaren kopiei ez die eragiten."
+      ]
+    },
+    {
+      "titel": "Zure eskubideak",
+      "absaetze": [
+        "Eskubide hauek dituzu: datuetan sartzea (DBEOren 15. artikulua), zuzentzea (16. artikulua), ezabatzea (17. artikulua), tratamendua mugatzea (18. artikulua) eta datuen eramangarritasuna (20. artikulua).",
+        "Aplikazioko datuak zuk zeuk ikusi, aldatu eta ezabatzen dituzu zure gailuan. Guk ez ditugu. Beste pertsona baten txostenean agertzen bazara, jo pertsona horrengana. Gainerako guztirako, nahikoa da mezu soil bat helbide honetara: {email}."
+      ]
+    },
+    {
+      "titel": "Aurka egiteko eskubidea",
+      "absaetze": [
+        "Datuak interes legitimo batean oinarrituta tratatzen baditugu (DBEOren 6. artikuluko 1. paragrafoaren f) letra), edozein unetan egin dezakezu aurka, zure egoera bereziarekin lotutako arrazoiengatik (DBEOren 21. artikulua). Nahikoa da mezu soil bat helbide honetara: {email}."
+      ]
+    },
+    {
+      "titel": "Erreklamazioa jartzeko eskubidea",
+      "absaetze": [
+        "Datuen babeserako agintaritza batean jar dezakezu erreklamazioa, adibidez bizi edo lan egiten duzun lekuan. Guri dagokigun agintaritza Renania-Palatinatuko (Alemania) Datuen Babeserako eta Informazio Askatasunerako Estatu Komisarioa da."
+      ]
+    },
+    {
+      "titel": "Aldaketak",
+      "absaetze": [
+        "Politika hau eguneratzen dugu aplikazioa edo legea aldatzen denean. Oraingo bertsioa hemen aurkituko duzu.",
+        "Azken eguneratzea: 2026ko abendua. Hizkuntza-bertsioak desberdinak badira, alemanezko bertsioak balio du, nahitaezko legeak besterik esaten ez badu."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Zeri buruzkoa den",
+      "absaetze": [
+        "Baldintza hauek zure eta gure artean balio dute {app} aplikaziorako, modu pribatuan nahiz lanerako erabili.",
+        "{firma}\nJabea: {inhaber}\n{strasse}\n{ort}\nAlemania\nTelefonoa: {telefon}\nPosta elektronikoa: {email}",
+        "Kontsumitzaile gisa, nahitaezko legeak ematen dizkizun eskubide guztiak gordetzen dituzu. Baldintza hauetako ezerk ez ditu mugatzen.",
+        "Oraindik adin nagusikoa ez bazara, gurasoen edo legezko arduradunen baimena behar duzu erosketa bat egiteko."
+      ]
+    },
+    {
+      "titel": "Aplikazioak zer egiten duen",
+      "absaetze": [
+        "{app} aplikazioarekin entregak eta kalteak jasotzen dituzu, datuekin, argazkiekin eta sinadurekin, eta PDF gisa pasatzen dituzu. Lehengo egoerak aldera ditzakezu, zereginak sortu eta gogorarazpenak ezarri.",
+        "Dena zure gailuan gordetzen da. Ez dago konturik ezta gure zerbitzaririk ere. Aplikazioarekin lan egiteko ez duzu Internetik behar, baina bai aplikazioa deskargatzeko, bertsio osoa erosteko eta txostenak bidaltzeko."
+      ]
+    },
+    {
+      "titel": "Aplikazioak zer egiten ez duen",
+      "absaetze": [
+        "Aplikazioak ez du egiaztatzen datuak zuzenak diren. Ez ditu kalteak, arrazoia, errua, kostuak edo erantzukizuna baloratzen. Ez du aholkularitza juridikorik edo perituaren txostenik ordezten.",
+        "Epaitegi batek, aseguru-etxe batek edo beste alderdiak txosten bat onartzen duen ala ez haien esku dago. Ezin dugu hori agindu.",
+        "Pantailako sinadura ez da sinadura elektroniko kualifikatua. Legeak forma idatzia eskatzen duenean, ez da nahikoa. Aplikazioak ez du egiaztatzen ere nork sinatzen duen.",
+        "Orduak zure gailutik edo irudi-fitxategitik datoz. Han okerrak badira, txostenean ere okerrak izango dira.",
+        "Gogorarazpenak laguntza bat dira. Zure gailuak atzeratu edo isil ditzake. Ez fidatu haietan bakarrik epe garrantzitsuetarako.",
+        "Txostena hainbat hizkuntzatan dago. Aplikazioaren testu finkoak bakarrik itzultzen dira, ez zuk zeuk sartzen duzuna."
+      ]
+    },
+    {
+      "titel": "Zuk zer egiten duzun",
+      "absaetze": [
+        "Zuk erabakitzen duzu kasu batek zer daukan. Egiaztatu datuak txostena sinatzeko eman, amaitu edo besteei eman aurretik.",
+        "Erakutsi txostena guztiei sinatu aurretik. Bakoitzak berak eta borondatez sinatzen du.",
+        "Sartu beste pertsonei buruz kasuak behar duena bakarrik, eta errespetatu haien eskubideak, adibidez argazkiak ateratzean eta ematean. Aplikazioa lanerako erabiltzen baduzu, datuen babesari buruzko legeriak dakarzkizun betebeharrak ere bete behar dituzu.",
+        "Ez erabili aplikazioa beste batzuk engainatzeko, adibidez datu faltsuekin edo beste baten sinadurarekin."
+      ]
+    },
+    {
+      "titel": "Zure datuen segurtasun-kopia",
+      "absaetze": [
+        "Ez dugu zure kasuen kopiarik, eta ezin ditugu berreskuratu. Gailua galtzen edo hondatzen bazaizu, edo aplikazioa kentzen baduzu, gal daitezke.",
+        "Beraz, sortu aldizka segurtasun-kopia bat «Ezarpenak» atalean eta gorde gailutik kanpo. Egiaztatu fitxategia hara iritsi dela. Pasahitzik gabe ezin da ireki, ezta guk ere.",
+        "Aplikazioaren blokeoak beste batzuek aplikazioa irekitzea eragozten du. Ez ditu zure datuak zifratzen. Beraz, babestu gailua kode batekin."
+      ]
+    },
+    {
+      "titel": "Zer egin dezakezun aplikazioarekin",
+      "absaetze": [
+        "Aplikazioa mundu osoan eta denbora-mugarik gabe erabil dezakezu, modu pribatuan eta lanerako, zure dendak baimentzen duen gailu guztietan. Eskubide hau ez da esklusiboa, hau da, beste batzuei ere ematen diegu.",
+        "Ezin duzu aplikazioa saldu edo alokatu, ezta aldatutako bertsio bat eman ere. Legeak egiten uzten dizuna baimenduta geratzen da. Barne hartutako beste batzuen osagaiek beren lizentziak dituzte.",
+        "Ez dugu eskubiderik hartzen zure txosten eta argazkien gainean. Haiek erabiltzen jarrai dezakezu aplikazioa gehiago erabiltzen ez baduzu ere."
+      ]
+    },
+    {
+      "titel": "Prezioa, erosketa eta atzera egitea",
+      "absaetze": [
+        "Kasu oso bat doan proba dezakezu, sortzen denetik sinatutako PDFra arte. Haren zereginak eta bertsio berri gisa egindako zuzenketak barne daude. Zirriborroa baztertu eta berriro has zaitezke. Doako kasua erabilita geratzen da lehen txostena amaitu eta gordetzen denean bakarrik. Kasua ondoren ezabatzen baduzu, erabilita geratzen da.",
+        "Hurrengo kasu bakoitzerako, bertsio osoa behar duzu. Hori itzulketa edo jarraipen-ikuskapen baterako ere bada, kasu berri bat delako, bere txostenarekin. Behin erosten duzu aplikazioan. Ez da harpidetza bat. Dendak prezioa erakusten dizu erosi aurretik. Ordainketa eta faktura Applek edo Googlek kudeatzen dituzte.",
+        "Lehendik dagoena beti ikusi, editatu, partekatu, segurtasun-kopian gorde, leheneratu eta ezaba dezakezu ezer erosi gabe. Doako kasua erabili ondoren, bertsio osoa behar duzu beste zirriborro bat amaitzeko ere, adibidez segurtasun-kopia batekoa. Amaitutako txosten bat beti zuzen dezakezu.",
+        "Gailu berri batean, erosketak dendako kontu berarekin balio du. Ezin da Appleren eta Googleren artean eraman. Dirua itzultzen badizute, bertsio osoa berriro blokea daiteke. Lehendik dituzun kasuak erabilgarri geratzen dira.",
+        "EBn kontsumitzaile gisa erosten baduzu, oro har 14 eguneko epean atzera egin dezakezu erosketa batean, arrazoirik eman gabe. Eskubide hori lehenago amai daiteke berehalako deskarga espresuki onartzen baduzu eta horrekin eskubidea galtzen duzula berresten baduzu. Dendak erakusten dizu hori zure erosketari aplikatzen zaion.",
+        "Erosketa egin duzun lekuan egiten duzu atzera: Applen, zure kontuko erosketen historian; Googlen, Google Playren laguntzaren bidez. Itzulketa ere han eskatzen duzu. Aurrera egiten ez baduzu, idatzi guri."
+      ]
+    },
+    {
+      "titel": "Zerbaitek funtzionatzen ez badu",
+      "absaetze": [
+        "Esaguzu zer gertatu den, zein gailutan eta zein bertsiotan. Aztertuko dugu.",
+        "Erosi duzun bertsio osoak akats bat badu, kontsumitzaile gisa legez dituzun eskubideak dituzu: lehenik, akatsa doan eta arrazoizko epean konpontzen dugu. Horrek huts egiten badu, legeak prezioa murrizteko edo kontratua amaitzeko eta dirua berreskuratzeko aukera ematen dizu. Gainera, kalte-ordainetarako eskubidea izan dezakezu, eta horietarako «Zeren gaineko erantzukizuna dugun» atala aplikatzen da.",
+        "Eskubide horiek, oro har, ez dira iraungitzen bertsio osoa jaso zenuenetik bi urte igaro aurretik. Akatsa lehen urtean agertzen bada, oro har hasieratik zegoela ulertzen da.",
+        "Segurtasun-ahultasun bat aurkitu baduzu, jakinarazi guri berehala {email} helbidean."
+      ]
+    },
+    {
+      "titel": "Aplikazioaren eguneratzeak eta aldaketak",
+      "absaetze": [
+        "Eguneratzeak dendaren bidez jasotzen dituzu, segurtasunekoak ere bai. Instalatu laster. Legeak ezartzen dituen baldintzetan, ez dugu erantzukizunik eskuragarri dagoen eguneratze bat falta delako bakarrik sortzen diren akatsengatik.",
+        "Bertsio berriek funtzioak alda ditzakete, adibidez segurtasunagatik, sistema eragile berriengatik, lege berriengatik edo erabilera errazagorako. Horrek ez dizu ezer kostatzen. Aldaketa batek aplikazioa nabarmen okertzen badizu, legezko eskubideak dituzu."
+      ]
+    },
+    {
+      "titel": "Zuk edo guk uzten badugu",
+      "absaetze": [
+        "Aplikazioa edozein unetan ken dezakezu. Aurretik, partekatu oraindik behar dituzun txostenak edo sortu segurtasun-kopia bat. Horrekin ez duzu galtzen erosi duzun bertsio osoa.",
+        "Inoiz aplikazioa eskaintzeari uzten badiogu, ez dugu ezer ezabatuko zure gailuan. Aplikazioa erabil dezakezu han dabilen bitartean. Sistema eragile berriek amaiera eman diezaiokete; beraz, partekatu garaiz txosten garrantzitsuak PDF gisa. Zure legezko eskubideak gorde egiten dira."
+      ]
+    },
+    {
+      "titel": "Zeren gaineko erantzukizuna dugun",
+      "absaetze": [
+        "Mugarik gabeko erantzukizuna dugu doloz edo zabarkeria larriz eragiten ditugun kalteengatik eta bizitzari, gorputzari edo osasunari eragindakoengatik. Gauza bera gertatzen da Alemaniako produktuekiko erantzukizunari buruzko legearen arabera, akats bat maltzurkeriaz ezkutatzen badugu, eta berme bat ematen dugun neurrian.",
+        "Zabarkeria arinaren kasuan, gainerakoan, erantzukizuna dugu kontratuko funtsezko betebehar bat urratzen badugu bakarrik. Betebehar hori gabe ezingo zenuke aplikazioa adostutakoaren arabera erabili, eta, beraz, hartaz fida zaitezke. Orduan, mota honetako kontratu batean ohikoa eta aurreikusteko modukoa den kaltea ordaintzen dugu. Hortik haratago ez dugu erantzukizunik zabarkeria arinagatik.",
+        "Aurreko paragrafoko kasu batean datuak galtzen badira, ohiko kaltea, oro har, segurtasun-kopia eguneratu batetik leheneratzeko lana da.",
+        "Hori guztia aplikatzen da norbaitek gure izenean jarduten duenean ere, baita pertsona horren erantzukizunari ere. Ez du aldatzen nork zer frogatu behar duen.",
+        "Muga hauek ez diote eragiten akatsak konpontzeko, prezioa murrizteko, kontratua amaitzeko edo atzera egiteko duzun eskubideari."
+      ]
+    },
+    {
+      "titel": "Aplikazioa Appletik deskargatzen baduzu",
+      "absaetze": [
+        "Kontratu hau zure eta gure artekoa da, ez Applerekin. Gu gara aplikazioaren, haren edukiaren, mantentze-lanen eta laguntzaren arduradunak. Applek ez du horietako ezer eskaini behar.",
+        "Aplikazioa zureak diren edo kontrolatzen dituzun Apple gailuetan erabil dezakezu, Appleren erabilera-arauek baimentzen duten moduan, «Familian» funtzioarekin ere bai. Eskubidea ez da transferigarria.",
+        "Aplikazioak ez badu berme bat betetzen, Applerengana jo dezakezu. Orduan, Applek ordaindutako erosketa-prezioa itzuliko dizu, halakorik bada. Applek ez du horri buruzko beste betebeharrik, legeak baimentzen duen neurrian.",
+        "Bidali guri aplikazioari buruzko erreklamazioak, adibidez produktuekiko erantzukizunagatik, kontsumitzaileen babesagatik, datuen babesagatik edo besteen eskubideak urratzeagatik.",
+        "Berresten duzu ez zaudela AEBen enbargopeko herrialde batean edo AEBek terrorismoa babesten duela izendatutako batean, eta ez zaudela AEBen debeku-zerrenda batean ere.",
+        "Aplikazioa erabiltzean, bete besteekin dituzun kontratuak ere, adibidez mugikorreko operadorearekin. Applek eta haren filialek beren kabuz balioaraz ditzakete baldintza hauek zure aurrean."
+      ]
+    },
+    {
+      "titel": "Aplikazioa Google Playtik deskargatzen baduzu",
+      "absaetze": [
+        "Deskargatzeko eta erosteko, Google Playren erabilera-baldintzak ere aplikatzen dira. EBn Google da saltzailea. Gu gara aplikazioaren, haren edukiaren eta laguntzaren arduradunak.",
+        "Zure erabilera-eskubideari buruzko Google Playren arauek baldintza hauen gainetik lehentasuna dutenean, haiek aplikatzen dira."
+      ]
+    },
+    {
+      "titel": "Legea eta gatazkak",
+      "absaetze": [
+        "Alemaniako zuzenbidea aplikatzen da. Beste herrialde batean bizi bazara, hango kontsumitzaileen babesari buruzko nahitaezko arauek ematen dizuten babesa ere gordetzen duzu.",
+        "Arazoren bat badago, idatzi guri lehenik. Ez dugu parte hartzen kontsumo-arbitrajeko erakundeen aurreko prozeduretan, eta ez gaude horretara behartuta. Hala ere, auzitara jo dezakezu."
+      ]
+    },
+    {
+      "titel": "Baldintza hauen aldaketak",
+      "absaetze": [
+        "Onartu duzun bertsioa aplikatzen zaizu. Berri bat onartzen baduzu bakarrik aplikatzen da.",
+        "Hemengo esaldi batek baliorik ez badu, haren ordez legea aplikatzen da. Gainerakoak balioa gordetzen du.",
+        "Azken eguneratzea: 2026ko abendua. Hizkuntza-bertsioak desberdinak badira, alemanezko bertsioak balio du, nahitaezko legeak besterik esaten ez badu."
+      ]
+    }
+  ]
+}

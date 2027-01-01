@@ -1,0 +1,281 @@
+{
+  "name": "Cymraeg",
+  "untertitel": "Trosglwyddo a difrod ar PDF",
+  "start": {
+    "titel": "FactNote: trosglwyddiadau a difrod gyda lluniau",
+    "beschreibung": "Cofnodwch fflat, car neu ddifrod bwynt wrth bwynt gyda lluniau, mynnwch lofnod ar y ffôn a’i rannu fel PDF. Dim cyfrif, mae’r data’n aros ar eich dyfais.",
+    "h1": "Cofnodwch sut oedd hi wrth drosglwyddo",
+    "lead": "Ewch drwy’r fflat neu o gwmpas y car gyda’ch ffôn, tynnwch luniau o’r hyn rydych yn sylwi arno a gofynnwch i bawb lofnodi. Ar y diwedd mae gennych adroddiad clir fel PDF.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Yr eitem “Llawr” yn yr ap, wedi’i nodi fel un â phroblem, gydag un canfyddiad a dau lun",
+      "seite": "Tudalen o’r adroddiad PDF gyda’r un lluniau",
+      "unterschrift": "Llofnod â bys yn yr ap",
+      "bericht": "Adroddiad gorffenedig yn yr ap",
+      "vergleich": "Dychweliad yn yr ap: y crac o’r tro blaenorol, wedi’i gofnodi heddiw heb newid",
+      "raum": "Eitemau’r gegin yn yr ap, mae’r llawr wedi’i nodi fel un â phroblem"
+    },
+    "bilderHinweis": "Lluniau o’r ap. Mae’r holl enwau, lleoedd a lluniau yn rhai dychmygol.",
+    "wegTitel": "O gerdded drwodd i’r adroddiad",
+    "weg": [
+      [
+        "Tynnu llun",
+        "Mae ardaloedd, eitemau, mesuryddion ac allweddi eisoes yn barod. Rydych yn ticio’r hyn sy’n iawn ac yn tynnu lluniau o’r hyn rydych yn sylwi arno."
+      ],
+      [
+        "Cael llofnod",
+        "Mae pawb yn gweld yr adroddiad cyn llofnodi â bys. Wedyn nid yw’r fersiwn hon yn newid mwyach."
+      ],
+      [
+        "Anfon",
+        "Rhannwch y PDF drwy e-bost neu neges. Mae cywiriad yn dod yn fersiwn newydd, a chedwir yr hen un. Os yw’r ffeil yn rhy fawr i’ch e-bost, rhannwch fersiwn gryno gyda lluniau llai."
+      ]
+    ],
+    "vorlagenTitel": "Tri thempled, yn barod o’r dechrau",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Cartref",
+        "Ystafell wrth ystafell, gyda darlleniadau mesurydd ac allweddi. Ar gyfer symud i mewn, symud allan a rheoli fflatiau."
+      ],
+      [
+        "fahrzeug",
+        "Cerbyd",
+        "Y tu allan, y tu mewn, milltiroedd, tanc neu fatri ac ategolion. Ar gyfer llogi, gwerthu a cheir cwmni."
+      ],
+      [
+        "schaden",
+        "Difrod",
+        "Beth oedd i’w weld, pwy sy’n dweud beth, a beth a wnaed? Mae gan bob cofnod ei amser a’i luniau ei hun."
+      ]
+    ],
+    "vergleichTitel": "Wrth ddychwelyd rydych yn gweld ddoe a heddiw",
+    "vergleichText": "Dechreuwch ddychweliad o’r trosglwyddiad cynharach. Ar gyfer pob eitem mae FactNote yn dangos beth a gofnodwyd bryd hynny a’r lluniau ohono. Rydych yn cofnodi beth sydd wedi aros yr un fath a beth sydd wedi newid, ac mae’r adroddiad yn gosod y ddau ochr yn ochr. Wrth ymyl yr hen lun rydych yn tynnu un newydd o’r un lle ar unwaith.",
+    "kannTitel": "Beth arall a gewch",
+    "kann": [
+      [
+        "Detholiad ar gyfer atgyweirio",
+        "Mae’r gweithdy’n cael dim ond yr eitemau a’r lluniau sydd eu hangen arno, heb lofnodion."
+      ],
+      [
+        "Tasgau a dyddiadau",
+        "Crëwch dasgau gyda pherson cyswllt a dyddiad cyflwyno, a gwiriwch yn ddiweddarach beth a wnaed. Os dymunwch, mae’r ffôn yn eich atgoffa. Ar gyfer pob gwrthrych rydych yn gweld pob achos a beth sydd heb ei wneud eto."
+      ],
+      [
+        "Fy nhempledi",
+        "Cadwch ardaloedd ac eitemau rydych yn eu defnyddio’n aml fel templed ar gyfer yr achos nesaf."
+      ],
+      [
+        "Copi wrth gefn a chlo",
+        "Cadwch eich achosion mewn ffeil wedi’i hamgryptio â’ch cyfrinair, a chlowch yr ap ag wyneb, ôl bys neu god."
+      ],
+      [
+        "98 iaith",
+        "Gall yr ap a’r adroddiad fod mewn ieithoedd gwahanol. Felly mae’r parti arall yn cael adroddiad y gall ei ddarllen."
+      ],
+      [
+        "Iaith niwtral",
+        "Mae FactNote yn cofnodi beth sydd i’w weld a phwy sy’n dweud beth. Nid yw’r ap yn asesu achos, bai nac atebolrwydd."
+      ]
+    ],
+    "datenTitel": "Mae eich achosion yn aros ar eich dyfais",
+    "datenText": "Dim cyfrif, dim gweinydd gennym, dim hysbysebion, dim olrhain. Ni allwn weld eich data. Dim ond yr hyn rydych yn ei rannu neu’n gwneud copi wrth gefn ohono eich hun y mae’r ap yn ei drosglwyddo.",
+    "datenLink": "Darllen y polisi preifatrwydd",
+    "gruenderTitel": "Pwy sydd y tu ôl iddo",
+    "mehr": "Cwestiynau cyffredin a chyswllt",
+    "preisZeile": "Mae’r achos cyntaf am ddim. Fersiwn llawn €9.99 unwaith, heb danysgrifiad.",
+    "preis": {
+      "titel": "Rhoi cynnig arno yn gyntaf, yna prynu unwaith",
+      "karten": [
+        [
+          "Achos cyntaf",
+          "am ddim",
+          [
+            "O’r manylion i’r PDF wedi’i lofnodi",
+            "Gyda lluniau, tasgau a chywiriadau",
+            "Mae adroddiadau gorffenedig bob amser ar gael i’w gweld",
+            "Dim ond yn cyfrif pan fydd yr adroddiad cyntaf wedi’i gwblhau"
+          ]
+        ],
+        [
+          "Fersiwn llawn",
+          "€9.99 unwaith",
+          [
+            "Cynifer o achosion ag y dymunwch",
+            "Dychweliadau ac archwiliadau dilynol",
+            "Heb danysgrifiad"
+          ]
+        ]
+      ],
+      "hinweis": "Gall y pris fod yn wahanol mewn gwledydd ac arian cyfred eraill. Y pris y mae’r siop yn ei ddangos i chi cyn i chi brynu sy’n berthnasol."
+    },
+    "preisOrt": "Mewn gwledydd eraill, y pris y mae eich siop yn ei ddangos sy’n berthnasol."
+  },
+  "support": {
+    "titel": "Cymorth ar gyfer FactNote",
+    "beschreibung": "Cymorth ar gyfer FactNote: cwestiynau cyffredin a chyswllt.",
+    "h1": "Cymorth",
+    "lead": "Yma fe welwch atebion i gwestiynau cyffredin. Os nad yw eich cwestiwn yma, ysgrifennwch atom.",
+    "rolle": "Sylfaenydd · Sanus Consult",
+    "motivation": "Rwyf am wneud trosglwyddiadau’n haws: edrych ar y cyflwr gyda’n gilydd, ei gofnodi gyda lluniau, llofnodi ar unwaith a’i drosglwyddo fel PDF. Felly gall y ddwy ochr wirio’n ddiweddarach sut oedd hi. Yn deg o’r dechrau.",
+    "email": "E-bost",
+    "telefon": "Ffôn",
+    "land": "Yr Almaen",
+    "hinweis": "Os oes gwall, mae model y ddyfais, fersiwn y system weithredu a disgrifiad byr o bryd mae’r gwall yn digwydd yn ein helpu. Peidiwch ag anfon adroddiadau na lluniau o’ch achosion atom.",
+    "faqTitel": "Cwestiynau cyffredin",
+    "faq": [
+      [
+        "Adroddiad a llofnod",
+        [
+          [
+            "A allaf newid adroddiad wedi’i lofnodi o hyd?",
+            "Mae’r fersiwn a lofnodwyd yn aros fel y mae. Tapiwch “Cywiro” i greu fersiwn newydd, y mae pawb yn ei llofnodi eto. Gallwch agor y fersiwn gynharach o hyd."
+          ],
+          [
+            "Beth os nad yw rhywun am lofnodi?",
+            "Gallwch gwblhau’r adroddiad beth bynnag. Yn gyntaf mae’r ap yn dangos i chi lofnod pwy sydd ar goll."
+          ],
+          [
+            "A yw’r adroddiad yn cyfrif fel tystiolaeth?",
+            "Ni allwn addo hynny. Mae FactNote yn cofnodi manylion a lluniau ac nid yw’n disodli cyngor cyfreithiol nac adroddiad arbenigwr. Nid yw’r llofnod ar y sgrin yn llofnod electronig cymwysedig."
+          ],
+          [
+            "Mae’r adroddiad yn rhy fawr i’m he-bost. Beth y gallaf ei wneud?",
+            "Agorwch yr adroddiad gorffenedig a dewiswch “Cryno”. Mae’r ap yn gwneud y lluniau’n llai; mae testun a llofnodion yn aros fel y maent. Nid yw’r fersiwn a gadwyd o ansawdd llawn yn newid. Mae’r dewis yn ymddangos gydag adroddiadau mawr."
+          ]
+        ]
+      ],
+      [
+        "Data",
+        [
+          [
+            "Ble mae fy achosion yn cael eu storio?",
+            "Ar eich dyfais. Nid oes cyfrif na gweinydd gennym. Ar iPhone, gall copi wrth gefn iCloud eich dyfais gynnwys data’r ap."
+          ],
+          [
+            "Beth sy’n digwydd os collaf fy ffôn?",
+            "Gyda chopi wrth gefn, gallwch symud eich achosion i ddyfais newydd. Crëwch un yn rheolaidd o dan “Gosodiadau” a chadwch y ffeil yn rhywle heblaw eich ffôn, er enghraifft ar gyfrifiadur. Heb gopi wrth gefn, gall eich achosion gael eu colli."
+          ],
+          [
+            "Beth os anghofiaf gyfrinair y copi wrth gefn?",
+            "Yna ni ellir agor y ffeil mwyach. Nid yw’r ap yn cadw’r cyfrinair, ac ni allwn ninnau ei ailosod chwaith. Os yw eich achosion ar y ffôn o hyd, crëwch gopi wrth gefn newydd."
+          ],
+          [
+            "Beth mae’r clo ap yn ei ddiogelu?",
+            "Mae’n atal eraill rhag agor FactNote, hyd yn oed pan fydd eich ffôn wedi’i ddatgloi. Nid yw’n amgryptio eich data. Felly diogelwch eich ffôn â chod pas hefyd."
+          ],
+          [
+            "A yw’r lluniau’n cynnwys y lleoliad?",
+            "Ddim yn yr hyn rydych yn ei rannu. Mae’r adroddiad, y detholiad a’r dewis lluniau yn cynnwys copïau wedi’u hail-lunio hebddo. Gall y gwreiddiol ar eich dyfais ei gynnwys."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Ar ba ddyfeisiau y mae FactNote yn rhedeg?",
+            "Ar iPhone ac iPad gydag iOS 16 neu’n ddiweddarach ac ar ddyfeisiau Android gydag Android 8 neu’n ddiweddarach. Ni chaiff eich achosion eu cysoni’n awtomatig rhwng dyfeisiau."
+          ],
+          [
+            "A oes angen yr ap ar y person arall hefyd?",
+            "Nac oes. Mae’r person yn llofnodi ar eich ffôn ac yn derbyn yr adroddiad fel PDF, er enghraifft drwy e-bost."
+          ],
+          [
+            "A allaf ddefnyddio FactNote ar gyfer gwaith?",
+            "Gallwch, er enghraifft ar gyfer gosod eiddo, rheoli eiddo neu logi cerbydau. Os ydych yn ei ddefnyddio ar gyfer gwaith, rhaid i chi hefyd gyflawni eich rhwymedigaethau o dan gyfraith diogelu data."
+          ],
+          [
+            "A oes angen y rhyngrwyd arnaf?",
+            "Nac oes. Mae cofnodi, llofnodi a chreu’r adroddiad yn gweithio all-lein. Mae angen cysylltiad arnoch i’w anfon ac i brynu’r fersiwn llawn."
+          ],
+          [
+            "Ym mha ieithoedd y mae FactNote ar gael?",
+            "Mewn 98 iaith, yr un rhai ag ar y wefan hon. Rydych yn dewis iaith y PDF ar wahân i iaith yr ap."
+          ]
+        ]
+      ],
+      [
+        "Treial am ddim a’r fersiwn llawn",
+        [
+          [
+            "Faint mae FactNote yn ei gostio?",
+            "Mae un achos cyflawn am ddim, o’i greu i’r PDF wedi’i lofnodi. Nes bod yr adroddiad cyntaf wedi’i gwblhau, gallwch waredu’r drafft a dechrau eto. Ar gyfer achosion pellach, rydych yn prynu’r fersiwn llawn unwaith. Nid tanysgrifiad ydyw. Mae’r siop yn dangos y pris i chi cyn i chi brynu. Gallwch bob amser weld, cywiro a rhannu adroddiadau wedi’u cwblhau heb brynu dim. Yn yr Almaen mae’n costio €9.99 unwaith. Gall y pris fod yn wahanol mewn gwledydd ac arian cyfred eraill. Y pris y mae’r siop yn ei ddangos i chi cyn i chi brynu sy’n berthnasol."
+          ],
+          [
+            "A oes angen y fersiwn llawn arnaf ar gyfer dychweliad?",
+            "Oes. Mae dychweliad neu archwiliad dilynol yn achos newydd â’i adroddiad ei hun. Heb y fersiwn llawn, gallwch weld, cywiro a rhannu eich achos cyntaf o hyd."
+          ],
+          [
+            "A allaf roi cynnig ar ddychweliad yn gyntaf?",
+            "Gallwch, gyda “Enghraifft: dychweliad” ar y dudalen gartref wag neu yn y “Gosodiadau”. Car dychmygol ydyw. Ni chedwir dim, ac mae eich achos am ddim yn aros."
+          ],
+          [
+            "A yw’r pryniant yn ddilys ar ffôn newydd hefyd?",
+            "Ydy, gyda’r un cyfrif Apple neu Google. Ni ellir ei drosglwyddo o Apple i Google na’r ffordd arall. Rydych yn symud eich achosion i’r ffôn newydd gyda chopi wrth gefn. Os yw’r fersiwn llawn ar goll yno, tapiwch “Adfer pryniant”."
+          ],
+          [
+            "A allaf gael fy arian yn ôl?",
+            "Cysylltwch â’r siop lle gwnaethoch y pryniant. Os ewch yn sownd yno, ysgrifennwch atom. Ar ôl ad-daliad, gall y fersiwn llawn gael ei chloi eto, ond mae modd defnyddio eich achosion presennol o hyd. Nodir eich hawliau wrth brynu yn y telerau defnyddio."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Pynciau cymorth",
+      "kauf": "Prynu",
+      "sicherung": "Copi wrth gefn",
+      "kontakt": "Cyswllt"
+    }
+  },
+  "ort": "cy_GB",
+  "zumInhalt": "I’r cynnwys",
+  "sprache": "Iaith",
+  "menue": "Tudalennau",
+  "nav": {
+    "start": "Hafan",
+    "support": "Cymorth",
+    "datenschutz": "Preifatrwydd",
+    "impressum": "Hysbysiad cyfreithiol",
+    "nutzung": "Telerau"
+  },
+  "datenschutz": {
+    "titel": "Polisi preifatrwydd FactNote",
+    "beschreibung": "Polisi preifatrwydd ar gyfer yr ap FactNote a’r wefan hon.",
+    "h1": "Polisi preifatrwydd",
+    "lead": "Yn berthnasol i’r ap FactNote ac i’r wefan hon."
+  },
+  "impressum": {
+    "titel": "Hysbysiad cyfreithiol FactNote",
+    "beschreibung": "Hysbysiad cyfreithiol ar gyfer yr ap FactNote a’r wefan hon.",
+    "h1": "Hysbysiad cyfreithiol",
+    "lead": "Yn berthnasol i’r ap FactNote ac i’r wefan hon."
+  },
+  "webDatenschutz": {
+    "titel": "Y wefan hon",
+    "absaetze": [
+      "Mae’r wefan wedi’i lletya gan GitHub Pages, gwasanaeth gan GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, UDA. Pan fyddwch yn agor tudalen, mae GitHub yn prosesu data sy’n dechnegol angenrheidiol yn ei logiau gweinydd, megis eich cyfeiriad IP, yr amser, y dudalen a agorwyd, y porwr a’r system weithredu.",
+      "Mae hyn yn angenrheidiol er mwyn i’r wefan fod ar gael ac yn ddiogel. Y sail gyfreithiol yw ein buddiant dilys yn hyn (Erthygl 6(1)(f) GDPR). Nid oes gennym ddylanwad ar gwmpas na chyfnod cadw’r logiau hyn. Gall data gael ei drosglwyddo i UDA. Mae rhagor ym mholisi preifatrwydd GitHub (docs.github.com/site-policy). Mae GitHub wedi’i ardystio o dan Fframwaith Preifatrwydd Data’r UE a’r UD. Mae Comisiwn yr UE wedi mabwysiadu penderfyniad digonolrwydd ar gyfer hyn (Erthygl 45 GDPR).",
+      "Nid yw’r wefan yn gosod cwcis, nid yw’n mesur ymweliadau ac nid yw’n llwytho ffontiau, lluniau na sgriptiau gan ddarparwyr eraill. Dim ond pan fyddwch yn tapio dolen i dudalen allanol y mae rheolau’r dudalen honno’n berthnasol."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Dolenni",
+    "absaetze": [
+      "Mae’r wefan hon yn cynnwys dolenni i dudalennau darparwyr eraill. Hwy eu hunain sy’n gyfrifol am eu cynnwys. Pan osodwyd y dolenni, nid oedd unrhyw dorri cyfraith i’w weld. Os clywn am un, byddwn yn tynnu’r ddolen."
+    ]
+  },
+  "fehlt": {
+    "titel": "Ni chafwyd hyd i’r dudalen",
+    "text": "Nid yw’r dudalen hon yn bodoli, neu nid yw’n bodoli mwyach.",
+    "link": "I’r dudalen gartref"
+  },
+  "storeApple": "Lawrlwytho FactNote yn yr App Store",
+  "storeGoogle": "Lawrlwytho FactNote ar Google Play",
+  "nutzung": {
+    "titel": "FactNote: Telerau defnyddio",
+    "beschreibung": "FactNote: Telerau defnyddio.",
+    "h1": "Telerau defnyddio",
+    "lead": "Yn berthnasol i’r ap FactNote."
+  }
+}

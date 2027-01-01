@@ -1,0 +1,281 @@
+{
+  "name": "Latina",
+  "untertitel": "Traditiones et damna in PDF",
+  "start": {
+    "titel": "FactNote: traditiones et damna cum photographematis",
+    "beschreibung": "Habitationem, vehiculum aut damnum rem post rem cum photographematis nota, in telephono subscribi iube et ut PDF communica. Nulla ratio, data in instrumento tuo manent.",
+    "h1": "Nota quomodo in traditione fuerit",
+    "lead": "Habitationem aut autocinetum cum telephono percurre, photographa quod animadvertis et omnes subscribere iube. In fine relationem perfectam ut PDF habes.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Res “Solum” in applicatione, cum vitio notata, cum uno comperto et duobus photographematis",
+      "seite": "Pagina relationis PDF cum eisdem photographematis",
+      "unterschrift": "Subscriptio digito in applicatione facta",
+      "bericht": "Relatio perfecta in applicatione",
+      "vergleich": "Redditio in applicatione: fissura prior, hodie ut immutata inscripta",
+      "raum": "Res culinae in applicatione, solum cum vitio notatum est"
+    },
+    "bilderHinweis": "Imagines ex applicatione. Omnia nomina, loca et photographemata ficta sunt.",
+    "wegTitel": "A percursu ad relationem",
+    "weg": [
+      [
+        "Photographare",
+        "Partes, res, mensores et claves iam parata sunt. Tangis quod bene se habet et vitia photographas."
+      ],
+      [
+        "Subscribi iubere",
+        "Omnes relationem vident antequam digito subscribant. Postea haec versio mutari iam non potest."
+      ],
+      [
+        "Mittere",
+        "Communica PDF per epistulam electronicam aut nuntium. Correctio nova versio fit, et vetus servatur. Si documentum epistulae tuae nimis magnum est, versionem compactam cum photographematis minoribus communica."
+      ]
+    ],
+    "vorlagenTitel": "Tres formae, ab initio paratae",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Habitatio",
+        "Cubiculum post cubiculum, cum numeris mensorum et clavibus. Ad ingressum, ad migrationem et ad habitationes administrandas."
+      ],
+      [
+        "fahrzeug",
+        "Vehiculum",
+        "Extra, intra, odometrum, cibus motorius aut pila electrica et adiuncta. Ad locationem, ad venditionem et ad vehicula societatis."
+      ],
+      [
+        "schaden",
+        "Damnum",
+        "Quid visum est, quis quid dicit et quid factum est? Omne inscriptum suum tempus et sua photographemata habet."
+      ]
+    ],
+    "vergleichTitel": "In redditione prius et nunc vides",
+    "vergleichText": "Redditionem ex priore traditione incipe. Apud quamque rem FactNote ostendit quid tum inscriptum sit et photographemata ad id pertinentia. Tu inscribis quid idem sit et quid mutatum sit, et relatio utrumque iuxta ponit. Iuxta vetus photographema statim novum eiusdem loci facis.",
+    "kannTitel": "Haec quoque insunt",
+    "kann": [
+      [
+        "Excerptum ad reparationem",
+        "Officina tantum res et photographemata accipit quibus eget, sine subscriptionibus."
+      ],
+      [
+        "Pensa et dies",
+        "Pensa cum persona adeunda et termino crea et postea inspice quid factum sit. Si vis, telephonum tuum te de hoc admonet. De quaque re omnes casus vides et quod adhuc apertum est."
+      ],
+      [
+        "Formae propriae",
+        "Partes et res quibus saepe uteris ut formam ad proximum casum serva."
+      ],
+      [
+        "Exemplar subsidiarium et sera",
+        "Casus tuos in documento serva quod tessera tua cryptatum est, et applicationem facie, vestigio digiti aut codice claude."
+      ],
+      [
+        "98 linguae",
+        "Applicatio et relatio diversas linguas habere possunt. Sic altera pars relationem accipit quam legere potest."
+      ],
+      [
+        "Sermo sobrius",
+        "FactNote notat quid videatur et quis quid dicat. Applicatio nec causam nec culpam nec responsabilitatem aestimat."
+      ]
+    ],
+    "datenTitel": "Casus tui in instrumento tuo manent",
+    "datenText": "Nulla ratio, nullum servitorium nostrum, nulla praeconia, nulla vestigatio. Data tua videre non possumus. Applicatio tantum id tradit quod ipse communicas aut servas.",
+    "datenLink": "Declarationem de datis tuendis legere",
+    "gruenderTitel": "Quis hoc faciat",
+    "mehr": "Quaestiones frequentes et contactus",
+    "preisZeile": "Primus casus gratuitus est. Editio plena 9,99 € semel, sine subnotatione.",
+    "preis": {
+      "titel": "Primum tempta, deinde semel eme",
+      "karten": [
+        [
+          "Primus casus",
+          "gratuitus",
+          [
+            "Ab indiciis ad PDF subscriptum",
+            "Cum photographematis, pensis et correctionibus",
+            "Relationes perfectae semper praesto sunt",
+            "Tum demum numeratur cum prima relatio perfecta est"
+          ]
+        ],
+        [
+          "Editio plena",
+          "9,99 € semel",
+          [
+            "Quotlibet casus",
+            "Redditiones et inspectiones posteriores",
+            "Sine subnotatione"
+          ]
+        ]
+      ],
+      "hinweis": "In aliis civitatibus et monetis pretium aliud esse potest. Id pretium valet quod taberna tibi ante emptionem ostendit."
+    },
+    "preisOrt": "In aliis civitatibus pretium valet quod taberna tua ostendit."
+  },
+  "support": {
+    "titel": "Auxilium de FactNote",
+    "beschreibung": "Auxilium de FactNote: quaestiones frequentes et contactus.",
+    "h1": "Auxilium",
+    "lead": "Hic responsa ad quaestiones frequentes invenis. Si tua deest, scribe nobis.",
+    "rolle": "Conditor · Sanus Consult",
+    "motivation": "Traditiones faciliores facere volo: condicionem simul inspicere, photographematis notare, statim subscribere et ut PDF tradere. Sic utraque pars postea inspicere potest quomodo fuerit. Iustum ab initio.",
+    "email": "Cursus electronicus",
+    "telefon": "Telephonum",
+    "land": "Germania",
+    "hinweis": "In erroribus nos adiuvant exemplar instrumenti, versio systematis operandi et brevis descriptio quando error accidat. Quaeso noli nobis relationes aut photographemata ex casibus tuis mittere.",
+    "faqTitel": "Quaestiones frequentes",
+    "faq": [
+      [
+        "Relatio et subscriptio",
+        [
+          [
+            "Possumne relationem subscriptam adhuc mutare?",
+            "Versio subscripta manet ut est. Per “Corrigere” novam versionem creas, cui omnes iterum subscribunt. Prior aperiri adhuc potest."
+          ],
+          [
+            "Quid si aliquis subscribere non vult?",
+            "Relationem tamen perficere potes. Applicatio tibi primum ostendit cuius subscriptio desit."
+          ],
+          [
+            "Valetne relatio ut probatio?",
+            "Hoc promittere non possumus. FactNote indicia et photographemata notat nec consilium iuris aut iudicium periti supplet. Subscriptio in quadro non est subscriptio electronica qualificata."
+          ],
+          [
+            "Relatio epistulae meae nimis magna est. Quid facere possum?",
+            "Relationem perfectam aperi et “Compacta” elige. Applicatio photographemata minuit, sed textus et subscriptiones manent ut sunt. Versio servata plena qualitate non mutatur. Electio in magnis relationibus apparet."
+          ]
+        ]
+      ],
+      [
+        "Data",
+        [
+          [
+            "Ubi sunt casus mei?",
+            "In instrumento tuo. Nulla ratio et nullum servitorium nostrum est. In iPhone exemplar subsidiarium iCloud instrumenti tui data applicationis continere potest."
+          ],
+          [
+            "Quid fit si telephonum meum amitto?",
+            "Exemplari subsidiario casus tuos in novum instrumentum transfers. Crea id saepe sub “Optiones” et documentum alibi quam in telephono custodi, exempli gratia in computatro. Sine exemplari subsidiario casus tui amitti possunt."
+          ],
+          [
+            "Quid si tesseram exemplaris subsidiarii obliviscor?",
+            "Tum documentum iam aperiri non potest. Applicatio tesseram non servat, et nos quoque eam restituere non possumus. Si casus tui adhuc in telephono sunt, novum exemplar subsidiarium crea."
+          ],
+          [
+            "Quid sera applicationis protegit?",
+            "Impedit ne alii FactNote aperiant, etiam si telephonum tuum reseratum est. Data tua non cryptat. Ideo etiam telephonum tuum codice protege."
+          ],
+          [
+            "Continentne photographemata locum?",
+            "Non in eis quae communicas. Relatio, excerptum et photographemata electa exemplaria de novo picta sine eo continent. Photographema primum in instrumento tuo locum continere potest."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "In quibus instrumentis FactNote currit?",
+            "In iPhone et iPad cum iOS 16 aut recentiore et in instrumentis Android cum Android 8 aut recentiore. Casus tui inter instrumenta non per se transferuntur."
+          ],
+          [
+            "Egetne etiam alter applicatione?",
+            "Non eget. In telephono tuo subscribit et relationem ut PDF accipit, exempli gratia per epistulam electronicam."
+          ],
+          [
+            "Possumne FactNote in opere meo uti?",
+            "Ita, exempli gratia ad habitationes locandas, ad domos administrandas aut ad vehicula locanda. Si in opere uteris, praeterea officia iuris de datis tuendis implere debes."
+          ],
+          [
+            "Egeone interreti?",
+            "Non eges. Notare, subscribere et relationem creare sine nexu fieri possunt. Nexu eges ad mittendum et ad editionem plenam emendam."
+          ],
+          [
+            "Quibus linguis FactNote praesto est?",
+            "In 98 linguis, eisdem quibus haec pagina interretialis. Linguam PDF sine respectu linguae applicationis eligis."
+          ]
+        ]
+      ],
+      [
+        "Gratis temptare et editio plena",
+        [
+          [
+            "Quanti constat FactNote?",
+            "Unus casus totus gratuitus est, a creatione usque ad PDF subscriptum. Donec prima relatio perfecta est, adumbrationem abicere et denuo incipere potes. Ad alios casus editionem plenam semel emis. Subnotatio non est. Taberna tibi pretium ante emptionem ostendit. Relationes perfectas semper sine emptione videre, corrigere et communicare potes. In Germania 9,99 € semel constat. In aliis civitatibus et monetis pretium aliud esse potest. Id pretium valet quod taberna tibi ante emptionem ostendit."
+          ],
+          [
+            "Egeone editione plena ad redditionem?",
+            "Ita. Redditio aut inspectio posterior novus casus cum propria relatione est. Primum casum tuum sine editione plena videre, corrigere et communicare pergis."
+          ],
+          [
+            "Possumne redditionem primum temptare?",
+            "Ita, per “Exemplum: redditio” in pagina prima vacua aut in “Optiones”. Autocinetum fictum est. Nihil servatur, et casus gratuitus tuus tibi manet."
+          ],
+          [
+            "Valetne emptio etiam in novo telephono?",
+            "Ita, eadem ratione apud Apple aut Google. Ab Apple ad Google aut vice versa transferri non potest. Casus tuos exemplari subsidiario in novum telephonum transfers. Si editio plena ibi deest, “Emptionem restituere” tange."
+          ],
+          [
+            "Possumne pecuniam meam recipere?",
+            "Quaeso ad tabernam te verte in qua emisti. Si ibi non procedis, scribe nobis. Post restitutionem pecuniae editio plena iterum claudi potest, sed casus tui qui iam exstant utiles manent. Iura tua in emendo in condicionibus usus scripta sunt."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Res auxilii",
+      "kauf": "Emptio",
+      "sicherung": "Exemplar subsidiarium",
+      "kontakt": "Contactus"
+    }
+  },
+  "ort": "la_VA",
+  "zumInhalt": "Ad contentum ire",
+  "sprache": "Lingua",
+  "menue": "Paginae",
+  "nav": {
+    "start": "Initium",
+    "support": "Auxilium",
+    "datenschutz": "Data tuenda",
+    "impressum": "Indicia editoris",
+    "nutzung": "Condiciones"
+  },
+  "datenschutz": {
+    "titel": "Declaratio de datis tuendis FactNote",
+    "beschreibung": "Declaratio de datis tuendis applicationis FactNote et huius paginae interretialis.",
+    "h1": "De datis tuendis",
+    "lead": "Ad applicationem FactNote et ad hanc paginam interretialem pertinet."
+  },
+  "impressum": {
+    "titel": "Indicia editoris FactNote",
+    "beschreibung": "Indicia editoris applicationis FactNote et huius paginae interretialis.",
+    "h1": "Indicia editoris",
+    "lead": "Ad applicationem FactNote et ad hanc paginam interretialem pertinet."
+  },
+  "webDatenschutz": {
+    "titel": "Haec pagina interretialis",
+    "absaetze": [
+      "Pagina interretialis apud GitHub Pages est, ministerium a GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA praebitum. Cum paginam aperis, GitHub in commentariis servitorii sui indicia technice necessaria tractat, inter quae inscriptionem IP tuam, tempus, paginam apertam, navigatrum et systema operandi.",
+      "Hoc necessarium est ut pagina interretialis praesto et tuta sit. Fundamentum iuris est commodum nostrum legitimum in hac re (art. 6 al. 1 lit. f GDPR). In nostra potestate non est quam ampli hi commentarii sint et quam diu serventur. Data in Civitates Foederatas Americae transmitti possunt. Plura de hoc in declaratione de datis tuendis GitHub (docs.github.com/site-policy) scripta sunt. GitHub secundum EU-US Data Privacy Framework certificatum est. Commissio EU de hoc decretum adaequationis fecit (art. 45 GDPR).",
+      "Pagina interretialis nulla crustula ponit, visitationes non metitur nec typos, imagines aut scripta programmatum ab aliis praebitoribus onerat. Tum demum cum nexum ad alienam paginam tangis, regulae illius valent."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Nexus",
+    "absaetze": [
+      "Haec pagina interretialis nexus ad paginas aliorum praebitorum continet. De contento earum ipsi responsabiles sunt. Cum nexus positi sunt, nulla signa legis violatae erant. Si de aliqua cognoscimus, nexum removemus."
+    ]
+  },
+  "fehlt": {
+    "titel": "Pagina non inventa",
+    "text": "Haec pagina non exstat aut iam non exstat.",
+    "link": "Ad paginam primam"
+  },
+  "storeApple": "FactNote ex App Store accipere",
+  "storeGoogle": "FactNote ex Google Play accipere",
+  "nutzung": {
+    "titel": "FactNote: Condiciones usus",
+    "beschreibung": "FactNote: Condiciones usus.",
+    "h1": "Condiciones usus",
+    "lead": "Ad applicationem FactNote pertinet."
+  }
+}

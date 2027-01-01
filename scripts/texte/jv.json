@@ -1,0 +1,281 @@
+{
+  "name": "Basa Jawa",
+  "untertitel": "Serah terima lan karusakan ing PDF",
+  "start": {
+    "titel": "FactNote: serah terima lan karusakan nganggo foto",
+    "beschreibung": "Cathet omah, kendaraan utawa karusakan butir mbaka butir nganggo foto, tandha tangan ing ponsel lan bagekna awujud PDF. Tanpa akun, data tetep ana ing piranti sampeyan.",
+    "h1": "Simpen bukti kepriye kahanane nalika serah terima",
+    "lead": "Mlakua ngubengi omah utawa kendaraan nganggo ponsel, foto apa sing katon lan njaluka tandha tangan kabeh. Pungkasane sampeyan duwe laporan PDF sing wis dadi.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Butir “Jogan” ing aplikasi, ditandhani ana temuan, karo siji temuan lan rong foto",
+      "seite": "Kaca laporan PDF karo foto sing padha",
+      "unterschrift": "Tandha tangan nganggo driji ing aplikasi",
+      "bericht": "Laporan sing wis rampung ing aplikasi",
+      "vergleich": "Pambalikan ing aplikasi: retak lawas, dina iki dicathet ora owah",
+      "raum": "Butir pawon ing aplikasi, jogane ditandhani ana temuan"
+    },
+    "bilderHinweis": "Gambar saka aplikasi. Kabeh jeneng, papan lan foto iku karangan.",
+    "wegTitel": "Saka mlaku-mlaku mriksa nganti laporan",
+    "weg": [
+      [
+        "Jupuk foto",
+        "Bagean, butir, meteran lan kunci wis cumepak. Tutul apa sing beres lan foto apa sing katon."
+      ],
+      [
+        "Tandha tangan",
+        "Kabeh weruh laporan sadurunge tandha tangan nganggo driji. Sawise iku versi iki ora owah maneh."
+      ],
+      [
+        "Kirim",
+        "Bagekna PDF lewat email utawa pesen. Koreksi dadi versi anyar, sing lawas tetep ana. Yen file kegedhen kanggo program email sampeyan, bagekna versi ringkes kanthi foto sing luwih cilik."
+      ]
+    ],
+    "vorlagenTitel": "Telung cithakan, langsung siap",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Omah",
+        "Kamar siji-siji, karo angka meteran lan kunci. Kanggo mlebu, metu lan ngurus omah."
+      ],
+      [
+        "fahrzeug",
+        "Kendaraan",
+        "Njaba, njero, kilometer, tangki utawa baterai lan perlengkapan. Kanggo nyewakake, adol-tuku lan kendaraan perusahaan."
+      ],
+      [
+        "schaden",
+        "Karusakan",
+        "Apa sing katon, sapa ngomong apa, lan apa sing wis ditindakake? Saben cathetan duwe wektu lan foto dhewe."
+      ]
+    ],
+    "vergleichTitel": "Nalika dibalekake, sampeyan weruh sadurunge lan sawise",
+    "vergleichText": "Wiwitana pambalikan saka serah terima biyen. Ing saben butir, FactNote nuduhake apa sing dicathet nalika iku lan fotone. Sampeyan nyathet apa sing tetep padha lan apa sing owah, lan laporan njejerake kalorone. Ing jejere foto lawas, sampeyan bisa langsung njupuk sing anyar saka panggonan sing padha.",
+    "kannTitel": "Apa maneh sing kalebu",
+    "kann": [
+      [
+        "Cuplikan kanggo ndandani",
+        "Bengkel mung entuk butir lan foto sing dibutuhake, tanpa tandha tangan."
+      ],
+      [
+        "Tugas lan tanggal",
+        "Gawe tugas karo wong sing dihubungi lan wates wektu, banjur mengko priksanen asile. Yen gelem, ponsel sampeyan ngelingake. Kanggo saben barang, sampeyan weruh kabeh kasus lan apa sing durung rampung."
+      ],
+      [
+        "Cithakanku",
+        "Simpen bagean lan butir sing kerep dienggo minangka cithakan kanggo kasus sabanjure."
+      ],
+      [
+        "Cadangan lan kunci",
+        "Cadangna kasus ing file sing dienkripsi nganggo sandhi sampeyan, lan kuncinen aplikasi nganggo rai, sidik driji utawa kode piranti."
+      ],
+      [
+        "98 basa",
+        "Aplikasi lan laporan bisa beda basane. Kanthi mangkono pihak liyane nampa laporan sing bisa diwaca."
+      ],
+      [
+        "Basa sing cetha",
+        "FactNote nyathet apa sing katon lan sapa ngomong apa. Aplikasi ora mbiji sebab, kaluputan utawa tanggung jawab."
+      ]
+    ],
+    "datenTitel": "Kasus sampeyan tetep ana ing piranti sampeyan",
+    "datenText": "Tanpa akun, tanpa server kita, tanpa iklan, tanpa pelacakan. Kita ora bisa weruh isian sampeyan. Aplikasi mung nerusake sing sampeyan bagekake utawa cadangake dhewe.",
+    "datenLink": "Waca kabijakan privasi",
+    "gruenderTitel": "Sapa sing nggawe",
+    "mehr": "Pitakon sing kerep lan kontak",
+    "preisZeile": "Kasus kapisan gratis. Versi lengkap 9,99 € sepisan, tanpa langganan.",
+    "preis": {
+      "titel": "Coba dhisik, banjur tuku sepisan",
+      "karten": [
+        [
+          "Kasus kapisan",
+          "gratis",
+          [
+            "Saka katrangan nganti PDF sing wis ditandhatangani",
+            "Karo foto, tugas lan koreksi",
+            "Laporan sing wis rampung tetep bisa dibukak",
+            "Lagi diitung yen laporan kapisan wis rampung"
+          ]
+        ],
+        [
+          "Versi lengkap",
+          "9,99 € sepisan",
+          [
+            "Kasus sakarepe akehe",
+            "Pambalikan lan pamriksan lanjutan",
+            "Tanpa langganan"
+          ]
+        ]
+      ],
+      "hinweis": "Ing negara lan dhuwit liya, regane bisa beda. Sing lumaku rega sing dituduhake toko sadurunge tuku."
+    },
+    "preisOrt": "Ing negara liya sing lumaku rega ing toko sampeyan."
+  },
+  "support": {
+    "titel": "Pitulungan kanggo FactNote",
+    "beschreibung": "Pitulungan kanggo FactNote: pitakon sing kerep lan kontak.",
+    "h1": "Pitulungan",
+    "lead": "Ing kene ana wangsulan kanggo pitakon sing kerep. Yen pitakon sampeyan durung ana, tulisa marang kita.",
+    "rolle": "Pangadeg · Sanus Consult",
+    "motivation": "Aku kepengin nggawe serah terima luwih gampang: bareng-bareng ndeleng kahanane, nyathet nganggo foto, langsung tandha tangan lan menehake awujud PDF. Kanthi mangkono kaloro pihak mengko bisa ndeleng kahanane biyen. Adil wiwit wiwitan.",
+    "email": "Email",
+    "telefon": "Telpon",
+    "land": "Jerman",
+    "hinweis": "Yen ana kaluputan, modhel piranti, versi sistem lan gambaran cendhak kapan kedadeyane bisa mbiyantu. Mangga aja ngirimi kita laporan utawa foto saka kasus sampeyan.",
+    "faqTitel": "Pitakon sing kerep",
+    "faq": [
+      [
+        "Laporan lan tandha tangan",
+        [
+          [
+            "Apa laporan sing wis ditandhatangani isih bisa dakowahi?",
+            "Versi sing wis ditandhatangani tetep ora owah. Tutul “Koreksi” kanggo nggawe versi anyar sing ditandhatangani maneh dening kabeh. Versi biyen isih bisa dibukak."
+          ],
+          [
+            "Kepriye yen ana sing ora gelem tandha tangan?",
+            "Sampeyan tetep bisa ngrampungake laporan. Aplikasi nuduhake dhisik tandha tangane sapa sing kurang."
+          ],
+          [
+            "Apa laporan iki sah minangka bukti?",
+            "Kita ora bisa njanjekake. FactNote nyathet katrangan lan foto, lan ora ngganti nasihat hukum utawa laporan ahli. Tandha tangan ing layar dudu tandha tangan elektronik sing nduweni kualifikasi miturut hukum."
+          ],
+          [
+            "Laporan kegedhen kanggo program emailku. Kudu kepriye?",
+            "Bukak laporan sing wis rampung lan pilihen “Cilik”. Aplikasi nyilikake foto, teks lan tandha tangan tetep padha. Versi alus sing disimpen ora owah. Pilihan iki katon ing laporan gedhe."
+          ]
+        ]
+      ],
+      [
+        "Data",
+        [
+          [
+            "Kasusku disimpen ing ngendi?",
+            "Ing piranti sampeyan. Ora ana akun lan ora ana server kita. Ing iPhone, cadangan iCloud saka piranti sampeyan bisa ngemot data aplikasi."
+          ],
+          [
+            "Apa sing kedadeyan yen ponselku ilang?",
+            "Nganggo cadangan, kasus sampeyan bisa dipindhah menyang piranti anyar. Gawenen kanthi ajeg ing “Setelan” lan simpenen file ing liyane ponsel, contone ing komputer. Tanpa cadangan, kasus sampeyan bisa ilang."
+          ],
+          [
+            "Kepriye yen aku lali sandhi cadangan?",
+            "File banjur ora bisa dibukak maneh. Aplikasi ora nyimpen sandhine, lan kita uga ora bisa ngreset. Yen kasus sampeyan isih ana ing ponsel, gawenen cadangan anyar."
+          ],
+          [
+            "Kunci aplikasi ngreksa apa?",
+            "Njaga supaya wong liya ora mbukak FactNote, sanajan ponsel sampeyan ora dikunci. Kunci iki ora ngenkripsi data sampeyan. Mula reksanen uga ponsel nganggo kode."
+          ],
+          [
+            "Apa foto ngemot papan njupuke?",
+            "Ora ing sing sampeyan bagekake. Laporan, cuplikan lan pilihan foto ngemot salinan gambar sing digawe maneh tanpa iku. Foto asli ing piranti sampeyan bisa ngemot."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "FactNote lumaku ing piranti apa wae?",
+            "Ing iPhone lan iPad kanthi iOS 16 utawa luwih anyar lan ing piranti Android kanthi Android 8 utawa luwih anyar. Kasus sampeyan ora disinkronake kanthi otomatis antarane piranti."
+          ],
+          [
+            "Apa wong liyane uga butuh aplikasi iki?",
+            "Ora. Wong iku tandha tangan ing ponsel sampeyan lan nampa laporan awujud PDF, contone lewat email."
+          ],
+          [
+            "Apa FactNote bisa dakenggo kanggo gaweyan?",
+            "Bisa, contone kanggo nyewakake omah, ngurus bangunan utawa nyewakake kendaraan. Yen dienggo kanggo gaweyan, sampeyan uga kudu netepi kuwajiban miturut hukum pangreksan data."
+          ],
+          [
+            "Apa butuh internet?",
+            "Ora. Nyathet, tandha tangan lan nggawe laporan lumaku tanpa internet. Sambungan dibutuhake kanggo ngirim lan kanggo tuku versi lengkap."
+          ],
+          [
+            "FactNote ana ing basa apa wae?",
+            "Ana ing 98 basa, padha karo situs web iki. Basa PDF dipilih kapisah saka basa aplikasi."
+          ]
+        ]
+      ],
+      [
+        "Nyoba gratis lan versi lengkap",
+        [
+          [
+            "Pira regane FactNote?",
+            "Siji kasus lengkap gratis, wiwit nggawe nganti PDF sing wis ditandhatangani. Sadurunge laporan kapisan rampung, sampeyan bisa mbuwang draf lan miwiti maneh. Kanggo kasus sabanjure, sampeyan tuku versi lengkap sepisan. Iki dudu langganan. Toko nuduhake regane sadurunge sampeyan tuku. Laporan sing wis rampung mesthi bisa dideleng, dikoreksi lan dibagekake tanpa tuku. Ing Jerman regane 9,99 € sepisan. Ing negara lan dhuwit liya, regane bisa beda. Sing lumaku rega sing dituduhake toko sadurunge tuku."
+          ],
+          [
+            "Apa pambalikan butuh versi lengkap?",
+            "Ya. Pambalikan utawa pamriksan lanjutan iku kasus anyar kanthi laporan dhewe. Tanpa versi lengkap, kasus kapisan tetep bisa dideleng, dikoreksi lan dibagekake."
+          ],
+          [
+            "Apa bisa nyoba pambalikan dhisik?",
+            "Bisa, nganggo “Conto: pambalikan” ing kaca wiwitan sing isih kosong utawa ing “Setelan”. Kendaraane karangan. Ora ana sing disimpen, lan kasus gratis sampeyan tetep ana."
+          ],
+          [
+            "Apa tumbasan uga lumaku ing ponsel anyar?",
+            "Ya, nganggo akun Apple utawa Google sing padha. Tumbasan ora bisa dipindhah saka Apple menyang Google utawa suwalike. Kasus dipindhah menyang ponsel anyar nganggo cadangan. Yen versi lengkap ora ana ing kana, tutul “Balekna tumbasan”."
+          ],
+          [
+            "Apa dhuwitku bisa bali?",
+            "Mangga hubungi toko papan sampeyan tuku. Yen ing kana ora kasil, tulisa marang kita. Sawise dhuwit dibalekake, versi lengkap bisa dikunci maneh, nanging kasus sing wis ana tetep bisa dienggo. Hak sampeyan nalika tuku ana ing katentuan panggunaan."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Bab pitulungan",
+      "kauf": "Tuku",
+      "sicherung": "Cadangan",
+      "kontakt": "Kontak"
+    }
+  },
+  "ort": "jv_ID",
+  "zumInhalt": "Langsung menyang isi",
+  "sprache": "Basa",
+  "menue": "Kaca",
+  "nav": {
+    "start": "Ngarep",
+    "support": "Pitulungan",
+    "datenschutz": "Privasi",
+    "impressum": "Katrangan hukum",
+    "nutzung": "Katentuan"
+  },
+  "datenschutz": {
+    "titel": "Kabijakan privasi FactNote",
+    "beschreibung": "Kabijakan privasi kanggo aplikasi FactNote lan situs web iki.",
+    "h1": "Kabijakan privasi",
+    "lead": "Lumaku kanggo aplikasi FactNote lan kanggo situs web iki."
+  },
+  "impressum": {
+    "titel": "Katrangan hukum FactNote",
+    "beschreibung": "Katrangan hukum aplikasi FactNote lan situs web iki.",
+    "h1": "Katrangan hukum",
+    "lead": "Lumaku kanggo aplikasi FactNote lan kanggo situs web iki."
+  },
+  "webDatenschutz": {
+    "titel": "Situs web iki",
+    "absaetze": [
+      "Situs web iki ana ing GitHub Pages, layanan saka GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Yen sampeyan mbukak kaca, GitHub ngolah data sing dibutuhake kanthi teknis ing cathetan servere, contone alamat IP, wektu, kaca sing dibukak, browser lan sistem operasi.",
+      "Iki dibutuhake supaya situs web bisa dibukak lan aman. Dhasar hukume kapentingan kita sing sah ing bab iku (pasal 6 ayat 1 huruf f GDPR). Kita ora bisa nemtokake akehe cathetan iki lan sepira suwene disimpen. Data bisa dikirim menyang Amerika Serikat. Katrangan liyane ana ing kabijakan privasi GitHub (docs.github.com/site-policy). GitHub disertifikasi miturut EU-US Data Privacy Framework, lan kanggo iku ana kaputusan kecukupan saka Komisi Eropa (pasal 45 GDPR).",
+      "Situs web iki ora nyelehake cookie, ora ngukur kunjungan lan ora njupuk huruf, gambar utawa skrip saka panyedhiya liya. Lagi yen sampeyan nutul tautan metu, sing lumaku aturan kaca kasebut."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Tautan",
+    "absaetze": [
+      "Situs web iki ngemot tautan menyang kacane panyedhiya liya. Sing tanggung jawab kanggo isine yaiku panyedhiya kasebut. Nalika tautan dipasang, ora katon ana pelanggaran hukum. Yen kita ngerti ana, tautane kita busak."
+    ]
+  },
+  "fehlt": {
+    "titel": "Kaca ora ketemu",
+    "text": "Kaca iki ora ana utawa wis ora ana maneh.",
+    "link": "Menyang kaca wiwitan"
+  },
+  "storeApple": "Undhuh FactNote ing App Store",
+  "storeGoogle": "Undhuh FactNote ing Google Play",
+  "nutzung": {
+    "titel": "FactNote: Katentuan panggunaan",
+    "beschreibung": "FactNote: Katentuan panggunaan.",
+    "h1": "Katentuan panggunaan",
+    "lead": "Iki lumaku kanggo aplikasi FactNote."
+  }
+}

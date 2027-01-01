@@ -1,0 +1,281 @@
+{
+  "name": "Yorùbá",
+  "untertitel": "Ìfilélọ́wọ́ àti ìbàjẹ́ ní PDF",
+  "start": {
+    "titel": "FactNote: ìfilélọ́wọ́ àti ìbàjẹ́ pẹ̀lú fọ́tò",
+    "beschreibung": "Kọ ipò ilé, ọkọ̀ tàbí ìbàjẹ́ sílẹ̀ ní kókó kọ̀ọ̀kan pẹ̀lú fọ́tò, buwọ́ lù ú lórí fóònù kí o sì pín in bíi PDF. Kò sí àkáǹtì, orí ẹ̀rọ rẹ ni ìwífún máa wà.",
+    "h1": "Kọ bí ó ṣe rí nígbà ìfilélọ́wọ́ sílẹ̀",
+    "lead": "Rìn yí ilé tàbí ọkọ̀ náà ká pẹ̀lú fóònù rẹ, ya fọ́tò ohun tó yẹ ní àkíyèsí kí o sì jẹ́ kí gbogbo ènìyàn buwọ́ lù ú. Ní ìparí o máa ní ìròyìn PDF tó ti parí.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Kókó “Ilẹ̀” nínú áàpù, tí a sàmì sí pé ó ní ìṣòro, pẹ̀lú ohun kan tí a rí àti fọ́tò méjì",
+      "seite": "Ojú ìwé ìròyìn PDF pẹ̀lú àwọn fọ́tò kan náà",
+      "unterschrift": "Ìbuwọ́lù pẹ̀lú ìka nínú áàpù",
+      "bericht": "Ìròyìn tó ti parí nínú áàpù",
+      "vergleich": "Ìdápadà nínú áàpù: ìsán àtijọ́, lónìí a kọ ọ́ sílẹ̀ pé kò yí padà",
+      "raum": "Àwọn kókó ilé ìdáná nínú áàpù, a sàmì sí ilẹ̀ pé ó ní ìṣòro"
+    },
+    "bilderHinweis": "Àwòrán láti inú áàpù. Àròsọ ni gbogbo orúkọ, ibi àti fọ́tò.",
+    "wegTitel": "Láti ìrìnkáàkiri dé ìròyìn",
+    "weg": [
+      [
+        "Ya fọ́tò",
+        "A ti ṣètò apá, kókó àyẹ̀wò, mítà àti kọ́kọ́rọ́ sílẹ̀. O máa tẹ ohun tó dára, o sì máa ya fọ́tò ohun tó yẹ ní àkíyèsí."
+      ],
+      [
+        "Buwọ́ lù ú",
+        "Gbogbo ènìyàn máa rí ìròyìn náà kí wọ́n tó fi ìka buwọ́ lù ú. Lẹ́yìn náà ẹ̀yà yìí kì í yí padà mọ́."
+      ],
+      [
+        "Fi ránṣẹ́",
+        "Pín PDF nípasẹ̀ ímeèlì tàbí ìfiránṣẹ́. Àtúnṣe máa di ẹ̀yà tuntun, ti àtijọ́ sì máa wà síbẹ̀. Bí fáìlì náà bá tóbi jù fún áàpù ímeèlì rẹ, pín ẹ̀yà kékeré tó ní fọ́tò kéékèèké."
+      ]
+    ],
+    "vorlagenTitel": "Àwòṣe mẹ́ta, tó ti wà ní sẹpẹ́ láti ìbẹ̀rẹ̀",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Ilé",
+        "Yàrá sí yàrá, pẹ̀lú iye mítà àti kọ́kọ́rọ́. Fún kíkó wọlé, kíkó jáde àti ìṣàkóso ilé."
+      ],
+      [
+        "fahrzeug",
+        "Ọkọ̀",
+        "Ìta, inú, kìlómítà, epo tàbí bátìrì àti ohun èlò àfikún. Fún yíyáni, títà àti ọkọ̀ ilé-iṣẹ́."
+      ],
+      [
+        "schaden",
+        "Ìbàjẹ́",
+        "Kí ni a rí, ta ló sọ ọ́ àti kí ni a ṣe? Ìtẹ̀sínú kọ̀ọ̀kan ní àkókò àti fọ́tò tirẹ̀."
+      ]
+    ],
+    "vergleichTitel": "Nígbà ìdápadà o máa rí ìgbà náà àti ìsinsìnyí",
+    "vergleichText": "Bẹ̀rẹ̀ ìdápadà láti inú ìfilélọ́wọ́ ìṣáájú. Ní kókó kọ̀ọ̀kan, FactNote máa fi ohun tí a kọ nígbà náà àti àwọn fọ́tò hàn ọ́. O máa kọ ohun tí kò yí padà àti ohun tó yí padà, ìròyìn náà sì máa fi méjèèjì sí ẹ̀gbẹ́ ara wọn. Lẹ́gbẹ̀ẹ́ fọ́tò àtijọ́ o lè ya tuntun lójú ẹsẹ̀ láti ibi kan náà.",
+    "kannTitel": "Ohun mìíràn tí o máa gbà",
+    "kann": [
+      [
+        "Àyọkà fún àtúnṣe",
+        "Kókó àti fọ́tò tí ilé àtúnṣe nílò nìkan ni wọ́n máa gbà, láìsí ìbuwọ́lù."
+      ],
+      [
+        "Iṣẹ́ ṣíṣe àti déètì",
+        "Ṣẹ̀dá iṣẹ́ ṣíṣe pẹ̀lú ẹni ìkànsí àti ọjọ́ gbèdéke kí o sì yẹ ohun tí a ṣe wò lẹ́yìn náà. Bí o bá fẹ́, fóònù rẹ máa rán ọ létí. Fún ohun kọ̀ọ̀kan o máa rí gbogbo ọ̀ràn àti ohun tó kù."
+      ],
+      [
+        "Àwọn àwòṣe mi",
+        "Fi apá àti kókó àyẹ̀wò tí o ń lò lóòrèkóòrè pamọ́ bí àwòṣe fún ọ̀ràn tó kàn."
+      ],
+      [
+        "Ẹ̀dà ìpamọ́ àti títì",
+        "Tọ́jú ọ̀ràn rẹ sínú fáìlì tí a fi ọ̀rọ̀ aṣínà rẹ pa mọ́, kí o sì fi ojú, ìtẹ̀ka tàbí kóòdù ẹ̀rọ ti áàpù pa."
+      ],
+      [
+        "Èdè 98",
+        "Áàpù àti ìròyìn lè wà ní èdè ọ̀tọ̀ọ̀tọ̀. Nípa bẹ́ẹ̀ ẹni kejì máa gba ìròyìn tó lè kà."
+      ],
+      [
+        "Èdè tí kò gbè sẹ́yìn ẹnikẹ́ni",
+        "FactNote ń kọ ohun tí a rí àti ẹni tó sọ ọ́ sílẹ̀. Áàpù náà kì í ṣe ìdíwọ̀n ohun tó fà á, ẹ̀bi tàbí ojúṣe."
+      ]
+    ],
+    "datenTitel": "Orí ẹ̀rọ rẹ ni àwọn ọ̀ràn rẹ máa wà",
+    "datenText": "Kò sí àkáǹtì, kò sí sáfà tiwa, kò sí ìpolówó, kò sí ìtọpa. A kò lè rí ohun tí o tẹ̀. Ohun tí o bá pín tàbí ṣe ẹ̀dà ìpamọ́ rẹ̀ fúnra rẹ nìkan ni áàpù náà ń gbé jáde.",
+    "datenLink": "Ka ìlànà ìpamọ́ ìwífún",
+    "gruenderTitel": "Ẹni tó wà lẹ́yìn rẹ̀",
+    "mehr": "Ìbéèrè tó wọ́pọ̀ àti ìkànsí",
+    "preisZeile": "Ọ̀ràn àkọ́kọ́ jẹ́ ọ̀fẹ́. Ẹ̀yà kíkún 9,99 € lẹ́ẹ̀kan, kò sí owó oṣooṣù.",
+    "preis": {
+      "titel": "Kọ́kọ́ dán an wò, lẹ́yìn náà rà á lẹ́ẹ̀kan",
+      "karten": [
+        [
+          "Ọ̀ràn àkọ́kọ́",
+          "ọ̀fẹ́",
+          [
+            "Láti àlàyé dé PDF tí a buwọ́ lù",
+            "Pẹ̀lú fọ́tò, iṣẹ́ ṣíṣe àti àtúnṣe",
+            "Ìròyìn tó ti parí máa wà ní ṣíṣí fún ọ nígbà gbogbo",
+            "A máa kà á nìkan nígbà tí ìròyìn àkọ́kọ́ bá ti parí"
+          ]
+        ],
+        [
+          "Ẹ̀yà kíkún",
+          "9,99 € lẹ́ẹ̀kan",
+          [
+            "Iyekíye ọ̀ràn",
+            "Ìdápadà àti àyẹ̀wò àtẹ̀lé",
+            "Kò sí owó oṣooṣù"
+          ]
+        ]
+      ],
+      "hinweis": "Ní orílẹ̀-èdè àti owó mìíràn iye owó lè yàtọ̀. Iye owó tí ilé ìtajà fi hàn ọ́ kí o tó rà á ló ń ṣiṣẹ́."
+    },
+    "preisOrt": "Ní orílẹ̀-èdè mìíràn iye owó tí ilé ìtajà rẹ fi hàn ló ń ṣiṣẹ́."
+  },
+  "support": {
+    "titel": "Ìrànlọ́wọ́ fún FactNote",
+    "beschreibung": "Ìrànlọ́wọ́ fún FactNote: ìbéèrè tó wọ́pọ̀ àti ìkànsí.",
+    "h1": "Ìrànlọ́wọ́",
+    "lead": "Níbí ni o ti máa rí ìdáhùn sí ìbéèrè tó wọ́pọ̀. Bí tìrẹ kò bá sí níbẹ̀, kọ̀wé sí wa.",
+    "rolle": "Olùdásílẹ̀ · Sanus Consult",
+    "motivation": "Mo fẹ́ mú ìfilélọ́wọ́ rọrùn: kí a jọ wo ipò náà, kí a fi fọ́tò kọ ọ́ sílẹ̀, kí a buwọ́ lù ú lójú ẹsẹ̀ kí a sì fi í fúnni bíi PDF. Nípa bẹ́ẹ̀ ẹgbẹ́ méjèèjì lè yẹ bí ó ṣe rí wò lẹ́yìn náà. Òdodo láti ìbẹ̀rẹ̀.",
+    "email": "Ímeèlì",
+    "telefon": "Fóònù",
+    "land": "Jẹ́mánì",
+    "hinweis": "Bí àṣìṣe bá wà, àwòṣe ẹ̀rọ, ẹ̀yà ètò ìṣiṣẹ́ àti àpèjúwe kúkúrú nípa ìgbà tó ń ṣẹlẹ̀ máa ràn wá lọ́wọ́. Jọ̀wọ́ má ṣe fi ìròyìn tàbí fọ́tò láti inú àwọn ọ̀ràn rẹ ránṣẹ́ sí wa.",
+    "faqTitel": "Ìbéèrè tó wọ́pọ̀",
+    "faq": [
+      [
+        "Ìròyìn àti ìbuwọ́lù",
+        [
+          [
+            "Ṣé mo ṣì lè yí ìròyìn tí a ti buwọ́ lù padà?",
+            "Ẹ̀yà tí a buwọ́ lù máa wà bí ó ṣe wà. Tẹ “Ṣàtúnṣe” láti ṣẹ̀dá ẹ̀yà tuntun, tí gbogbo ènìyàn máa tún buwọ́ lù. O ṣì lè ṣí ẹ̀yà ìṣáájú."
+          ],
+          [
+            "Bí ẹnì kan kò bá fẹ́ buwọ́ lù ú ńkọ́?",
+            "O lè parí ìròyìn náà síbẹ̀. Áàpù náà máa kọ́kọ́ fi ẹni tí ìbuwọ́lù rẹ̀ kù hàn ọ́."
+          ],
+          [
+            "Ṣé a lè ka ìròyìn náà sí ẹ̀rí?",
+            "A kò lè ṣèlérí ìyẹn. FactNote ń kọ àlàyé àti fọ́tò sílẹ̀, kò sì lè rọ́pò ìmọ̀ràn òfin tàbí ìròyìn ògbógi. Ìbuwọ́lù lórí ojú fóònù kì í ṣe ìbuwọ́lù ẹ̀rọ ayélujára tó ní ìjẹ́rìísí pípé."
+          ],
+          [
+            "Ìròyìn náà tóbi jù fún áàpù ímeèlì mi. Kí ni mo lè ṣe?",
+            "Ṣí ìròyìn tó ti parí kí o sì yan “Kékeré”. Áàpù náà máa dín àwọn fọ́tò kù, ọ̀rọ̀ àti ìbuwọ́lù máa wà bó ṣe wà. Ẹ̀yà tí a fi pamọ́ ní dídára kíkún kì í yí padà. Àṣàyàn náà máa hàn fún ìròyìn ńlá."
+          ]
+        ]
+      ],
+      [
+        "Ìwífún",
+        [
+          [
+            "Níbo ni a ń tọ́jú àwọn ọ̀ràn mi sí?",
+            "Orí ẹ̀rọ rẹ. Kò sí àkáǹtì àti sáfà tiwa. Lórí iPhone, ẹ̀dà ìpamọ́ iCloud ẹ̀rọ rẹ lè ní ìwífún áàpù náà nínú."
+          ],
+          [
+            "Kí ló máa ṣẹlẹ̀ bí fóònù mi bá sọnù?",
+            "Pẹ̀lú ẹ̀dà ìpamọ́, o lè gbé àwọn ọ̀ràn rẹ lọ sí ẹ̀rọ tuntun. Máa ṣe é déédéé lábẹ́ “Ètò” kí o sì tọ́jú fáìlì náà sí ibòmíràn yàtọ̀ sí fóònù rẹ, bí àpẹẹrẹ lórí kọ̀ǹpútà. Láìsí ẹ̀dà ìpamọ́, àwọn ọ̀ràn rẹ lè sọnù."
+          ],
+          [
+            "Bí mo bá gbàgbé ọ̀rọ̀ aṣínà ẹ̀dà ìpamọ́ ńkọ́?",
+            "Nígbà náà a kò ní lè ṣí fáìlì náà mọ́. Áàpù náà kì í tọ́jú ọ̀rọ̀ aṣínà náà, àwa náà kò sì lè tún un ṣètò. Bí àwọn ọ̀ràn rẹ bá ṣì wà lórí fóònù, ṣe ẹ̀dà ìpamọ́ tuntun."
+          ],
+          [
+            "Kí ni títì áàpù ń dáàbò bò?",
+            "Kì í jẹ́ kí àwọn ẹlòmíràn ṣí FactNote, bí fóònù rẹ bá tiẹ̀ wà ní ṣíṣí. Kì í fi kóòdù pa ìwífún rẹ mọ́. Nítorí náà, fi kóòdù dáàbò bo fóònù rẹ pẹ̀lú."
+          ],
+          [
+            "Ṣé àwọn fọ́tò náà ní ibi tí a ti yà wọ́n nínú?",
+            "Kì í ṣe nínú ohun tí o pín. Ìròyìn, àyọkà àti àṣàyàn fọ́tò ní ẹ̀dà tí a tún yà láìsí i. Ojúlówó tó wà lórí ẹ̀rọ rẹ lè ní i nínú."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Orí àwọn ẹ̀rọ wo ni FactNote ti ń ṣiṣẹ́?",
+            "Lórí iPhone àti iPad tó ní iOS 16 tàbí tó tuntun jù àti lórí ẹ̀rọ Android tó ní Android 8 tàbí tó tuntun jù. A kì í mú àwọn ọ̀ràn rẹ bára mu fúnra rẹ̀ láàárín àwọn ẹ̀rọ."
+          ],
+          [
+            "Ṣé ẹni kejì náà nílò áàpù náà?",
+            "Rárá. Orí fóònù rẹ ni ó ti máa buwọ́ lù ú, ó sì máa gba ìròyìn náà bíi PDF, bí àpẹẹrẹ nípasẹ̀ ímeèlì."
+          ],
+          [
+            "Ṣé mo lè lo FactNote fún iṣẹ́?",
+            "Bẹ́ẹ̀ ni, bí àpẹẹrẹ fún yíyáni ní ilé, ìṣàkóso ilé tàbí yíyáni ní ọkọ̀. Bí o bá ń lò ó fún iṣẹ́, o gbọ́dọ̀ tún ṣe ojúṣe rẹ lábẹ́ òfin ààbò ìwífún."
+          ],
+          [
+            "Ṣé mo nílò íńtánẹ́ẹ̀tì?",
+            "Rárá. Kíkọ sílẹ̀, ìbuwọ́lù àti ṣíṣẹ̀dá ìròyìn ń ṣiṣẹ́ láìsí íńtánẹ́ẹ̀tì. O nílò ìsopọ̀ láti fi í ránṣẹ́ àti láti ra ẹ̀yà kíkún."
+          ],
+          [
+            "Èdè wo ni FactNote wà?",
+            "Ní èdè 98, àwọn kan náà tó wà lórí ojú òpó wẹ́ẹ̀bù yìí. O máa yan èdè PDF lọ́tọ̀ sí èdè áàpù."
+          ]
+        ]
+      ],
+      [
+        "Ìdánwò ọ̀fẹ́ àti ẹ̀yà kíkún",
+        [
+          [
+            "Èló ni FactNote?",
+            "Odidi ọ̀ràn kan jẹ́ ọ̀fẹ́, láti ṣíṣẹ̀dá rẹ̀ títí dé PDF tí a buwọ́ lù. Títí ìròyìn àkọ́kọ́ fi máa parí, o lè ju àkọpamọ́ náà nù kí o sì tún bẹ̀rẹ̀. Fún ọ̀ràn mìíràn, ẹ̀ẹ̀kan ni o máa ra ẹ̀yà kíkún. Kì í ṣe owó oṣooṣù. Ilé ìtajà máa fi iye owó hàn ọ́ kí o tó rà á. O lè wo, ṣàtúnṣe àti pín àwọn ìròyìn tó ti parí nígbàkigbà láìra nǹkan kan. Ní Jẹ́mánì ó jẹ́ 9,99 € lẹ́ẹ̀kan. Ní orílẹ̀-èdè àti owó mìíràn iye owó lè yàtọ̀. Iye owó tí ilé ìtajà fi hàn ọ́ kí o tó rà á ló ń ṣiṣẹ́."
+          ],
+          [
+            "Ṣé mo nílò ẹ̀yà kíkún fún ìdápadà?",
+            "Bẹ́ẹ̀ ni. Ìdápadà tàbí àyẹ̀wò àtẹ̀lé jẹ́ ọ̀ràn tuntun tó ní ìròyìn tirẹ̀. Láìsí ẹ̀yà kíkún, o ṣì lè wo, ṣàtúnṣe àti pín ọ̀ràn rẹ àkọ́kọ́."
+          ],
+          [
+            "Ṣé mo lè kọ́kọ́ dán ìdápadà wò?",
+            "Bẹ́ẹ̀ ni, pẹ̀lú “Àpẹẹrẹ: ìdápadà” lórí ojú ìwé ìbẹ̀rẹ̀ tó ṣófo tàbí lábẹ́ “Ètò”. Àròsọ ni ọkọ̀ náà. A kì í fi nǹkan kan pamọ́, ọ̀ràn ọ̀fẹ́ rẹ sì ṣì wà."
+          ],
+          [
+            "Ṣé rírà náà ń ṣiṣẹ́ lórí fóònù tuntun pẹ̀lú?",
+            "Bẹ́ẹ̀ ni, pẹ̀lú àkáǹtì Apple tàbí Google kan náà. A kò lè gbé e láti Apple lọ sí Google tàbí ní ìdàkejì. Ẹ̀dà ìpamọ́ ni o máa fi gbé àwọn ọ̀ràn rẹ lọ sí fóònù tuntun. Bí ẹ̀yà kíkún bá kù níbẹ̀, tẹ “Dá ohun tí o rà padà”."
+          ],
+          [
+            "Ṣé mo lè gba owó mi padà?",
+            "Jọ̀wọ́ kàn sí ilé ìtajà tí o ti rà á. Bí o kò bá rí ojútùú níbẹ̀, kọ̀wé sí wa. Lẹ́yìn ìdápadà owó, a lè tún ti ẹ̀yà kíkún pa, ṣùgbọ́n àwọn ọ̀ràn rẹ tó wà máa ṣì ṣeé lò. Àwọn ẹ̀tọ́ rẹ nígbà rírà wà nínú àdéhùn ìlò."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Àkòrí ìrànlọ́wọ́",
+      "kauf": "Rírà",
+      "sicherung": "Ẹ̀dà ìpamọ́",
+      "kontakt": "Ìkànsí"
+    }
+  },
+  "ort": "yo_NG",
+  "zumInhalt": "Fò lọ sí àkóónú",
+  "sprache": "Èdè",
+  "menue": "Àwọn ojú ìwé",
+  "nav": {
+    "start": "Ìbẹ̀rẹ̀",
+    "support": "Ìrànlọ́wọ́",
+    "datenschutz": "Ìpamọ́ ìwífún",
+    "impressum": "Ìwífún olùtẹ̀jáde",
+    "nutzung": "Àdéhùn"
+  },
+  "datenschutz": {
+    "titel": "Ìlànà ìpamọ́ ìwífún FactNote",
+    "beschreibung": "Ìlànà ìpamọ́ ìwífún fún áàpù FactNote àti ojú òpó wẹ́ẹ̀bù yìí.",
+    "h1": "Ìlànà ìpamọ́ ìwífún",
+    "lead": "Ó kan áàpù FactNote àti ojú òpó wẹ́ẹ̀bù yìí."
+  },
+  "impressum": {
+    "titel": "Ìsọfúnni òfin FactNote",
+    "beschreibung": "Ìsọfúnni òfin fún áàpù FactNote àti ojú òpó wẹ́ẹ̀bù yìí.",
+    "h1": "Ìwífún olùtẹ̀jáde",
+    "lead": "Ó kan áàpù FactNote àti ojú òpó wẹ́ẹ̀bù yìí."
+  },
+  "webDatenschutz": {
+    "titel": "Ojú òpó wẹ́ẹ̀bù yìí",
+    "absaetze": [
+      "Orí GitHub Pages ni ojú òpó wẹ́ẹ̀bù yìí wà, iṣẹ́ GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Nígbà tí o bá ṣí ojú ìwé kan, GitHub máa lo ìwífún tí ìmọ̀ ẹ̀rọ nílò nínú àkọsílẹ̀ rẹ̀, pẹ̀lú àdírẹ́sì IP rẹ, àkókò, ojú ìwé tí a ṣí, aṣàwákiri àti ètò ìṣiṣẹ́.",
+      "Èyí pọn dandan kí ojú òpó wẹ́ẹ̀bù náà lè wà ní àrọ́wọ́tó kó sì ní ààbò. Ìpìlẹ̀ òfin rẹ̀ ni ìfẹ́ tó bófin mu tí a ní sí èyí (Art. 6 (1) (f) GDPR). A kò ní agbára lórí ìwọ̀n tàbí bí àkọsílẹ̀ yìí ṣe ń pẹ́ tó. Ó ṣeé ṣe kí a gbé ìwífún lọ sí USA. Àlàyé síwájú sí i wà nínú ìlànà ìpamọ́ GitHub (docs.github.com/site-policy). GitHub ní ìwé ẹ̀rí lábẹ́ EU-US Data Privacy Framework, tí Àjọ Ìgbìmọ̀ Yúróòpù ti ṣe ìpinnu pé ààbò rẹ̀ tó (Art. 45 GDPR).",
+      "Ojú òpó wẹ́ẹ̀bù náà kì í fi kúkì sílẹ̀, kì í ka ìbẹ̀wò, kì í sì í gba irú lẹ́tà, àwòrán tàbí kóòdù láti ọ̀dọ̀ olùpèsè mìíràn. Nígbà tí o bá tẹ ìsopọ̀ sí ojú ìwé ìta nìkan ni ìlànà ojú ìwé náà máa ń ṣiṣẹ́."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Àwọn ìsopọ̀",
+    "absaetze": [
+      "Ojú òpó wẹ́ẹ̀bù yìí ní ìsopọ̀ sí ojú ìwé àwọn olùpèsè mìíràn. Àwọn olùpèsè náà ló ń dáhùn fún àkóónú wọn. Nígbà tí a fi ìsopọ̀ náà sí i, a kò rí ìrúfin kankan. Bí a bá gbọ́ nípa ọ̀kan, a máa yọ ìsopọ̀ náà kúrò."
+    ]
+  },
+  "fehlt": {
+    "titel": "A kò rí ojú ìwé náà",
+    "text": "Ojú ìwé yìí kò sí tàbí kò sí mọ́.",
+    "link": "Lọ sí ojú ìwé ìbẹ̀rẹ̀"
+  },
+  "storeApple": "Gba FactNote sílẹ̀ ní App Store",
+  "storeGoogle": "Gba FactNote sílẹ̀ ní Google Play",
+  "nutzung": {
+    "titel": "FactNote: Àdéhùn ìlò",
+    "beschreibung": "FactNote: Àdéhùn ìlò.",
+    "h1": "Àdéhùn ìlò",
+    "lead": "Ó kan áàpù FactNote."
+  }
+}

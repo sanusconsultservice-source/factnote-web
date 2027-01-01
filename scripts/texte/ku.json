@@ -1,0 +1,281 @@
+{
+  "name": "Kurdî (Kurmancî)",
+  "untertitel": "Radestkirin û zirar wekî PDF",
+  "start": {
+    "titel": "FactNote: radestkirin û ziraran bi wêneyan",
+    "beschreibung": "Xanî, wesayît an zirarê xal bi xal bi wêneyan tomar bike, li ser telefonê îmze bike û wek PDF parve bike. Bê hesab, dane li ser amûra te dimînin.",
+    "h1": "Rewşa di dema radestkirinê de bi belge bike",
+    "lead": "Bi telefonê li xanî bigere an li dora wesayîtê bizivire, wêneyê tiştê ku tu dibînî bikişîne û bide hemûyan îmzekirin. Di dawiyê de raporeke PDF a amade ya te heye.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Xala “Erd” di sepanê de, wek balkêş nîşankirî, bi tespîtekê û du wêneyan",
+      "seite": "Rûpela rapora PDF bi van heman wêneyan",
+      "unterschrift": "Îmzekirin bi tiliyê di sepanê de",
+      "bericht": "Rapora qedandî di sepanê de",
+      "vergleich": "Vegerandin di sepanê de: rewşa berê, îro wek neguherî tomarkirî",
+      "raum": "Xalek ji metbexê di sepanê de, erd wek balkêş nîşankirî"
+    },
+    "bilderHinweis": "Wêne ji sepanê. Hemû nav, cih û wêne çêkirî ne.",
+    "wegTitel": "Ji gerê heta raporê",
+    "weg": [
+      [
+        "Wêne bikişîne",
+        "Qad, xal, jimêrk û mifte ji berê ve amade ne. Li tiştê baş bixe û wêneyê tiştê ku tu dibînî bikişîne."
+      ],
+      [
+        "Îmze bike",
+        "Her kes raporê dibîne berî ku ew bi tiliyê îmze bike. Piştre ev guherto êdî nayê guhertin."
+      ],
+      [
+        "Bişîne",
+        "PDF bi e-nameyê an peyamê parve bike. Sererastkirin dibe guhertoyeke nû, ya berê dimîne. Heke pel ji bo bernameya te ya e-nameyê pir mezin be, guhertoya kompakt bi wêneyên piçûktir parve bike."
+      ]
+    ],
+    "vorlagenTitel": "Sê şablon, tavilê amade",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Xanî",
+        "Ode bi ode, bi nirxên jimêrkan û mifteyan. Ji bo ketina xanî, derketin û rêveberiya xaniyan."
+      ],
+      [
+        "fahrzeug",
+        "Wesayît",
+        "Derve, hundir, kîlometre, sotemenî an batarya û alav. Ji bo kirê, firotin û wesayîtên şîrketê."
+      ],
+      [
+        "schaden",
+        "Zirar",
+        "Çi tê dîtin, kî çi gotiye û çi hatiye kirin? Her nivîs dem û wêneyên xwe hene."
+      ]
+    ],
+    "vergleichTitel": "Di vegerandinê de tu berê û paşê dibînî",
+    "vergleichText": "Vegerandinê ji radestkirina berê dest pê bike. FactNote ji bo her xalê nîşan dide ku wê demê çi hatibû tomarkirin û bi kîjan wêneyan. Tomar bike ku çi maye û çi guheriye, û rapor herduyan li kêleka hev nîşan dide. Li kêleka wêneyê kevn tu dikarî rasterast wêneyê nû ji heman cihî bikişînî.",
+    "kannTitel": "Çi din tê de heye",
+    "kann": [
+      [
+        "Jêgirtin ji bo tamîrê",
+        "Kargeha tamîrê tenê xal û wêneyên ku hewce dike werdigire, bê îmze."
+      ],
+      [
+        "Peywir û dîrok",
+        "Peywiran bi kesê têkiliyê û mohletê çêke, û encamê paşê kontrol bike. Heke tu bixwazî, telefona te tîne bîra te. Ji bo her tiştî tu hemû dosye û yên hîn vekirî dibînî."
+      ],
+      [
+        "Şablonên min",
+        "Qad û xalên ku tu gelek caran bi kar tînî wek şablon ji bo dosyeya din tomar bike."
+      ],
+      [
+        "Kopiya yedek û kilît",
+        "Dosyeyan di pelekî de yedek bike ku bi şîfreya te parastî ye, û sepanê bi rû, şopa tiliyê an koda amûrê kilît bike."
+      ],
+      [
+        "98 ziman",
+        "Sepan û rapor dikarin bi zimanên cuda bin. Bi vî awayî aliyê din raporekê werdigire ku dikare bixwîne."
+      ],
+      [
+        "Gotinên zelal",
+        "FactNote tomar dike ku çi tê dîtin û her kesî çi gotiye. Sepan sedem, sûc an berpirsiyariyê nanirxîne."
+      ]
+    ],
+    "datenTitel": "Dosyeyên te li ser amûra te dimînin",
+    "datenText": "Hesab tune, servera me tune, reklam tune, şopandin tune. Em nikarin nivîsên te bibînin. Sepan tenê tiştê ku tu parve an yedek dikî dişîne.",
+    "datenLink": "Siyaseta nepeniyê bixwîne",
+    "gruenderTitel": "Kî li pişt e",
+    "mehr": "Pirsên pir caran û têkilî",
+    "preisZeile": "Dosyeya pêşîn belaş e. Guhertoya tam 9,99 € carekê, bê abonetî.",
+    "preis": {
+      "titel": "Pêşî biceribîne, paşê carekê bikire",
+      "karten": [
+        [
+          "Dosyeya pêşîn",
+          "belaş",
+          [
+            "Ji agahiyan heta PDF a îmzekirî",
+            "Bi wêne, peywir û sererastkirinan",
+            "Raporên qedandî her gav têne vekirin",
+            "Tenê piştî rapora pêşîn a qedandî tê hejmartin"
+          ]
+        ],
+        [
+          "Guhertoya tam",
+          "9,99 € carekê",
+          [
+            "Çiqas dosye ku tu bixwazî",
+            "Vegerandin û kontrolên paşê",
+            "Bê abonetî"
+          ]
+        ]
+      ],
+      "hinweis": "Li welat û diravên din biha dikare cuda be. Ew biha derbas dibe ku dikan berî kirînê nîşanî te dide."
+    },
+    "preisOrt": "Li welatên din ew biha derbas dibe ku di dikana te de ye."
+  },
+  "support": {
+    "titel": "Alîkarî ji bo FactNote",
+    "beschreibung": "Alîkarî ji bo FactNote: pirsên pir caran û têkilî.",
+    "h1": "Alîkarî",
+    "lead": "Li vir tu bersivên pirsên pir caran dibînî. Heke ya te tune be, ji me re binivîse.",
+    "rolle": "Damezrîner · Sanus Consult",
+    "motivation": "Min dixwest radestkirinê hêsan bikim: bi hev re li rewşê binêrin, bi wêneyan tomar bikin, tavilê îmze bikin û wek PDF bidin. Da ku her du alî paşê bikaribin bibînin ka rewş çawa bû. Ji destpêkê ve dadmend.",
+    "email": "E-name",
+    "telefon": "Telefon",
+    "land": "Almanya",
+    "hinweis": "Di rewşa xeletiyê de modela amûrê, guhertoya pergalê û vegotineke kurt a kengî ew çêdibe alîkariya me dikin. Ji kerema xwe rapor an wêneyên dosyeyên xwe ji me re neşîne.",
+    "faqTitel": "Pirsên pir caran",
+    "faq": [
+      [
+        "Rapor û îmze",
+        [
+          [
+            "Ez hê dikarim raporeke îmzekirî biguherînim?",
+            "Guhertoya îmzekirî wek xwe dimîne. Li “Rast bike” bitikîne da ku guhertoyeke nû çêkî, ku her kes dîsa îmze dike. Tu hê dikarî guhertoya berê vekî."
+          ],
+          [
+            "Eger kesek nexwaze îmze bike çi dibe?",
+            "Tu dîsa jî dikarî raporê temam bikî. Sepan pêşî nîşanî te dide ka îmzeya kê kêm e."
+          ],
+          [
+            "Rapor wek delîl tê hejmartin?",
+            "Em nikarin vê soz bidin. FactNote agahî û wêneyan tomar dike û şûna şêwirmendiya hiqûqî an rapora pisporan nagire. Îmzeya li ser ekranê ne îmzeyeke elektronîkî ya pejirandî ye."
+          ],
+          [
+            "Rapor ji bo bernameya min a e-nameyê pir mezin e. Ez çi bikim?",
+            "Rapora qedandî veke û “Kompakt” hilbijêre. Sepan wêneyan piçûk dike, nivîs û îmze wek xwe dimînin. Guhertoya orîjînal a tomarkirî nayê guhertin. Ev vebijark di raporên mezin de xuya dibe."
+          ]
+        ]
+      ],
+      [
+        "Dane",
+        [
+          [
+            "Dosyayên min li ku tên parastin?",
+            "Li ser amûra te. Hesab û servereke me tune. Li ser iPhone yedekkirina iCloud a amûra te dikare daneyên sepanê jî bigire."
+          ],
+          [
+            "Eger ez telefona xwe winda bikim çi dibe?",
+            "Bi kopiyeke yedek tu dikarî dosyayên xwe bibî ser amûreke nû. Di “Mîheng” de bi rêkûpêk yekê çêke û pelî li cihekî din ji telefona xwe biparêze, ji bo nimûne li ser kompîturekê. Bê kopiya yedek dibe ku dosyayên te winda bibin."
+          ],
+          [
+            "Eger ez şîfreya kopiya yedek ji bîr bikim çi dibe?",
+            "Wê demê pel êdî nayê vekirin. Sepan şîfreyê tomar nake û em jî nikarin wê nû bikin. Eger dosyayên te hê li ser telefonê bin, kopiyeke yedek a nû çêke."
+          ],
+          [
+            "Kilîta sepanê çi diparêze?",
+            "Ew nahêle yên din FactNote vekin, heke telefona te ne kilîtkirî be jî. Ew daneyên te şîfre nake. Ji ber vê yekê telefona xwe jî bi kodekê biparêze."
+          ],
+          [
+            "Cihê kişandinê di wêneyan de heye?",
+            "Di tiştê ku tu parve dikî de na. Rapor, jêgirtin û hilbijartina wêneyan kopiyên ji nû ve çêkirî yên bê wî digirin. Orîjînalê li ser amûra te dikare wî bigire."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "FactNote li ser kîjan amûran dixebite?",
+            "Li ser iPhone û iPadên bi iOS 16 an nûtir û li ser amûrên Android ên bi Android 8 an nûtir. Dosyayên te di navbera amûran de bi xweber nayên hevdemkirin."
+          ],
+          [
+            "Ji kesê din re jî sepan pêwîst e?",
+            "Na. Ew li ser telefona te îmze dike û raporê wek PDF distîne, ji bo nimûne bi e-nameyê."
+          ],
+          [
+            "Ez dikarim FactNote ji bo kar bi kar bînim?",
+            "Erê, ji bo nimûne ji bo kirêdanê, rêvebirina xaniyan an kirêkirina wesayîtan. Eger tu wê ji bo kar bi kar bînî, divê tu erkên xwe yên li gorî qanûna parastina daneyan jî bi cih bînî."
+          ],
+          [
+            "Ji min re înternet pêwîst e?",
+            "Na. Tomarkirin, îmzekirin û çêkirina raporê bê înternet dixebitin. Ji bo şandinê û kirîna guhertoya tam girêdan pêwîst e."
+          ],
+          [
+            "FactNote bi kîjan zimanan heye?",
+            "Bi 98 zimanan, wek vê malperê. Zimanê PDF tu ji zimanê sepanê cuda hildibijêrî."
+          ]
+        ]
+      ],
+      [
+        "Ceribandina belaş û guhertoya tam",
+        [
+          [
+            "FactNote bi çiqasî ye?",
+            "Dosyayeke tam belaş e, ji çêkirinê heta PDFa îmzekirî. Heta ku rapora yekem temam nebe, tu dikarî reşnivîsê bavêjî û ji nû ve dest pê bikî. Ji bo dosyayên din tu guhertoya tam carekê dikirî. Ew ne abonetî ye. Dikan berî kirînê biha nîşanî te dide. Tu her tim dikarî raporên temamkirî bê kirînê bibînî, rast bikî û parve bikî. 9,99 € carekê li Almanyayê. Li welat û diravên din biha dikare cuda be. Ew biha derbas dibe ku dikan berî kirînê nîşanî te dide."
+          ],
+          [
+            "Ji bo vegerandinê guhertoya tam pêwîst e?",
+            "Erê. Vegerandin an kontrola paşê dosyayeke nû ye bi rapora xwe. Bê guhertoya tam tu hê dikarî dosyaya xwe ya yekem bibînî, rast bikî û parve bikî."
+          ],
+          [
+            "Ma ez dikarim vegerandinê pêşî biceribînim?",
+            "Erê, bi “Nimûne: vegerandin” li ser rûpela destpêkê ya hîn vala an di “Mîheng” de. Wesayît çêkirî ye. Tiştek nayê tomarkirin, û dosyeya te ya belaş ji te re dimîne."
+          ],
+          [
+            "Kirîn li ser telefoneke nû jî derbasdar e?",
+            "Erê, bi heman hesabê Apple an Google. Ew ji Apple nayê veguhastin Google û berevajî. Dosyayên xwe tu bi kopiya yedek dibî ser telefona nû. Eger guhertoya tam li wir kêm be, li “Kirînê vegerîne” bitikîne."
+          ],
+          [
+            "Ez dikarim pereyê xwe paşve bistînim?",
+            "Ji kerema xwe bi dikana ku te lê kirî re têkilî dayne. Eger tu li wir bi pêş nekevî, ji me re binivîse. Piştî vegerandina pereyan dibe ku guhertoya tam dîsa were kilîtkirin, lê dosyayên te yên heyî dikarin hê bên bikaranîn. Mafên te yên dema kirînê di mercên bikaranînê de ne."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Mijarên alîkariyê",
+      "kauf": "Kirîn",
+      "sicherung": "Kopiya yedek",
+      "kontakt": "Têkilî"
+    }
+  },
+  "ort": "ku_TR",
+  "zumInhalt": "Biçe naverokê",
+  "sprache": "Ziman",
+  "menue": "Rûpel",
+  "nav": {
+    "start": "Destpêk",
+    "support": "Alîkarî",
+    "datenschutz": "Siyaseta nepeniyê",
+    "impressum": "Agahiyên weşanger",
+    "nutzung": "Merc"
+  },
+  "datenschutz": {
+    "titel": "Siyaseta nepeniyê ya FactNote",
+    "beschreibung": "Siyaseta nepeniyê ji bo sepana FactNote û vê malperê.",
+    "h1": "Siyaseta nepeniyê",
+    "lead": "Ji bo sepana FactNote û vê malperê derbas dibe."
+  },
+  "impressum": {
+    "titel": "Agahiyên weşanger ên FactNote",
+    "beschreibung": "Agahiyên weşanger ji bo sepana FactNote û vê malperê.",
+    "h1": "Agahiyên weşanger",
+    "lead": "Ji bo sepana FactNote û vê malperê derbas dibe."
+  },
+  "webDatenschutz": {
+    "titel": "Ev malper",
+    "absaetze": [
+      "Ev malper li ser GitHub Pages e, xizmeteke GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Dema tu rûpelekê vedikî, GitHub daneyên teknîkî yên pêwîst di tomarên serverê de dixebitîne, wek navnîşana te ya IP, dem, rûpela vekirî, gerok û pergala xebitandinê.",
+      "Ev pêwîst e da ku malper vebe û ewle bimîne. Bingeha qanûnî berjewendiya me ya rewa ya di vê de ye (xala 6 (1) (f) GDPR). Em ne li ser berfirehiya tomaran û ne jî li ser dema parastina wan biryar didin. Dane dikarin biçin DYA. Hûragahî di siyaseta nepeniyê ya GitHub de ne (docs.github.com/site-policy). GitHub li gorî EU-US Data Privacy Framework pejirandî ye, û ji bo vê biryareke guncawiyê ya Komîsyona Ewropî heye (xala 45 GDPR).",
+      "Malper cookie dananîne, serdanan napîve û font, wêne an script ji pêşkêşkarên din bar nake. Tenê dema tu li girêdanên derve bixî, qaîdeyên wan rûpelan derbas dibin."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Girêdan",
+    "absaetze": [
+      "Li ser vê malperê girêdanên ber bi rûpelên pêşkêşkarên din ve hene. Ji naveroka wan ew bi xwe berpirsiyar in. Dema girêdan hatin danîn, tu binpêkirina qanûnê nedihat dîtin. Heke em pê bihesin, em wan girêdanan radikin."
+    ]
+  },
+  "fehlt": {
+    "titel": "Rûpel nehat dîtin",
+    "text": "Ev rûpel tune ye an êdî tune ye.",
+    "link": "Biçe rûpela destpêkê"
+  },
+  "storeApple": "FactNote ji App Store daxîne",
+  "storeGoogle": "FactNote ji Google Play daxîne",
+  "nutzung": {
+    "titel": "FactNote: Mercên bikaranînê",
+    "beschreibung": "FactNote: Mercên bikaranînê.",
+    "h1": "Mercên bikaranînê",
+    "lead": "Ev ji bo sepana FactNote derbas dibin."
+  }
+}

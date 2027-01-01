@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Podaci prema § 5 DDG (nemački Zakon o digitalnim uslugama)",
+      "absaetze": [
+        "{firma}\nVlasnik: {inhaber}\n{strasse}\n{ort}\nNemačka"
+      ]
+    },
+    {
+      "titel": "Kontakt",
+      "absaetze": [
+        "Telefon: {telefon}\nE-pošta: {email}"
+      ]
+    },
+    {
+      "titel": "Porez na promet",
+      "absaetze": [
+        "Identifikacioni broj za porez na promet prema § 27 a nemačkog Zakona o porezu na promet: {ustId}"
+      ]
+    },
+    {
+      "titel": "Odgovoran za sadržaj prema § 18 st. 2 MStV (nemački Međudržavni ugovor o medijima)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Rešavanje potrošačkih sporova",
+      "absaetze": [
+        "Nismo obavezni niti spremni da učestvujemo u postupcima rešavanja sporova pred telom za potrošačke sporove."
+      ]
+    },
+    {
+      "titel": "Šta aplikacija ne radi",
+      "absaetze": [
+        "{app} beleži ono što unesete i fotografišete. Aplikacija ne proverava vaše podatke i ne procenjuje ni štetu, ni uzrok, ni odgovornost. Ne zamenjuje pravni savet ni veštačenje. Ne možemo obećati da će izveštaj biti priznat kao dokaz.",
+        "Za šta odgovaramo navedeno je u uslovima korišćenja."
+      ]
+    },
+    {
+      "titel": "Autorsko pravo",
+      "absaetze": [
+        "Tekstovi, slike i programski kod aplikacije zaštićeni su autorskim pravom. Ko želi da ih koristi više nego što zakon dozvoljava, mora imati našu saglasnost. Za uključene komponente drugih važe njihove sopstvene licence.",
+        "Na vašim izveštajima i fotografijama ne stičemo nikakva prava. Kada ih prosleđujete, poštujte prava drugih, na primer kod fotografija i ličnih podataka."
+      ]
+    },
+    {
+      "titel": "Stanje",
+      "absaetze": [
+        "Decembar 2026. Ako se jezičke verzije razlikuju, važi nemačka verzija, osim ako obavezni propisi ne nalažu drugačije."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Ukratko",
+      "absaetze": [
+        "{app} čuva vaše slučajeve, fotografije i izveštaje na vašem uređaju. Nema naloga ni našeg servera. Vaše unose ne možemo da vidimo.",
+        "Aplikacija prosleđuje samo ono što sami podelite ili sačuvate u rezervnoj kopiji. Aplikacija ne sadrži reklame ni analitiku."
+      ]
+    },
+    {
+      "titel": "Rukovalac",
+      "absaetze": [
+        "{firma}\nVlasnik: {inhaber}\n{strasse}\n{ort}\nNemačka\nTelefon: {telefon}\nE-pošta: {email}",
+        "Odgovorni smo za obradu koju sami vršimo, na primer kada nam pošaljete imejl. Unosi u aplikaciji su samo u vašim rukama."
+      ]
+    },
+    {
+      "titel": "Koji se podaci nalaze u aplikaciji",
+      "absaetze": [
+        "Aplikacija čuva ono što unesete, fotografišete ili izaberete. Uz to dodeljuje brojeve slučajeva i beleži kada je nešto napravljeno, izmenjeno ili potpisano.",
+        "Slučajevi: mesto ili vozilo, datum, stavke za proveru, stanja brojila, ključevi, nalazi, oznake, kao i zadaci sa kontakt osobom, rokom i podsetnikom. Stranica „Termini“ samo prikazuje ono što je već u vašim slučajevima.",
+        "Učesnici: ime, uloga, izjave i potpis sa vremenom.",
+        "Fotografije sa natpisom i vremenom snimanja i gotovi izveštaji. Uz to sopstveni šabloni i podešavanja, na primer jezik, izgled i format papira. Tu je i beleška da li je vaš besplatni slučaj iskorišćen i da li je puna verzija kupljena. Započet unos aplikacija pamti dok ga ne sačuvate ili ne odbacite."
+      ]
+    },
+    {
+      "titel": "Čuvanje na uređaju",
+      "absaetze": [
+        "Sve se nalazi u zaštićenom prostoru aplikacije. Aplikacija ništa od toga ne šalje ni nama ni trećima i radi bez interneta. Pristup ovom prostoru je neophodan da bi aplikacija radila ono što od nje tražite (§ 25 st. 2 br. 2 TDDDG, nemački zakon).",
+        "Na iPhone uređaju iCloud rezervna kopija uređaja može da sadrži podatke aplikacije. Da li je uključena, određujete u podešavanjima uređaja, a za nju važe uslovi kompanije Apple. Na Androidu je aplikacija isključena iz rezervne kopije na vašem Google nalogu.",
+        "Pod „Podešavanja“ možete sačuvati svoje slučajeve sa fotografijama i izveštajima, kao i sopstvene šablone, u datoteku i vratiti ih iz nje. Vaša podešavanja i oštećeni slučajevi nisu u njoj. Tu datoteku mi ne dobijamo. Ide u aplikaciju ili na mesto koje izaberete. Sadrži i originalne fotografije, pa i lokaciju ako je u njima sačuvana.",
+        "Datoteka je šifrovana vašom lozinkom. Aplikacija ne čuva lozinku, a mi je ne znamo. Ako je zaboravite, datoteka se više ne može otvoriti, ni mi to ne možemo. Bez upotrebljive rezervne kopije gubitak uređaja može značiti i gubitak vaših slučajeva.",
+        "U podešavanjima možete zaključati aplikaciju pomoću Face ID, Touch ID, otiska prsta ili šifre uređaja. Proveru obavlja operativni sistem. Aplikacija saznaje samo da li je uspela. Zaključavanje sprečava druge da otvore aplikaciju. Ne šifruje vaše podatke. Ako na uređaju više nema šifre, aplikacija ostaje zaključana dok je ponovo ne postavite. Vaši slučajevi ostaju sačuvani."
+      ]
+    },
+    {
+      "titel": "Potpisi",
+      "absaetze": [
+        "Potpisi se čuvaju kao nacrtane linije da bi se pojavili u izveštaju. Aplikacija pri potpisivanju ne beleži pritisak ni brzinu. Ne poredi potpise i ne prepoznaje nikoga po njima. Svaki pripada tačno jednoj verziji izveštaja."
+      ]
+    },
+    {
+      "titel": "Kamera i fotografije",
+      "absaetze": [
+        "Fotografija dospeva u aplikaciju samo ako je sami snimite ili izaberete. Aplikacija ne pretražuje vaše fotografije.",
+        "Aplikacija čuva original. On može da sadrži lokaciju i podatke o kameri ako ih vaš uređaj upisuje u datoteku. Za prikaz, izveštaje i deljenje aplikacija koristi iznova iscrtane kopije bez tih podataka. Iz originala čita samo vreme snimanja.",
+        "Ako obrišete fotografiju, aplikacija briše i original i kopije. Datoteke nestaju malo kasnije, kako biste brisanje odmah još mogli da poništite. Ako fotografija pripada završenom izveštaju, ostaje sačuvana za njega dok ne obrišete slučaj. Ako ste iz tog slučaja napravili vraćanje ili naknadnu kontrolu, ona zadržava preuzete podatke i fotografije. Slike u vašoj biblioteci fotografija ostaju netaknute."
+      ]
+    },
+    {
+      "titel": "Podaci o drugim osobama",
+      "absaetze": [
+        "U slučaju mogu stajati podaci o drugim osobama, na primer imena, izjave, potpisi i fotografije njihovog stana ili vozila. Unosite samo ono što je za slučaj potrebno. O tim podacima odlučujete vi, a ne mi.",
+        "Ako aplikaciju koristite za posao, za te podatke prema GDPR odgovarate vi ili vaša firma. To podrazumeva i da obavestite učesnike i poštujete njihova prava.",
+        "Ne fotografišite ljude bez njihove saglasnosti niti išta poverljivo što ne spada u slučaj."
+      ]
+    },
+    {
+      "titel": "Kada nešto delite",
+      "absaetze": [
+        "Pri deljenju aplikacija predaje izveštaj, izvod ili fotografije aplikaciji koju izaberete, na primer programu za e-poštu. Od tog trenutka važe uslovi tog ponuđača i primaoca.",
+        "Ceo izveštaj sadrži imena, izjave i potpise. Izvod za popravku i izbor fotografija sadrže samo ono što za njih odobrite. Izveštaj o zadacima sadrži imena iz polja za kontakt i adresu samo ako ih uključite. Ono što ste napisali u opisima i napomenama je u njemu.",
+        "Za deljenje aplikacija stavlja kopiju u privremenu memoriju. Ona se zamenjuje pri sledećem deljenju. Ako je starija od jednog dana, aplikacija je briše pri sledećem pokretanju. I „Obriši sve podatke“ je uklanja."
+      ]
+    },
+    {
+      "titel": "Dozvole i obaveštenja",
+      "absaetze": [
+        "Aplikacija koristi kameru i fotografije samo kada dodajete fotografiju. Ne pristupa lokaciji, mikrofonu ni kontaktima.",
+        "Aplikacija traži dozvolu za obaveštenja tek kada uključite podsetnik. Planira ga sam uređaj, bez servera. U obaveštenju piše samo da je neki zadatak dospeo."
+      ]
+    },
+    {
+      "titel": "Bez reklama, bez praćenja",
+      "absaetze": [
+        "Aplikacija ne sadrži reklame, analitiku ni identifikatore po kojima biste mogli biti prepoznati. Ne pravimo profile i ne donosimo automatizovane odluke."
+      ]
+    },
+    {
+      "titel": "App Store i Google Play",
+      "absaetze": [
+        "Aplikaciju preuzimate iz prodavnice App Store kompanije Apple ili sa Google Play. Pri preuzimanju, plaćanju i ažuriranju vlasnik prodavnice obrađuje podatke kao što su vaš korisnički nalog, podaci o plaćanju i vreme. Za to je odgovoran on. Važe pravila privatnosti kompanija Apple (apple.com/legal/privacy) i Google (policies.google.com/privacy).",
+        "Punu verziju kupujete u aplikaciji preko kompanije Apple ili Google. Pri pokretanju, pri kupovini i pri vraćanju kupovine aplikacija pita prodavnicu da li je puna verzija kupljena. Dok radi, od prodavnice dobija i poruke o tome, na primer kada uplata prođe ili se vrati. Na uređaju pamti samo da ili ne, kao i da li je besplatni slučaj iskorišćen. Vaše ime i podatke o plaćanju mi pritom ne dobijamo, a vaši unosi ne idu prodavnici. Bez interneta važi poslednji odgovor. Ovaj upit je neophodan da biste mogli da koristite ono što ste kupili (§ 25 st. 2 br. 2 TDDDG, čl. 6 st. 1 tač. b GDPR).",
+        "Od kompanija Apple i Google dobijamo statistiku o tome koliko je puta aplikacija preuzeta, kupljena ili vraćena, na primer po zemljama i periodima. Vaše ime nam pritom ne navode. Ako napišete recenziju, vidimo je sa imenom pod kojim je objavite i možemo odgovoriti. Pravni osnov je naš legitimni interes da vodimo obračun i poboljšavamo aplikaciju (čl. 6 st. 1 tač. f GDPR), a gde nas zakon obavezuje na čuvanje dokumentacije, čl. 6 st. 1 tač. c GDPR.",
+        "Posle nekog vremena aplikacija može da vas zamoli za ocenu. Prozor za to dolazi od kompanije Apple ili Google. Aplikacija ne saznaje da li ste ostavili ocenu. Na uređaju pamti samo kada je pitala.",
+        "Ako ste uređaju dozvolili da deli dijagnostičke podatke sa programerima aplikacija, Apple i Google nam dostavljaju izveštaje o padovima. Sadrže tehničke podatke kao što su model uređaja i verzija operativnog sistema, ali ne i slučajeve. Pravni osnov je naš legitimni interes da aplikacija ispravno radi (čl. 6 st. 1 tač. f GDPR). To možete isključiti u podešavanjima uređaja u svakom trenutku."
+      ]
+    },
+    {
+      "titel": "Kada nam pišete ili nas pozovete",
+      "absaetze": [
+        "Ako nam pišete ili nas pozovete, obrađujemo vaše kontakt podatke i vaš zahtev da bismo odgovorili. Pravni osnov je čl. 6 st. 1 tač. b GDPR ako je reč o ugovoru sa vama, a inače čl. 6 st. 1 tač. f GDPR. Naš legitimni interes je da odgovaramo na upite i poboljšavamo aplikaciju. Ne morate nam ništa reći, ali bez kontakt podataka ne možemo odgovoriti.",
+        "Povratne informacije u podešavanjima otvaraju vašu aplikaciju za e-poštu sa našom adresom. Upisani su samo verzija aplikacije, sistem vašeg uređaja i jezik. To vidite pre slanja i možete obrisati. Slučajevi i fotografije nisu uključeni.",
+        "Naše sanduče je kod kompanije Google (Gmail). Podaci se pritom mogu preneti u SAD. Google je sertifikovan prema Okviru za zaštitu privatnosti podataka između EU i SAD (EU-US Data Privacy Framework). Evropska komisija je za to donela odluku o primerenosti (čl. 45 GDPR). Više o tome stoji u pravilima privatnosti kompanije Google (policies.google.com/privacy).",
+        "Poruke brišemo čim nam više nisu potrebne i ako ne postoji zakonski rok čuvanja. Ne šaljite nam izveštaje ni fotografije iz svojih slučajeva."
+      ]
+    },
+    {
+      "titel": "Koliko dugo podaci ostaju",
+      "absaetze": [
+        "Vaši unosi ostaju na uređaju dok ne obrišete njih ili cele slučajeve. „Obriši sve podatke“ u podešavanjima uklanja sve odjednom. Ostaje samo beleška da je vaš besplatni slučaj iskorišćen. Završeni izveštaji ostaju dok ne obrišete slučaj. Ako uklonite aplikaciju, uređaj briše i njene podatke. Na iPhone uređaju ostaje samo beleška da je vaš besplatni slučaj iskorišćen. Nalazi se u Keychain-u vašeg uređaja i može nadživeti brisanje aplikacije. Ne sadrži podatke o vama ni o vašim slučajevima, a aplikacija je nikuda ne šalje. Na Androidu se ista beleška nalazi kod usluga Google Play na vašem uređaju. Brisanje aplikacije nadživljava samo ako ste tamo uključili Google rezervnu kopiju. Aplikacija je ne čuva u oblaku.",
+        "Datoteke koje ste podelili ili sačuvali u kopiji i rezervne kopije uređaja ostaju netaknute."
+      ]
+    },
+    {
+      "titel": "Vaša prava",
+      "absaetze": [
+        "Imate pravo na pristup (čl. 15 GDPR), ispravku (čl. 16), brisanje (čl. 17), ograničenje obrade (čl. 18) i prenosivost podataka (čl. 20).",
+        "Svoje unose u aplikaciji gledate, menjate i brišete sami na svom uređaju. Mi ih nemamo. Ako se pojavljujete u izveštaju druge osobe, obratite se njoj. Za sve ostalo dovoljna je neformalna poruka na {email}."
+      ]
+    },
+    {
+      "titel": "Pravo na prigovor",
+      "absaetze": [
+        "Ako podatke obrađujemo na osnovu legitimnog interesa (čl. 6 st. 1 tač. f GDPR), možete u svakom trenutku uložiti prigovor iz razloga koji proizlaze iz vaše posebne situacije (čl. 21 GDPR). Dovoljna je neformalna poruka na {email}."
+      ]
+    },
+    {
+      "titel": "Pravo na pritužbu",
+      "absaetze": [
+        "Možete se žaliti organu za zaštitu podataka, na primer tamo gde živite ili radite. Za nas je nadležan pokrajinski poverenik za zaštitu podataka i slobodu informacija Rajnske oblasti-Palatinata u Nemačkoj."
+      ]
+    },
+    {
+      "titel": "Izmene",
+      "absaetze": [
+        "Ovu politiku prilagođavamo kada se promene aplikacija ili pravni propisi. Važeću verziju nalazite ovde.",
+        "Stanje: decembar 2026. Ako se jezičke verzije razlikuju, važi nemačka verzija, osim ako obavezni propisi ne nalažu drugačije."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "O čemu je reč",
+      "absaetze": [
+        "Ovi uslovi važe između vas i nas za aplikaciju {app}, bilo da je koristite privatno ili za posao.",
+        "{firma}\nVlasnik: {inhaber}\n{strasse}\n{ort}\nNemačka\nTelefon: {telefon}\nE-pošta: {email}",
+        "Kao potrošač zadržavate sva prava koja vam daju obavezni propisi. Ništa u ovim uslovima ih ne ograničava.",
+        "Ako još niste punoletni, za kupovinu vam je potrebna saglasnost roditelja ili staratelja."
+      ]
+    },
+    {
+      "titel": "Šta aplikacija radi",
+      "absaetze": [
+        "Pomoću aplikacije {app} beležite primopredaje i štete sa podacima, fotografijama i potpisima i prosleđujete ih kao PDF. Možete da poredite ranija stanja, pravite zadatke i postavljate podsetnike.",
+        "Sve se čuva na vašem uređaju. Nema naloga ni našeg servera. Za rad sa aplikacijom internet nije potreban, ali jeste za preuzimanje aplikacije, kupovinu pune verzije i slanje izveštaja."
+      ]
+    },
+    {
+      "titel": "Šta aplikacija ne radi",
+      "absaetze": [
+        "Aplikacija ne proverava da li su podaci tačni. Ne procenjuje ni štetu, ni uzrok, krivicu, troškove ili odgovornost. Ne zamenjuje pravni savet ni veštačenje.",
+        "Da li će sud, osiguranje ili druga strana priznati izveštaj, odlučuju oni. To ne možemo da obećamo.",
+        "Potpis na ekranu nije kvalifikovani elektronski potpis. Tamo gde zakon zahteva pisanu formu, on nije dovoljan. Aplikacija ne proverava ni ko potpisuje.",
+        "Vremena dolaze sa vašeg uređaja ili iz datoteke slike. Ako su tamo pogrešna, pogrešna su i u izveštaju.",
+        "Podsetnici su pomoć. Vaš uređaj može da ih odloži ili potisne. Za važne rokove nemojte se osloniti samo na njih.",
+        "Izveštaj je dostupan na više jezika. Prevedeni su samo stalni tekstovi aplikacije, a ne ono što sami upišete."
+      ]
+    },
+    {
+      "titel": "Šta vi radite",
+      "absaetze": [
+        "Vi određujete šta stoji u slučaju. Proverite podatke pre nego što izveštaj date na potpis, završite ga ili prosledite.",
+        "Pokažite izveštaj svima pre nego što potpišu. Svako potpisuje lično i dobrovoljno.",
+        "O drugima unosite samo ono što je za slučaj potrebno i poštujte njihova prava, na primer pri fotografisanju i prosleđivanju fotografija. Ako aplikaciju koristite za posao, morate ispuniti i svoje obaveze prema propisima o zaštiti podataka.",
+        "Ne koristite aplikaciju da biste obmanuli druge, na primer lažnim podacima ili tuđim potpisom."
+      ]
+    },
+    {
+      "titel": "Čuvanje vaših podataka",
+      "absaetze": [
+        "Nemamo kopiju vaših slučajeva i ne možemo ih povratiti. Ako uređaj izgubite, ako se pokvari ili ako uklonite aplikaciju, mogu nestati.",
+        "Zato pod „Podešavanja“ redovno pravite rezervnu kopiju i čuvajte je izvan uređaja. Proverite da li je datoteka tamo stigla. Bez lozinke se ne može otvoriti, ni mi to ne možemo.",
+        "Zaključavanje aplikacije sprečava druge da je otvore. Ne šifruje vaše podatke. Zato zaštitite uređaj šifrom."
+      ]
+    },
+    {
+      "titel": "Šta smete da radite sa aplikacijom",
+      "absaetze": [
+        "Aplikaciju smete da koristite širom sveta i bez vremenskog ograničenja, privatno i za posao, na svim uređajima na kojima to dozvoljava vaša prodavnica. Ovo pravo nije isključivo, što znači da ga dajemo i drugima.",
+        "Ne smete prodavati ni iznajmljivati aplikaciju niti prosleđivati izmenjenu verziju. Ono što vam zakon dozvoljava ostaje dozvoljeno. Za uključene komponente drugih važe njihove sopstvene licence.",
+        "Na vašim izveštajima i fotografijama ne stičemo nikakva prava. Možete ih koristiti i kada više ne koristite aplikaciju."
+      ]
+    },
+    {
+      "titel": "Cena, kupovina i odustanak",
+      "absaetze": [
+        "Jedan ceo slučaj možete besplatno isprobati, od unosa do potpisanog PDF-a. Uključeni su i njegovi zadaci i ispravke kao nova verzija. Nacrt smete da odbacite i počnete iznova. Besplatni slučaj je iskorišćen tek kada završite prvi izveštaj i on bude sačuvan. Ako slučaj posle toga obrišete, ostaje iskorišćen.",
+        "Za svaki sledeći slučaj potrebna vam je puna verzija. To važi i za vraćanje ili naknadnu kontrolu, jer je to novi slučaj sa sopstvenim izveštajem. Kupujete je jednom u aplikaciji. To nije pretplata. Cenu vam prodavnica prikazuje pre kupovine. Plaćanje i račun obavljaju se preko kompanije Apple ili Google.",
+        "Ono što već postoji uvek možete da gledate, uređujete, delite, čuvate u kopiji, vraćate i brišete bez kupovine. Kada je besplatni slučaj iskorišćen, puna verzija vam je potrebna i da biste završili drugi nacrt, na primer iz rezervne kopije. Završen izveštaj uvek možete da ispravite.",
+        "Na novom uređaju kupovina važi sa istim nalogom prodavnice. Ne može se preneti između kompanija Apple i Google. Ako dobijete novac nazad, puna verzija može ponovo biti zaključana. Postojeći slučajevi ostaju upotrebljivi.",
+        "Ako kao potrošač kupujete u EU, po pravilu možete odustati od kupovine u roku od 14 dana bez navođenja razloga. To pravo može prestati ranije ako izričito pristanete na trenutno preuzimanje i potvrdite da time gubite pravo. Da li je to slučaj kod vaše kupovine, prikazuje vam prodavnica.",
+        "Od kupovine odustajete tamo gde ste kupili: kod kompanije Apple u istoriji kupovina svog naloga, a kod kompanije Google preko pomoći za Google Play. Tamo tražite i povraćaj novca. Ako tamo ne uspete, pišite nam."
+      ]
+    },
+    {
+      "titel": "Ako nešto ne funkcioniše",
+      "absaetze": [
+        "Napišite nam šta se dogodilo, na kom uređaju i u kojoj verziji. Mi ćemo to proveriti.",
+        "Ako kupljena puna verzija ima nedostatak, kao potrošač imate svoja zakonska prava: prvo nedostatak otklanjamo besplatno i u razumnom roku. Ako to ne uspe, prema zakonu možete sniziti cenu ili raskinuti ugovor i dobiti novac nazad. Možete imati i pravo na naknadu štete, za to važi odeljak „Za šta odgovaramo“.",
+        "Ova prava po pravilu ne zastarevaju pre isteka dve godine od kada ste dobili punu verziju. Ako se nedostatak pokaže u prvoj godini, po pravilu se pretpostavlja da je postojao od početka.",
+        "Ako ste pronašli bezbednosni propust, odmah nam ga prijavite na {email}."
+      ]
+    },
+    {
+      "titel": "Ažuriranja i izmene aplikacije",
+      "absaetze": [
+        "Ažuriranja, uključujući bezbednosna, dobijate preko prodavnice. Instalirajte ih što pre. Pod uslovima propisanim zakonom ne odgovaramo za nedostatke koji nastanu samo zato što dostupno ažuriranje nije instalirano.",
+        "Nove verzije mogu da promene funkcije, na primer radi bezbednosti, novih operativnih sistema, novih zakona ili lakšeg korišćenja. To vas ništa ne košta. Ako neka izmena za vas primetno pogorša aplikaciju, imate svoja zakonska prava."
+      ]
+    },
+    {
+      "titel": "Ako vi ili mi prestanemo",
+      "absaetze": [
+        "Aplikaciju možete da uklonite u bilo kom trenutku. Pre toga podelite izveštaje koji su vam još potrebni ili napravite rezervnu kopiju. Kupljenu punu verziju time ne gubite.",
+        "Ako jednom prestanemo da nudimo aplikaciju, na vašem uređaju ništa ne brišemo. Možete da je koristite sve dok na njemu radi. Novi operativni sistemi mogu to da prekinu, zato važne izveštaje na vreme podelite kao PDF. Vaša zakonska prava ostaju."
+      ]
+    },
+    {
+      "titel": "Za šta odgovaramo",
+      "absaetze": [
+        "Neograničeno odgovaramo za štetu koju prouzrokujemo namerno ili grubom nepažnjom, kao i za povredu života, tela ili zdravlja. Isto važi prema nemačkom Zakonu o odgovornosti za proizvode, ako prevarno prećutimo nedostatak i u meri u kojoj damo garanciju.",
+        "Kod obične nepažnje inače odgovaramo samo ako povredimo bitnu ugovornu obavezu. To je obaveza bez koje aplikaciju ne biste mogli da koristite kako je dogovoreno i na koju zato smete da se oslonite. Tada nadoknađujemo štetu koja je za takav ugovor tipična i predvidiva. Preko toga za običnu nepažnju ne odgovaramo.",
+        "Ako se u slučaju iz prethodnog stava izgube podaci, tipična šteta je po pravilu trud potreban da se vrate iz aktuelne rezervne kopije.",
+        "Sve ovo važi i kada neko postupa u naše ime, kao i za ličnu odgovornost te osobe. Time se ne menja ko šta mora da dokaže.",
+        "Ova ograničenja ne utiču na vaše pravo na otklanjanje nedostataka, sniženje cene, raskid ugovora ili odustanak."
+      ]
+    },
+    {
+      "titel": "Ako aplikaciju preuzimate od Apple-a",
+      "absaetze": [
+        "Ovaj ugovor važi između vas i nas, a ne sa Apple-om. Za aplikaciju, njen sadržaj, održavanje i podršku odgovorni smo mi. Apple ne mora da pruža ništa od toga.",
+        "Aplikaciju smete da koristite na Apple uređajima koji vam pripadaju ili su pod vašom kontrolom, kako dozvoljavaju Apple pravila korišćenja, uključujući porodično deljenje. Ovo pravo nije prenosivo.",
+        "Ako aplikacija ne ispunjava neku garanciju, možete da se obratite Apple-u. Apple tada vraća eventualno plaćenu cenu. Apple u vezi s tim nema drugih obaveza, koliko zakon to dopušta.",
+        "Zahteve u vezi sa aplikacijom upućujte nama, na primer zbog odgovornosti za proizvode, zaštite potrošača, zaštite podataka ili povrede tuđih prava.",
+        "Potvrđujete da se ne nalazite u zemlji pod embargom SAD ili koju su SAD označile kao zemlju koja podržava terorizam, i da niste ni na jednoj američkoj listi zabranjenih primalaca.",
+        "Pri korišćenju aplikacije poštujte i svoje ugovore s drugima, na primer s mobilnim operaterom. Apple i njegova povezana društva smeju sami da zahtevaju od vas poštovanje ovih uslova."
+      ]
+    },
+    {
+      "titel": "Ako aplikaciju preuzimate sa Google Play-a",
+      "absaetze": [
+        "Za preuzimanje i kupovinu dodatno važe Google Play uslovi korišćenja. U EU je prodavac Google. Za aplikaciju, njen sadržaj i podršku odgovorni smo mi.",
+        "Ako Google Play pravila o vašem pravu korišćenja imaju prednost u odnosu na ove uslove, važe ta pravila."
+      ]
+    },
+    {
+      "titel": "Pravo i sporovi",
+      "absaetze": [
+        "Važi nemačko pravo. Ako živite u drugoj zemlji, zadržavate i zaštitu koju vam daju tamošnji obavezni propisi o zaštiti potrošača.",
+        "Ako postoji problem, prvo pišite nama. U postupcima pred telom za potrošačke sporove ne učestvujemo i na to nismo obavezni. I dalje možete da se obratite sudu."
+      ]
+    },
+    {
+      "titel": "Izmene ovih uslova",
+      "absaetze": [
+        "Za vas važi verzija na koju ste pristali. Nova važi samo ako na nju pristanete.",
+        "Ako je neka odredba ovde nevažeća, umesto nje važi zakon. Ostatak i dalje važi.",
+        "Stanje: decembar 2026. Ako se jezičke verzije razlikuju, važi nemačka verzija, osim ako obavezni propisi ne nalažu drugačije."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Macluumaadka sida ku qoran § 5 DDG (Sharciga Adeegyada Dijitaalka ah ee Jarmalka)",
+      "absaetze": [
+        "{firma}\nMilkiilaha: {inhaber}\n{strasse}\n{ort}\nJarmalka"
+      ]
+    },
+    {
+      "titel": "Xiriirka",
+      "absaetze": [
+        "Taleefanka: {telefon}\nIimaylka: {email}"
+      ]
+    },
+    {
+      "titel": "Canshuurta qiimaha dheeraadka ah (VAT)",
+      "absaetze": [
+        "Lambarka aqoonsiga VAT sida ku qoran § 27 a ee Sharciga VAT ee Jarmalka: {ustId}"
+      ]
+    },
+    {
+      "titel": "Masuulka nuxurka sida ku qoran § 18 (2) MStV (Heshiiska Warbaahinta ee Gobollada Jarmalka)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Xallinta khilaafaadka macaamiisha",
+      "absaetze": [
+        "Kuma khasbanayn, diyaarna uma nihin inaan ka qaybqaadanno dacwadaha xallinta khilaafaadka ee guddiga dhexdhexaadinta macaamiisha."
+      ]
+    },
+    {
+      "titel": "Waxa appku uusan qabanayn",
+      "absaetze": [
+        "{app} wuxuu qoraa waxa aad geliso oo aad sawirto. Appku ma hubiyo waxa aad gelisay, mana qiimeeyo waxyeellada, sababta ama mas’uuliyadda midna. Ma beddelo talo sharci ama warbixin khabiir. Ma ballanqaadi karno in warbixin caddayn ahaan loo aqbali doono.",
+        "Waxa aan masuul ka nahay waxay ku qoran yihiin shuruudaha isticmaalka."
+      ]
+    },
+    {
+      "titel": "Xuquuqda qoraaga",
+      "absaetze": [
+        "Qoraallada, sawirrada iyo koodhka appka waxaa ilaaliya xuquuqda qoraaga. Qof kasta oo raba inuu u isticmaalo si ka baxsan waxa sharcigu oggol yahay wuxuu u baahan yahay oggolaanshahayaga. Qaybaha dadka kale ee ku jira waxaa khuseeya shatiyadooda.",
+        "Warbixinnadaada iyo sawirradaada xuquuq kama helno. Marka aad gudbiso, ixtiraam xuquuqda dadka kale, tusaale ahaan sawirrada iyo faahfaahinta shakhsiga ah."
+      ]
+    },
+    {
+      "titel": "Markii u dambaysay la cusboonaysiiyay",
+      "absaetze": [
+        "Diseembar 2026. Haddii noocyada luqaduhu kala duwan yihiin, nooca Jarmalka ayaa khuseeya haddii aan sharci qasab ahi si kale sheegin."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Soo koobid",
+      "absaetze": [
+        "{app} kiisaskaaga, sawirradaada iyo warbixinnadaada wuxuu ku kaydiyaa qalabkaaga. Akoon ma jiro, server annagu leenahayna ma jiro. Waxa aad geliso ma arki karno.",
+        "Appku wuxuu gudbiyaa oo keliya waxa aad adigu wadaagto ama nuqul ka kaydiso. Appku ma laha xayaysiis iyo falanqayn isticmaal toona."
+      ]
+    },
+    {
+      "titel": "Masuulka xogta",
+      "absaetze": [
+        "{firma}\nMilkiilaha: {inhaber}\n{strasse}\n{ort}\nJarmalka\nTaleefanka: {telefon}\nIimaylka: {email}",
+        "Waxaan masuul ka nahay habaynta xogta ee aan annagu samaynno, tusaale ahaan marka aad iimayl noo soo dirto. Waxa appka lagu geliyo adiga oo keliya ayaa gacanta ku haya."
+      ]
+    },
+    {
+      "titel": "Xogta appku hayo",
+      "absaetze": [
+        "Appku wuxuu kaydiyaa waxa aad geliso, sawirto ama doorato. Wuxuu sidoo kale bixiyaa lambarrada kiisaska, wuxuuna qoraa goorta wax la sameeyay, la beddelay ama la saxiixay.",
+        "Kiisaska: goobta ama gaariga, taariikhda, qodobbada, akhrisyada mitirka, furayaasha, waxyaabaha la arkay, sumadaha, iyo hawlaha leh qofka lala xiriiro, waqtiga iyo xusuusinta. Bogga “Taariikhaha” wuxuu muujiyaa oo keliya waxa horay ugu jira kiisaskaaga.",
+        "Dadka ay khusayso: magaca, doorka, hadallada iyo saxiixa oo leh wakhtigiisa.",
+        "Sawirrada oo leh sharraxaad iyo wakhtiga la qaaday, iyo warbixinnada dhammaystiran. Sidoo kale qaab-diyaarsanyadaada iyo dejintaada, sida luqadda, muuqaalka iyo cabbirka warqadda. Waxaa kaloo jira qoraal sheegaya in kiiskaaga bilaashka ah la isticmaalay iyo in nooca buuxa la iibsaday. Appku wuxuu xusuustaa gelin aad bilowday ilaa aad kaydiso ama iska tuurto."
+      ]
+    },
+    {
+      "titel": "Kaydinta qalabkaaga",
+      "absaetze": [
+        "Wax walba waxaa lagu hayaa kaydka ilaalsan ee appka. Appku waxba uma diro annaga iyo dad saddexaad toona, wuxuuna shaqeeyaa internet la’aan. Gelitaanka kaydkan waa lagama maarmaan si appku u qabto waxa aad ka rabto (§ 25 (2) lam. 2 TDDDG, sharciga Jarmalka).",
+        "iPhone-ka, nuqulka iCloud ee qalabkaagu wuxuu ka koobnaan karaa xogta appka. Dejinta qalabka ayaad ku go’aaminaysaa inuu socdo, shuruudaha Apple-na way khuseeyaan. Android-ka, appka waa laga reebay kaydinta akoonkaaga Google.",
+        "“Dejinta” hoosteeda waxaad kiisaskaaga oo ay la socdaan sawirrada iyo warbixinnada, iyo qaab-diyaarsanyadaada, ugu kaydin kartaa fayl, kagana soo celin kartaa. Dejintaada iyo kiisaska dhaawacan kuma jiraan. Faylkan ma helno. Wuxuu u tagaa appka ama meesha aad doorato. Wuxuu sidoo kale ka kooban yahay sawirrada asalka ah, goobtuna way ku jirtaa haddii ay ku kaydsan tahay.",
+        "Faylka waxaa lagu siraa furahaaga sirta ah. Appku ma kaydiyo furaha sirta ah, annaguna ma naqaan. Haddii aad ilowdo, faylka lama furi karo mar dambe, xitaa annagu. La’aanta nuqul kayd ah oo la isticmaali karo, luminta qalabku waxay la macno noqon kartaa luminta kiisaskaaga.",
+        "Appka waxaad dejinta kaga xiri kartaa Face ID, Touch ID, far ama koodhka qalabkaaga. Nidaamka qalabka ayaa hubinta sameeya. Appku wuxuu ogaanayaa oo keliya in lagu guulaystay. Qufulku wuxuu dadka kale ka hor istaagaa inay appka furaan. Xogtaada ma siro. Haddii qalabkaagu uusan koodh lahayn hadda, appku wuu xirnaanayaa ilaa aad mar kale mid samayso. Kiisaskaagu way harayaan."
+      ]
+    },
+    {
+      "titel": "Saxiixyada",
+      "absaetze": [
+        "Saxiixyada waxaa loo kaydiyaa xariiqo la sawiray si ay uga muuqdaan warbixinta. Appku ma qoro cadaadiska ama xawaaraha marka aad saxiixayso. Saxiixyada ma barbardhigo, qofnana kuma aqoonsado. Mid kasta wuxuu ka tirsan yahay hal nooc oo warbixin ah oo keliya."
+      ]
+    },
+    {
+      "titel": "Kamaradda iyo sawirrada",
+      "absaetze": [
+        "Sawir wuxuu appka galaa oo keliya haddii aad adigu qaaddo ama doorato. Appku sawirradaada ma baadho.",
+        "Appku wuu hayaa kan asalka ah. Wuxuu ka koobnaan karaa goobta iyo faahfaahinta kamaradda haddii qalabkaagu faylka ku qoro. Muujinta, warbixinnada iyo wadaagista, appku wuxuu u isticmaalaa koobiyo dib loo sawiray oo aan faahfaahintan lahayn. Kan asalka ah wuxuu ka akhriyaa oo keliya wakhtiga la qaaday.",
+        "Haddii aad sawir tirtirto, appku sidoo kale wuu tirtiraa kan asalka ah iyo koobiyada. Faylashu wax yar kadib ayay baxaan, si aad tirtiridda isla markiiba uga noqon karto. Haddii sawirku ka tirsan yahay warbixin la dhammaystiray, warbixintaas ayaa loo hayaa ilaa aad kiiska tirtirto. Haddii aad kiiska ka samaysay soo celin ama kormeer dabagal ah, kaasi wuu haynayaa faahfaahinta iyo sawirrada uu la wareegay. Sawirrada maktabaddaada waxba ma gaaraan."
+      ]
+    },
+    {
+      "titel": "Faahfaahinta dadka kale",
+      "absaetze": [
+        "Kiis wuxuu ka koobnaan karaa faahfaahin ku saabsan dad kale, sida magacyo, hadallo, saxiixyo iyo sawirrada gurigooda ama gaarigooda. Geli oo keliya waxa kiisku u baahan yahay. Adigaa faahfaahintan go’aan ka gaaraya, ee annaga ma aha.",
+        "Haddii aad appka shaqo u isticmaasho, adiga ama shirkaddaada ayaa faahfaahintan masuul uga ah sida ku qoran GDPR. Tan waxaa ku jira ogeysiinta dadka ay khusayso iyo ixtiraamka xuquuqdooda.",
+        "Ha sawirin qof aan oggolayn, ama wax sir ah oo aan kiiska ka mid ahayn."
+      ]
+    },
+    {
+      "titel": "Marka aad wax wadaagto",
+      "absaetze": [
+        "Marka aad wadaagto, appku warbixinta, soo-saaridda ama sawirrada wuxuu u dhiibaa appka aad doorato, tusaale ahaan barnaamij iimayl. Laga bilaabo markaas shuruudaha bixiyahaas iyo kuwa qofka helaya ayaa khuseeya.",
+        "Warbixinta buuxda waxay ka kooban tahay magacyo, hadallo iyo saxiixyo. Soo-saaridda dayactirka iyo doorashada sawirradu waxay ka kooban yihiin oo keliya waxa aad u oggolaato. Warbixinta hawluhu waxay magacyada meelaha xiriirka iyo cinwaanka ka kooban tahay oo keliya haddii aad daarto. Waxa aad ku qortay sharraxaadaha iyo faallooyinka way ku jiraan.",
+        "Si wax loo wadaago, appku koobi ayuu geliyaa kaydkiisa ku meelgaarka ah. Waa la beddelaa marka xigta ee aad wax wadaagto. Haddii ay ka badan tahay hal maalin, appku wuu tirtiraa marka xigta ee uu bilaabmo. “Tirtir xogta oo dhan” ayaana sidoo kale saarta."
+      ]
+    },
+    {
+      "titel": "Oggolaanshaha iyo ogeysiisyada",
+      "absaetze": [
+        "Appku kamaradda iyo sawirrada wuxuu isticmaalaa oo keliya marka aad sawir ku darto. Ma galo goobta, makarafoonka ama xiriirrada.",
+        "Appku wuxuu codsadaa oggolaansho uu ku diro ogeysiisyo oo keliya marka aad daarto xusuusin. Qalabkaaga laftiisa ayaa qorsheeya, server la’aan. Ogeysiisku wuxuu sheegayaa oo keliya in hawl waqtigeedii la gaaray."
+      ]
+    },
+    {
+      "titel": "Xayaysiis ma jiro, dabagal ma jiro",
+      "absaetze": [
+        "Appku ma laha xayaysiis, falanqayn isticmaal ama aqoonsiyo lagugu garan karo. Ma samayno astaamo shakhsiyeed, mana gaarno go’aanno toos ah."
+      ]
+    },
+    {
+      "titel": "App Store iyo Google Play",
+      "absaetze": [
+        "Appka waxaad ka helaysaa App Store ee Apple ama Google Play. Marka aad soo dejiso, bixiso oo cusboonaysiiso, maamulaha dukaanku wuxuu habeeyaa xog sida akoonkaaga macmiilka, faahfaahinta lacag-bixinta iyo wakhtiga. Maamulaha ayaa taas masuul ka ah. Siyaasadaha asturnaanta ee Apple (apple.com/legal/privacy) iyo Google (policies.google.com/privacy) ayaa khuseeya.",
+        "Nooca buuxa waxaad appka dhexdiisa kaga iibsanaysaa Apple ama Google. Marka uu bilaabmo, marka aad iibsato iyo marka aad iib soo celiso, appku wuxuu dukaanka weydiiyaa in nooca buuxa la iibsaday. Inta appku socdo, wuxuu sidoo kale dukaanka ka helaa fariimo taas ku saabsan, tusaale ahaan marka lacag-bixin dhammaato ama la celiyo. Qalabka wuxuu ku xusuustaa oo keliya haa ama maya, iyo in kiiskii bilaashka ahaa la isticmaalay. Magacaaga ama faahfaahinta lacag-bixintaada ma helno, waxa aad gelisayna dukaanka looma diro. Internet la’aan, jawaabtii u dambaysay ayaa khuseysa. Hubintani waa lagama maarmaan si aad u isticmaali karto waxa aad iibsatay (§ 25 (2) lam. 2 TDDDG, Qod. 6 (1) (b) GDPR).",
+        "Apple iyo Google waxay na siiyaan tirakoob ku saabsan inta jeer ee appka la soo dejiyay, la iibsaday ama lacagtiisa la celiyay, tusaale ahaan waddan iyo muddo ahaan. Magacaaga nama siiyaan. Haddii aad ra’yi qorto, waxaan ku arkaynaa magaca aad ku daabacdo, waana ka jawaabi karnaa. Saldhigga sharcigu waa danta sharciga ah ee aan ka leenahay xisaabinta iyo hagaajinta appka (Qod. 6 (1) (f) GDPR), iyo Qod. 6 (1) (c) GDPR meesha sharcigu nagu khasbo inaan diiwaanno hayno.",
+        "Muddo kadib, appku wuxuu ku weydiin karaa qiimayn. Daaqadda taas loogu talagalay waxay ka timaaddaa Apple ama Google. Appku ma ogaanayo inaad qiimayn ka tagtay. Wuxuu qalabka ku xusuustaa oo keliya goorta uu ku weydiiyay.",
+        "Haddii aad qalabkaaga u oggolaatay inuu xogta cilad-baadhista la wadaago soo-saarayaasha appyada, Apple iyo Google waxay na siiyaan warbixinno ku saabsan burburka appka. Waxay ka kooban yihiin faahfaahin farsamo sida nooca qalabka iyo nooca nidaamka, laakiin kiisas kuma jiraan. Saldhigga sharcigu waa danta sharciga ah ee aan ka leenahay app si sax ah u shaqeeya (Qod. 6 (1) (f) GDPR). Wakhti kasta waxaad ka damin kartaa dejinta qalabkaaga."
+      ]
+    },
+    {
+      "titel": "Marka aad noo soo qorto ama na soo wacdo",
+      "absaetze": [
+        "Haddii aad noo soo qorto ama na soo wacdo, waxaan habeynnaa faahfaahinta xiriirkaaga iyo codsigaaga si aan kuugu jawaabno. Saldhigga sharcigu waa Qod. 6 (1) (b) GDPR haddii ay ku saabsan tahay qandaraas aan kula leenahay, haddii kalena Qod. 6 (1) (f) GDPR. Danta sharciga ah ee aan leenahay waa inaan ka jawaabno su’aalaha oo aan hagaajinno appka. Waxba inaad noo sheegto kuguma khasbana, laakiin la’aanta faahfaahinta xiriirka ma jawaabi karno.",
+        "Ra’yi celinta dejintu waxay furaysaa appkaaga iimaylka oo cinwaankayagu ku qoran yahay. Waxaa horay loo buuxiyay oo keliya nooca appka, nidaamka qalabkaaga iyo luqadda. Tan waxaad arkaysaa ka hor dirista, waadna tirtiri kartaa. Kiisaska iyo sawirradu kuma jiraan.",
+        "Sanduuqayaga iimaylka waxaa martigeliya Google (Gmail). Xogta waxaa loo wareejin karaa Maraykanka. Google waxay shahaado ka haysataa Qaabka Asturnaanta Xogta ee EU-US. Guddiga Midowga Yurub taas go’aan ku filnaansho ah ayuu ka soo saaray (Qod. 45 GDPR). Faahfaahintu waxay ku jirtaa siyaasadda asturnaanta ee Google (policies.google.com/privacy).",
+        "Fariimaha waan tirtirnaa isla marka aannaan u baahnayn oo aan jirin muddo hayn oo sharcigu khasbayo. Fadlan ha noo soo dirin warbixinno ama sawirro ka mid ah kiisaskaaga."
+      ]
+    },
+    {
+      "titel": "Inta xogta la hayo",
+      "absaetze": [
+        "Waxa aad geliso waxay ku harayaan qalabka ilaa aad iyaga ama kiisas dhan tirtirto. “Tirtir xogta oo dhan” ee dejinta wax walba hal mar ayay saartaa. Waxaa la hayaa oo keliya qoraalka sheegaya in kiiskaagii bilaashka ahaa la isticmaalay. Warbixinnada la dhammaystiray way sii jiraan ilaa aad kiiska tirtirto. Haddii aad appka ka saarto, qalabkaagu xogtiisana wuu tirtiraa. iPhone-ka waxaa ku haraya oo keliya qoraal sheegaya in kiiskaagii bilaashka ahaa la isticmaalay. Wuxuu ku kaydsan yahay keychain-ka qalabkaaga, wuxuuna sii jiri karaa tirtiridda appka kadib. Kuma jiraan macluumaad ku saabsan adiga ama kiisaskaaga, appkuna meelna uma diro. Android-ka, isla qoraalkaas waxaa qalabkaaga ku haya adeegyada Google Play. Wuxuu sii jiraa tirtiridda appka kadib oo keliya haddii aad halkaas ka daartay kaydinta Google. Appku daruurta uma kaydiyo.",
+        "Faylasha aad wadaagtay ama nuqul ahaan u kaydisay iyo nuqullada qalabku waxba ma gaaraan."
+      ]
+    },
+    {
+      "titel": "Xuquuqdaada",
+      "absaetze": [
+        "Waxaad xaq u leedahay helitaanka xogta (Qod. 15 GDPR), sixitaanka (Qod. 16), tirtiridda (Qod. 17), xaddidaadda habaynta (Qod. 18) iyo qaadista xogta (Qod. 20).",
+        "Waxa aad gelisay adigu appka ayaad ku eegtaa, ku beddeshaa oo ku tirtirtaa qalabkaaga. Annagu ma hayno. Haddii aad ka muuqato warbixinta qof kale, fadlan la xiriir qofkaas. Wax kasta oo kale, fariin caadi ah oo loo diro {email} ayaa ku filan."
+      ]
+    },
+    {
+      "titel": "Xaqa diidmada",
+      "absaetze": [
+        "Haddii aan xogta u habeynno dan sharci ah awgeed (Qod. 6 (1) (f) GDPR), wakhti kasta waad diidi kartaa sababo ka dhashay xaaladdaada gaarka ah (Qod. 21 GDPR). Fariin caadi ah oo loo diro {email} ayaa ku filan."
+      ]
+    },
+    {
+      "titel": "Xaqa cabashada",
+      "absaetze": [
+        "Waxaad u caban kartaa hay’ad ilaalinta xogta, tusaale ahaan meesha aad degan tahay ama ka shaqayso. Hay’adda annaga nagu shaqo leh waa Komishanka Gobolka ee Ilaalinta Xogta iyo Xorriyadda Macluumaadka ee Rhineland-Palatinate, Jarmalka."
+      ]
+    },
+    {
+      "titel": "Isbeddellada",
+      "absaetze": [
+        "Siyaasaddan waan cusboonaysiinnaa marka appka ama sharcigu isbeddelo. Nooca hadda halkan ayaad ka heli doontaa.",
+        "Markii u dambaysay la cusboonaysiiyay: Diseembar 2026. Haddii noocyada luqaduhu kala duwan yihiin, nooca Jarmalka ayaa khuseeya haddii aan sharci qasab ahi si kale sheegin."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Waxa ay tani ku saabsan tahay",
+      "absaetze": [
+        "Shuruudahani waxay dhexmaraan adiga iyo annaga ee appka {app}, ha ahaato inaad si gaar ah ama shaqo ahaan u isticmaasho.",
+        "{firma}\nMilkiilaha: {inhaber}\n{strasse}\n{ort}\nJarmalka\nTaleefanka: {telefon}\nIimaylka: {email}",
+        "Macmiil ahaan, waxaad haysanaysaa dhammaan xuquuqda sharciga qasabka ahi ku siiyo. Shuruudahan waxba kama xaddidaan.",
+        "Haddii aadan weli qaangaarin, waxaad iibka ugu baahan tahay oggolaanshaha waalidkaa ama masuulkaaga."
+      ]
+    },
+    {
+      "titel": "Waxa appku qabto",
+      "absaetze": [
+        "{app} waxaad ku qortaa wareejinnada iyo waxyeellada adiga oo isticmaalaya faahfaahin, sawirro iyo saxiixyo, waxaadna u gudbisaa PDF ahaan. Waxaad barbardhigi kartaa xaaladihii hore, samayn kartaa hawlo oo dejin kartaa xusuusinno.",
+        "Wax walba waxaa lagu kaydiyaa qalabkaaga. Akoon ma jiro, server annagu leenahayna ma jiro. Internet uma baahnid inaad appka ku shaqayso, laakiin waxaad ugu baahan tahay soo dejinta appka, iibsiga nooca buuxa iyo dirista warbixinnada."
+      ]
+    },
+    {
+      "titel": "Waxa appku uusan qabanayn",
+      "absaetze": [
+        "Appku ma hubiyo in waxa la geliyay ay sax yihiin. Ma qiimeeyo waxyeellada, sababta, eedda, kharashka ama mas’uuliyadda midna. Ma beddelo talo sharci ama warbixin khabiir.",
+        "In maxkamad, shirkad caymis ama dhinaca kale warbixin aqbalo iyaga ayay ku xiran tahay. Ma ballanqaadi karno.",
+        "Saxiixa shaashaddu ma aha saxiix elektaroonig ah oo aqoonsan. Meesha sharcigu u baahan yahay qaab qoraal ah, kuma filna. Appku sidoo kale ma hubiyo cidda saxiixaysa.",
+        "Saacaduhu waxay ka yimaadaan qalabkaaga ama faylka sawirka. Haddii ay halkaas ku khaldan yihiin, warbixintana way ku khaldan yihiin.",
+        "Xusuusinnadu waa caawimo. Qalabkaagu wuu dib dhigi karaa ama qarin karaa. Waqtiyada muhiimka ah iyaga oo keliya ha isku halleyn.",
+        "Warbixinta waxaa lagu heli karaa dhowr luqadood. Waxaa la turjumaa oo keliya qoraallada go’an ee appka, ee ma aha waxa aad adigu geliso."
+      ]
+    },
+    {
+      "titel": "Waxa aad adigu qabato",
+      "absaetze": [
+        "Adigaa go’aaminaya waxa kiis ka kooban yahay. Hubi waxa la geliyay ka hor inta aan warbixin la saxiixin, la dhammaystirin ama la gudbin.",
+        "Warbixinta tus qof kasta ka hor inta uusan saxiixin. Qof kasta wuxuu u saxiixaa si shakhsi ah oo ikhtiyaar ah.",
+        "Dadka kale ka geli oo keliya waxa kiisku u baahan yahay, xuquuqdoodana ixtiraam, tusaale ahaan marka aad sawirro qaadayso ama gudbinayso. Haddii aad appka shaqo u isticmaasho, waa inaad sidoo kale buuxisaa waajibaadkaaga sharciga ilaalinta xogta.",
+        "Appka ha u isticmaalin inaad dad kale ku khiyaanayso, tusaale ahaan gelin been ah ama saxiix qof kale."
+      ]
+    },
+    {
+      "titel": "Kaydinta xogtaada",
+      "absaetze": [
+        "Nuqul kiisaskaaga ah ma hayno, dibna uma soo celin karno. Haddii qalabkaagu lumo ama jabo, ama aad appka ka saarto, way tagi karaan.",
+        "Sidaas darteed si joogto ah uga samee nuqul kayd ah “Dejinta” oo ku hay meel aan qalabkaaga ahayn. Hubi in faylku halkaas gaaray. La’aanta furaha sirta ah lama furi karo, xitaa annagu.",
+        "Qufulka appku wuxuu dadka kale ka hor istaagaa inay appka furaan. Xogtaada ma siro. Sidaas darteed qalabkaaga koodh ku ilaali."
+      ]
+    },
+    {
+      "titel": "Waxa aad appka ku samayn karto",
+      "absaetze": [
+        "Appka waxaad ku isticmaali kartaa adduunka oo dhan, xad wakhti la’aan, si gaar ah iyo shaqo ahaanba, dhammaan qalabka dukaankaagu u oggol yahay. Xaqani gaar kuuma aha, taas oo macnaheedu yahay inaan dad kalena siinno.",
+        "Appka ma iibin kartid, ma kirayn kartid, mana gudbin kartid nooc la beddelay. Wax kasta oo sharcigu kuu oggol yahay way kuu sii bannaan yihiin. Qaybaha dadka kale ee ku jira waxaa khuseeya shatiyadooda.",
+        "Warbixinnadaada iyo sawirradaada xuquuq kama helno. Waad sii isticmaali kartaa xitaa haddii aadan appka mar dambe isticmaalin."
+      ]
+    },
+    {
+      "titel": "Qiimaha, iibka iyo ka noqoshada",
+      "absaetze": [
+        "Hal kiis oo dhammaystiran bilaash ayaad ku tijaabin kartaa, laga bilaabo samayntiisa ilaa PDF-ka la saxiixay. Hawlihiisa iyo sixitaannada nooc cusub ahaan way ku jiraan. Qabyada waad iska tuuri kartaa oo dib u bilaabi kartaa. Kiiska bilaashka ahi wuxuu dhammaadaa oo keliya marka aad dhammaystirto warbixinta ugu horreysa oo la kaydiyo. Haddii aad intaas kadib kiiska tirtirto, weli wuxuu u tirsan yahay mid la isticmaalay.",
+        "Nooca buuxa waxaad ugu baahan tahay kiis kasta oo kale. Tani waxay sidoo kale khusaysaa soo celinta ama kormeerka dabagalka, maxaa yeelay waa kiis cusub oo warbixintiisa leh. Appka dhexdiisa ayaad mar kaga iibsanaysaa. Ma aha rukun. Dukaanku wuxuu ku tusaa qiimaha ka hor inta aadan iibsan. Lacag-bixinta iyo qaansheegta waxaa maamula Apple ama Google.",
+        "Waxa horay u jira mar walba waad eegi kartaa, tafatiri kartaa, wadaagi kartaa, nuqul ka kaydin kartaa, soo celin kartaa oo tirtiri kartaa adiga oo aan waxba iibsan. Marka kiiska bilaashka ah la isticmaalo, nooca buuxa waxaad sidoo kale ugu baahan tahay dhammaystirka qabyo kale, tusaale ahaan mid ka timid nuqul kayd ah. Warbixin la dhammaystiray mar walba waad sixi kartaa.",
+        "Qalab cusub, iibku wuxuu ka shaqeeyaa isla akoonka dukaanka. Lagama wareejin karo Apple iyo Google dhexdooda. Haddii lacagtaada laguu soo celiyo, nooca buuxa mar kale ayaa la xiri karaa. Kiisaskaaga jira weli waa la isticmaali karaa.",
+        "Haddii aad macmiil ahaan ka iibsato Midowga Yurub, guud ahaan waxaad iib kaga noqon kartaa 14 maalmood gudahood adiga oo aan sabab sheegin. Xaqani goor hore ayuu dhammaan karaa haddii aad si cad u oggolaato soo dejinta degdegga ah oo aad xaqiijiso inaad xaqa sidaas ku waydo. Dukaanku wuxuu ku tusaa haddii tani iibkaaga khusayso.",
+        "Iibka waxaad kaga noqotaa meesha aad ka samaysay: Apple waa taariikhda iibka ee akoonkaaga, Google-na waa caawimada Google Play. Lacag-celintana halkaas ayaad ka codsataa. Haddii aad ku xayirto, noo soo qor."
+      ]
+    },
+    {
+      "titel": "Haddii wax aysan shaqayn",
+      "absaetze": [
+        "Noo sheeg waxa dhacay, qalabka iyo nooca. Waan baadhi doonnaa.",
+        "Haddii nooca buuxa ee aad iibsatay uu cillad leeyahay, waxaad leedahay xuquuqdaada sharciga ah ee macmiil ahaan: marka hore cilladda waxaan ku hagaajinaynaa lacag la’aan iyo wakhti macquul ah gudihiis. Haddii taasi fashilanto, sharcigu wuxuu kuu oggol yahay inaad qiimaha dhimato ama qandaraaska joojiso oo lacagtaada lagugu celiyo. Waxaad sidoo kale xaq u yeelan kartaa magdhow, taas oo ay khusayso qaybta “Waxa aan masuul ka nahay”.",
+        "Guud ahaan, xuquuqdani ma dhacaan ka hor laba sano laga bilaabo markii aad heshay nooca buuxa. Haddii cilladdu soo baxdo sannadka koowaad, guud ahaan waxaa loo qaadanayaa inay bilowgii horeba jirtay.",
+        "Haddii aad hesho nugul ammaan, fadlan isla markiiba noogu soo sheeg {email}."
+      ]
+    },
+    {
+      "titel": "Cusboonaysiinta iyo isbeddellada appka",
+      "absaetze": [
+        "Cusboonaysiinta, oo ay ku jirto tan ammaanku, waxaad ka helaysaa dukaanka. Dhaqso u rakib. Shuruudaha sharcigu dejiyay hoostooda, masuul kama nihin cilladaha ka dhasha oo keliya in cusboonaysiin la heli karo ay maqan tahay.",
+        "Noocyada cusub waxay beddeli karaan hawlaha, tusaale ahaan ammaanka, nidaamyada cusub, sharciyada cusub ama isticmaalka fudud awgood. Waxba kaaga kici mayso. Haddii isbeddel appka si muuqata kaaga sii xumeeyo, waxaad leedahay xuquuqdaada sharciga ah."
+      ]
+    },
+    {
+      "titel": "Haddii adiga ama annagu aan joojinno",
+      "absaetze": [
+        "Appka wakhti kasta waad ka saari kartaa. Ka hor, wadaag warbixinnada aad weli u baahan tahay ama samee nuqul kayd ah. Nooca buuxa ee aad iibsatay sidaas kuma lumisid.",
+        "Haddii aan maalin joojinno bixinta appka, qalabkaaga waxba kama tirtirno. Appka waad isticmaali kartaa inta uu halkaas ka shaqeeyo. Nidaamyada cusub ayaa taas soo afjari kara, markaa warbixinnada muhiimka ah wakhti hore PDF ahaan u wadaag. Xuquuqdaada sharciga ahi way harayaan."
+      ]
+    },
+    {
+      "titel": "Waxa aan masuul ka nahay",
+      "absaetze": [
+        "Mas’uuliyad aan xad lahayn ayaan ka qaadnaa khasaaraha aan ula kac ama dayacaad culus ku geysanno, iyo dhaawaca gaara nolosha, jirka ama caafimaadka. Sidaas oo kale ayay tahay marka uu khuseeyo Sharciga Mas’uuliyadda Alaabta ee Jarmalka, haddii aan si khiyaano ah u qarinno cillad, iyo inta aan damaanad bixinno.",
+        "Haddii kale, dayacaadda fudud waxaan masuul ka nahay oo keliya haddii aan jebinno waajib qandaraas oo lagama maarmaan ah. Kani waa waajib la’aantiis aadan appka u isticmaali karin sidii la isku raacay, sidaas darteedna aad isku halleyn karto. Markaas waxaan magdhownaa khasaaraha caadiga ah ee laga filan karo qandaraaska noocan ah. Intaas ka baxsan, masuul kama nihin dayacaadda fudud.",
+        "Haddii xogtu ku lunto xaalad ay khusayso faqradda hore, khasaaraha caadiga ah guud ahaan waa dadaalka soo celinteeda laga soo celiyo nuqul kayd ah oo cusub.",
+        "Waxaas oo dhan waxay sidoo kale khuseeyaan marka qof naga wakiil ah wax qabto, iyo mas’uuliyadda qofkaas laftiisa. Ma beddelayso cidda waajibka caddayntu saaran yahay.",
+        "Xaddidaadahani ma saameeyaan xaqaaga ah in cilladaha la hagaajiyo, in qiimaha la dhimo, inaad qandaraaska joojiso ama inaad ka noqoto."
+      ]
+    },
+    {
+      "titel": "Haddii aad appka kala soo degto Apple",
+      "absaetze": [
+        "Qandaraaskani wuxuu u dhexeeyaa adiga iyo annaga, ee ma aha Apple. Annaga ayaa masuul ka ah appka, nuxurkiisa, dayactirkiisa iyo taageeradiisa. Apple midna inay bixiso waajib kuma aha.",
+        "Appka waxaad ku isticmaali kartaa qalabka Apple ee aad leedahay ama aad maamusho, sida ay oggol yihiin xeerarka isticmaalka ee Apple, oo ay ku jirto Family Sharing. Xaqa lama wareejin karo.",
+        "Haddii appku uusan buuxin damaanad, waxaad la xiriiri kartaa Apple. Markaas Apple waxay soo celisaa qiimihii la bixiyay. Inta sharcigu oggol yahay, Apple waajibaad kale kuma laha arrintan.",
+        "Sheegashooyinka ku saabsan appka annaga noo soo jeedi, tusaale ahaan kuwa ku saabsan mas’uuliyadda alaabta, ilaalinta macmiilka, ilaalinta xogta ama ku xadgudubka xuquuqda dadka kale.",
+        "Waxaad xaqiijinaysaa inaadan joogin waddan uu saaran yahay cunaqabateyn Maraykan ah ama Maraykanku u aqoonsaday mid taageera argagixisada, iyo inaadan ku jirin liis Maraykan ah oo dhinacyo la xaddiday ah.",
+        "Marka aad appka isticmaalayso, sidoo kale u hoggaansan qandaraasyada aad dadka kale la leedahay, tusaale ahaan bixiyaha shabakaddaada moobilka. Apple iyo shirkadaha hoos yimaadda iyaga laftoodu shuruudahan way kugu fulin karaan."
+      ]
+    },
+    {
+      "titel": "Haddii aad appka kala soo degto Google Play",
+      "absaetze": [
+        "Shuruudaha adeegga ee Google Play sidoo kale waxay khuseeyaan soo dejinta iyo iibsiga. Midowga Yurub, Google ayaa iibiyaha ah. Annaga ayaa masuul ka ah appka, nuxurkiisa iyo taageeradiisa.",
+        "Meesha xeerarka Google Play ee xaqaaga isticmaalku ka horreeyaan shuruudahan, xeerarkaas ayaa khuseeya."
+      ]
+    },
+    {
+      "titel": "Sharciga iyo khilaafaadka",
+      "absaetze": [
+        "Sharciga Jarmalka ayaa khuseeya. Haddii aad waddan kale degan tahay, waxaad sidoo kale haysanaysaa ilaalinta xeerarka macmiilka ee qasabka ah ee halkaas.",
+        "Haddii dhibaato jirto, fadlan marka hore noo soo qor. Kama qaybqaadanno dacwadaha guddiga dhexdhexaadinta macaamiisha, kumana khasbanayn. Maxkamad weli waad tagi kartaa."
+      ]
+    },
+    {
+      "titel": "Isbeddellada shuruudahan",
+      "absaetze": [
+        "Waxaa kugu khuseeya nooca aad oggolaatay. Mid cusub wuxuu khuseeyaa oo keliya haddii aad oggolaato.",
+        "Haddii weedh halkan ku jirta aysan ansax ahayn, sharciga ayaa beddelkeeda khuseeya. Inta kale way ansaxsan tahay.",
+        "Markii u dambaysay la cusboonaysiiyay: Diseembar 2026. Haddii noocyada luqaduhu kala duwan yihiin, nooca Jarmalka ayaa khuseeya haddii aan sharci qasab ahi si kale sheegin."
+      ]
+    }
+  ]
+}

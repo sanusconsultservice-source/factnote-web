@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Andmed vastavalt § 5 DDG (Saksamaa digiteenuste seadus)",
+      "absaetze": [
+        "{firma}\nOmanik: {inhaber}\n{strasse}\n{ort}\nSaksamaa"
+      ]
+    },
+    {
+      "titel": "Kontakt",
+      "absaetze": [
+        "Telefon: {telefon}\nE-post: {email}"
+      ]
+    },
+    {
+      "titel": "Käibemaks",
+      "absaetze": [
+        "Käibemaksukohustuslase number vastavalt Saksamaa käibemaksuseaduse § 27 a: {ustId}"
+      ]
+    },
+    {
+      "titel": "Sisu eest vastutaja vastavalt § 18 lg 2 MStV (Saksamaa liidumaade meedialeping)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Tarbijavaidluste lahendamine",
+      "absaetze": [
+        "Me ei ole kohustatud ega valmis osalema vaidluste lahendamise menetluses tarbijavaidluste lepitusorgani juures."
+      ]
+    },
+    {
+      "titel": "Mida rakendus ei tee",
+      "absaetze": [
+        "{app} paneb kirja selle, mida sisestad ja pildistad. Rakendus ei kontrolli sinu andmeid ega hinda kahju, põhjust või vastutust. See ei asenda õigusnõu ega eksperdiarvamust. Me ei saa lubada, et aruannet tunnustatakse tõendina.",
+        "Mille eest vastutame, on kirjas kasutustingimustes."
+      ]
+    },
+    {
+      "titel": "Autoriõigus",
+      "absaetze": [
+        "Rakenduse tekstid, pildid ja programmikood on autoriõigusega kaitstud. Kes soovib neid kasutada rohkem, kui seadus lubab, vajab meie nõusolekut. Kaasasolevatele teiste komponentidele kehtivad nende endi litsentsid.",
+        "Sinu aruannetele ja fotodele me õigusi ei omanda. Neid edasi andes arvesta teiste õigustega, näiteks fotode ja isikuandmete puhul."
+      ]
+    },
+    {
+      "titel": "Seis",
+      "absaetze": [
+        "Detsember 2026. Kui keeleversioonid erinevad, kehtib saksakeelne versioon, välja arvatud juhul, kui kohustuslikud õigusnormid näevad ette teisiti."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Lühidalt",
+      "absaetze": [
+        "{app} salvestab sinu juhtumid, fotod ja aruanded sinu seadmesse. Kontot ega meie serverit ei ole. Me ei näe sinu kirjeid.",
+        "Rakendus annab edasi ainult selle, mida ise jagad või varundad. Rakenduses ei ole reklaami ega analüütikat."
+      ]
+    },
+    {
+      "titel": "Vastutav töötleja",
+      "absaetze": [
+        "{firma}\nOmanik: {inhaber}\n{strasse}\n{ort}\nSaksamaa\nTelefon: {telefon}\nE-post: {email}",
+        "Vastutame töötlemise eest, mida teeme ise, näiteks kui saadad meile meili. Kirjed rakenduses on ainult sinu käes."
+      ]
+    },
+    {
+      "titel": "Millised andmed rakenduses on",
+      "absaetze": [
+        "Rakendus salvestab selle, mida sisestad, pildistad või valid. Lisaks annab see juhtumitele numbrid ja paneb kirja, millal midagi loodi, muudeti või allkirjastati.",
+        "Juhtumid: koht või sõiduk, kuupäev, kontrollpunktid, näidud, võtmed, tähelepanekud, märgid ning ülesanded kontaktisiku, tähtaja ja meeldetuletusega. Leht „Tähtajad“ näitab ainult seda, mis on sinu juhtumites juba olemas.",
+        "Osalised: nimi, roll, avaldused ja allkiri koos kellaajaga.",
+        "Fotod koos pealkirja ja pildistamisajaga ning valmis aruanded. Lisaks sinu enda mallid ja seaded, näiteks keel, välimus ja paberiformaat. Samuti märge, kas sinu tasuta juhtum on kasutatud ja kas täisversioon on ostetud. Pooleli kirje jätab rakendus meelde, kuni selle salvestad või kõrvale heidad."
+      ]
+    },
+    {
+      "titel": "Salvestamine seadmes",
+      "absaetze": [
+        "Kõik asub rakenduse kaitstud salvestusruumis. Rakendus ei saada sellest midagi meile ega kolmandatele isikutele ja töötab internetita. Juurdepääs sellele salvestusruumile on vajalik, et rakendus teeks seda, mida sellelt palud (TDDDG § 25 lg 2 p 2, Saksamaa seadus).",
+        "iPhone’is võib seadme iCloudi varukoopia sisaldada rakenduse andmeid. Kas see on sees, määrad seadme seadetes, ja sellele kehtivad Apple’i tingimused. Androidis on rakendus sinu Google’i konto varukoopiast välja jäetud.",
+        "Jaotises „Seaded“ saad oma juhtumid koos fotode ja aruannetega ning oma mallid faili varundada ja sealt taastada. Sinu seaded ja kahjustatud juhtumid selles ei sisaldu. Meie seda faili ei saa. See läheb rakendusse või kohta, mille valid. Selles on ka originaalfotod, sealhulgas asukoht, kui see on neisse salvestatud.",
+        "Fail on krüpteeritud sinu parooliga. Rakendus parooli ei salvesta ja meie seda ei tea. Kui selle unustad, ei saa faili enam avada, ka meie ei saa. Ilma kasutatava varukoopiata võib seadme kaotamine tähendada ka juhtumite kaotamist.",
+        "Seadetes saad rakenduse lukustada Face ID, Touch ID, sõrmejälje või seadme koodiga. Kontrolli teeb operatsioonisüsteem. Rakendus saab teada ainult, kas see õnnestus. Lukustus ei lase teistel rakendust avada. See ei krüpteeri sinu andmeid. Kui seadmel enam koodi ei ole, jääb rakendus lukku, kuni määrad uue. Sinu juhtumid säilivad."
+      ]
+    },
+    {
+      "titel": "Allkirjad",
+      "absaetze": [
+        "Allkirjad salvestatakse joonistatud joontena, et need aruandes näha oleksid. Allkirjastamisel ei salvesta rakendus survet ega kiirust. See ei võrdle allkirju ega tunne kedagi nende järgi ära. Iga allkiri kuulub täpselt ühe aruandeversiooni juurde."
+      ]
+    },
+    {
+      "titel": "Kaamera ja fotod",
+      "absaetze": [
+        "Foto jõuab rakendusse ainult siis, kui selle ise teed või valid. Rakendus ei otsi sinu fotosid läbi.",
+        "Rakendus hoiab originaali alles. Selles võivad olla asukoht ja kaamera andmed, kui su seade need faili kirjutab. Kuvamiseks, aruanneteks ja jagamiseks kasutab rakendus uuesti loodud koopiaid ilma nende andmeteta. Originaalist loeb see ainult pildistamisaega.",
+        "Kui kustutad foto, kustutab rakendus nii originaali kui ka koopiad. Failid kaovad veidi hiljem, et saaksid kustutamise kohe veel tagasi võtta. Kui foto kuulub lõpetatud aruande juurde, säilib see selle jaoks, kuni kustutad juhtumi. Kui oled juhtumist loonud tagastuse või järelkontrolli, jäävad sellele ülevõetud andmed ja fotod alles. Pildid sinu fototeegis jäävad puutumata."
+      ]
+    },
+    {
+      "titel": "Andmed teiste inimeste kohta",
+      "absaetze": [
+        "Juhtumis võib olla andmeid teiste inimeste kohta, näiteks nimesid, avaldusi, allkirju ning fotosid nende kodust või sõidukist. Sisesta ainult see, mida juhtumi jaoks vaja on. Nende andmete üle otsustad sina, mitte meie.",
+        "Kui kasutad rakendust tööks, vastutad nende andmete eest isikuandmete kaitse üldmääruse järgi sina või sinu firma. Selle juurde kuulub osaliste teavitamine ja nende õiguste austamine.",
+        "Ära pildista inimesi nende nõusolekuta ega midagi konfidentsiaalset, mis juhtumi juurde ei kuulu."
+      ]
+    },
+    {
+      "titel": "Kui midagi jagad",
+      "absaetze": [
+        "Jagamisel annab rakendus aruande, väljavõtte või fotod rakendusele, mille valid, näiteks e-posti programmile. Sealt edasi kehtivad selle pakkuja ja saaja tingimused.",
+        "Täielik aruanne sisaldab nimesid, avaldusi ja allkirju. Remondi väljavõte ja fotovalik sisaldavad ainult seda, mida nende jaoks lubad. Ülesannete aruandes on kontaktiväljade nimed ja aadress ainult siis, kui need sisse lülitad. See, mida kirjutasid kirjeldustesse ja märkustesse, on kaasas.",
+        "Jagamiseks paneb rakendus koopia vahemällu. Järgmisel jagamisel see asendatakse. Kui see on vanem kui üks päev, kustutab rakendus selle järgmisel käivitamisel. Selle eemaldab ka „Kustuta kõik andmed“."
+      ]
+    },
+    {
+      "titel": "Load ja teavitused",
+      "absaetze": [
+        "Rakendus kasutab kaamerat ja fotosid ainult siis, kui lisad foto. Asukohale, mikrofonile ega kontaktidele see ligi ei pääse.",
+        "Luba teavitusteks küsib rakendus alles siis, kui lülitad sisse meeldetuletuse. Selle ajastab seade ise, ilma serverita. Teavituses on kirjas ainult, et ülesande tähtaeg on käes."
+      ]
+    },
+    {
+      "titel": "Reklaami ega jälgimist pole",
+      "absaetze": [
+        "Rakenduses pole reklaami, analüütikat ega tunnuseid, mille järgi sind saaks ära tunda. Me ei koosta profiile ega tee automatiseeritud otsuseid."
+      ]
+    },
+    {
+      "titel": "App Store ja Google Play",
+      "absaetze": [
+        "Rakenduse saad Apple’i App Store’ist või Google Playst. Allalaadimisel, maksmisel ja värskendamisel töötleb poe pidaja selliseid andmeid nagu sinu kliendikonto, makseandmed ja aeg. Selle eest vastutab tema. Kehtivad Apple’i (apple.com/legal/privacy) ja Google’i (policies.google.com/privacy) privaatsuspoliitikad.",
+        "Täisversiooni ostad rakenduses Apple’i või Google’i kaudu. Käivitamisel, ostmisel ja ostu taastamisel küsib rakendus poelt, kas täisversioon on ostetud. Töötamise ajal võtab see poelt vastu ka selle kohta käivaid teateid, näiteks kui makse läbi läheb või tagasi makstakse. Seadmes jätab see meelde ainult jah või ei ning selle, kas tasuta juhtum on kasutatud. Sinu nime ja makseandmeid meie ei saa ja sinu kirjed poodi ei lähe. Internetita kehtib viimane vastus. See päring on vajalik, et saaksid kasutada seda, mille ostsid (TDDDG § 25 lg 2 p 2, isikuandmete kaitse üldmääruse artikli 6 lõike 1 punkt b).",
+        "Apple’ilt ja Google’ilt saame statistikat selle kohta, kui sageli on rakendust alla laaditud, ostetud või tagasi makstud, näiteks riikide ja ajavahemike kaupa. Sinu nime nad meile ei anna. Kui kirjutad arvustuse, näeme seda nime all, millega selle avaldad, ja saame vastata. Õiguslik alus on meie õigustatud huvi pidada arvestust ja rakendust paremaks teha (isikuandmete kaitse üldmääruse artikli 6 lõike 1 punkt f) ning kui seadus kohustab meid dokumente säilitama, artikli 6 lõike 1 punkt c.",
+        "Mõne aja pärast võib rakendus paluda sinult hinnangut. Aken selleks tuleb Apple’ilt või Google’ilt. Rakendus ei saa teada, kas andsid hinnangu. Seadmes jätab see meelde ainult, millal küsis.",
+        "Kui oled lubanud seadmel jagada diagnostikaandmeid rakenduste arendajatega, annavad Apple ja Google meile krahhiaruandeid. Neis on tehnilised andmed, näiteks seadme mudel ja operatsioonisüsteemi versioon, kuid mitte juhtumeid. Õiguslik alus on meie õigustatud huvi, et rakendus töötaks korralikult (isikuandmete kaitse üldmääruse artikli 6 lõike 1 punkt f). Selle saad igal ajal seadme seadetes välja lülitada."
+      ]
+    },
+    {
+      "titel": "Kui meile kirjutad või helistad",
+      "absaetze": [
+        "Kui kirjutad või helistad meile, töötleme vastamiseks sinu kontaktandmeid ja pöördumist. Õiguslik alus on isikuandmete kaitse üldmääruse artikli 6 lõike 1 punkt b, kui asi puudutab lepingut sinuga, muul juhul artikli 6 lõike 1 punkt f. Meie õigustatud huvi on vastata päringutele ja rakendust paremaks teha. Sa ei pea meile midagi ütlema, kuid ilma kontaktandmeteta me vastata ei saa.",
+        "Tagasiside seadetes avab sinu e-posti rakenduse meie aadressiga. Sisestatud on ainult rakenduse versioon, sinu seadme süsteem ja keel. Näed seda enne saatmist ja võid selle kustutada. Juhtumeid ega fotosid kaasas ei ole.",
+        "Meie postkast on Google’is (Gmail). Andmed võivad seejuures jõuda USA-sse. Google on sertifitseeritud ELi-USA andmekaitseraamistiku (EU-US Data Privacy Framework) alusel. Euroopa Komisjon on selle kohta vastu võtnud kaitse piisavuse otsuse (isikuandmete kaitse üldmääruse artikkel 45). Rohkem selle kohta leiad Google’i privaatsuseeskirjadest (policies.google.com/privacy).",
+        "Kustutame sõnumid kohe, kui neid enam vaja pole ja seaduslikku säilitustähtaega ei ole. Palun ära saada meile oma juhtumite aruandeid ega fotosid."
+      ]
+    },
+    {
+      "titel": "Kui kaua andmed säilivad",
+      "absaetze": [
+        "Sinu kirjed jäävad seadmesse, kuni kustutad need või terved juhtumid. „Kustuta kõik andmed“ seadetes eemaldab kõik korraga. Alles jääb ainult märge, et sinu tasuta juhtum on kasutatud. Lõpetatud aruanded jäävad alles, kuni kustutad juhtumi. Kui eemaldad rakenduse, kustutab seade ka selle andmed. iPhone’is jääb alles ainult märge, et sinu tasuta juhtum on kasutatud. See asub sinu seadme Keychainis ja võib jääda alles ka pärast rakenduse kustutamist. See ei sisalda andmeid sinu ega su juhtumite kohta ja rakendus ei saada seda kuhugi. Androidis asub sama märge sinu seadme Google Play teenustes. Pärast rakenduse kustutamist jääb see alles ainult siis, kui oled seal Google’i varunduse sisse lülitanud. Rakendus ei varunda seda pilve.",
+        "Failid, mida oled jaganud või varundanud, ja seadme varukoopiad jäävad puutumata."
+      ]
+    },
+    {
+      "titel": "Sinu õigused",
+      "absaetze": [
+        "Sul on õigus andmetega tutvuda (isikuandmete kaitse üldmääruse artikkel 15), neid parandada (artikkel 16), kustutada (artikkel 17), nende töötlemist piirata (artikkel 18) ja andmeid üle kanda (artikkel 20).",
+        "Oma kirjeid rakenduses vaatad, muudad ja kustutad ise oma seadmes. Meil neid ei ole. Kui oled kellegi teise aruandes, pöördu selle inimese poole. Kõige muu jaoks piisab vabas vormis sõnumist aadressil {email}."
+      ]
+    },
+    {
+      "titel": "Õigus esitada vastuväiteid",
+      "absaetze": [
+        "Kui töötleme andmeid õigustatud huvi alusel (isikuandmete kaitse üldmääruse artikli 6 lõike 1 punkt f), võid igal ajal esitada vastuväiteid oma konkreetsest olukorrast lähtudes (artikkel 21). Piisab vabas vormis sõnumist aadressil {email}."
+      ]
+    },
+    {
+      "titel": "Õigus esitada kaebus",
+      "absaetze": [
+        "Võid esitada kaebuse andmekaitseasutusele, näiteks seal, kus elad või töötad. Meie puhul on pädev Rheinland-Pfalzi liidumaa andmekaitse ja teabevabaduse volinik Saksamaal."
+      ]
+    },
+    {
+      "titel": "Muudatused",
+      "absaetze": [
+        "Kohandame neid andmekaitsetingimusi, kui rakendus või õigus muutub. Kehtiva versiooni leiad siit.",
+        "Seisuga detsember 2026. Kui keeleversioonid erinevad, kehtib saksakeelne versioon, välja arvatud juhul, kui kohustuslikud õigusnormid näevad ette teisiti."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Millest on jutt",
+      "absaetze": [
+        "Need tingimused kehtivad sinu ja meie vahel rakendusele {app}, olenemata sellest, kas kasutad seda isiklikult või tööks.",
+        "{firma}\nOmanik: {inhaber}\n{strasse}\n{ort}\nSaksamaa\nTelefon: {telefon}\nE-post: {email}",
+        "Tarbijana säilivad sulle kõik õigused, mille annavad kohustuslikud õigusnormid. Miski neis tingimustes ei piira neid.",
+        "Kui sa ei ole veel täisealine, vajad ostuks vanemate või eestkostjate nõusolekut."
+      ]
+    },
+    {
+      "titel": "Mida rakendus teeb",
+      "absaetze": [
+        "Rakendusega {app} paned üleandmised ja kahjud kirja koos andmete, fotode ja allkirjadega ning annad need edasi PDF-ina. Saad võrrelda varasemaid seisundeid, luua ülesandeid ja seada meeldetuletusi.",
+        "Kõik salvestatakse sinu seadmesse. Kontot ega meie serverit ei ole. Rakendusega töötamiseks internetti vaja ei ole, küll aga rakenduse allalaadimiseks, täisversiooni ostmiseks ja aruannete saatmiseks."
+      ]
+    },
+    {
+      "titel": "Mida rakendus ei tee",
+      "absaetze": [
+        "Rakendus ei kontrolli, kas andmed on õiged. See ei hinda kahju, põhjust, süüd, kulusid ega vastutust. See ei asenda õigusnõu ega eksperdiarvamust.",
+        "Kas kohus, kindlustus või teine pool aruannet tunnustab, otsustavad nemad. Seda me lubada ei saa.",
+        "Allkiri ekraanil ei ole kvalifitseeritud e-allkiri. Kui seadus nõuab kirjalikku vormi, sellest ei piisa. Rakendus ei kontrolli ka, kes allkirjastab.",
+        "Kellaajad tulevad sinu seadmest või pildifailist. Kui need on seal valed, on need valed ka aruandes.",
+        "Meeldetuletused on abiks. Sinu seade võib need hilinemisega näidata või näitamata jätta. Tähtsate tähtaegade puhul ära looda ainult neile.",
+        "Aruanne on saadaval mitmes keeles. Tõlgitud on ainult rakenduse püsivad tekstid, mitte see, mida ise sisestad."
+      ]
+    },
+    {
+      "titel": "Mida teed sina",
+      "absaetze": [
+        "Sina määrad, mis juhtumis kirjas on. Kontrolli andmeid, enne kui annad aruande allkirjastada, lõpetad selle või annad edasi.",
+        "Näita aruannet kõigile, enne kui nad allkirjastavad. Igaüks allkirjastab isiklikult ja vabatahtlikult.",
+        "Teiste kohta sisesta ainult see, mida juhtumi jaoks vaja on, ja austa nende õigusi, näiteks fotosid tehes ja edasi andes. Kui kasutad rakendust tööks, pead täitma ka oma kohustusi andmekaitseõiguse järgi.",
+        "Ära kasuta rakendust teiste petmiseks, näiteks valeandmete või kellegi teise allkirjaga."
+      ]
+    },
+    {
+      "titel": "Andmete varundamine",
+      "absaetze": [
+        "Meil ei ole sinu juhtumitest koopiat ja me ei saa neid taastada. Kui seade kaob, läheb katki või kui eemaldad rakenduse, võivad need kaduda.",
+        "Seepärast tee jaotises „Seaded“ regulaarselt varukoopia ja hoia seda väljaspool seadet. Kontrolli, kas fail on sinna jõudnud. Ilma paroolita seda avada ei saa, ka meie ei saa.",
+        "Rakenduse lukustus ei lase teistel seda avada. See ei krüpteeri sinu andmeid. Seepärast kaitse seadet koodiga."
+      ]
+    },
+    {
+      "titel": "Mida tohid rakendusega teha",
+      "absaetze": [
+        "Tohid rakendust kasutada kogu maailmas ja tähtajatult, isiklikult ja tööks, kõigis seadmetes, kus sinu pood seda lubab. See õigus ei ole ainuõigus, see tähendab, et anname selle ka teistele.",
+        "Sa ei tohi rakendust müüa ega rentida ega muudetud versiooni edasi anda. See, mida seadus sulle lubab, jääb lubatuks. Kaasasolevatele teiste komponentidele kehtivad nende endi litsentsid.",
+        "Sinu aruannetele ja fotodele me õigusi ei omanda. Võid neid kasutada ka siis, kui sa rakendust enam ei kasuta."
+      ]
+    },
+    {
+      "titel": "Hind, ost ja taganemine",
+      "absaetze": [
+        "Ühte tervet juhtumit saad proovida tasuta, loomisest kuni allkirjastatud PDF-ini. Kaasas on ka selle ülesanded ja parandused uue versioonina. Mustandi võid kõrvale heita ja otsast alustada. Tasuta juhtum on kasutatud alles siis, kui lõpetad esimese aruande ja see salvestatakse. Kui pärast seda juhtumi kustutad, jääb see kasutatuks.",
+        "Iga järgmise juhtumi jaoks vajad täisversiooni. See kehtib ka tagastuse või järelkontrolli kohta, sest see on uus juhtum oma aruandega. Ostad selle rakenduses üks kord. See ei ole tellimus. Pood näitab hinda enne ostu. Maksmine ja arve käivad Apple’i või Google’i kaudu.",
+        "Juba olemasolevat saad alati ostmata vaadata, muuta, jagada, varundada, taastada ja kustutada. Kui tasuta juhtum on kasutatud, vajad täisversiooni ka mõne teise mustandi lõpetamiseks, näiteks varukoopiast. Lõpetatud aruannet saad alati parandada.",
+        "Uues seadmes kehtib ost sama poekontoga. Apple’i ja Google’i vahel seda üle kanda ei saa. Kui saad raha tagasi, võidakse täisversioon uuesti lukustada. Olemasolevad juhtumid jäävad kasutatavaks.",
+        "Kui ostad tarbijana ELis, võid ostust üldjuhul 14 päeva jooksul põhjust avaldamata taganeda. See õigus võib lõppeda varem, kui nõustud sõnaselgelt kohese allalaadimisega ja kinnitad, et kaotad sellega õiguse. Kas see on sinu ostu puhul nii, näitab pood.",
+        "Ostust taganed seal, kus ostsid: Apple’i puhul oma konto ostuajaloos, Google’i puhul Google Play abi kaudu. Seal palud ka raha tagasi. Kui sellest abi ei ole, kirjuta meile."
+      ]
+    },
+    {
+      "titel": "Kui midagi ei tööta",
+      "absaetze": [
+        "Kirjuta meile, mis juhtus, millises seadmes ja millises versioonis. Me uurime seda.",
+        "Kui ostetud täisversioonil on puudus, on sul tarbijana seadusest tulenevad õigused: kõigepealt kõrvaldame puuduse tasuta ja mõistliku aja jooksul. Kui see ei õnnestu, võid seaduse järgi hinda alandada või lepingu lõpetada ja raha tagasi saada. Sul võib olla ka õigus kahjuhüvitisele, selle kohta kehtib osa „Mille eest vastutame“.",
+        "Üldjuhul ei aegu need õigused varem kui kaks aastat pärast täisversiooni saamist. Kui puudus ilmneb esimesel aastal, eeldatakse üldjuhul, et see oli olemas algusest peale.",
+        "Kui oled leidnud turvaaugu, teata sellest meile kohe aadressil {email}."
+      ]
+    },
+    {
+      "titel": "Rakenduse uuendused ja muudatused",
+      "absaetze": [
+        "Uuendused, ka turvauuendused, saad poe kaudu. Installi need peagi. Seaduses sätestatud tingimustel ei vastuta me puuduste eest, mis tekivad ainult sellepärast, et saadaolev uuendus on installimata.",
+        "Uued versioonid võivad muuta funktsioone, näiteks turvalisuse, uute operatsioonisüsteemide, uute seaduste või lihtsama kasutamise pärast. Sulle ei maksa see midagi. Kui muudatus teeb rakenduse sinu jaoks märgatavalt halvemaks, on sul seadusest tulenevad õigused."
+      ]
+    },
+    {
+      "titel": "Kui sina või meie lõpetame",
+      "absaetze": [
+        "Rakenduse saad igal ajal eemaldada. Enne seda jaga aruandeid, mida veel vajad, või tee varukoopia. Ostetud täisversiooni sa sellega ei kaota.",
+        "Kui me kunagi enam rakendust ei paku, ei kustuta me sinu seadmest midagi. Saad seda kasutada nii kaua, kui see seal töötab. Uued operatsioonisüsteemid võivad sellele lõpu teha, seepärast jaga tähtsaid aruandeid aegsasti PDF-ina. Sinu seadusest tulenevad õigused jäävad."
+      ]
+    },
+    {
+      "titel": "Mille eest vastutame",
+      "absaetze": [
+        "Vastutame piiramatult kahju eest, mille tekitame tahtlikult või raske hooletuse tõttu, ning elu, keha või tervise kahjustamise eest. Sama kehtib Saksamaa tootevastutuse seaduse järgi, kui varjame puudust pettuse teel, ja niivõrd, kuivõrd anname garantii.",
+        "Tavalise hooletuse korral vastutame muidu ainult siis, kui rikume olulist lepingulist kohustust. See on kohustus, milleta sa ei saaks rakendust kokkulepitud viisil kasutada ja millele tohid seetõttu loota. Siis hüvitame kahju, mis on sellise lepingu puhul tüüpiline ja ettenähtav. Sellest enam me tavalise hooletuse eest ei vastuta.",
+        "Kui eelmises lõigus nimetatud juhul lähevad andmed kaduma, on tüüpiline kahju üldjuhul nende ajakohasest varukoopiast taastamise vaev.",
+        "Kõik see kehtib ka siis, kui keegi tegutseb meie nimel, ning selle inimese isikliku vastutuse kohta. See ei muuda seda, kes peab mida tõendama.",
+        "Need piirangud ei mõjuta sinu õigust puuduste kõrvaldamisele, hinna alandamisele, lepingu lõpetamisele ega taganemisele."
+      ]
+    },
+    {
+      "titel": "Kui laadid rakenduse alla Apple’ilt",
+      "absaetze": [
+        "See leping on sinu ja meie vahel, mitte Apple’iga. Rakenduse, selle sisu, hoolduse ja toe eest vastutame meie. Apple ei pea midagi sellest pakkuma.",
+        "Võid rakendust kasutada Apple’i seadmetes, mis kuuluvad sulle või on sinu kontrolli all, nagu lubavad Apple’i kasutusreeglid, ka perejagamise kaudu. See õigus ei ole edasiantav.",
+        "Kui rakendus ei vasta garantiile, võid pöörduda Apple’i poole. Apple tagastab siis võimaliku makstud ostuhinna. Muid kohustusi Apple’il sellega seoses ei ole, niivõrd kui seadus seda lubab.",
+        "Rakendusega seotud nõuded esita meile, näiteks tootevastutuse, tarbijakaitse, andmekaitse või teiste õiguste rikkumise kohta.",
+        "Kinnitad, et sa ei viibi riigis, mille suhtes kehtib USA embargo või mille USA on nimetanud terrorismi toetavaks, ning et sa ei ole üheski USA keelatud saajate nimekirjas.",
+        "Rakendust kasutades järgi ka oma lepinguid teistega, näiteks mobiilioperaatoriga. Apple ja tema tütarettevõtted võivad ise nõuda sinult nende tingimuste täitmist."
+      ]
+    },
+    {
+      "titel": "Kui laadid rakenduse alla Google Playst",
+      "absaetze": [
+        "Allalaadimisele ja ostule kehtivad lisaks Google Play kasutustingimused. ELis on müüja Google. Rakenduse, selle sisu ja toe eest vastutame meie.",
+        "Kui Google Play reeglid sinu kasutusõiguse kohta on nende tingimuste suhtes ülimuslikud, kehtivad need."
+      ]
+    },
+    {
+      "titel": "Õigus ja vaidlused",
+      "absaetze": [
+        "Kehtib Saksamaa õigus. Kui elad teises riigis, säilib sulle ka kaitse, mille annavad sealsed kohustuslikud tarbijakaitsenormid.",
+        "Kui tekib probleem, kirjuta kõigepealt meile. Me ei osale menetlustes tarbijavaidluste lepitusorganis ega ole selleks kohustatud. Kohtusse võid ikka pöörduda."
+      ]
+    },
+    {
+      "titel": "Nende tingimuste muudatused",
+      "absaetze": [
+        "Sinule kehtib versioon, millega oled nõustunud. Uus kehtib ainult siis, kui nõustud sellega.",
+        "Kui mõni säte siin on kehtetu, kehtib selle asemel seadus. Ülejäänu jääb jõusse.",
+        "Seisuga detsember 2026. Kui keeleversioonid erinevad, kehtib saksakeelne versioon, välja arvatud juhul, kui kohustuslikud õigusnormid näevad ette teisiti."
+      ]
+    }
+  ]
+}

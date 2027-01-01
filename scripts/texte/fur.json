@@ -1,0 +1,281 @@
+{
+  "name": "Furlan",
+  "untertitel": "Consegnis e dams in PDF",
+  "start": {
+    "titel": "FactNote: consegnis e dams cun fotos",
+    "beschreibung": "Regjistre un apartament, une machine o un dam pont par pont cun fotos, fâs firmâ sul telefon e condivît come PDF. Nissun cont, i dâts a restin sul to dispositîf.",
+    "h1": "Regjistre cemût che e jere ae consegne",
+    "lead": "Passe pal apartament o pe machine cul telefon, fâs fotos di ce che tu notis e fâs firmâ a ducj. Ae fin tu âs un rapuart pront come PDF.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Il pont “Paviment” te aplicazion, segnât come anomalie, cuntune rilevazion e dôs fotos",
+      "seite": "Pagjine dal rapuart PDF cu lis stessis fotos",
+      "unterschrift": "Firme cul dêt te aplicazion",
+      "bericht": "Rapuart pront te aplicazion",
+      "vergleich": "Restituzion te aplicazion: la crevadure de ultime volte, vuê regjistrade cence cambiaments",
+      "raum": "I ponts de cusine te aplicazion, il paviment al è segnât come anomalie"
+    },
+    "bilderHinweis": "Imagjins de aplicazion. Ducj i nons, i puescj e lis fotos a son inventâts.",
+    "wegTitel": "De visite al rapuart",
+    "weg": [
+      [
+        "Fâs une foto",
+        "Areis, ponts, contadôrs e clâfs a son za pronts. Tu tocjis ce che al va ben e tu fasis fotos des anomaliis."
+      ],
+      [
+        "Fâ firmâ",
+        "Ducj a viodin il rapuart prime di firmâ cul dêt. Dopo cheste version no si pues plui cambiâle."
+      ],
+      [
+        "Mandâ",
+        "Condivît il PDF par pueste eletroniche o messaç. Une corezion e devente une version gnove, e la vecje e ven tignude. Se il file al è masse grant pe tô pueste, condivît une version compate cun fotos plui piçulis."
+      ]
+    ],
+    "vorlagenTitel": "Trê modei, pronts daurman",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Cjase",
+        "Stanzie par stanzie, cun contadôrs e clâfs. Par jentrade, jessude e gjestion di apartaments."
+      ],
+      [
+        "fahrzeug",
+        "Veicul",
+        "Fûr, dentri, chilometris, benzine o batarie e acessoris. Par noleç, vendite e machinis di dite."
+      ],
+      [
+        "schaden",
+        "Dam",
+        "Ce si viodevial, cui disial ce, e ce isal stât fat? Ogni note e à la sô ore e lis sôs fotos."
+      ]
+    ],
+    "vergleichTitel": "Ae restituzion tu viodis il prime e il cumò",
+    "vergleichText": "Scomence une restituzion de consegne di prin. Par ogni pont FactNote e mostre ce che al è stât regjistrât in chê volte, cu lis sôs fotos. Tu inserissis ce che al è compagn e ce che al è cambiât, e il rapuart al met i doi un dongje chel altri. Dongje de foto vecje tu ’nt fasis daurman une gnove dal stes pont.",
+    "kannTitel": "Al è ancje",
+    "kann": [
+      [
+        "Estrat pes riparazions",
+        "L’artesan al ricêf dome i ponts e lis fotos che i coventin, cence firmis."
+      ],
+      [
+        "Compits e datis",
+        "Cree compits cun persone di contat e scjadence e controle dopo ce che al è stât fat. Se tu vuelis, il telefon ti vise. Par ogni ogjet tu viodis ducj i câs e ce che al è ancjemò viert."
+      ],
+      [
+        "I miei modei",
+        "Salve come model pal prossim câs lis areis e i ponts che tu dopris dispès."
+      ],
+      [
+        "Copie di sigurece e bloc",
+        "Salve i tiei câs intun file cifrât cu la tô peraule clâf, e bloche la aplicazion cu la muse, cu la olme digjitâl o cul codiç."
+      ],
+      [
+        "98 lenghis",
+        "La aplicazion e il rapuart a puedin jessi in lenghis diferentis. Cussì chel altri al ricêf un rapuart che al pues lei."
+      ],
+      [
+        "Lenghe neutrâl",
+        "FactNote e regjistre ce che si viôt e cui che al dîs ce. La aplicazion no valute ni cause, ni colpe, ni responsabilitât."
+      ]
+    ],
+    "datenTitel": "I tiei câs a restin sul to dispositîf",
+    "datenText": "Nissun cont, nissun servidôr nestri, nissune publicitât, nissun olmâ. No podìn viodi i tiei dâts. La aplicazion e da dome ce che tu condividis o tu salvis tu stes.",
+    "datenLink": "Lei la informative su la riservatece",
+    "gruenderTitel": "Cui che al è daûr",
+    "mehr": "Domandis frecuentis e contat",
+    "preisZeile": "Il prin câs al è gratuit. Version complete 9,99 € une volte sole, cence abonament.",
+    "preis": {
+      "titel": "Prime provâ, dopo comprâ une volte",
+      "karten": [
+        [
+          "Prin câs",
+          "gratuit",
+          [
+            "Dal inseriment fin al PDF firmât",
+            "Cun fotos, compits e corezions",
+            "I rapuarts pronts a restin simpri vierts",
+            "Al conte dome cuant che il prin rapuart al è pront"
+          ]
+        ],
+        [
+          "Version complete",
+          "9,99 € une volte sole",
+          [
+            "Trops câs che tu vuelis",
+            "Restituzions e visitis di control",
+            "Cence abonament"
+          ]
+        ]
+      ],
+      "hinweis": "In altris paîs e valudis il presit al pues jessi diferent. Al vâl il presit che la buteghe ti mostre prime de compre."
+    },
+    "preisOrt": "In altris paîs al vâl il presit mostrât de tô buteghe."
+  },
+  "support": {
+    "titel": "Jutori par FactNote",
+    "beschreibung": "Jutori par FactNote: domandis frecuentis e contat.",
+    "h1": "Jutori",
+    "lead": "Chi tu cjatis rispuestis aes domandis frecuentis. Se la tô no je, scrivinus.",
+    "rolle": "Fondadôr · Sanus Consult",
+    "motivation": "O vuei rindi plui facilis lis consegnis: cjalâ insiemi il stât, regjistrâlu cun fotos, firmâ daurman e dâlu come PDF. Cussì dutis dôs lis parts a puedin tornâ a lei dopo cemût che e jere. Just dal inizi.",
+    "email": "Pueste eletroniche",
+    "telefon": "Telefon",
+    "land": "Gjermanie",
+    "hinweis": "In câs di erôr nus judin il model dal dispositîf, la version dal sisteme e une descrizion curte di cuant che al capite. Par plasê, no sta mandânus rapuarts o fotos dai tiei câs.",
+    "faqTitel": "Domandis frecuentis",
+    "faq": [
+      [
+        "Rapuart e firme",
+        [
+          [
+            "Puedio ancjemò cambiâ un rapuart firmât?",
+            "La version firmade e reste come che e je. Tocje “Corêç” par creâ une gnove version, che ducj a tornin a firmâ. Chê di prin tu puedis simpri vierzile."
+          ],
+          [
+            "E se cualchidun nol vûl firmâ?",
+            "Tu puedis sierâ istès il rapuart. Prin la aplicazion ti mostre di cui che e mancje la firme."
+          ],
+          [
+            "Il rapuart valial come prove?",
+            "Chest no podìn prometilu. FactNote e segne dâts e fotos e no sostituìs ni un consei legâl ni une perizie. La firme sul visôr no je une firme eletroniche cualificade."
+          ],
+          [
+            "Il rapuart al è masse grant pe mê pueste. Ce puedio fâ?",
+            "Vierç il rapuart pront e sielç “Compate”. La aplicazion e fâs plui piçulis lis fotos, test e firmis a restin come che a son. La version salvade in cualitât plene no cambie. La sielte e compâr tai rapuarts grancj."
+          ]
+        ]
+      ],
+      [
+        "Dâts",
+        [
+          [
+            "Dulà sono i miei câs?",
+            "Sul to dispositîf. Nol è ni cont ni servidôr nestri. Suntun iPhone, la copie di sigurece iCloud dal dispositîf e pues includi i dâts de aplicazion."
+          ],
+          [
+            "Ce sucedial se o piert il telefon?",
+            "Cuntune copie di sigurece tu puedis puartâ i tiei câs suntun altri dispositîf. Creint une regolarmentri sot di “Impostazions” e ten il file intun altri puest, par esempli suntun computer. Cence copie di sigurece, i tiei câs a puedin lâ pierdûts."
+          ],
+          [
+            "E se o dismentei la password de copie di sigurece?",
+            "Alore il file no si pues plui vierzilu. La aplicazion no salve la password, e nancje nô no podìn tornâ a metile. Se i tiei câs a son ancjemò sul telefon, cree une gnove copie di sigurece."
+          ],
+          [
+            "Ce protezial il bloc de aplicazion?",
+            "Al impedìs a di chei altris di vierzi FactNote, ancje cuant che il to telefon al è disblocât. Nol cifre i tiei dâts. Duncje protêç ancje il telefon cuntun codiç."
+          ],
+          [
+            "Lis fotos àno dentri il puest?",
+            "No in ce che tu condividis. Il rapuart, l’estrat e la sielte di fotos a àn copiis tornadis a dissegnâ cence il puest. L’origjinâl sul to dispositîf al pues vêlu."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Su cuâi dispositîfs funzionie FactNote?",
+            "Su iPhone e iPad cun iOS 16 o plui gnûf e su dispositîfs Android cun Android 8 o plui gnûf. I tiei câs no vegnin sincronizâts in automatic jenfri i dispositîfs."
+          ],
+          [
+            "Chê altre persone aie bisugne de aplicazion?",
+            "No. E firme sul to telefon e e ricêf il rapuart come PDF, par esempli par e-mail."
+          ],
+          [
+            "Puedio doprâ FactNote par lavôr?",
+            "Sì, par esempli par afits, gjestion di cjasis o nauli di machinis. Se tu le dopris par lavôr, tu âs di rispietâ ancje i tiei oblics di protezion dai dâts."
+          ],
+          [
+            "Aio bisugne di internet?",
+            "No. Segnâ, firmâ e creâ il rapuart a funzionin cence conession. La conession e covente par mandâlu e par comprâ la version complete."
+          ],
+          [
+            "In ce lenghis ise FactNote?",
+            "In 98 lenghis, lis stessis di chest sît. La lenghe dal PDF tu la sielzis par so cont rispiet a chê de aplicazion."
+          ]
+        ]
+      ],
+      [
+        "Prove gratuite e version complete",
+        [
+          [
+            "Trop costie FactNote?",
+            "Un câs intîr al è gratuit, de creazion fin al PDF firmât. Fin che il prin rapuart nol è finît, tu puedis butâ vie il stampon e tornâ a scomençâ. Par altris câs, tu compris une volte la version complete. Nol è un abonament. La buteghe ti mostre il presit prin de compre. I rapuarts sierâts tu puedis simpri viodiju, coreziju e condividiju cence comprâ nuie. In Gjermanie e coste 9,99 € une volte sole. In altris paîs e valudis il presit al pues jessi diferent. Al vâl il presit che la buteghe ti mostre prime de compre."
+          ],
+          [
+            "Mi coventie la version complete par une restituzion?",
+            "Sì. Une restituzion o une visite di control e je un gnûf câs cul so rapuart. Cence la version complete tu puedis simpri viodi, corezi e condividi il to prin câs."
+          ],
+          [
+            "Puedio prime provâ une restituzion?",
+            "Sì, cun “Esempli: restituzion” te pagjine iniziâl vueide o in “Impostazions”. La machine e je inventade. Nuie al ven salvât, e il to câs gratuit al reste."
+          ],
+          [
+            "La compre valie ancje suntun telefon gnûf?",
+            "Sì, cul stes cont Apple o Google. No si pues spostâle di Apple a Google o par ledrôs. I tiei câs tu ju puartis sul telefon gnûf cuntune copie di sigurece. Se li e mancje la version complete, tocje “Ripristine la compre”."
+          ],
+          [
+            "Puedio vê i miei bêçs indaûr?",
+            "Contate par plasê la buteghe dulà che tu âs comprât. Se li no tu rivis, scrivinus. Dopo di un rimbors la version complete e pues jessi blocade di gnûf, ma i câs che tu âs za si puedin ancjemò doprâju. I tiei dirits cuant che tu compris a son tes cundizions di ûs."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Argoments di jutori",
+      "kauf": "Compre",
+      "sicherung": "Copie di sigurece",
+      "kontakt": "Contat"
+    }
+  },
+  "ort": "fur_IT",
+  "zumInhalt": "Va al contignût",
+  "sprache": "Lenghe",
+  "menue": "Pagjinis",
+  "nav": {
+    "start": "Inizi",
+    "support": "Jutori",
+    "datenschutz": "Riservatece",
+    "impressum": "Notis legâls",
+    "nutzung": "Cundizions"
+  },
+  "datenschutz": {
+    "titel": "Informative su la riservatece di FactNote",
+    "beschreibung": "Informative su la riservatece de aplicazion FactNote e di chest sît.",
+    "h1": "Informative su la riservatece",
+    "lead": "E vâl pe aplicazion FactNote e par chest sît."
+  },
+  "impressum": {
+    "titel": "Informazions legâls di FactNote",
+    "beschreibung": "Informazions legâls de aplicazion FactNote e di chest sît.",
+    "h1": "Notis legâls",
+    "lead": "A valin pe aplicazion FactNote e par chest sît."
+  },
+  "webDatenschutz": {
+    "titel": "Chest sît",
+    "absaetze": [
+      "Il sît al è ospitât li di GitHub Pages, un servizi di GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Cuant che tu vierzis une pagjine, GitHub al trate tai regjistris dal so servidôr dâts tecnicamentri necessaris, tra chei altris la tô direzion IP, la ore, la pagjine vierte, il navigadôr e il sisteme.",
+      "Al è necessari par che il sît al sedi disponibil e sigûr. La base juridiche e je il nestri interès legjitim a chest (articul 6, paragraf 1, letare f) dal RGPD). No podìn influençâ trop larcs che a son chescj regjistris ni trop timp che a vegnin tignûts. I dâts a puedin jessi trasferîts tai Stâts Unîts. Di plui te declarazion su la riservatece di GitHub (docs.github.com/site-policy). GitHub al è certificât seont il cuadri pe riservatece dai dâts UE-Stâts Unîts. La Comission europeane e à cjapât par chest une decision di adeguatece (articul 45 dal RGPD).",
+      "Il sît nol met nissun cookie, nol misure lis visitis e nol cjame nissun caratar, imagjin o script di altris furnidôrs. Dome cuant che tu tocjis un leam a une pagjine esterne a valin lis regulis di chê pagjine."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Leams",
+    "absaetze": [
+      "Chest sît al conten leams a pagjinis di altris furnidôrs. Dal lôr contignût a son responsabii lôr. Cuant che i leams a son stâts metûts, nol jere nissun segnâl di violazion de leç. Se o vignìn a savênt di une, o gjavìn il leam."
+    ]
+  },
+  "fehlt": {
+    "titel": "Pagjine no cjatade",
+    "text": "Cheste pagjine no esist o no esist plui.",
+    "link": "Ae pagjine iniziâl"
+  },
+  "storeApple": "Discjame FactNote te App Store",
+  "storeGoogle": "Discjame FactNote in Google Play",
+  "nutzung": {
+    "titel": "FactNote: Cundizions di ûs",
+    "beschreibung": "FactNote: Cundizions di ûs.",
+    "h1": "Cundizions di ûs",
+    "lead": "E vâl pe aplicazion FactNote."
+  }
+}

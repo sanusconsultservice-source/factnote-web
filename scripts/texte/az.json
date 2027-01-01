@@ -1,0 +1,281 @@
+{
+  "name": "Azərbaycanca",
+  "untertitel": "Təhvil və zədələr PDF şəklində",
+  "start": {
+    "titel": "FactNote: təhvil və zədələri fotolarla qeyd edin",
+    "beschreibung": "Mənzili, avtomobili və ya zədəni bənd-bənd fotolarla sənədləşdirin, telefonda imzalayın və PDF kimi paylaşın. Hesab yoxdur, məlumatlar cihazınızda qalır.",
+    "h1": "Təhvil zamanı vəziyyəti qeydə alın",
+    "lead": "Telefonla mənzili və ya avtomobili gəzin, gördüyünüz qüsurların fotosunu çəkin və hamıya imzaladın. Sonda hazır PDF hesabat əlinizdə olur.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Tətbiqdə “Döşəmə” bəndi, qüsurlu kimi işarələnib, bir müşahidə və iki foto ilə",
+      "seite": "Eyni fotolarla PDF hesabatın səhifəsi",
+      "unterschrift": "Tətbiqdə barmaqla imza",
+      "bericht": "Tətbiqdə hazır hesabat",
+      "vergleich": "Tətbiqdə geri qaytarma: əvvəlki cızıq indi dəyişməz kimi qeyd edilib",
+      "raum": "Tətbiqdə mətbəx bəndləri, döşəmədə qüsur var"
+    },
+    "bilderHinweis": "Şəkillər tətbiqdəndir. Bütün adlar, yerlər və fotolar uydurmadır.",
+    "wegTitel": "Gəzintidən hesabata",
+    "weg": [
+      [
+        "Foto çək",
+        "Sahələr, bəndlər, sayğaclar və açarlar hazırdır. Qaydasında olana toxunun, qüsuru olanın fotosunu çəkin."
+      ],
+      [
+        "İmzalayın",
+        "Hamı barmaqla imzalamazdan əvvəl hesabatı görür. Sonra həmin versiya dəyişmir."
+      ],
+      [
+        "Göndərin",
+        "PDF-i e-poçtla və ya mesajla paylaşın. Düzəliş yeni versiya olur, köhnəsi qalır. Fayl e-poçtunuz üçün çox böyükdürsə, kiçik fotolu yığcam versiyanı paylaşın."
+      ]
+    ],
+    "vorlagenTitel": "Üç şablon, başdan hazır",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Mənzil",
+        "Otaq-otaq, sayğac göstəriciləri və açarlarla. Köçmə, çıxma və mənzillərin idarə edilməsi üçün."
+      ],
+      [
+        "fahrzeug",
+        "Avtomobil",
+        "Xarici görünüş, salon, yürüş, bak və ya batareya və ləvazimatlar. İcarə, satış və xidməti avtomobillər üçün."
+      ],
+      [
+        "schaden",
+        "Zədə",
+        "Nə göründü, kim nə dedi və nə edildi? Hər qeydin öz vaxtı və öz fotoları var."
+      ]
+    ],
+    "vergleichTitel": "Geri qaytaranda əvvəlini və indini görürsünüz",
+    "vergleichText": "Geri qaytarmaya əvvəlki təhvildən başlayın. FactNote hər bənddə o vaxt nə qeyd edildiyini və fotoları göstərir. Nəyin eyni qaldığını və nəyin dəyişdiyini yazın, hesabat ikisini yan-yana qoyur. Köhnə fotonun yanında dərhal eyni yerdən yenisini çəkə bilərsiniz.",
+    "kannTitel": "Daha nələr var",
+    "kann": [
+      [
+        "Təmir üçün çıxarış",
+        "Emalatxanaya yalnız lazım olan bəndləri və fotoları, imzasız verirsiniz."
+      ],
+      [
+        "Tapşırıqlar və tarixlər",
+        "Əlaqə şəxsi və son tarix ilə tapşırıqlar yaradın və sonra nəyin görüldüyünə baxın. İstəsəniz, telefon sizə xatırladır. Hər obyekt üçün bütün halları və hələ açıq olanları görürsünüz."
+      ],
+      [
+        "Öz şablonlarınız",
+        "Tez-tez istifadə etdiyiniz sahələri və bəndləri növbəti hal üçün şablon kimi saxlayın."
+      ],
+      [
+        "Ehtiyat nüsxə və kilid",
+        "Hallarınızı parolunuzla şifrələnmiş fayla köçürün və tətbiqi üzünüz, barmaq iziniz və ya cihazın kodu ilə kilidləyin."
+      ],
+      [
+        "98 dil",
+        "Tətbiqin və hesabatın dili fərqli ola bilər. Beləliklə qarşı tərəf oxuya bildiyi hesabat alır."
+      ],
+      [
+        "Tərəfsiz ifadələr",
+        "FactNote nəyin göründüyünü və kimin nə dediyini qeyd edir. Tətbiq səbəbi, təqsiri və məsuliyyəti qiymətləndirmir."
+      ]
+    ],
+    "datenTitel": "Hallarınız cihazınızda qalır",
+    "datenText": "Hesab yoxdur, bizim serverimiz yoxdur, reklam və izləmə yoxdur. Daxil etdiklərinizi görə bilmirik. Tətbiq yalnız özünüz paylaşdığınızı və ya ehtiyat nüsxəsini çıxardığınızı ötürür.",
+    "datenLink": "Məxfilik siyasətini oxuyun",
+    "gruenderTitel": "Bunun arxasında kim durur",
+    "mehr": "Tez-tez verilən suallar və əlaqə",
+    "preisZeile": "Birinci hal pulsuzdur. Tam versiya bir dəfə 9,99 €, abunə yoxdur.",
+    "preis": {
+      "titel": "Əvvəlcə sınayın, sonra bir dəfə alın",
+      "karten": [
+        [
+          "Birinci hal",
+          "pulsuz",
+          [
+            "Məlumatlardan imzalanmış PDF-ə qədər",
+            "Fotolar, tapşırıqlar və düzəlişlərlə",
+            "Hazır hesabatlar həmişə açılır",
+            "Yalnız birinci hesabat tamamlananda sayılır"
+          ]
+        ],
+        [
+          "Tam versiya",
+          "bir dəfə 9,99 €",
+          [
+            "İstənilən sayda hal",
+            "Geri qaytarmalar və təkrar yoxlamalar",
+            "Abunə yoxdur"
+          ]
+        ]
+      ],
+      "hinweis": "Başqa ölkələrdə və valyutalarda qiymət fərqli ola bilər. Mağazanın alışdan əvvəl göstərdiyi qiymət keçərlidir."
+    },
+    "preisOrt": "Başqa ölkələrdə mağazanızın göstərdiyi qiymət keçərlidir."
+  },
+  "support": {
+    "titel": "FactNote üçün kömək",
+    "beschreibung": "FactNote üçün kömək: tez-tez verilən suallar və əlaqə.",
+    "h1": "Kömək",
+    "lead": "Burada tez-tez verilən suallara cavablar var. Sizinki yoxdursa, bizə yazın.",
+    "rolle": "Təsisçi · Sanus Consult",
+    "motivation": "Təhvilləri sadələşdirmək istədim: vəziyyətə birlikdə baxmaq, onu fotolarla qeyd etmək, dərhal imzalamaq və PDF kimi vermək. Beləliklə hər iki tərəf sonra vəziyyətin necə olduğuna baxa bilər. Əvvəldən ədalətli.",
+    "email": "E-poçt",
+    "telefon": "Telefon",
+    "land": "Almaniya",
+    "hinweis": "Nəsə düz işləməsə, cihazın modeli, əməliyyat sisteminin versiyası və bunun nə vaxt baş verdiyinin qısa təsviri bizə kömək edir. Zəhmət olmasa bizə hallarınızdan hesabat və ya foto göndərməyin.",
+    "faqTitel": "Tez-tez verilən suallar",
+    "faq": [
+      [
+        "Hesabat və imza",
+        [
+          [
+            "İmzalanmış hesabatı hələ dəyişə bilərəm?",
+            "İmzalanmış versiya olduğu kimi qalır. Yeni versiya yaratmaq üçün “Düzəlt” üzərinə toxunun, onu hamı yenidən imzalayır. Əvvəlki versiyanı da aça bilərsiniz."
+          ],
+          [
+            "Kimsə imzalamaq istəməsə, nə olur?",
+            "Hesabatı yenə də tamamlaya bilərsiniz. Tətbiq əvvəlcə kimin imzasının çatışmadığını göstərir."
+          ],
+          [
+            "Hesabat sübut sayılır?",
+            "Bunu vəd edə bilmərik. FactNote məlumat və fotoları qeyd edir, hüquqi məsləhəti və ekspert rəyini əvəz etmir. Ekrandakı imza ixtisaslı elektron imza deyil."
+          ],
+          [
+            "Hesabat e-poçtum üçün çox böyükdür. Nə edə bilərəm?",
+            "Hazır hesabatı açın və “Yığcam” seçin. Tətbiq fotoları kiçildir, mətn və imzalar eyni qalır. Tam keyfiyyətli saxlanmış versiya dəyişmir. Bu seçim böyük hesabatlarda görünür."
+          ]
+        ]
+      ],
+      [
+        "Məlumatlar",
+        [
+          [
+            "Hallarım haradadır?",
+            "Cihazınızda. Hesab və bizim serverimiz yoxdur. iPhone-da cihazınızın iCloud ehtiyat nüsxəsi tətbiqin məlumatlarını da əhatə edə bilər."
+          ],
+          [
+            "Telefonumu itirsəm, nə olur?",
+            "Ehtiyat nüsxə ilə hallarınızı yeni cihaza köçürə bilərsiniz. Onu “Parametrlər” altında mütəmadi yaradın və faylı telefondan başqa yerdə saxlayın, məsələn, kompüterdə. Ehtiyat nüsxə olmasa, hallarınız itə bilər."
+          ],
+          [
+            "Ehtiyat nüsxənin parolunu unutsam, nə olur?",
+            "Onda faylı daha açmaq olmur. Tətbiq parolu saxlamır, biz də onu sıfırlaya bilmərik. Hallarınız hələ telefondadırsa, yeni ehtiyat nüsxə yaradın."
+          ],
+          [
+            "Tətbiq kilidi nəyi qoruyur?",
+            "O, telefonunuz açıq olsa belə, başqalarının FactNote tətbiqini açmasının qarşısını alır. Məlumatlarınızı şifrələmir. Ona görə telefonunuzu da kodla qoruyun."
+          ],
+          [
+            "Fotolarda çəkiliş yeri var?",
+            "Paylaşdıqlarınızda yoxdur. Hesabatda, çıxarışda və foto seçimində onsuz yenidən çəkilmiş nüsxələr olur. Cihazınızdakı əslində o ola bilər."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "FactNote hansı cihazlarda işləyir?",
+            "iOS 16 və ya daha yeni versiyalı iPhone və iPad-də və Android 8 və ya daha yeni versiyalı Android cihazlarda. Hallarınız cihazlar arasında avtomatik sinxronlaşdırılmır."
+          ],
+          [
+            "Qarşı tərəfə də tətbiq lazımdır?",
+            "Xeyr. O, sizin telefonunuzda imzalayır və hesabatı PDF kimi alır, məsələn, e-poçtla."
+          ],
+          [
+            "FactNote tətbiqindən işdə istifadə edə bilərəm?",
+            "Bəli, məsələn, kirayə, əmlakın idarə edilməsi və ya avtomobil icarəsi üçün. İşdə istifadə etsəniz, məlumatların mühafizəsi qanunvericiliyi üzrə öhdəliklərinizi də yerinə yetirməlisiniz."
+          ],
+          [
+            "İnternet lazımdır?",
+            "Xeyr. Qeyd etmək, imzalamaq və hesabat yaratmaq oflayn işləyir. Bağlantı göndərmək və tam versiyanı almaq üçün lazımdır."
+          ],
+          [
+            "FactNote hansı dillərdə var?",
+            "98 dildə, bu vebsaytdakı dillərlə eyni. PDF-in dilini tətbiqin dilindən ayrıca seçirsiniz."
+          ]
+        ]
+      ],
+      [
+        "Pulsuz sınaq və tam versiya",
+        [
+          [
+            "FactNote neçəyədir?",
+            "Bir tam hal pulsuzdur, yaratmaqdan imzalanmış PDF-ə qədər. Birinci hesabat hazır olana qədər qaralamadan imtina edib yenidən başlaya bilərsiniz. Növbəti hallar üçün tam versiyanı bir dəfə alırsınız. Bu, abunə deyil. Qiyməti mağaza alışdan əvvəl göstərir. Tamamlanmış hesabatlara həmişə heç nə almadan baxa, onları düzəldə və paylaşa bilərsiniz. Almaniyada bu, bir dəfə 9,99 €-dur. Başqa ölkələrdə və valyutalarda qiymət fərqli ola bilər. Mağazanın alışdan əvvəl göstərdiyi qiymət keçərlidir."
+          ],
+          [
+            "Geri qaytarma üçün tam versiya lazımdır?",
+            "Bəli. Geri qaytarma və ya təkrar yoxlama öz hesabatı olan yeni haldır. Tam versiya olmadan da birinci halınıza baxa, onu düzəldə və paylaşa bilərsiniz."
+          ],
+          [
+            "Geri qaytarmanı əvvəlcədən sınaya bilərəm?",
+            "Bəli, boş başlanğıc səhifədə və ya “Parametrlər” içində “Nümunə: geri qaytarma” ilə. Avtomobil uydurmadır. Heç nə saxlanılmır və pulsuz halınız istifadə olunmamış qalır."
+          ],
+          [
+            "Alış yeni telefonda da keçərlidir?",
+            "Bəli, eyni Apple və ya Google hesabı ilə. Onu Apple-dan Google-a və ya əksinə köçürmək olmur. Hallarınızı yeni telefona ehtiyat nüsxə ilə köçürürsünüz. Tam versiya orada yoxdursa, “Alışı bərpa et” üzərinə toxunun."
+          ],
+          [
+            "Pulumu geri ala bilərəm?",
+            "Zəhmət olmasa alış etdiyiniz mağazaya müraciət edin. Orada alınmasa, bizə yazın. Pul qaytarıldıqdan sonra tam versiya yenidən kilidlənə bilər, mövcud hallarınız isə istifadəyə yararlı qalır. Alışla bağlı hüquqlarınız istifadə şərtlərində yazılıb."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Kömək mövzuları",
+      "kauf": "Alış",
+      "sicherung": "Ehtiyat nüsxə",
+      "kontakt": "Əlaqə"
+    }
+  },
+  "ort": "az_AZ",
+  "zumInhalt": "Məzmuna keç",
+  "sprache": "Dil",
+  "menue": "Səhifələr",
+  "nav": {
+    "start": "Başlanğıc",
+    "support": "Kömək",
+    "datenschutz": "Məxfilik",
+    "impressum": "Hüquqi məlumat",
+    "nutzung": "Şərtlər"
+  },
+  "datenschutz": {
+    "titel": "FactNote-un məxfilik siyasəti",
+    "beschreibung": "FactNote tətbiqi və bu vebsayt üçün məxfilik siyasəti.",
+    "h1": "Məxfilik siyasəti",
+    "lead": "FactNote tətbiqi və bu vebsayt üçün."
+  },
+  "impressum": {
+    "titel": "FactNote-un hüquqi məlumatı",
+    "beschreibung": "FactNote tətbiqinin və bu vebsaytın hüquqi məlumatı.",
+    "h1": "Hüquqi məlumat",
+    "lead": "FactNote tətbiqi və bu vebsayt üçün."
+  },
+  "webDatenschutz": {
+    "titel": "Bu vebsayt",
+    "absaetze": [
+      "Vebsayt GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA şirkətinin GitHub Pages xidmətində yerləşir. Səhifəni açanda GitHub öz jurnallarında texniki cəhətdən zəruri məlumatları emal edir, o cümlədən IP ünvanınızı, vaxtı, açılan səhifəni, brauzeri və əməliyyat sistemini.",
+      "Bu, vebsaytın əlçatan və təhlükəsiz olması üçün zəruridir. Hüquqi əsas bununla bağlı qanuni marağımızdır (GDPR, maddə 6, bənd 1, yarımbənd (f)). Bu jurnalların həcminə və müddətinə təsir edə bilmirik. Bu zaman məlumatlar ABŞ-a ötürülə bilər. Ətraflı GitHub-un məxfilik siyasətində (docs.github.com/site-policy). GitHub Avropa Komissiyasının adekvatlıq qərarı olan Aİ-ABŞ Məlumatların Məxfiliyi Çərçivəsi (EU-US Data Privacy Framework) üzrə sertifikatlaşdırılıb (GDPR, maddə 45).",
+      "Vebsayt kukilər qoymur, ziyarətçiləri saymır və başqa təminatçılardan şrift, şəkil və ya skript yükləmir. Xarici səhifənin qaydaları yalnız ora aparan keçidə toxunduqda keçərli olur."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Keçidlər",
+    "absaetze": [
+      "Bu vebsaytda başqa təminatçıların səhifələrinə keçidlər var. Onların məzmununa həmin təminatçılar cavabdehdir. Keçidlər qoyulanda heç bir qanun pozuntusu aşkar edilməyib. Belə hal bizə məlum olsa, keçidi silirik."
+    ]
+  },
+  "fehlt": {
+    "titel": "Səhifə tapılmadı",
+    "text": "Bu səhifə yoxdur və ya daha mövcud deyil.",
+    "link": "Başlanğıc səhifəyə"
+  },
+  "storeApple": "FactNote-u App Store-dan yükləyin",
+  "storeGoogle": "FactNote-u Google Play-dən yükləyin",
+  "nutzung": {
+    "titel": "FactNote: İstifadə şərtləri",
+    "beschreibung": "FactNote: İstifadə şərtləri.",
+    "h1": "İstifadə şərtləri",
+    "lead": "FactNote tətbiqi üçün."
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "name": "Hausa",
+  "untertitel": "Miƙawa da lalacewa a PDF",
+  "start": {
+    "titel": "FactNote: rubuta miƙawa da lalacewa da hotuna",
+    "beschreibung": "Ku rubuta yanayin gida, mota ko ɓarna abu bayan abu da hotuna, ku sa hannu a waya ku raba shi a matsayin PDF. Babu asusu, bayanai suna nan a na’urarku.",
+    "h1": "Ku rubuta yadda yake lokacin miƙawa",
+    "lead": "Ku zagaya gida ko mota da wayarku, ku ɗauki hoton abin da ya ja hankali ku sa kowa ya sa hannu. A ƙarshe kuna da rahoton PDF da aka gama.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Abin dubawa “Ƙasa” a manhajar, an yi masa alamar matsala, da abin da aka gano ɗaya da hotuna biyu",
+      "seite": "Shafin rahoton PDF da hotuna iri ɗaya",
+      "unterschrift": "Sa hannu da yatsa a manhajar",
+      "bericht": "Rahoton da aka gama a manhajar",
+      "vergleich": "Mayarwa a manhajar: tsagar da ta gabata, yau an rubuta ta ba ta canza ba",
+      "raum": "Abubuwan dubawa na kicin a manhajar, an yi wa ƙasa alamar matsala"
+    },
+    "bilderHinweis": "Hotuna daga manhajar. Duk sunaye, wurare da hotuna na ƙage ne.",
+    "wegTitel": "Daga zagayawa zuwa rahoto",
+    "weg": [
+      [
+        "Ɗauki hoto",
+        "An riga an shirya sassa, abubuwan dubawa, mitoci da makullai. Kuna taɓa abin da yake lafiya ku ɗauki hoton abin da ya ja hankali."
+      ],
+      [
+        "Sa hannu",
+        "Kowa yana ganin rahoton kafin ya sa hannu da yatsa. Bayan haka wannan sigar ba ta ƙara canzawa."
+      ],
+      [
+        "Aikawa",
+        "Ku raba PDF ta imel ko saƙo. Gyara yana zama sabuwar siga, tsohuwar tana nan. Idan fayil ɗin ya yi girma ga manhajar imel ɗinku, ku raba ƙaramar siga mai ƙananan hotuna."
+      ]
+    ],
+    "vorlagenTitel": "Samfura uku, a shirye tun farko",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Gida",
+        "Ɗaki bayan ɗaki, da karatun mita da makullai. Don shiga gida, fita da kula da gidaje."
+      ],
+      [
+        "fahrzeug",
+        "Mota",
+        "Waje, ciki, kilomita, tanki ko batiri da kayan haɗi. Don haya, sayarwa da motocin kamfani."
+      ],
+      [
+        "schaden",
+        "Ɓarna",
+        "Me aka gani, wa ya faɗa kuma me aka yi? Kowace shigarwa tana da lokacinta da hotunanta."
+      ]
+    ],
+    "vergleichTitel": "Lokacin mayarwa kuna ganin da da yanzu",
+    "vergleichText": "Ku fara mayarwa daga miƙawar da ta gabata. A kowane abin dubawa FactNote yana nuna muku abin da aka rubuta a lokacin da hotunan. Kuna rubuta abin da bai canza ba da abin da ya canza, kuma rahoton yana sa biyun gefe da gefe. Kusa da tsohon hoto kuna iya ɗaukar sabo nan take daga wuri ɗaya.",
+    "kannTitel": "Ƙarin abin da kuke samu",
+    "kann": [
+      [
+        "Tsakure don gyara",
+        "Wurin gyara yana karɓar abubuwa da hotunan da yake buƙata kawai, ba tare da sa hannu ba."
+      ],
+      [
+        "Ayyuka da ranaku",
+        "Ku ƙirƙiri ayyuka masu abokin tuntuɓa da ranar ƙarshe ku duba abin da aka yi daga baya. Idan kuna so, wayarku tana tunatar da ku. Ga kowane abu kuna ganin duk lamura da abin da ya rage."
+      ],
+      [
+        "Samfurana",
+        "Ku ajiye sassa da abubuwan dubawa da kuke yawan amfani da su a matsayin samfuri don lamari na gaba."
+      ],
+      [
+        "Kwafin ajiya da kulle",
+        "Ku ajiye lamuranku a fayil da aka ɓoye da kalmar sirrinku ku kulle manhajar da fuska, hoton yatsa ko lambar sirrin na’ura."
+      ],
+      [
+        "Harsuna 98",
+        "Manhajar da rahoton suna iya kasancewa a harsuna dabam-dabam. Ta haka ɗayan ɓangaren yana samun rahoton da zai iya karantawa."
+      ],
+      [
+        "Harshe marar son kai",
+        "FactNote yana rubuta abin da ake gani da wanda ya faɗa. Manhajar ba ta tantance sanadi, laifi ko alhaki."
+      ]
+    ],
+    "datenTitel": "Lamuranku suna nan a na’urarku",
+    "datenText": "Babu asusu, babu sabar namu, babu talla, babu bin diddigi. Ba za mu iya ganin abubuwan da kuka shigar ba. Manhajar tana ba da abin da kuka raba ko kuka yi kwafin ajiyarsa da kanku kawai.",
+    "datenLink": "Ku karanta manufar sirri",
+    "gruenderTitel": "Wanda yake bayansa",
+    "mehr": "Tambayoyin da ake yawan yi da tuntuɓa",
+    "preisZeile": "Lamari na farko kyauta ne. Cikakkiyar siga 9,99 € sau ɗaya, babu biyan wata-wata.",
+    "preis": {
+      "titel": "Da farko ku gwada, sannan ku saya sau ɗaya",
+      "karten": [
+        [
+          "Lamari na farko",
+          "kyauta",
+          [
+            "Tun daga bayanai har zuwa PDF mai sa hannu",
+            "Da hotuna, ayyuka da gyare-gyare",
+            "Rahotannin da aka gama koyaushe suna buɗe gare ku",
+            "Ana ƙirga shi ne kawai bayan an gama rahoton farko"
+          ]
+        ],
+        [
+          "Cikakkiyar siga",
+          "9,99 € sau ɗaya",
+          [
+            "Kowane adadin lamura",
+            "Mayarwa da dubawar biyo baya",
+            "Babu biyan wata-wata"
+          ]
+        ]
+      ],
+      "hinweis": "A wasu ƙasashe da kuɗaɗe farashin zai iya bambanta. Farashin da kantin ya nuna muku kafin saye ne yake aiki."
+    },
+    "preisOrt": "A wasu ƙasashe farashin da kantinku ya nuna ne yake aiki."
+  },
+  "support": {
+    "titel": "Taimakon FactNote",
+    "beschreibung": "Taimakon FactNote: tambayoyin da ake yawan yi da tuntuɓa.",
+    "h1": "Taimako",
+    "lead": "A nan za ku sami amsoshin tambayoyin da ake yawan yi. Idan naku ba ya nan, ku rubuta mana.",
+    "rolle": "Wanda ya kafa · Sanus Consult",
+    "motivation": "Ina so in sauƙaƙa miƙawa: a duba yanayin tare, a rubuta shi da hotuna, a sa hannu nan take a ba da shi a matsayin PDF. Ta haka ɓangarorin biyu za su iya duba daga baya yadda yake. Adalci tun farko.",
+    "email": "Imel",
+    "telefon": "Waya",
+    "land": "Jamus",
+    "hinweis": "Idan akwai kuskure, samfurin na’ura, sigar tsarin aiki da taƙaitaccen bayani kan lokacin da yake faruwa suna taimaka mana. Don Allah kada ku aiko mana da rahotanni ko hotuna daga lamuranku.",
+    "faqTitel": "Tambayoyin da ake yawan yi",
+    "faq": [
+      [
+        "Rahoto da sa hannu",
+        [
+          [
+            "Har yanzu zan iya canza rahoton da aka sa wa hannu?",
+            "Sigar da aka sa wa hannu tana nan yadda take. Ku taɓa “Gyara” don ƙirƙirar sabuwar siga, wadda kowa zai sake sa wa hannu. Har yanzu kuna iya buɗe sigar baya."
+          ],
+          [
+            "Idan wani ba ya son sa hannu fa?",
+            "Kuna iya kammala rahoton duk da haka. Manhajar tana fara nuna muku sa hannun wa ya ɓace."
+          ],
+          [
+            "Ana ɗaukar rahoton a matsayin shaida?",
+            "Ba za mu iya yin alkawarin hakan ba. FactNote yana rubuta bayanai da hotuna kuma ba ya maye gurbin shawarar shari’a ko rahoton ƙwararre. Sa hannu a allo ba sa hannun lantarki ne mai cikakken inganci ba."
+          ],
+          [
+            "Rahoton ya yi girma ga manhajar imel ɗina. Me zan iya yi?",
+            "Ku buɗe rahoton da aka gama ku zaɓi “Ƙarama”. Manhajar tana rage girman hotunan, rubutu da sa hannu suna nan yadda suke. Sigar da aka ajiye da cikakken inganci ba ta canzawa. Zaɓin yana bayyana a manyan rahotanni."
+          ]
+        ]
+      ],
+      [
+        "Bayanai",
+        [
+          [
+            "Ina ake adana lamurana?",
+            "A na’urarku. Babu asusu kuma babu sabar namu. A iPhone, kwafin ajiyar iCloud na na’urarku zai iya haɗa da bayanan manhajar."
+          ],
+          [
+            "Me zai faru idan na rasa wayata?",
+            "Da kwafin ajiya, kuna iya kai lamuranku zuwa sabuwar na’ura. Ku yi shi akai-akai a ƙarƙashin “Saituna” ku ajiye fayil ɗin a wani wuri ban da wayarku, misali a kwamfuta. Ba tare da kwafin ajiya ba, lamuranku za su iya ɓacewa."
+          ],
+          [
+            "Idan na manta kalmar sirrin kwafin ajiya fa?",
+            "To ba za a iya ƙara buɗe fayil ɗin ba. Manhajar ba ta adana kalmar sirrin ba, kuma mu ma ba za mu iya sake saita ta ba. Idan lamuranku suna wayar har yanzu, ku yi sabon kwafin ajiya."
+          ],
+          [
+            "Me kullen manhaja yake karewa?",
+            "Yana hana wasu buɗe FactNote, ko da wayarku a buɗe take. Ba ya ɓoye bayananku da sirri. Don haka ku kare wayarku da lambar sirri ma."
+          ],
+          [
+            "Hotunan suna ɗauke da wurin da aka ɗauke su?",
+            "Ba a abin da kuka raba ba. Rahoton, tsakuren da zaɓin hotuna suna ɗauke da kwafin da aka sake zanawa ba tare da shi ba. Na asali a na’urarku zai iya ɗauke da shi."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "A waɗanne na’urori FactNote yake aiki?",
+            "A iPhone da iPad masu iOS 16 ko sama da a na’urorin Android masu Android 8 ko sama. Ba a daidaita lamuranku tsakanin na’urori kai tsaye ba."
+          ],
+          [
+            "Ɗayan mutumin ma yana buƙatar manhajar?",
+            "A’a. Yana sa hannu a wayarku ya karɓi rahoton a matsayin PDF, misali ta imel."
+          ],
+          [
+            "Zan iya amfani da FactNote don aiki?",
+            "E, misali don ba da haya, kula da gidaje ko hayar motoci. Idan kuna amfani da shi don aiki, dole ne ku cika wajibanku na dokar kare bayanai ma."
+          ],
+          [
+            "Ina buƙatar intanet?",
+            "A’a. Rubutawa, sa hannu da ƙirƙirar rahoto suna aiki ba tare da intanet ba. Kuna buƙatar haɗi don aika shi da don sayen cikakkiyar siga."
+          ],
+          [
+            "A waɗanne harsuna FactNote yake?",
+            "A harsuna 98, iri ɗaya da na wannan shafin yanar gizo. Kuna zaɓar harshen PDF daban da harshen manhajar."
+          ]
+        ]
+      ],
+      [
+        "Gwaji kyauta da cikakkiyar siga",
+        [
+          [
+            "Nawa ne FactNote?",
+            "Cikakken lamari ɗaya kyauta ne, tun daga ƙirƙira har zuwa PDF mai sa hannu. Har sai an gama rahoton farko, kuna iya watsar da daftarin ku fara sabo. Don ƙarin lamura, kuna sayen cikakkiyar siga sau ɗaya. Ba biyan wata-wata ba ne. Kantin yana nuna muku farashin kafin ku saya. Koyaushe kuna iya duba, gyara da raba rahotannin da aka kammala ba tare da sayen komai ba. A Jamus yana da farashin 9,99 € sau ɗaya. A wasu ƙasashe da kuɗaɗe farashin zai iya bambanta. Farashin da kantin ya nuna muku kafin saye ne yake aiki."
+          ],
+          [
+            "Ina buƙatar cikakkiyar siga don mayarwa?",
+            "E. Mayarwa ko dubawar bibiya sabon lamari ne mai rahotonsa. Ba tare da cikakkiyar siga ba, har yanzu kuna iya duba, gyara da raba lamarinku na farko."
+          ],
+          [
+            "Zan iya fara gwada mayarwa?",
+            "E, da “Misali: mayarwa” a shafin farko marar komai ko a ƙarƙashin “Saituna”. Motar ta ƙage ce. Ba a ajiye komai ba, kuma lamarinku na kyauta yana nan."
+          ],
+          [
+            "Sayen yana aiki a sabuwar waya ma?",
+            "E, da asusun Apple ko Google ɗaya. Ba za a iya tura shi daga Apple zuwa Google ko akasin haka ba. Kuna kai lamuranku zuwa sabuwar wayar da kwafin ajiya. Idan cikakkiyar siga ta ɓace a can, ku taɓa “Dawo da saye”."
+          ],
+          [
+            "Zan iya samun kuɗina?",
+            "Da fatan za ku tuntuɓi kantin da kuka yi sayen. Idan kun makale a can, ku rubuta mana. Bayan mayar da kuɗi, ana iya sake kulle cikakkiyar siga, amma lamuranku na yanzu za su ci gaba da amfani. An bayyana haƙƙoƙinku lokacin saye a sharuɗɗan amfani."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Batutuwan taimako",
+      "kauf": "Saye",
+      "sicherung": "Kwafin ajiya",
+      "kontakt": "Tuntuɓa"
+    }
+  },
+  "ort": "ha_NG",
+  "zumInhalt": "Tsallaka zuwa abun ciki",
+  "sprache": "Harshe",
+  "menue": "Shafuka",
+  "nav": {
+    "start": "Shafin farko",
+    "support": "Taimako",
+    "datenschutz": "Sirri",
+    "impressum": "Bayanan mai wallafawa",
+    "nutzung": "Sharuɗɗa"
+  },
+  "datenschutz": {
+    "titel": "Manufar sirri ta FactNote",
+    "beschreibung": "Manufar sirri ta manhajar FactNote da wannan shafin yanar gizo.",
+    "h1": "Manufar sirri",
+    "lead": "Tana aiki ga manhajar FactNote da wannan shafin yanar gizo."
+  },
+  "impressum": {
+    "titel": "Bayanan doka na FactNote",
+    "beschreibung": "Bayanan doka na manhajar FactNote da wannan shafin yanar gizo.",
+    "h1": "Bayanan mai wallafawa",
+    "lead": "Suna aiki ga manhajar FactNote da wannan shafin yanar gizo."
+  },
+  "webDatenschutz": {
+    "titel": "Wannan shafin yanar gizo",
+    "absaetze": [
+      "Ana ɗaukar nauyin shafin yanar gizon a GitHub Pages, hidimar GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Amurka. Idan kun buɗe shafi, GitHub yana sarrafa bayanan da fasaha take buƙata a rajistarsa, har da adireshin IP ɗinku, lokaci, shafin da aka buɗe, burauza da tsarin aiki.",
+      "Wannan ya zama dole domin shafin yanar gizon ya kasance a samu kuma cikin tsaro. Tushen shari’a shi ne halalcin sha’awarmu ga haka (Art. 6 (1) (f) GDPR). Ba mu da iko kan yawan waɗannan rajistoci ko tsawon lokacinsu. Ana iya tura bayanai zuwa Amurka. Ƙarin bayani yana manufar sirri ta GitHub (docs.github.com/site-policy). GitHub yana da takardar shaida a ƙarƙashin EU-US Data Privacy Framework, wanda Hukumar Turai ta yanke shawarar isasshiyar kariya a kansa (Art. 45 GDPR).",
+      "Shafin yanar gizon ba ya sa kukis, ba ya auna ziyara kuma ba ya loda nau’in rubutu, hotuna ko shirye-shirye daga wasu masu bayarwa. Ƙa’idojin wani shafi suna aiki ne kawai idan kun taɓa hanyar haɗi zuwa shafin waje."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Hanyoyin haɗi",
+    "absaetze": [
+      "Wannan shafin yanar gizo yana ɗauke da hanyoyin haɗi zuwa shafukan wasu masu bayarwa. Waɗannan masu bayarwa ne suke da alhakin abin da yake cikinsu. Lokacin da aka sa hanyoyin haɗin, ba a ga wata keta doka ba. Idan muka san da ita, muna cire hanyar haɗin."
+    ]
+  },
+  "fehlt": {
+    "titel": "Ba a sami shafin ba",
+    "text": "Wannan shafin ba ya nan ko ya daina kasancewa.",
+    "link": "Zuwa shafin farko"
+  },
+  "storeApple": "Ku sauke FactNote daga App Store",
+  "storeGoogle": "Ku sauke FactNote daga Google Play",
+  "nutzung": {
+    "titel": "FactNote: Sharuɗɗan amfani",
+    "beschreibung": "FactNote: Sharuɗɗan amfani.",
+    "h1": "Sharuɗɗan amfani",
+    "lead": "Suna aiki ga manhajar FactNote."
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "name": "Euskara",
+  "untertitel": "Entregak eta kalteak PDFan",
+  "start": {
+    "titel": "FactNote: entregak eta kalteak argazkiekin",
+    "beschreibung": "Jaso etxebizitza, ibilgailu edo kalte bat puntuz puntu argazkiekin, sinatu telefonoan eta partekatu PDF gisa. Konturik gabe, datuak zure gailuan geratzen dira.",
+    "h1": "Jaso nola zegoen entregatzean",
+    "lead": "Ibili telefonoarekin etxebizitzan edo ibilgailuaren inguruan, atera argazkiak deigarria denari eta sinarazi guztiei. Amaieran PDF txosten bat duzu eginda.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "«Zorua» puntua aplikazioan, deigarri gisa markatuta, oharpen batekin eta bi argazkirekin",
+      "seite": "PDF txostenaren orria, argazki berberekin",
+      "unterschrift": "Sinadura hatzarekin aplikazioan",
+      "bericht": "Amaitutako txostena aplikazioan",
+      "vergleich": "Itzulketa aplikazioan: lehengo pitzadura, gaur aldaketarik gabe jasota",
+      "raum": "Sukaldeko puntuak aplikazioan, zorua deigarri gisa markatuta dago"
+    },
+    "bilderHinweis": "Aplikazioko irudiak. Izen, leku eta argazki guztiak asmatuak dira.",
+    "wegTitel": "Ikustalditik txostenera",
+    "weg": [
+      [
+        "Atera argazkia",
+        "Guneak, puntuak, kontagailuak eta giltzak prest daude jada. Ukitu ondo dagoena, eta atera argazkia deigarria denari."
+      ],
+      [
+        "Sinatu",
+        "Guztiek ikusten dute txostena hatzarekin sinatu aurretik. Ondoren, bertsio hori ez da gehiago aldatzen."
+      ],
+      [
+        "Bidali",
+        "Partekatu PDFa posta edo mezu bidez. Zuzenketa bat bertsio berri bihurtzen da, eta zaharra gorde egiten da. Fitxategia postarako handiegia bada, partekatu argazki txikiagoak dituen bertsio trinkoa."
+      ]
+    ],
+    "vorlagenTitel": "Hiru txantiloi, hasieratik prest",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Etxebizitza",
+        "Gelaz gela, kontagailuen irakurketekin eta giltzekin. Sartzeko, irteteko eta etxebizitzak kudeatzeko."
+      ],
+      [
+        "fahrzeug",
+        "Ibilgailua",
+        "Kanpoaldea, barrualdea, kilometroak, depositua edo bateria eta osagarriak. Alokairurako, salmentarako eta enpresako ibilgailuetarako."
+      ],
+      [
+        "schaden",
+        "Kaltea",
+        "Zer ikusi da, nork dio eta zer egin da? Sarrera bakoitzak bere ordua eta bere argazkiak ditu."
+      ]
+    ],
+    "vergleichTitel": "Itzultzean, lehen eta orain ikusten duzu",
+    "vergleichText": "Hasi itzulketa aurreko entregatik. Puntu bakoitzean, FactNotek orduan jasotakoa eta argazkiak erakusten dizkizu. Jaso zer dagoen berdin eta zer aldatu den, eta txostenak bata bestearen ondoan jartzen ditu. Argazki zaharraren ondoan, berehala atera dezakezu berri bat leku beretik.",
+    "kannTitel": "Zer gehiago duzun",
+    "kann": [
+      [
+        "Konponketarako laburpena",
+        "Tailerrari behar dituen puntuak eta argazkiak bakarrik ematen dizkiozu, sinadurarik gabe."
+      ],
+      [
+        "Zereginak eta datak",
+        "Sortu zereginak harremanetarako pertsonarekin eta epearekin, eta egiaztatu geroago zer egin den. Nahi baduzu, telefonoak gogorarazten dizu. Objektu bakoitzerako kasu guztiak eta egiteke dagoena ikusten duzu."
+      ],
+      [
+        "Nire txantiloiak",
+        "Gorde txantiloi gisa askotan erabiltzen dituzun guneak eta puntuak hurrengo kasurako."
+      ],
+      [
+        "Segurtasun-kopia eta blokeoa",
+        "Gorde zure kasuak pasahitzarekin zifratutako fitxategi batean, eta blokeatu aplikazioa aurpegiarekin, hatz-markarekin edo gailuaren kodearekin."
+      ],
+      [
+        "98 hizkuntza",
+        "Aplikazioa eta txostena hizkuntza desberdinetan egon daitezke. Horrela, beste alderdiak irakur dezakeen txosten bat jasotzen du."
+      ],
+      [
+        "Hizkera neutrala",
+        "FactNotek ikusten dena eta nork zer dioen jasotzen du. Aplikazioak ez ditu arrazoia, errua edo erantzukizuna baloratzen."
+      ]
+    ],
+    "datenTitel": "Zure kasuak zure gailuan geratzen dira",
+    "datenText": "Konturik gabe, gure zerbitzaririk gabe, iragarkirik gabe, jarraipenik gabe. Ezin dugu zure daturik ikusi. Aplikazioak zuk zeuk partekatzen edo segurtasun-kopian gordetzen duzuna bakarrik ematen du.",
+    "datenLink": "Irakurri pribatutasun-politika",
+    "gruenderTitel": "Nor dagoen atzean",
+    "mehr": "Ohiko galderak eta kontaktua",
+    "preisZeile": "Lehen kasua doakoa da. Bertsio osoa 9,99 € behin bakarrik, harpidetzarik gabe.",
+    "preis": {
+      "titel": "Lehenik probatu, gero erosi behin",
+      "karten": [
+        [
+          "Lehen kasua",
+          "doan",
+          [
+            "Datuetatik sinatutako PDFra arte",
+            "Argazki, zeregin eta zuzenketekin",
+            "Amaitutako txostenak beti eskuragarri daude",
+            "Lehen txostena amaituta dagoenean bakarrik zenbatzen da"
+          ]
+        ],
+        [
+          "Bertsio osoa",
+          "9,99 € behin bakarrik",
+          [
+            "Nahi adina kasu",
+            "Itzulketak eta jarraipen-ikuskapenak",
+            "Harpidetzarik gabe"
+          ]
+        ]
+      ],
+      "hinweis": "Beste herrialde eta diru batzuetan prezioa desberdina izan daiteke. Dendak erosi aurretik erakusten dizun prezioak balio du."
+    },
+    "preisOrt": "Beste herrialde batzuetan, zure dendak erakusten duen prezioak balio du."
+  },
+  "support": {
+    "titel": "FactNoterako laguntza",
+    "beschreibung": "FactNoterako laguntza: ohiko galderak eta kontaktua.",
+    "h1": "Laguntza",
+    "lead": "Hemen daude ohiko galderen erantzunak. Zurea falta bada, idatzi guri.",
+    "rolle": "Sortzailea · Sanus Consult",
+    "motivation": "Entregak erraztu nahi ditut: egoera elkarrekin begiratu, argazkiekin jaso, berehala sinatu eta PDF gisa eman. Horrela, bi alderdiek egiaztatu dezakete geroago nola zegoen. Bidezkoa hasieratik.",
+    "email": "Posta elektronikoa",
+    "telefon": "Telefonoa",
+    "land": "Alemania",
+    "hinweis": "Errore bat badago, gailuaren modeloak, sistema eragilearen bertsioak eta noiz gertatzen den azaltzen duen deskribapen labur batek laguntzen digute. Ez bidali guri zure kasuetako txostenik edo argazkirik, mesedez.",
+    "faqTitel": "Ohiko galderak",
+    "faq": [
+      [
+        "Txostena eta sinadura",
+        [
+          [
+            "Alda dezaket sinatutako txosten bat?",
+            "Sinatutako bertsioa dagoen bezala geratzen da. Ukitu «Zuzendu» bertsio berri bat sortzeko; denek berriro sinatzen dute. Aurreko bertsioa ireki dezakezu oraindik."
+          ],
+          [
+            "Eta norbaitek sinatu nahi ez badu?",
+            "Hala ere amaitu dezakezu txostena. Aplikazioak lehenik erakusten dizu noren sinadura falta den."
+          ],
+          [
+            "Froga gisa balio du txostenak?",
+            "Ezin dugu hori agindu. FactNote aplikazioak datuak eta argazkiak jasotzen ditu, eta ez du aholkularitza juridikorik edo perituaren txostenik ordezten. Pantailako sinadura ez da sinadura elektroniko kualifikatua."
+          ],
+          [
+            "Txostena handiegia da nire postarako. Zer egin dezaket?",
+            "Ireki amaitutako txostena eta aukeratu «Trinkoa». Aplikazioak argazkiak txikitzen ditu, eta testua eta sinadurak berdin geratzen dira. Kalitate osoz gordetako bertsioa ez da aldatzen. Aukera txosten handietan agertzen da."
+          ]
+        ]
+      ],
+      [
+        "Datuak",
+        [
+          [
+            "Non daude gordeta nire kasuak?",
+            "Zure gailuan. Ez dago konturik ezta gure zerbitzaririk ere. iPhone batean, gailuaren iCloud segurtasun-kopiak aplikazioaren datuak izan ditzake."
+          ],
+          [
+            "Zer gertatzen da telefonoa galtzen badut?",
+            "Segurtasun-kopia batekin, kasuak gailu berri batera eraman ditzakezu. Sortu bat aldizka «Ezarpenak» atalean eta gorde fitxategia telefonotik kanpo, adibidez ordenagailu batean. Segurtasun-kopiarik gabe, zure kasuak gal daitezke."
+          ],
+          [
+            "Eta segurtasun-kopiaren pasahitza ahazten badut?",
+            "Orduan, ezin da fitxategia gehiago ireki. Aplikazioak ez du pasahitza gordetzen, eta guk ere ezin dugu berrezarri. Kasuak oraindik telefonoan badaude, sortu segurtasun-kopia berri bat."
+          ],
+          [
+            "Zer babesten du aplikazioaren blokeoak?",
+            "Beste batzuek FactNote irekitzea eragozten du, telefonoa desblokeatuta egonda ere. Ez ditu zure datuak zifratzen. Beraz, babestu telefonoa ere kode batekin."
+          ],
+          [
+            "Kokalekua dute argazkiek?",
+            "Partekatzen duzun horretan ez. Txostenak, laburpenak eta argazki-hautaketak berriro marraztutako kopiak dituzte, kokalekurik gabe. Zure gailuko jatorrizkoak izan dezake."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Zein gailutan dabil FactNote?",
+            "iOS 16 edo berriagoa duten iPhone eta iPadetan eta Android 8 edo berriagoa duten Android gailuetan. Zure kasuak ez dira automatikoki sinkronizatzen gailuen artean."
+          ],
+          [
+            "Beste pertsonak ere aplikazioa behar du?",
+            "Ez. Zure telefonoan sinatzen du eta txostena PDF gisa jasotzen du, adibidez posta elektronikoz."
+          ],
+          [
+            "Erabil dezaket FactNote lanerako?",
+            "Bai, adibidez alokairurako, higiezinen administraziorako edo ibilgailuen alokairurako. Lanerako erabiltzen baduzu, datuen babesari buruzko legeriak dakarzkizun betebeharrak ere bete behar dituzu."
+          ],
+          [
+            "Internet behar dut?",
+            "Ez. Jasotzeak, sinatzeak eta txostena sortzeak Internetik gabe funtzionatzen dute. Konexioa bidaltzeko eta bertsio osoa erosteko behar duzu."
+          ],
+          [
+            "Zein hizkuntzatan dago FactNote?",
+            "98 hizkuntzatan, webgune honetan dauden berberetan. PDFaren hizkuntza aplikazioarenetik bereizita aukeratzen duzu."
+          ]
+        ]
+      ],
+      [
+        "Doako proba eta bertsio osoa",
+        [
+          [
+            "Zenbat balio du FactNote?",
+            "Kasu oso bat doakoa da, sortzen denetik sinatutako PDFra arte. Lehen txostena amaitu arte, zirriborroa baztertu eta berriro has zaitezke. Hurrengo kasuetarako, bertsio osoa behin erosten duzu. Ez da harpidetza bat. Dendak prezioa erakusten dizu erosi aurretik. Amaitutako txostenak beti ikusi, zuzendu eta parteka ditzakezu ezer erosi gabe. Alemanian 9,99 € balio du behin bakarrik. Beste herrialde eta diru batzuetan prezioa desberdina izan daiteke. Dendak erosi aurretik erakusten dizun prezioak balio du."
+          ],
+          [
+            "Bertsio osoa behar dut itzulketa baterako?",
+            "Bai. Itzulketa edo jarraipen-ikuskapen bat kasu berri bat da, bere txostenarekin. Bertsio osorik gabe ere, lehen kasua ikusi, zuzendu eta parteka dezakezu."
+          ],
+          [
+            "Proba al dezaket itzulketa bat aurretik?",
+            "Bai, «Adibidea: itzulketa» aukerarekin, hasierako orri hutsean edo «Ezarpenak» atalean. Autoa asmatua da. Ez da ezer gordetzen, eta zure doako kasua eskuragarri geratzen da."
+          ],
+          [
+            "Erosketak balio du telefono berri batean ere?",
+            "Bai, Appleren edo Googleren kontu berarekin. Ezin da Appletik Googlera edo alderantziz eraman. Kasuak segurtasun-kopia batekin eramaten dituzu telefono berrira. Han bertsio osoa falta bada, ukitu «Leheneratu erosketa»."
+          ],
+          [
+            "Berreskura dezaket dirua?",
+            "Jo erosketa egin duzun dendara. Han aurrera egiten ez baduzu, idatzi guri. Itzulketa baten ondoren, bertsio osoa berriro blokea daiteke, baina lehendik dituzun kasuak erabilgarri geratzen dira. Erosketan dituzun eskubideak erabilera-baldintzetan daude."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Laguntza-gaiak",
+      "kauf": "Erosketa",
+      "sicherung": "Segurtasun-kopia",
+      "kontakt": "Kontaktua"
+    }
+  },
+  "ort": "eu_ES",
+  "zumInhalt": "Joan edukira",
+  "sprache": "Hizkuntza",
+  "menue": "Orriak",
+  "nav": {
+    "start": "Hasiera",
+    "support": "Laguntza",
+    "datenschutz": "Pribatutasuna",
+    "impressum": "Lege-oharra",
+    "nutzung": "Baldintzak"
+  },
+  "datenschutz": {
+    "titel": "FactNoteren pribatutasun-politika",
+    "beschreibung": "FactNote aplikazioaren eta webgune honen pribatutasun-politika.",
+    "h1": "Pribatutasun-politika",
+    "lead": "FactNote aplikaziorako eta webgune honetarako balio du."
+  },
+  "impressum": {
+    "titel": "FactNoteren lege-oharra",
+    "beschreibung": "FactNote aplikazioaren eta webgune honen lege-oharra.",
+    "h1": "Lege-oharra",
+    "lead": "FactNote aplikaziorako eta webgune honetarako balio du."
+  },
+  "webDatenschutz": {
+    "titel": "Webgune hau",
+    "absaetze": [
+      "Webgunea GitHub Pages-en dago, GitHub, Inc. enpresaren zerbitzu batean, 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, AEB. Orri bat irekitzen duzunean, GitHubek teknikoki beharrezkoak diren datuak tratatzen ditu bere erregistroetan, besteak beste zure IP helbidea, ordua, irekitako orria, nabigatzailea eta sistema eragilea.",
+      "Hori beharrezkoa da webgunea eskuragarri eta segurua izan dadin. Oinarri juridikoa horretan dugun interes legitimoa da (DBEOren 6. artikuluko 1. paragrafoaren f) letra). Ez dugu eraginik erregistro horien neurrian edo iraupenean. Datuak AEBetara transferitu daitezke. Informazio gehiago GitHuben pribatutasun-politikan (docs.github.com/site-policy). GitHub EBren eta AEBen arteko Datuen Pribatutasun Esparruan ziurtatuta dago, eta horretarako Europako Batzordearen egokitasun-erabaki bat dago (DBEOren 45. artikulua).",
+      "Webguneak ez du cookierik jartzen, ez du bisitarik neurtzen eta ez du beste hornitzaileen letra-tiporik, irudirik edo scriptik kargatzen. Kanpoko orri baterako esteka bat ukitzen duzunean bakarrik aplikatzen dira orri horren arauak."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Estekak",
+    "absaetze": [
+      "Webgune honek beste hornitzaile batzuen orrietarako estekak ditu. Haien edukiaren arduradunak hornitzaile horiek dira. Estekak jartzean ez zen legez kontrako ezer nabarmentzen. Halakorik dagoela jakiten badugu, esteka kenduko dugu."
+    ]
+  },
+  "fehlt": {
+    "titel": "Ez da orria aurkitu",
+    "text": "Orri hau ez dago edo jada ez dago.",
+    "link": "Hasierako orrira"
+  },
+  "storeApple": "Deskargatu FactNote App Storetik",
+  "storeGoogle": "Deskargatu FactNote Google Playtik",
+  "nutzung": {
+    "titel": "FactNote: Erabilera-baldintzak",
+    "beschreibung": "FactNote: Erabilera-baldintzak.",
+    "h1": "Erabilera-baldintzak",
+    "lead": "FactNote aplikaziorako balio dute."
+  }
+}

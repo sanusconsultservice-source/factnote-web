@@ -1,0 +1,281 @@
+{
+  "name": "Galego",
+  "untertitel": "Entregas e danos en PDF",
+  "start": {
+    "titel": "FactNote: entregas e danos con fotos",
+    "beschreibung": "Documenta unha vivenda, un vehículo ou un dano punto por punto con fotos, asina no teléfono e compárteo como PDF. Sen conta, os datos quedan no teu dispositivo.",
+    "h1": "Deixa constancia de como estaba na entrega",
+    "lead": "Percorre a vivenda ou o vehículo co teléfono, fotografa o que chama a atención e fai que todos asinen. Ao final tes un informe PDF rematado.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Punto «Chan» na aplicación, marcado como rechamante, cunha constatación e dúas fotos",
+      "seite": "Páxina do informe PDF coas mesmas fotos",
+      "unterschrift": "Sinatura co dedo na aplicación",
+      "bericht": "Informe rematado na aplicación",
+      "vergleich": "Devolución na aplicación: a fenda de antes, anotada hoxe como sen cambios",
+      "raum": "Puntos da cociña na aplicación, o chan está marcado como rechamante"
+    },
+    "bilderHinweis": "Imaxes da aplicación. Todos os nomes, lugares e fotos son inventados.",
+    "wegTitel": "Da visita ao informe",
+    "weg": [
+      [
+        "Facer foto",
+        "As zonas, os puntos, os contadores e as chaves xa están postos. Tocas o que está ben e fotografas o que chama a atención."
+      ],
+      [
+        "Asinar",
+        "Todos ven o informe antes de asinar co dedo. Despois, esa versión xa non cambia."
+      ],
+      [
+        "Enviar",
+        "Comparte o PDF por correo ou mensaxe. Unha corrección convértese nunha nova versión e a antiga consérvase. Se o ficheiro é grande de máis para o teu correo, comparte a versión compacta con fotos máis pequenas."
+      ]
+    ],
+    "vorlagenTitel": "Tres modelos, listos desde o principio",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Vivenda",
+        "Cuarto por cuarto, con lecturas dos contadores e chaves. Para entrar, saír e administrar vivendas."
+      ],
+      [
+        "fahrzeug",
+        "Vehículo",
+        "Por fóra, por dentro, quilometraxe, depósito ou batería e accesorios. Para aluguer, venda e vehículos de empresa."
+      ],
+      [
+        "schaden",
+        "Dano",
+        "Que se viu, quen di que e que se fixo? Cada entrada ten a súa propia hora e as súas propias fotos."
+      ]
+    ],
+    "vergleichTitel": "Na devolución ves antes e agora",
+    "vergleichText": "Comeza unha devolución desde a entrega anterior. En cada punto, FactNote móstrache o que se anotou daquela e as fotos. Anota o que segue igual e o que cambiou, e o informe pono un ao lado do outro. Ao lado da foto antiga podes facer de inmediato unha nova desde o mesmo lugar.",
+    "kannTitel": "Que máis obtés",
+    "kann": [
+      [
+        "Extracto para a reparación",
+        "Ao taller só lle dás os puntos e as fotos que necesita, sen sinaturas."
+      ],
+      [
+        "Tarefas e datas",
+        "Crea tarefas con persoa de contacto e data límite e comproba máis tarde o que se fixo. Se queres, o teléfono lémbracho. Para cada obxecto ves todos os casos e o que queda pendente."
+      ],
+      [
+        "Modelos propios",
+        "Garda como modelo as zonas e os puntos que usas a miúdo para o seguinte caso."
+      ],
+      [
+        "Copia de seguranza e bloqueo",
+        "Garda os teus casos nun ficheiro cifrado co teu contrasinal e bloquea a aplicación co rostro, a pegada dixital ou o código do dispositivo."
+      ],
+      [
+        "98 idiomas",
+        "A aplicación e o informe poden estar en idiomas distintos. Así a outra parte recibe un informe que pode ler."
+      ],
+      [
+        "Linguaxe neutral",
+        "FactNote recolle o que se ve e quen di que. A aplicación non valora causa, culpa nin responsabilidade."
+      ]
+    ],
+    "datenTitel": "Os teus casos quedan no teu dispositivo",
+    "datenText": "Sen conta, sen servidor noso, sen publicidade, sen seguimento. Non podemos ver os teus datos. A aplicación só transmite o que compartes ou gardas en copia ti mesmo.",
+    "datenLink": "Ler a declaración de privacidade",
+    "gruenderTitel": "Quen está detrás",
+    "mehr": "Preguntas frecuentes e contacto",
+    "preisZeile": "O primeiro caso é gratuíto. Versión completa 9,99 € unha soa vez, sen subscrición.",
+    "preis": {
+      "titel": "Primeiro proba, despois compra unha vez",
+      "karten": [
+        [
+          "Primeiro caso",
+          "gratis",
+          [
+            "Desde os datos ata o PDF asinado",
+            "Con fotos, tarefas e correccións",
+            "Os informes rematados seguen sempre accesibles",
+            "Só conta cando está rematado o primeiro informe"
+          ]
+        ],
+        [
+          "Versión completa",
+          "9,99 € unha soa vez",
+          [
+            "Todos os casos que queiras",
+            "Devolucións e comprobacións posteriores",
+            "Sen subscrición"
+          ]
+        ]
+      ],
+      "hinweis": "Noutros países e moedas o prezo pode ser distinto. Vale o prezo que che mostra a tenda antes de comprar."
+    },
+    "preisOrt": "Noutros países vale o prezo que mostra a túa tenda."
+  },
+  "support": {
+    "titel": "Axuda para FactNote",
+    "beschreibung": "Axuda para FactNote: preguntas frecuentes e contacto.",
+    "h1": "Axuda",
+    "lead": "Aquí están as respostas ás preguntas frecuentes. Se falta a túa, escríbenos.",
+    "rolle": "Fundador · Sanus Consult",
+    "motivation": "Quero facer máis sinxelas as entregas: mirar o estado xuntos, recollelo con fotos, asinar de inmediato e entregalo como PDF. Así as dúas partes poden comprobar máis tarde como estaba. Xusto desde o principio.",
+    "email": "Correo electrónico",
+    "telefon": "Teléfono",
+    "land": "Alemaña",
+    "hinweis": "Se hai un erro, axúdannos o modelo do dispositivo, a versión do sistema operativo e unha breve descrición de cando aparece. Non nos envíes informes nin fotos dos teus casos.",
+    "faqTitel": "Preguntas frecuentes",
+    "faq": [
+      [
+        "Informe e sinatura",
+        [
+          [
+            "Podo cambiar despois un informe asinado?",
+            "A versión asinada queda como está. Con «Corrixir» creas unha versión nova, que asinan todos de novo. A anterior podes abrila igualmente."
+          ],
+          [
+            "E se alguén non quere asinar?",
+            "Podes pechar o informe igualmente. Antes, a aplicación móstrache de quen falta a sinatura."
+          ],
+          [
+            "Vale o informe como proba?",
+            "Iso non o podemos prometer. FactNote recolle datos e fotos e non substitúe o asesoramento xurídico nin un informe pericial. A sinatura na pantalla non é unha sinatura electrónica cualificada."
+          ],
+          [
+            "O informe é grande de máis para o meu correo. Que podo facer?",
+            "Abre o informe rematado e escolle «Compacta». A aplicación reduce as fotos, e o texto e as sinaturas quedan igual. A versión gardada a plena calidade non cambia. A opción aparece nos informes grandes."
+          ]
+        ]
+      ],
+      [
+        "Datos",
+        [
+          [
+            "Onde están os meus casos?",
+            "No teu dispositivo. Non hai conta nin servidor noso. Nun iPhone, a copia de iCloud do teu dispositivo pode conter os datos da aplicación."
+          ],
+          [
+            "Que pasa se perdo o teléfono?",
+            "Cunha copia de seguranza levas os teus casos a un dispositivo novo. Faina con regularidade en «Configuración» e garda o ficheiro fóra do teléfono, por exemplo nun ordenador. Sen copia, os teus casos poden perderse."
+          ],
+          [
+            "E se esquezo o contrasinal da copia?",
+            "Entón o ficheiro xa non se pode abrir. A aplicación non garda o contrasinal e nós tampouco podemos restablecelo. Se os teus casos seguen no teléfono, fai unha copia nova."
+          ],
+          [
+            "Que protexe o bloqueo da aplicación?",
+            "Impide que outras persoas abran FactNote, mesmo co teu teléfono desbloqueado. Non cifra os teus datos. Por iso protexe tamén o teléfono cun código."
+          ],
+          [
+            "Está nas fotos o lugar?",
+            "Non no que entregas. O informe, o extracto e a selección de fotos conteñen copias novas sen o lugar. O orixinal no teu dispositivo pode contelo."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "En que dispositivos funciona FactNote?",
+            "En iPhone e iPad desde iOS 16 e en dispositivos con Android 8 ou posterior. Os teus casos non se sincronizan automaticamente entre dispositivos."
+          ],
+          [
+            "Necesita a outra parte tamén a aplicación?",
+            "Non. Asina no teu teléfono e recibe o informe como PDF, por exemplo por correo."
+          ],
+          [
+            "Podo usar FactNote no meu traballo?",
+            "Si, por exemplo no alugueiro, na administración de inmobles ou no alugueiro de vehículos. Se a usas profesionalmente, debes cumprir tamén as obrigas da protección de datos."
+          ],
+          [
+            "Necesito internet?",
+            "Non. Recoller, asinar e crear o informe funciona sen conexión. Necesítala para enviar e para comprar a versión completa."
+          ],
+          [
+            "En que idiomas existe FactNote?",
+            "En 98 idiomas, os mesmos que nesta páxina web. O idioma do PDF escóllelo por separado do da aplicación."
+          ]
+        ]
+      ],
+      [
+        "Proba gratuíta e versión completa",
+        [
+          [
+            "Canto custa FactNote?",
+            "Un caso completo é gratuíto, desde a creación ata o PDF asinado. Ata que o primeiro informe estea pechado, podes descartar o borrador e empezar de novo. Para máis casos compras unha vez a versión completa. Non é unha subscrición. O prezo móstracho a tenda antes de comprar. Os informes pechados podes velos, corrixilos e compartilos sempre, tamén sen comprar. En Alemaña custa 9,99 € unha soa vez. Noutros países e moedas o prezo pode ser distinto. Vale o prezo que che mostra a tenda antes de comprar."
+          ],
+          [
+            "Necesito a versión completa para unha devolución?",
+            "Si. Unha devolución ou comprobación posterior é un caso novo con informe propio. O teu primeiro caso podes velo, corrixilo e compartilo tamén sen a versión completa."
+          ],
+          [
+            "Podo probar antes unha devolución?",
+            "Si, con «Exemplo: devolución» na páxina de inicio baleira ou en «Configuración». O coche é inventado. Non se garda nada e o teu caso gratuíto segue dispoñible."
+          ],
+          [
+            "Vale a compra tamén nun teléfono novo?",
+            "Si, coa mesma conta de Apple ou Google. Non se pode pasar de Apple a Google nin ao revés. Os teus casos lévalos ao teléfono novo cunha copia de seguranza. Se alí falta a versión completa, toca «Restaurar a compra»."
+          ],
+          [
+            "Podo recuperar o meu diñeiro?",
+            "Diríxete á tenda na que compraches. Se alí non avanzas, escríbenos. Despois dun reembolso, a versión completa pode quedar bloqueada de novo; os casos que xa tes seguen sendo utilizables. Os teus dereitos ao comprar están nas condicións de uso."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Temas de axuda",
+      "kauf": "Compra",
+      "sicherung": "Copia de seguranza",
+      "kontakt": "Contacto"
+    }
+  },
+  "ort": "gl_ES",
+  "zumInhalt": "Ir ao contido",
+  "sprache": "Idioma",
+  "menue": "Páxinas",
+  "nav": {
+    "start": "Inicio",
+    "support": "Axuda",
+    "datenschutz": "Privacidade",
+    "impressum": "Aviso legal",
+    "nutzung": "Condicións"
+  },
+  "datenschutz": {
+    "titel": "Declaración de privacidade de FactNote",
+    "beschreibung": "Declaración de privacidade para a aplicación FactNote e esta páxina web.",
+    "h1": "Política de privacidade",
+    "lead": "Vale para a aplicación FactNote e para esta páxina web."
+  },
+  "impressum": {
+    "titel": "Aviso legal de FactNote",
+    "beschreibung": "Aviso legal da aplicación FactNote e desta páxina web.",
+    "h1": "Aviso legal",
+    "lead": "Vale para a aplicación FactNote e para esta páxina web."
+  },
+  "webDatenschutz": {
+    "titel": "Esta páxina web",
+    "absaetze": [
+      "A páxina web está aloxada en GitHub Pages, un servizo de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, EUA. Cando abres unha páxina, GitHub trata nos seus rexistros os datos tecnicamente necesarios, entre eles o teu enderezo IP, a hora, a páxina aberta, o navegador e o sistema operativo.",
+      "Isto é necesario para que a páxina web estea dispoñible e sexa segura. A base xurídica é o noso interese lexítimo niso (art. 6, ap. 1, letra f) RXPD). Non temos influencia no alcance nin na duración destes rexistros. Poden transferirse datos aos EUA. Máis información na declaración de privacidade de GitHub (docs.github.com/site-policy). GitHub está certificado segundo o Marco de Privacidade de Datos UE-EUA, para o que existe unha decisión de adecuación da Comisión Europea (art. 45 RXPD).",
+      "A páxina web non pon cookies, non mide visitas e non carga tipos de letra, imaxes nin scripts doutros provedores. Só cando tocas unha ligazón a unha páxina externa valen as regras desa páxina."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Ligazóns",
+    "absaetze": [
+      "Esta páxina web contén ligazóns a páxinas doutros provedores. Do seu contido responden eses provedores. Cando se puxeron as ligazóns non se apreciaban infraccións. Se sabemos dalgunha, quitamos a ligazón."
+    ]
+  },
+  "fehlt": {
+    "titel": "Páxina non atopada",
+    "text": "Esta páxina non existe ou xa non existe.",
+    "link": "Á páxina de inicio"
+  },
+  "storeApple": "Descarga FactNote na App Store",
+  "storeGoogle": "Descarga FactNote en Google Play",
+  "nutzung": {
+    "titel": "FactNote: Condicións de uso",
+    "beschreibung": "FactNote: Condicións de uso.",
+    "h1": "Condicións de uso",
+    "lead": "Valen para a aplicación FactNote."
+  }
+}

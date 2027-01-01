@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Informācija saskaņā ar § 5 DDG (Vācijas Digitālo pakalpojumu likums)",
+      "absaetze": [
+        "{firma}\nĪpašnieks: {inhaber}\n{strasse}\n{ort}\nVācija"
+      ]
+    },
+    {
+      "titel": "Kontaktinformācija",
+      "absaetze": [
+        "Tālrunis: {telefon}\nE-pasts: {email}"
+      ]
+    },
+    {
+      "titel": "Pievienotās vērtības nodoklis",
+      "absaetze": [
+        "PVN identifikācijas numurs saskaņā ar Vācijas Apgrozījuma nodokļa likuma § 27 a: {ustId}"
+      ]
+    },
+    {
+      "titel": "Atbildīgais par saturu saskaņā ar § 18 2. daļu MStV (Vācijas Valsts mediju līgums)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Patērētāju strīdu izšķiršana",
+      "absaetze": [
+        "Mums nav pienākuma un mēs nevēlamies piedalīties strīdu izšķiršanas procedūrās patērētāju strīdu izšķiršanas iestādē."
+      ]
+    },
+    {
+      "titel": "Ko lietotne nedara",
+      "absaetze": [
+        "{app} fiksē to, ko ievadāt un fotografējat. Lietotne jūsu datus nepārbauda un nevērtē ne bojājumu, ne cēloni, ne atbildību. Tā neaizstāj juridisku konsultāciju vai ekspertīzi. Nevaram apsolīt, ka pārskats tiks atzīts par pierādījumu.",
+        "Par ko atbildam, ir norādīts lietošanas noteikumos."
+      ]
+    },
+    {
+      "titel": "Autortiesības",
+      "absaetze": [
+        "Lietotnes tekstus, attēlus un programmas kodu aizsargā autortiesības. Lai tos izmantotu plašāk, nekā atļauj likums, vajadzīga mūsu piekrišana. Iekļautajiem citu autoru komponentiem ir spēkā to pašu licences.",
+        "Uz jūsu pārskatiem un fotoattēliem nekādas tiesības neiegūstam. Nododot tos tālāk, ievērojiet citu tiesības, piemēram, attiecībā uz fotoattēliem un personas datiem."
+      ]
+    },
+    {
+      "titel": "Stāvoklis",
+      "absaetze": [
+        "2026. gada decembris. Ja valodu versijas atšķiras, spēkā ir versija vācu valodā, ja vien obligātās tiesību normas nenosaka citādi."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Īsumā",
+      "absaetze": [
+        "{app} saglabā jūsu gadījumus, fotoattēlus un pārskatus jūsu ierīcē. Nav ne konta, ne mūsu servera. Jūsu ierakstus redzēt nevaram.",
+        "Lietotne nodod tālāk tikai to, ko paši kopīgojat vai dublējat. Lietotnē nav ne reklāmas, ne analītikas."
+      ]
+    },
+    {
+      "titel": "Pārzinis",
+      "absaetze": [
+        "{firma}\nĪpašnieks: {inhaber}\n{strasse}\n{ort}\nVācija\nTālrunis: {telefon}\nE-pasts: {email}",
+        "Mēs atbildam par apstrādi, ko veicam paši, piemēram, kad nosūtāt mums e-pastu. Ieraksti lietotnē ir tikai jūsu rokās."
+      ]
+    },
+    {
+      "titel": "Kādi dati ir lietotnē",
+      "absaetze": [
+        "Lietotne saglabā to, ko ievadāt, fotografējat vai izvēlaties. Turklāt tā piešķir gadījumu numurus un fiksē, kad kaut kas izveidots, mainīts vai parakstīts.",
+        "Gadījumi: vieta vai transportlīdzeklis, datums, pārbaudes punkti, skaitītāju rādījumi, atslēgas, konstatējumi, atzīmes, kā arī uzdevumi ar kontaktpersonu, termiņu un atgādinājumu. Lapa „Termiņi” rāda tikai to, kas jau ir jūsu gadījumos.",
+        "Iesaistītie: vārds, loma, paziņojumi un paraksts ar laiku.",
+        "Fotoattēli ar parakstu un uzņemšanas laiku un gatavie pārskati. Turklāt jūsu veidnes un iestatījumi, piemēram, valoda, izskats un papīra formāts. Ir arī piezīme, vai bezmaksas gadījums ir izmantots un vai pilnā versija ir nopirkta. Iesāktu ierakstu lietotne atceras, līdz to saglabājat vai atmetat."
+      ]
+    },
+    {
+      "titel": "Glabāšana ierīcē",
+      "absaetze": [
+        "Viss atrodas lietotnes aizsargātajā krātuvē. Lietotne neko no tā nesūta ne mums, ne trešajām personām un darbojas bez interneta. Piekļuve šai krātuvei ir nepieciešama, lai lietotne darītu to, ko no tās prasāt (TDDDG § 25 2. daļas 2. punkts, Vācijas likums).",
+        "iPhone ierīces iCloud dublējumā var būt lietotnes dati. Vai tas ir ieslēgts, nosakāt ierīces iestatījumos, un uz to attiecas Apple noteikumi. Android ierīcēs lietotne ir izslēgta no dublējuma jūsu Google kontā.",
+        "Sadaļā „Iestatījumi” savus gadījumus ar fotoattēliem un pārskatiem, kā arī savas veidnes varat dublēt failā un no tā atjaunot. Jūsu iestatījumi un bojāti gadījumi tajā nav iekļauti. Šo failu mēs nesaņemam. Tas nonāk lietotnē vai vietā, ko izvēlaties. Tajā ir arī oriģinālie fotoattēli, arī atrašanās vieta, ja tā tajos saglabāta.",
+        "Fails ir šifrēts ar jūsu paroli. Lietotne paroli nesaglabā, un mēs to nezinām. Ja to aizmirstat, failu vairs nevar atvērt, arī mēs nevaram. Bez izmantojama dublējuma, pazaudējot ierīci, var zust arī jūsu gadījumi.",
+        "Iestatījumos lietotni varat bloķēt ar Face ID, Touch ID, pirksta nospiedumu vai ierīces kodu. Pārbaudi veic operētājsistēma. Lietotne uzzina tikai to, vai tā izdevās. Bloķēšana neļauj citiem atvērt lietotni. Jūsu datus tā nešifrē. Ja ierīcei vairs nav koda, lietotne paliek bloķēta, līdz iestatāt jaunu. Jūsu gadījumi saglabājas."
+      ]
+    },
+    {
+      "titel": "Paraksti",
+      "absaetze": [
+        "Paraksti tiek saglabāti kā zīmētas līnijas, lai tie būtu redzami pārskatā. Parakstot lietotne nereģistrē spiedienu vai ātrumu. Tā nesalīdzina parakstus un nevienu pēc tiem neatpazīst. Katrs pieder tieši vienai pārskata versijai."
+      ]
+    },
+    {
+      "titel": "Kamera un fotoattēli",
+      "absaetze": [
+        "Fotoattēls nonāk lietotnē tikai tad, ja to paši uzņemat vai izvēlaties. Lietotne jūsu fotoattēlus nepārmeklē.",
+        "Lietotne saglabā oriģinālu. Tajā var būt atrašanās vieta un kameras dati, ja ierīce tos ieraksta failā. Attēlošanai, pārskatiem un kopīgošanai lietotne izmanto no jauna izveidotas kopijas bez šiem datiem. No oriģināla tā nolasa tikai uzņemšanas laiku.",
+        "Ja dzēšat fotoattēlu, lietotne dzēš gan oriģinālu, gan kopijas. Faili pazūd nedaudz vēlāk, lai uzreiz vēl varat dzēšanu atsaukt. Ja fotoattēls pieder pabeigtam pārskatam, tas tam tiek saglabāts, līdz dzēšat gadījumu. Ja no gadījuma esat izveidojuši atdošanu vai atkārtotu pārbaudi, tā patur pārņemtos datus un fotoattēlus. Attēli jūsu fotoattēlu bibliotēkā paliek neskarti."
+      ]
+    },
+    {
+      "titel": "Dati par citām personām",
+      "absaetze": [
+        "Gadījumā var būt dati par citām personām, piemēram, vārdi, paziņojumi, paraksti un viņu mājokļa vai transportlīdzekļa fotoattēli. Ievadiet tikai to, kas gadījumam vajadzīgs. Par šiem datiem lemjat jūs, nevis mēs.",
+        "Ja lietotni izmantojat darbam, par šiem datiem saskaņā ar VDAR atbildat jūs vai jūsu uzņēmums. Tas nozīmē arī informēt iesaistītos un ievērot viņu tiesības.",
+        "Nefotografējiet cilvēkus bez viņu piekrišanas un neko konfidenciālu, kas neattiecas uz gadījumu."
+      ]
+    },
+    {
+      "titel": "Kad kaut ko kopīgojat",
+      "absaetze": [
+        "Kopīgojot lietotne nodod pārskatu, izrakstu vai fotoattēlus jūsu izvēlētajai lietotnei, piemēram, e-pasta programmai. No tā brīža ir spēkā šī nodrošinātāja un saņēmēja noteikumi.",
+        "Pilnajā pārskatā ir vārdi, paziņojumi un paraksti. Izrakstā remontam un fotoattēlu izlasē ir tikai tas, ko tiem atļaujat. Uzdevumu pārskatā vārdi no kontaktu laukiem un adrese ir tikai tad, ja tos ieslēdzat. Tas, ko rakstījāt aprakstos un piezīmēs, ir iekļauts.",
+        "Kopīgošanai lietotne ievieto kopiju kešatmiņā. Nākamajā kopīgošanas reizē tā tiek aizstāta. Ja tā ir vecāka par dienu, lietotne to dzēš nākamajā palaišanas reizē. To noņem arī „Dzēst visus datus”."
+      ]
+    },
+    {
+      "titel": "Atļaujas un paziņojumi",
+      "absaetze": [
+        "Lietotne izmanto kameru un fotoattēlus tikai tad, kad pievienojat fotoattēlu. Tā nepiekļūst atrašanās vietai, mikrofonam vai kontaktiem.",
+        "Atļauju paziņojumiem lietotne lūdz tikai tad, kad ieslēdzat atgādinājumu. To plāno pati ierīce, bez servera. Paziņojumā ir teikts tikai tas, ka pienācis uzdevuma termiņš."
+      ]
+    },
+    {
+      "titel": "Bez reklāmas, bez izsekošanas",
+      "absaetze": [
+        "Lietotnē nav reklāmas, analītikas un identifikatoru, pēc kuriem jūs varētu atpazīt. Mēs neveidojam profilus un nepieņemam automatizētus lēmumus."
+      ]
+    },
+    {
+      "titel": "App Store un Google Play",
+      "absaetze": [
+        "Lietotni iegūstat Apple App Store vai Google Play veikalā. Lejupielādējot, maksājot un atjauninot, veikala uzturētājs apstrādā tādus datus kā jūsu klienta konts, maksājuma dati un laiks. Par to atbild tas. Ir spēkā Apple (apple.com/legal/privacy) un Google (policies.google.com/privacy) privātuma politika.",
+        "Pilno versiju pērkat lietotnē no Apple vai Google. Palaišanas laikā, pērkot un atjaunojot pirkumu, lietotne vaicā veikalam, vai pilnā versija ir nopirkta. Darbojoties tā saņem no veikala arī ziņas par to, piemēram, kad maksājums ir izdevies vai atmaksāts. Ierīcē tā atceras tikai jā vai nē un to, vai bezmaksas gadījums ir izmantots. Jūsu vārdu un maksājuma datus nesaņemam, un jūsu ieraksti veikalam netiek sūtīti. Bez interneta ir spēkā pēdējā atbilde. Šis pieprasījums ir nepieciešams, lai varat lietot to, ko nopirkāt (TDDDG § 25 2. daļas 2. punkts, VDAR 6. panta 1. punkta b) apakšpunkts).",
+        "No Apple un Google saņemam statistiku par to, cik reižu lietotne lejupielādēta, nopirkta vai atmaksāta, piemēram, pa valstīm un laikposmiem. Jūsu vārdu viņi mums nenorāda. Ja uzrakstāt atsauksmi, redzam to ar vārdu, ar kuru to publicējat, un varam atbildēt. Juridiskais pamats ir mūsu leģitīmā interese veikt uzskaiti un uzlabot lietotni (VDAR 6. panta 1. punkta f) apakšpunkts), bet, ja likums mums uzliek glabāt dokumentus, VDAR 6. panta 1. punkta c) apakšpunkts.",
+        "Pēc kāda laika lietotne var lūgt jūsu novērtējumu. Logu tam nodrošina Apple vai Google. Lietotne neuzzina, vai esat atstājuši novērtējumu. Ierīcē tā atceras tikai to, kad vaicāja.",
+        "Ja ierīcei esat atļāvuši kopīgot diagnostikas datus ar lietotņu izstrādātājiem, Apple un Google sniedz mums avāriju pārskatus. Tajos ir tehniski dati, piemēram, ierīces modelis un operētājsistēmas versija, bet ne gadījumi. Juridiskais pamats ir mūsu leģitīmā interese, lai lietotne darbotos pareizi (VDAR 6. panta 1. punkta f) apakšpunkts). To jebkurā laikā varat izslēgt ierīces iestatījumos."
+      ]
+    },
+    {
+      "titel": "Kad mums rakstāt vai zvanāt",
+      "absaetze": [
+        "Ja mums rakstāt vai zvanāt, apstrādājam jūsu kontaktinformāciju un lūgumu, lai atbildētu. Juridiskais pamats ir VDAR 6. panta 1. punkta b) apakšpunkts, ja runa ir par līgumu ar jums, citādi VDAR 6. panta 1. punkta f) apakšpunkts. Mūsu leģitīmā interese ir atbildēt uz jautājumiem un uzlabot lietotni. Jums nekas nav mums jāstāsta, bet bez kontaktinformācijas atbildēt nevaram.",
+        "Atsauksmes iestatījumos atver jūsu e-pasta lietotni ar mūsu adresi. Ierakstīta ir tikai lietotnes versija, jūsu ierīces sistēma un valoda. To redzat pirms nosūtīšanas un varat izdzēst. Gadījumi un fotoattēli nav iekļauti.",
+        "Mūsu pastkaste ir pie Google (Gmail). Dati var nonākt ASV. Google ir sertificēts saskaņā ar ES un ASV datu privātuma regulējumu (EU-US Data Privacy Framework). Eiropas Komisija par to pieņēmusi lēmumu par aizsardzības līmeņa pietiekamību (VDAR 45. pants). Vairāk par to ir Google konfidencialitātes politikā (policies.google.com/privacy).",
+        "Ziņas dzēšam, tiklīdz tās vairs nav vajadzīgas un nav likumā noteikta glabāšanas termiņa. Lūdzu, nesūtiet mums pārskatus vai fotoattēlus no saviem gadījumiem."
+      ]
+    },
+    {
+      "titel": "Cik ilgi dati paliek",
+      "absaetze": [
+        "Jūsu ieraksti paliek ierīcē, līdz dzēšat tos vai veselus gadījumus. „Dzēst visus datus” iestatījumos noņem visu uzreiz. Paliek tikai piezīme, ka jūsu bezmaksas gadījums ir izmantots. Pabeigtie pārskati paliek, līdz dzēšat gadījumu. Ja noņemat lietotni, ierīce dzēš arī tās datus. iPhone ierīcē paliek tikai piezīme, ka jūsu bezmaksas gadījums ir izmantots. Tā atrodas jūsu ierīces Keychain un var palikt arī pēc lietotnes dzēšanas. Tajā nav datu par jums vai jūsu gadījumiem, un lietotne to nekur nesūta. Android ierīcē tāda pati piezīme atrodas Google Play pakalpojumos jūsu ierīcē. Pēc lietotnes dzēšanas tā paliek tikai tad, ja tur esat ieslēguši Google dublējumu. Lietotne to mākonī nedublē.",
+        "Faili, ko kopīgojāt vai dublējāt, un ierīces dublējumi paliek neskarti."
+      ]
+    },
+    {
+      "titel": "Jūsu tiesības",
+      "absaetze": [
+        "Jums ir tiesības piekļūt datiem (VDAR 15. pants), tos labot (16. pants), dzēst (17. pants), ierobežot apstrādi (18. pants) un tiesības uz datu pārnesamību (20. pants).",
+        "Savus ierakstus lietotnē skatāt, maināt un dzēšat paši savā ierīcē. Mums to nav. Ja esat kādas citas personas pārskatā, vērsieties pie tās. Visam pārējam pietiek ar brīvas formas ziņu uz {email}."
+      ]
+    },
+    {
+      "titel": "Tiesības iebilst",
+      "absaetze": [
+        "Ja apstrādājam datus, pamatojoties uz leģitīmu interesi (VDAR 6. panta 1. punkta f) apakšpunkts), varat jebkurā laikā iebilst, balstoties uz iemesliem saistībā ar jūsu īpašo situāciju (VDAR 21. pants). Pietiek ar brīvas formas ziņu uz {email}."
+      ]
+    },
+    {
+      "titel": "Tiesības iesniegt sūdzību",
+      "absaetze": [
+        "Varat sūdzēties datu aizsardzības iestādē, piemēram, tur, kur dzīvojat vai strādājat. Par mums atbild Reinzemes-Pfalcas federālās zemes datu aizsardzības un informācijas brīvības pilnvarotais Vācijā."
+      ]
+    },
+    {
+      "titel": "Izmaiņas",
+      "absaetze": [
+        "Šo politiku pielāgojam, kad mainās lietotne vai tiesību akti. Spēkā esošo versiju atradīsiet šeit.",
+        "Redakcija: 2026. gada decembris. Ja valodu versijas atšķiras, spēkā ir versija vācu valodā, ja vien obligātās tiesību normas nenosaka citādi."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Par ko ir runa",
+      "absaetze": [
+        "Šie noteikumi ir spēkā starp jums un mums attiecībā uz lietotni {app} neatkarīgi no tā, vai to lietojat privāti vai darbam.",
+        "{firma}\nĪpašnieks: {inhaber}\n{strasse}\n{ort}\nVācija\nTālrunis: {telefon}\nE-pasts: {email}",
+        "Kā patērētājs saglabājat visas tiesības, ko jums dod obligātās tiesību normas. Nekas šajos noteikumos tās neierobežo.",
+        "Ja vēl neesat pilngadīgi, pirkumam vajadzīga vecāku vai aizbildņu piekrišana."
+      ]
+    },
+    {
+      "titel": "Ko dara lietotne",
+      "absaetze": [
+        "Ar {app} fiksējat nodošanu un bojājumus ar datiem, fotoattēliem un parakstiem un nododat tos tālāk kā PDF. Varat salīdzināt agrākus stāvokļus, veidot uzdevumus un iestatīt atgādinājumus.",
+        "Viss tiek saglabāts jūsu ierīcē. Nav ne konta, ne mūsu servera. Darbam ar lietotni internets nav vajadzīgs, bet tas ir vajadzīgs lietotnes lejupielādei, pilnās versijas pirkumam un pārskatu nosūtīšanai."
+      ]
+    },
+    {
+      "titel": "Ko lietotne nedara",
+      "absaetze": [
+        "Lietotne nepārbauda, vai dati ir pareizi. Tā nevērtē ne bojājumu, ne cēloni, vainu, izmaksas vai atbildību. Tā neaizstāj juridisku konsultāciju vai ekspertīzi.",
+        "Vai tiesa, apdrošinātājs vai otra puse pārskatu atzīs, lemj viņi. To apsolīt nevaram.",
+        "Paraksts ekrānā nav kvalificēts elektroniskais paraksts. Ja likums prasa rakstveida formu, ar to nepietiek. Lietotne arī nepārbauda, kas parakstās.",
+        "Laiki nāk no jūsu ierīces vai attēla faila. Ja tie tur ir nepareizi, tie ir nepareizi arī pārskatā.",
+        "Atgādinājumi ir palīdzība. Jūsu ierīce tos var aizkavēt vai nerādīt. Svarīgos termiņos nepaļaujieties tikai uz tiem.",
+        "Pārskats pieejams vairākās valodās. Tulkoti ir tikai lietotnes nemainīgie teksti, nevis tas, ko ievadāt paši."
+      ]
+    },
+    {
+      "titel": "Ko darāt jūs",
+      "absaetze": [
+        "Jūs nosakāt, kas ir gadījumā. Pārbaudiet datus, pirms dodat pārskatu parakstīt, pabeidzat to vai nododat tālāk.",
+        "Parādiet pārskatu visiem, pirms viņi paraksta. Katrs paraksta personīgi un brīvprātīgi.",
+        "Par citiem ievadiet tikai to, kas gadījumam vajadzīgs, un ievērojiet viņu tiesības, piemēram, fotografējot un nododot fotoattēlus. Ja lietotni izmantojat darbam, jums jāpilda arī savi pienākumi saskaņā ar datu aizsardzības tiesību aktiem.",
+        "Neizmantojiet lietotni, lai maldinātu citus, piemēram, ar nepatiesiem datiem vai svešu parakstu."
+      ]
+    },
+    {
+      "titel": "Jūsu datu dublēšana",
+      "absaetze": [
+        "Mums nav jūsu gadījumu kopijas, un atjaunot tos nevaram. Ja ierīce pazūd, sabojājas vai ja noņemat lietotni, tie var zust.",
+        "Tāpēc sadaļā „Iestatījumi” regulāri veidojiet dublējumu un glabājiet to ārpus ierīces. Pārbaudiet, vai fails tur ir nonācis. Bez paroles to nevar atvērt, arī mēs nevaram.",
+        "Lietotnes bloķēšana neļauj citiem to atvērt. Jūsu datus tā nešifrē. Tāpēc aizsargājiet ierīci ar kodu."
+      ]
+    },
+    {
+      "titel": "Ko drīkstat darīt ar lietotni",
+      "absaetze": [
+        "Lietotni drīkstat lietot visā pasaulē un bez laika ierobežojuma, privāti un darbam, visās ierīcēs, kurās to atļauj jūsu veikals. Šīs tiesības nav ekskluzīvas, tas ir, piešķiram tās arī citiem.",
+        "Lietotni nedrīkstat pārdot vai izīrēt, kā arī nodot tālāk mainītu versiju. Tas, ko jums atļauj likums, paliek atļauts. Iekļautajiem citu autoru komponentiem ir spēkā to pašu licences.",
+        "Uz jūsu pārskatiem un fotoattēliem nekādas tiesības neiegūstam. Varat tos izmantot arī tad, kad lietotni vairs nelietojat."
+      ]
+    },
+    {
+      "titel": "Cena, pirkums un atteikums",
+      "absaetze": [
+        "Vienu veselu gadījumu varat izmēģināt bez maksas, no izveides līdz parakstītam PDF. Iekļauti arī tā uzdevumi un labojumi kā jauna versija. Melnrakstu drīkstat atmest un sākt no jauna. Bezmaksas gadījums ir izmantots tikai tad, kad pabeidzat pirmo pārskatu un tas ir saglabāts. Ja pēc tam gadījumu dzēšat, tas paliek izmantots.",
+        "Katram nākamajam gadījumam vajadzīga pilnā versija. Tas attiecas arī uz atdošanu vai atkārtotu pārbaudi, jo tas ir jauns gadījums ar savu pārskatu. To pērkat vienreiz lietotnē. Tas nav abonements. Cenu veikals parāda pirms pirkuma. Maksājumu un rēķinu kārto Apple vai Google.",
+        "To, kas jau ir, vienmēr varat skatīt, rediģēt, kopīgot, dublēt, atjaunot un dzēst bez pirkuma. Kad bezmaksas gadījums ir izmantots, pilnā versija vajadzīga arī, lai pabeigtu citu melnrakstu, piemēram, no dublējuma. Pabeigtu pārskatu vienmēr varat labot.",
+        "Jaunā ierīcē pirkums ir spēkā ar to pašu veikala kontu. Starp Apple un Google to pārnest nevar. Ja saņemat naudu atpakaļ, pilnā versija var atkal tikt bloķēta. Esošie gadījumi paliek lietojami.",
+        "Ja kā patērētājs pērkat ES, parasti no pirkuma varat atteikties 14 dienu laikā bez pamatojuma. Šīs tiesības var beigties agrāk, ja nepārprotami piekrītat tūlītējai lejupielādei un apstiprināt, ka līdz ar to šīs tiesības zaudējat. Vai tā ir jūsu pirkuma gadījumā, parāda veikals.",
+        "No pirkuma atsakāties tur, kur pirkāt: Apple sava konta pirkumu vēsturē, Google ar Google Play palīdzību. Tur pieprasāt arī naudas atmaksu. Ja tur neizdodas, rakstiet mums."
+      ]
+    },
+    {
+      "titel": "Ja kaut kas nedarbojas",
+      "absaetze": [
+        "Uzrakstiet mums, kas notika, kurā ierīcē un kurā versijā. Mēs to pārbaudīsim.",
+        "Ja nopirktajai pilnajai versijai ir trūkums, jums kā patērētājam ir likumīgās tiesības: vispirms trūkumu novēršam bez maksas un saprātīgā laikā. Ja tas neizdodas, saskaņā ar likumu varat samazināt cenu vai izbeigt līgumu un saņemt naudu atpakaļ. Jums var būt arī tiesības uz zaudējumu atlīdzību, uz to attiecas sadaļa „Par ko atbildam”.",
+        "Parasti šīs tiesības nenoilgst agrāk kā divus gadus pēc pilnās versijas saņemšanas. Ja trūkums parādās pirmajā gadā, parasti tiek pieņemts, ka tas pastāvējis jau no sākuma.",
+        "Ja esat atraduši drošības ievainojamību, lūdzu, nekavējoties ziņojiet mums uz {email}."
+      ]
+    },
+    {
+      "titel": "Lietotnes atjauninājumi un izmaiņas",
+      "absaetze": [
+        "Atjauninājumus, arī drošības, saņemat veikalā. Instalējiet tos drīz. Likumā paredzētajos apstākļos neatbildam par trūkumiem, kas rodas tikai tāpēc, ka nav instalēts pieejams atjauninājums.",
+        "Jaunas versijas var mainīt funkcijas, piemēram, drošības, jaunu operētājsistēmu, jaunu likumu vai ērtākas lietošanas dēļ. Tas jums neko nemaksā. Ja izmaiņas lietotni jums jūtami pasliktina, jums ir likumīgās tiesības."
+      ]
+    },
+    {
+      "titel": "Ja jūs vai mēs pārtraucam",
+      "absaetze": [
+        "Lietotni varat noņemt jebkurā laikā. Pirms tam kopīgojiet pārskatus, kas vēl vajadzīgi, vai izveidojiet rezerves kopiju. Nopirkto pilno versiju līdz ar to nezaudējat.",
+        "Ja kādreiz pārtrauksim piedāvāt lietotni, jūsu ierīcē neko nedzēsīsim. Varat to lietot, kamēr tā tur darbojas. Jaunas operētājsistēmas tam var pielikt punktu, tāpēc svarīgus pārskatus laikus kopīgojiet kā PDF. Jūsu likumīgās tiesības paliek."
+      ]
+    },
+    {
+      "titel": "Par ko atbildam",
+      "absaetze": [
+        "Neierobežoti atbildam par kaitējumu, ko nodarām ar nodomu vai rupjas neuzmanības dēļ, kā arī par kaitējumu dzīvībai, ķermenim vai veselībai. Tas pats ir spēkā saskaņā ar Vācijas Produktatbildības likumu, ja krāpnieciski noklusējam trūkumu, un tiktāl, ciktāl dodam garantiju.",
+        "Vieglas neuzmanības gadījumā citādi atbildam tikai tad, ja pārkāpjam būtisku līguma pienākumu. Tas ir pienākums, bez kura jūs nevarētu lietot lietotni, kā norunāts, un uz kuru tāpēc drīkstat paļauties. Tad atlīdzinām kaitējumu, kas šādam līgumam ir tipisks un paredzams. Vairāk par vieglu neuzmanību neatbildam.",
+        "Ja iepriekšējā rindkopā minētajā gadījumā zūd dati, tipiskais kaitējums parasti ir darbs, kas vajadzīgs to atjaunošanai no aktuālas rezerves kopijas.",
+        "Tas viss attiecas arī uz gadījumiem, kad kāds rīkojas mūsu vārdā, kā arī uz šīs personas personisko atbildību. Tas nemaina, kam kas jāpierāda.",
+        "Šie ierobežojumi neskar jūsu tiesības uz trūkumu novēršanu, cenas samazināšanu, līguma izbeigšanu vai atteikumu."
+      ]
+    },
+    {
+      "titel": "Ja lietotni lejupielādējat no Apple",
+      "absaetze": [
+        "Šis līgums ir starp jums un mums, nevis ar Apple. Par lietotni, tās saturu, uzturēšanu un atbalstu atbildam mēs. Apple nekas no tā nav jānodrošina.",
+        "Lietotni drīkstat lietot Apple ierīcēs, kas jums pieder vai ko kontrolējat, kā to atļauj Apple lietošanas noteikumi, arī ar ģimenes kopīgošanu. Šīs tiesības nevar nodot tālāk.",
+        "Ja lietotne neatbilst garantijai, varat vērsties pie Apple. Tad Apple atmaksā samaksāto cenu, ja tāda bijusi. Citu pienākumu šajā sakarā Apple nav, ciktāl to atļauj likums.",
+        "Prasījumus par lietotni adresējiet mums, piemēram, par produktatbildību, patērētāju aizsardzību, datu aizsardzību vai citu personu tiesību pārkāpumu.",
+        "Apstiprināt, ka neatrodaties valstī, uz kuru attiecas ASV embargo vai kuru ASV atzinušas par terorismu atbalstošu, un ka neesat nevienā ASV aizliegto saņēmēju sarakstā.",
+        "Lietojot lietotni, ievērojiet arī savus līgumus ar citiem, piemēram, ar mobilo sakaru operatoru. Apple un tā meitasuzņēmumi drīkst paši prasīt no jums šo noteikumu ievērošanu."
+      ]
+    },
+    {
+      "titel": "Ja lietotni lejupielādējat no Google Play",
+      "absaetze": [
+        "Lejupielādei un pirkumam papildus ir spēkā Google Play lietošanas noteikumi. ES pārdevējs ir Google. Par lietotni, tās saturu un atbalstu atbildam mēs.",
+        "Ja Google Play noteikumiem par jūsu lietošanas tiesībām ir priekšroka pret šiem noteikumiem, ir spēkā tie."
+      ]
+    },
+    {
+      "titel": "Tiesības un strīdi",
+      "absaetze": [
+        "Piemērojamas ir Vācijas tiesības. Ja dzīvojat citā valstī, saglabājat arī aizsardzību, ko jums dod turienes obligātās patērētāju tiesību normas.",
+        "Ja rodas problēma, vispirms rakstiet mums. Procedūrās patērētāju strīdu izšķiršanas iestādē nepiedalāmies, un mums nav tāda pienākuma. Tiesā varat vērsties jebkurā gadījumā."
+      ]
+    },
+    {
+      "titel": "Šo noteikumu izmaiņas",
+      "absaetze": [
+        "Jums ir spēkā versija, kurai piekritāt. Jauna ir spēkā tikai tad, ja tai piekrītat.",
+        "Ja kāds noteikums šeit nav spēkā, tā vietā piemēro likumu. Pārējais paliek spēkā.",
+        "Redakcija: 2026. gada decembris. Ja valodu versijas atšķiras, spēkā ir versija vācu valodā, ja vien obligātās tiesību normas nenosaka citādi."
+      ]
+    }
+  ]
+}

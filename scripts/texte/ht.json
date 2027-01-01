@@ -1,0 +1,281 @@
+{
+  "name": "Kreyòl ayisyen",
+  "untertitel": "Remiz ak domaj an PDF",
+  "start": {
+    "titel": "FactNote: remiz ak domaj ak foto",
+    "beschreibung": "Anrejistre yon kay, yon machin oswa yon domaj pwen pa pwen ak foto, siyen sou telefòn nan epi pataje li kòm PDF. San kont, done yo rete sou aparèy ou.",
+    "h1": "Kenbe prèv sou jan li te ye lè remiz la",
+    "lead": "Pase nan kay la oswa fè wonn machin nan ak telefòn ou, pran foto sa ki atire je ou epi fè tout moun siyen. Nan fen an, ou gen yon rapò PDF ki fini.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Pwen “Atè” nan aplikasyon an, make kòm sa ki atire je, ak yon konstatasyon ak de foto",
+      "seite": "Paj rapò PDF la ak menm foto yo",
+      "unterschrift": "Siyati ak dwèt nan aplikasyon an",
+      "bericht": "Rapò ki fini nan aplikasyon an",
+      "vergleich": "Retou nan aplikasyon an: ansyen fant lan, jodi a li note san chanjman",
+      "raum": "Pwen kwizin nan nan aplikasyon an, atè a make kòm sa ki atire je"
+    },
+    "bilderHinweis": "Imaj ki soti nan aplikasyon an. Tout non, kote ak foto envante.",
+    "wegTitel": "Soti nan vizit la rive nan rapò a",
+    "weg": [
+      [
+        "Pran foto",
+        "Zòn, pwen, kontè ak kle yo prepare deja. Ou peze sa ki byen epi ou pran foto sa ki atire je ou."
+      ],
+      [
+        "Siyen",
+        "Tout moun wè rapò a anvan yo siyen ak dwèt. Apre sa, vèsyon sa a pa chanje ankò."
+      ],
+      [
+        "Voye",
+        "Pataje PDF la pa imèl oswa pa mesaj. Yon koreksyon tounen yon nouvo vèsyon, ansyen an rete. Si fichye a twò gwo pou pwogram imèl ou, pataje vèsyon konpak la ak foto ki pi piti."
+      ]
+    ],
+    "vorlagenTitel": "Twa modèl, pare depi kòmansman",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Lojman",
+        "Pyès pa pyès, ak chif kontè ak kle. Pou antre, soti ak jesyon kay."
+      ],
+      [
+        "fahrzeug",
+        "Veyikil",
+        "Deyò, andedan, kilomèt, tank oswa batri ak akseswa. Pou lokasyon, vant ak machin konpayi."
+      ],
+      [
+        "schaden",
+        "Domaj",
+        "Ki sa yo te wè, ki moun ki di kisa, epi ki sa yo te fè? Chak antre gen pwòp lè li ak pwòp foto li."
+      ]
+    ],
+    "vergleichTitel": "Nan retou a, ou wè anvan ak kounye a",
+    "vergleichText": "Kòmanse yon retou apati ansyen remiz la. Nan chak pwen, FactNote montre ou sa ki te note lè sa a ak foto yo. Ou note sa ki rete menm jan ak sa ki chanje, epi rapò a mete yo kòt a kòt. Bò kote ansyen foto a, ou ka pran yon nouvo touswit nan menm kote a.",
+    "kannTitel": "Ki lòt sa ou jwenn",
+    "kann": [
+      [
+        "Ekstrè pou reparasyon",
+        "Atelye a resevwa sèlman pwen ak foto li bezwen, san siyati."
+      ],
+      [
+        "Travay pou fè ak dat",
+        "Kreye travay pou fè ak moun kontak ak dat limit epi verifye pita sa ki fèt. Si ou vle, telefòn ou fè ou sonje. Pou chak objè, ou wè tout dosye yo ak sa ki louvri toujou."
+      ],
+      [
+        "Modèl mwen yo",
+        "Anrejistre zòn ak pwen ou sèvi souvan kòm modèl pou pwochen dosye a."
+      ],
+      [
+        "Kopi sekirite ak blokaj",
+        "Sovgade dosye ou yo nan yon fichye ki chifre ak modpas ou, epi bloke aplikasyon an ak figi, anprent dwèt oswa kòd aparèy la."
+      ],
+      [
+        "98 lang",
+        "Aplikasyon an ak rapò a ka nan lang diferan. Konsa, lòt pati a resevwa yon rapò li ka li."
+      ],
+      [
+        "Langaj net",
+        "FactNote kenbe sa ki ka wè ak ki moun ki di kisa. Aplikasyon an pa evalye ni kòz, ni fòt, ni responsablite."
+      ]
+    ],
+    "datenTitel": "Dosye ou yo rete sou aparèy ou",
+    "datenText": "Pa gen kont, pa gen sèvè pa nou, pa gen piblisite, pa gen swivi. Nou pa ka wè sa ou antre. Aplikasyon an bay sèlman sa ou pataje oswa sovgade ou menm.",
+    "datenLink": "Li règleman konfidansyalite a",
+    "gruenderTitel": "Ki moun ki dèyè li",
+    "mehr": "Kesyon moun poze souvan ak kontak",
+    "preisZeile": "Premye dosye a gratis. Vèsyon konplè a 9,99 € yon sèl fwa, san abònman.",
+    "preis": {
+      "titel": "Eseye dabò, apre sa achte yon sèl fwa",
+      "karten": [
+        [
+          "Premye dosye",
+          "gratis",
+          [
+            "Soti nan detay yo rive nan PDF ki siyen an",
+            "Ak foto, travay pou fè ak koreksyon",
+            "Ou ka toujou louvri rapò ki fini yo",
+            "Li konte sèlman lè premye rapò a fini"
+          ]
+        ],
+        [
+          "Vèsyon konplè",
+          "9,99 € yon sèl fwa",
+          [
+            "Kantite dosye ou vle",
+            "Retou ak kontwòl swivi",
+            "San abònman"
+          ]
+        ]
+      ],
+      "hinweis": "Nan lòt peyi ak lòt lajan, pri a ka diferan. Se pri magazen an montre ou anvan ou achte a ki valab."
+    },
+    "preisOrt": "Nan lòt peyi, se pri ki nan magazen ou a ki valab."
+  },
+  "support": {
+    "titel": "Èd pou FactNote",
+    "beschreibung": "Èd pou FactNote: kesyon moun poze souvan ak kontak.",
+    "h1": "Èd",
+    "lead": "Isit la ou jwenn repons pou kesyon moun poze souvan. Si pa ou a manke, ekri nou.",
+    "rolle": "Fondatè · Sanus Consult",
+    "motivation": "Mwen vle fè remiz yo pi senp: gade eta a ansanm, kenbe li ak foto, siyen touswit epi bay li kòm PDF. Konsa, toude pati yo ka gade pita kijan li te ye. Jis depi kòmansman.",
+    "email": "Imèl",
+    "telefon": "Telefòn",
+    "land": "Almay",
+    "hinweis": "Si gen yon erè, modèl aparèy la, vèsyon sistèm nan ak yon ti deskripsyon sou kilè li parèt ap ede nou. Tanpri pa voye rapò oswa foto dosye ou yo ba nou.",
+    "faqTitel": "Kesyon moun poze souvan",
+    "faq": [
+      [
+        "Rapò ak siyati",
+        [
+          [
+            "Èske mwen ka chanje yon rapò ki siyen deja?",
+            "Vèsyon ki siyen an rete jan li ye. Peze “Korije” pou kreye yon nouvo vèsyon, tout moun ap siyen li ankò. Ou ka toujou louvri ansyen vèsyon an."
+          ],
+          [
+            "Ki sa pou m fè si yon moun pa vle siyen?",
+            "Ou ka fini rapò a kanmenm. Dabò, aplikasyon an montre ou siyati ki moun ki manke."
+          ],
+          [
+            "Èske rapò a konte kòm prèv?",
+            "Nou pa ka pwomèt sa. FactNote anrejistre detay ak foto epi li pa ranplase konsèy jiridik ni yon rapò ekspè. Siyati sou ekran an se pa yon siyati elektwonik kalifye."
+          ],
+          [
+            "Rapò a twò gwo pou pwogram imèl mwen. Ki sa pou m fè?",
+            "Louvri rapò ki fini an epi chwazi “Konpak”. Aplikasyon an redui foto yo, tèks ak siyati yo rete menm jan. Vèsyon bon kalite ki anrejistre a pa chanje. Opsyon an parèt pou gwo rapò."
+          ]
+        ]
+      ],
+      [
+        "Done",
+        [
+          [
+            "Ki kote dosye mwen yo anrejistre?",
+            "Sou aparèy ou. Pa gen kont ni sèvè pa nou. Sou yon iPhone, kopi sekirite iCloud aparèy ou ka gen done aplikasyon an ladan l."
+          ],
+          [
+            "Ki sa ki rive si mwen pèdi telefòn mwen?",
+            "Ak yon kopi sekirite, ou ka pase dosye ou yo sou yon nouvo aparèy. Kreye youn regilyèman anba “Paramèt” epi kenbe fichye a yon lòt kote ki pa sou telefòn ou, pa egzanp sou yon òdinatè. San kopi sekirite, dosye ou yo ka pèdi."
+          ],
+          [
+            "Ki sa pou m fè si mwen bliye modpas kopi sekirite a?",
+            "Nan ka sa a, fichye a pa ka louvri ankò. Aplikasyon an pa anrejistre modpas la, epi nou menm tou nou pa ka reyinisyalize li. Si dosye ou yo toujou sou telefòn nan, kreye yon nouvo kopi sekirite."
+          ],
+          [
+            "Ki sa blokaj aplikasyon an pwoteje?",
+            "Li anpeche lòt moun louvri FactNote, menm lè telefòn ou debloke. Li pa chifre done ou. Kidonk pwoteje telefòn ou ak yon kòd tou."
+          ],
+          [
+            "Èske foto yo gen kote yo te pran an ladan yo?",
+            "Pa nan sa ou pataje. Rapò a, ekstrè a ak seleksyon foto a gen kopi ki refèt san li. Orijinal ki sou aparèy ou ka genyen li."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Sou ki aparèy FactNote mache?",
+            "Sou iPhone ak iPad ki gen iOS 16 oswa pi wo ak sou aparèy Android ki gen Android 8 oswa pi wo. Dosye ou yo pa senkronize otomatikman ant aparèy yo."
+          ],
+          [
+            "Èske lòt moun nan bezwen aplikasyon an tou?",
+            "Non. Li siyen sou telefòn ou epi li resevwa rapò a kòm PDF, pa egzanp pa imèl."
+          ],
+          [
+            "Èske mwen ka sèvi ak FactNote pou travay?",
+            "Wi, pa egzanp pou lwaye, jesyon pwopriyete oswa lokasyon machin. Si ou sèvi avè l pou travay, ou dwe respekte obligasyon ou dapre lalwa sou pwoteksyon done tou."
+          ],
+          [
+            "Èske mwen bezwen entènèt?",
+            "Non. Anrejistre, siyen ak kreye rapò a mache san entènèt. Ou bezwen yon koneksyon pou voye li ak pou achte vèsyon konplè a."
+          ],
+          [
+            "Nan ki lang FactNote disponib?",
+            "Nan 98 lang, menm ak sou sit wèb sa a. Ou chwazi lang PDF la apa de lang aplikasyon an."
+          ]
+        ]
+      ],
+      [
+        "Esè gratis ak vèsyon konplè",
+        [
+          [
+            "Konbyen FactNote koute?",
+            "Yon dosye konplè gratis, depi lè ou kreye li jiska PDF ki siyen an. Toutotan premye rapò a poko fini, ou ka abandone bouyon an epi rekòmanse. Pou lòt dosye, ou achte vèsyon konplè a yon sèl fwa. Se pa yon abònman. Magazen an montre ou pri a anvan ou achte. Ou ka toujou gade, korije ak pataje rapò ki fini yo san achte anyen. An Almay li koute 9,99 € yon sèl fwa. Nan lòt peyi ak lòt lajan, pri a ka diferan. Se pri magazen an montre ou anvan ou achte a ki valab."
+          ],
+          [
+            "Èske mwen bezwen vèsyon konplè a pou yon retou?",
+            "Wi. Yon retou oswa yon kontwòl swivi se yon nouvo dosye ak pwòp rapò pa li. San vèsyon konplè a, ou ka toujou gade, korije ak pataje premye dosye ou."
+          ],
+          [
+            "Èske mwen ka eseye yon retou dabò?",
+            "Wi, ak “Egzanp: retou” sou paj akèy ki vid la oswa anba “Paramèt”. Machin nan envante. Anyen pa anrejistre, epi dosye gratis ou a rete disponib."
+          ],
+          [
+            "Èske acha a valab sou yon nouvo telefòn tou?",
+            "Wi, ak menm kont Apple oswa Google la. Li pa ka transfere soti nan Apple ale nan Google ni lekontrè. Ou pase dosye ou yo sou nouvo telefòn nan ak yon kopi sekirite. Si vèsyon konplè a manke la, peze “Retabli acha a”."
+          ],
+          [
+            "Èske mwen ka jwenn lajan mwen tounen?",
+            "Tanpri kontakte magazen kote ou te fè acha a. Si ou bloke la, ekri nou. Apre yon ranbousman, vèsyon konplè a ka bloke ankò, men ou ka kontinye sèvi ak dosye ou genyen deja yo. Dwa ou lè w ap achte ekri nan kondisyon itilizasyon yo."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Sijè èd",
+      "kauf": "Acha",
+      "sicherung": "Kopi sekirite",
+      "kontakt": "Kontak"
+    }
+  },
+  "ort": "ht_HT",
+  "zumInhalt": "Ale nan kontni an",
+  "sprache": "Lang",
+  "menue": "Paj yo",
+  "nav": {
+    "start": "Akèy",
+    "support": "Èd",
+    "datenschutz": "Konfidansyalite",
+    "impressum": "Mansyon legal",
+    "nutzung": "Kondisyon"
+  },
+  "datenschutz": {
+    "titel": "Règleman konfidansyalite FactNote",
+    "beschreibung": "Règleman konfidansyalite pou aplikasyon FactNote ak sit wèb sa a.",
+    "h1": "Règleman konfidansyalite",
+    "lead": "Valab pou aplikasyon FactNote ak pou sit wèb sa a."
+  },
+  "impressum": {
+    "titel": "Mansyon legal FactNote",
+    "beschreibung": "Mansyon legal aplikasyon FactNote ak sit wèb sa a.",
+    "h1": "Mansyon legal",
+    "lead": "Valab pou aplikasyon FactNote ak pou sit wèb sa a."
+  },
+  "webDatenschutz": {
+    "titel": "Sit wèb sa a",
+    "absaetze": [
+      "Sit wèb la sou GitHub Pages, yon sèvis GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Lè ou louvri yon paj, GitHub trete nan jounal li yo done ki teknikman nesesè, tankou adrès IP ou, lè a, paj ou louvri a, navigatè a ak sistèm nan.",
+      "Sa nesesè pou sit wèb la ka disponib epi an sekirite. Baz legal la se enterè lejitim nou nan sa (atik 6 (1) (f) RGPD). Nou pa gen enfliyans sou kantite done ki nan jounal sa yo ni sou konbyen tan yo rete. Done yo ka transfere Ozetazini. Plis enfòmasyon nan règleman konfidansyalite GitHub la (docs.github.com/site-policy). GitHub sètifye dapre EU-US Data Privacy Framework, epi pou sa gen yon desizyon adekwasyon Komisyon Ewopeyen an (atik 45 RGPD).",
+      "Sit wèb la pa mete cookies, li pa mezire vizit epi li pa chaje polis, imaj ni script lòt founisè. Se sèlman lè ou peze yon lyen ki ale sou yon paj deyò règ paj sa a valab."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Lyen",
+    "absaetze": [
+      "Sit wèb sa a gen lyen ki ale sou paj lòt founisè. Se founisè sa yo ki responsab kontni yo. Lè lyen yo te mete, pa t gen okenn vyolasyon ki te ka wè. Si nou aprann gen youn, n ap retire lyen an."
+    ]
+  },
+  "fehlt": {
+    "titel": "Paj la pa jwenn",
+    "text": "Paj sa a pa egziste oswa li pa egziste ankò.",
+    "link": "Ale nan paj akèy la"
+  },
+  "storeApple": "Telechaje FactNote nan App Store la",
+  "storeGoogle": "Telechaje FactNote sou Google Play",
+  "nutzung": {
+    "titel": "FactNote: Kondisyon itilizasyon",
+    "beschreibung": "FactNote: Kondisyon itilizasyon.",
+    "h1": "Kondisyon itilizasyon",
+    "lead": "Yo valab pou aplikasyon FactNote."
+  }
+}

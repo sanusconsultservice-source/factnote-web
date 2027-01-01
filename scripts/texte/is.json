@@ -1,0 +1,281 @@
+{
+  "name": "Íslenska",
+  "untertitel": "Afhendingar og tjón í PDF",
+  "start": {
+    "titel": "FactNote: afhendingar og tjón með myndum",
+    "beschreibung": "Skráðu húsnæði, ökutæki eða tjón lið fyrir lið með myndum, undirritaðu í símanum og deildu sem PDF. Enginn aðgangur, gögnin verða eftir í tækinu þínu.",
+    "h1": "Skráðu hvernig allt leit út við afhendinguna",
+    "lead": "Farðu með símann um húsnæðið eða í kringum ökutækið, myndaðu það sem vekur athygli og fáðu alla til að undirrita. Í lokin ertu með tilbúna PDF-skýrslu.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Atriðið „Gólf“ í forritinu, merkt sem athugavert, með athugasemd og tveimur myndum",
+      "seite": "Síða úr PDF-skýrslunni með sömu myndum",
+      "unterschrift": "Undirskrift með fingri í forritinu",
+      "bericht": "Tilbúin skýrsla í forritinu",
+      "vergleich": "Skil í forritinu: eldri sprunga, í dag skráð óbreytt",
+      "raum": "Atriði eldhússins í forritinu, gólfið er merkt sem athugavert"
+    },
+    "bilderHinweis": "Myndir úr forritinu. Öll nöfn, staðir og myndir eru skálduð.",
+    "wegTitel": "Frá skoðun til skýrslu",
+    "weg": [
+      [
+        "Taka mynd",
+        "Herbergi, atriði, mælar og lyklar eru þegar til staðar. Þú snertir það sem er í lagi og myndar það sem vekur athygli."
+      ],
+      [
+        "Undirritaðu",
+        "Allir sjá skýrsluna áður en þeir undirrita með fingri. Eftir það breytist þessi útgáfa ekki lengur."
+      ],
+      [
+        "Sendu áfram",
+        "Deildu PDF-skjalinu með tölvupósti eða skilaboðum. Leiðrétting verður ný útgáfa og sú gamla varðveitist. Ef skráin er of stór fyrir pósthólfið þitt deilirðu þjappaðri útgáfu með minni myndum."
+      ]
+    ],
+    "vorlagenTitel": "Þrjú sniðmát, tilbúin strax",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Húsnæði",
+        "Herbergi fyrir herbergi, með mælastöðu og lyklum. Fyrir innflutning, útflutning og eignaumsjón."
+      ],
+      [
+        "fahrzeug",
+        "Ökutæki",
+        "Að utan, að innan, kílómetrastaða, tankur eða rafhlaða og búnaður. Fyrir útleigu, sölu og fyrirtækjabíla."
+      ],
+      [
+        "schaden",
+        "Tjón",
+        "Hvað sást, hver segir hvað og hvað var gert? Hver færsla hefur sinn tíma og sínar myndir."
+      ]
+    ],
+    "vergleichTitel": "Við skil sérðu þá og nú",
+    "vergleichText": "Byrjaðu skilin út frá fyrri afhendingu. FactNote sýnir við hvert atriði hvað var skráð þá, líka myndirnar. Þú skráir hvað er óbreytt og hvað hefur breyst og skýrslan setur hvort tveggja hlið við hlið. Við hlið eldri myndarinnar tekurðu strax nýja af sama stað.",
+    "kannTitel": "Hvað fylgir fleira",
+    "kann": [
+      [
+        "Útdráttur fyrir viðgerð",
+        "Verkstæðið fær aðeins þá staði og þær myndir sem það þarf, án undirskrifta."
+      ],
+      [
+        "Verkefni og frestir",
+        "Stofnaðu verkefni með tengilið og fresti og athugaðu síðar. Ef þú vilt minnir síminn þig á. Við hverja eign sérðu öll mál og hvað er enn ólokið."
+      ],
+      [
+        "Sniðmátin mín",
+        "Vistaðu herbergi og atriði sem þú þarft oft sem sniðmát fyrir næsta mál."
+      ],
+      [
+        "Öryggisafrit og læsing",
+        "Taktu öryggisafrit af málunum í skrá sem er dulkóðuð með lykilorðinu þínu og læstu forritinu með andliti, fingrafari eða kóða tækisins."
+      ],
+      [
+        "98 tungumál",
+        "Forritið og skýrslan geta verið á mismunandi tungumálum. Þannig fær hinn aðilinn skýrslu sem hann getur lesið."
+      ],
+      [
+        "Hlutlaust orðalag",
+        "FactNote skráir hvað sést og hver segir hvað. Forritið metur hvorki orsök, sök né ábyrgð."
+      ]
+    ],
+    "datenTitel": "Málin þín verða eftir í tækinu þínu",
+    "datenText": "Enginn aðgangur, enginn netþjónn frá okkur, engar auglýsingar, engin rakning. Við getum ekki séð færslurnar þínar. Forritið sendir aðeins áfram það sem þú deilir eða tekur öryggisafrit af.",
+    "datenLink": "Lesa persónuverndaryfirlýsinguna",
+    "gruenderTitel": "Hver stendur á bak við þetta",
+    "mehr": "Algengar spurningar og samband",
+    "preisZeile": "Fyrsta málið er ókeypis. Heildarútgáfa 9,99 € í eitt skipti, engin áskrift.",
+    "preis": {
+      "titel": "Prófaðu fyrst, kauptu svo einu sinni",
+      "karten": [
+        [
+          "Fyrsta mál",
+          "ókeypis",
+          [
+            "Frá stofnun til undirritaðs PDF-skjals",
+            "Með myndum, verkefnum og leiðréttingum",
+            "Tilbúnar skýrslur eru alltaf aðgengilegar",
+            "Telst fyrst með þegar fyrstu skýrslunni er lokið"
+          ]
+        ],
+        [
+          "Heildarútgáfa",
+          "9,99 € í eitt skipti",
+          [
+            "Eins mörg mál til viðbótar og þú vilt",
+            "Skil og eftirfylgni",
+            "Engin áskrift"
+          ]
+        ]
+      ],
+      "hinweis": "Verðið getur verið annað í öðrum löndum og gjaldmiðlum. Það verð gildir sem verslunin sýnir áður en þú kaupir."
+    },
+    "preisOrt": "Í öðrum löndum gildir verðið sem verslunin þín sýnir."
+  },
+  "support": {
+    "titel": "Aðstoð með FactNote",
+    "beschreibung": "Aðstoð með FactNote: algengar spurningar og samband.",
+    "h1": "Aðstoð",
+    "lead": "Hér eru svör við algengum spurningum. Ef þína vantar skaltu skrifa okkur.",
+    "rolle": "Stofnandi · Sanus Consult",
+    "motivation": "Ég vil gera afhendingar einfaldari: skoða ástandið saman, skrá það með myndum, undirrita á staðnum og senda áfram sem PDF. Þannig geta báðir aðilar séð síðar hvernig staðan var. Sanngirni frá upphafi.",
+    "email": "Netfang",
+    "telefon": "Sími",
+    "land": "Þýskaland",
+    "hinweis": "Ef eitthvað fer úrskeiðis hjálpar okkur að vita gerð tækisins, útgáfu stýrikerfisins og stutta lýsingu á því hvenær það gerist. Vinsamlegast sendu okkur ekki skýrslur eða myndir úr málunum þínum.",
+    "faqTitel": "Algengar spurningar",
+    "faq": [
+      [
+        "Skýrsla og undirskrift",
+        [
+          [
+            "Get ég enn breytt undirritaðri skýrslu?",
+            "Undirritaða útgáfan helst eins og hún er. Ýttu á „Leiðrétta“ til að búa til nýja útgáfu sem allir undirrita aftur. Þú getur áfram opnað fyrri útgáfuna."
+          ],
+          [
+            "Hvað ef einhver vill ekki skrifa undir?",
+            "Þú getur samt lokið skýrslunni. Forritið sýnir þér fyrst undirskrift hvers vantar."
+          ],
+          [
+            "Gildir skýrslan sem sönnun?",
+            "Því getum við ekki lofað. FactNote skráir upplýsingar og myndir og kemur ekki í stað lögfræðiráðgjafar eða sérfræðiálits. Undirskriftin á skjánum er ekki fullgild rafræn undirskrift."
+          ],
+          [
+            "Skýrslan er of stór fyrir tölvupóstinn minn. Hvað get ég gert?",
+            "Opnaðu tilbúna skýrsluna og veldu „Þjöppuð“. Forritið minnkar myndirnar en texti og undirskriftir haldast óbreytt. Vistaða útgáfan í fullum gæðum breytist ekki. Valið birtist þegar skýrslur eru stórar."
+          ]
+        ]
+      ],
+      [
+        "Gögn",
+        [
+          [
+            "Hvar eru málin mín?",
+            "Í tækinu þínu. Enginn reikningur er til og enginn netþjónn frá okkur. Í iPhone getur iCloud-öryggisafrit tækisins innihaldið gögn forritsins."
+          ],
+          [
+            "Hvað gerist ef ég týni símanum?",
+            "Með öryggisafriti geturðu flutt málin í nýtt tæki. Taktu það reglulega undir „Stillingar“ og geymdu skrána annars staðar en í símanum, til dæmis í tölvu. Án öryggisafrits geta málin glatast."
+          ],
+          [
+            "Hvað ef ég gleymi aðgangsorði öryggisafritsins?",
+            "Þá er ekki lengur hægt að opna skrána. Forritið vistar ekki aðgangsorðið og við getum heldur ekki endurstillt það. Ef málin eru enn í símanum skaltu taka nýtt öryggisafrit."
+          ],
+          [
+            "Hvað ver forritalásinn?",
+            "Hann hindrar aðra í að opna FactNote, jafnvel þegar síminn er ólæstur. Hann dulkóðar ekki gögnin þín. Verðu því símann líka með kóða."
+          ],
+          [
+            "Innihalda myndirnar staðsetningu?",
+            "Ekki í því sem þú deilir. Skýrslan, útdrátturinn og myndavalið innihalda endurgerð afrit án hennar. Frumritið í tækinu þínu getur innihaldið hana."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Í hvaða tækjum virkar FactNote?",
+            "Í iPhone og iPad með iOS 16 eða nýrra og í Android-tækjum með Android 8 eða nýrra. Málin þín samstillast ekki sjálfkrafa á milli tækja."
+          ],
+          [
+            "Þarf hinn aðilinn forritið líka?",
+            "Nei. Hann skrifar undir í símanum þínum og fær skýrsluna sem PDF, til dæmis í tölvupósti."
+          ],
+          [
+            "Get ég notað FactNote í vinnu?",
+            "Já, til dæmis við útleigu, eignaumsýslu eða ökutækjaleigu. Ef þú notar það í vinnu þarftu líka að uppfylla skyldur þínar samkvæmt persónuverndarlögum."
+          ],
+          [
+            "Þarf ég nettengingu?",
+            "Nei. Skráning, undirskrift og gerð skýrslunnar virka án nets. Þú þarft tengingu til að senda hana og til að kaupa heildarútgáfuna."
+          ],
+          [
+            "Á hvaða tungumálum er FactNote?",
+            "Á 98 tungumálum, þeim sömu og þessi vefur. Þú velur tungumál PDF-skjalsins óháð tungumáli forritsins."
+          ]
+        ]
+      ],
+      [
+        "Ókeypis prófun og heildarútgáfa",
+        [
+          [
+            "Hvað kostar FactNote?",
+            "Eitt heilt mál er ókeypis, frá stofnun til undirritaðs PDF. Þar til fyrstu skýrslunni er lokið geturðu fleygt drögunum og byrjað aftur. Fyrir fleiri mál kaupirðu heildarútgáfuna einu sinni. Þetta er ekki áskrift. Verslunin sýnir þér verðið áður en þú kaupir. Þú getur alltaf skoðað, leiðrétt og deilt loknum skýrslum, líka án kaupa. Í Þýskalandi kostar það 9,99 € í eitt skipti. Verðið getur verið annað í öðrum löndum og gjaldmiðlum. Það verð gildir sem verslunin sýnir áður en þú kaupir."
+          ],
+          [
+            "Þarf ég heildarútgáfuna fyrir skil?",
+            "Já. Skil eða eftirskoðun er nýtt mál með eigin skýrslu. Án heildarútgáfunnar geturðu áfram skoðað, leiðrétt og deilt fyrsta málinu þínu."
+          ],
+          [
+            "Get ég prófað skil fyrst?",
+            "Já, með „Dæmi: skil“ á auðri forsíðunni eða undir „Stillingar“. Bíllinn er skáldaður. Ekkert er vistað og ókeypis málið þitt verður áfram til reiðu."
+          ],
+          [
+            "Gilda kaupin líka í nýjum síma?",
+            "Já, með sama Apple- eða Google-reikningi. Ekki er hægt að flytja þau frá Apple til Google eða öfugt. Málin flyturðu í nýja símann með öryggisafriti. Ef heildarútgáfuna vantar þar skaltu ýta á „Endurheimta kaup“."
+          ],
+          [
+            "Get ég fengið endurgreitt?",
+            "Hafðu samband við verslunina þar sem þú keyptir. Ef það gengur ekki skaltu skrifa okkur. Eftir endurgreiðslu kann heildarútgáfan að læsast aftur en málin sem fyrir eru haldast nothæf. Réttindi þín við kaup koma fram í notkunarskilmálunum."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Aðstoð um",
+      "kauf": "Kaup",
+      "sicherung": "Öryggisafrit",
+      "kontakt": "Samband"
+    }
+  },
+  "ort": "is_IS",
+  "zumInhalt": "Fara í efni",
+  "sprache": "Tungumál",
+  "menue": "Síður",
+  "nav": {
+    "start": "Forsíða",
+    "support": "Aðstoð",
+    "datenschutz": "Persónuvernd",
+    "impressum": "Útgefandi",
+    "nutzung": "Skilmálar"
+  },
+  "datenschutz": {
+    "titel": "Persónuverndaryfirlýsing FactNote",
+    "beschreibung": "Persónuverndaryfirlýsing fyrir forritið FactNote og þennan vef.",
+    "h1": "Persónuverndarstefna",
+    "lead": "Hún gildir fyrir forritið FactNote og þennan vef."
+  },
+  "impressum": {
+    "titel": "Lagalegar upplýsingar um FactNote",
+    "beschreibung": "Lagalegar upplýsingar um forritið FactNote og þennan vef.",
+    "h1": "Útgefandi",
+    "lead": "Þær gilda fyrir forritið FactNote og þennan vef."
+  },
+  "webDatenschutz": {
+    "titel": "Þessi vefur",
+    "absaetze": [
+      "Vefurinn er hýstur hjá GitHub Pages, þjónustu GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Bandaríkjunum. Þegar þú opnar síðu vinnur GitHub tæknilega nauðsynleg gögn í annálum, þar á meðal IP-tölu þína, tímann, síðuna sem var opnuð, vafrann og stýrikerfið.",
+      "Þetta er nauðsynlegt til að vefurinn sé aðgengilegur og starfi á öruggan hátt. Lagagrundvöllurinn er lögmætir hagsmunir okkar af því (f-liður 1. mgr. 6. gr. GDPR). Við höfum engin áhrif á umfang annálanna eða hve lengi þeir eru geymdir. Gögn kunna að vera flutt til Bandaríkjanna. Nánar er fjallað um þetta í persónuverndaryfirlýsingu GitHub (docs.github.com/site-policy). GitHub er vottað samkvæmt EU-US Data Privacy Framework en um það liggur fyrir ákvörðun framkvæmdastjórnar ESB um fullnægjandi vernd (45. gr. GDPR).",
+      "Vefurinn notar ekki vafrakökur, mælir ekki heimsóknir og sækir ekki letur, myndir eða skriftur frá öðrum. Fyrst þegar þú snertir tengil á ytri síðu gilda skilmálar þeirrar síðu."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Tenglar",
+    "absaetze": [
+      "Á þessum vef eru tenglar á síður annarra aðila. Þeir bera ábyrgð á efni sínu. Þegar tenglarnir voru settir inn voru engin lögbrot sýnileg. Ef við fáum vitneskju um slíkt fjarlægjum við tengilinn."
+    ]
+  },
+  "fehlt": {
+    "titel": "Síða fannst ekki",
+    "text": "Þessi síða er ekki til eða ekki lengur til.",
+    "link": "Á forsíðuna"
+  },
+  "storeApple": "Sæktu FactNote í App Store",
+  "storeGoogle": "Sæktu FactNote í Google Play",
+  "nutzung": {
+    "titel": "FactNote: Notkunarskilmálar",
+    "beschreibung": "FactNote: Notkunarskilmálar.",
+    "h1": "Notkunarskilmálar",
+    "lead": "Þeir gilda fyrir forritið FactNote."
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Upplýsingar samkvæmt § 5 DDG (þýsk lög um stafræna þjónustu)",
+      "absaetze": [
+        "{firma}\nEigandi: {inhaber}\n{strasse}\n{ort}\nÞýskaland"
+      ]
+    },
+    {
+      "titel": "Samskipti",
+      "absaetze": [
+        "Sími: {telefon}\nNetfang: {email}"
+      ]
+    },
+    {
+      "titel": "Virðisaukaskattur",
+      "absaetze": [
+        "Virðisaukaskattsnúmer samkvæmt § 27 a þýsku virðisaukaskattslaganna: {ustId}"
+      ]
+    },
+    {
+      "titel": "Ábyrgð á efni samkvæmt § 18 2. mgr. MStV (þýskur fjölmiðlasamningur)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Úrlausn neytendadeilna",
+      "absaetze": [
+        "Okkur er ekki skylt og við kjósum ekki að taka þátt í úrlausn deilumála fyrir úrskurðaraðila í neytendamálum."
+      ]
+    },
+    {
+      "titel": "Hvað appið gerir ekki",
+      "absaetze": [
+        "{app} skráir það sem þú slærð inn og myndar. Appið athugar ekki upplýsingarnar og metur hvorki tjónið, orsökina né ábyrgðina. Það kemur ekki í stað lögfræðiráðgjafar eða sérfræðimats. Við getum ekki lofað að skýrsla verði viðurkennd sem sönnunargagn.",
+        "Á hverju við berum ábyrgð kemur fram í notkunarskilmálunum."
+      ]
+    },
+    {
+      "titel": "Höfundarréttur",
+      "absaetze": [
+        "Textar, myndir og forritskóði appsins eru varin af höfundarrétti. Sá sem vill nota þau umfram það sem lög leyfa þarf samþykki okkar. Um íhluti frá öðrum sem fylgja með gilda þeirra eigin leyfi.",
+        "Við öðlumst engin réttindi yfir skýrslum þínum og myndum. Virtu réttindi annarra þegar þú sendir þær áfram, til dæmis varðandi myndir og persónuupplýsingar."
+      ]
+    },
+    {
+      "titel": "Staða",
+      "absaetze": [
+        "Desember 2026. Ef tungumálaútgáfum ber ekki saman gildir þýska útgáfan nema ófrávíkjanleg lög kveði á um annað."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Í stuttu máli",
+      "absaetze": [
+        "{app} vistar málin þín, myndir og skýrslur í tækinu þínu. Það er enginn reikningur og enginn netþjónn hjá okkur. Við getum ekki séð skráningarnar þínar.",
+        "Appið sendir aðeins áfram það sem þú deilir eða tekur afrit af. Í appinu eru hvorki auglýsingar né greiningartól."
+      ]
+    },
+    {
+      "titel": "Ábyrgðaraðili",
+      "absaetze": [
+        "{firma}\nEigandi: {inhaber}\n{strasse}\n{ort}\nÞýskaland\nSími: {telefon}\nNetfang: {email}",
+        "Við berum ábyrgð á vinnslu sem við framkvæmum, til dæmis þegar þú sendir okkur tölvupóst. Færslurnar í forritinu eru eingöngu í þínum höndum."
+      ]
+    },
+    {
+      "titel": "Hvaða gögn eru í forritinu",
+      "absaetze": [
+        "Appið vistar það sem þú slærð inn, myndar eða velur. Auk þess úthlutar það málsnúmerum og skráir hvenær eitthvað var búið til, því breytt eða það undirritað.",
+        "Mál: staður eða ökutæki, dagsetning, skoðunaratriði, mælastaða, lyklar, athuganir, merki og verkefni með tengilið, fresti og áminningu. Síðan „Dagsetningar“ sýnir aðeins það sem þegar er í málunum þínum.",
+        "Aðilar: nafn, hlutverk, yfirlýsingar og undirskrift með tíma.",
+        "Myndir með myndatexta og tökutíma og tilbúnar skýrslur. Auk þess þín eigin sniðmát og stillingar, til dæmis tungumál, útlit og pappírsstærð. Þar er líka skráð hvort ókeypis málið þitt hefur verið notað og hvort heildarútgáfan hefur verið keypt. Appið man skráningu sem er hafin þar til þú vistar hana eða hættir við hana."
+      ]
+    },
+    {
+      "titel": "Geymsla í tækinu",
+      "absaetze": [
+        "Allt er í vernduðu geymslusvæði appsins. Appið sendir ekkert af því til okkar eða þriðja aðila og virkar án nets. Aðgangur að þessu svæði er nauðsynlegur til að appið geri það sem þú biður það um (§ 25 2. mgr. nr. 2 TDDDG, þýsk lög).",
+        "Á iPhone getur iCloud-afrit tækisins innihaldið gögn appsins. Þú ákveður í stillingum tækisins hvort kveikt er á því, og um það gilda skilmálar Apple. Á Android er appið undanskilið afritinu í Google-reikningnum þínum.",
+        "Undir „Stillingar“ getur þú tekið afrit af málunum þínum með myndum og skýrslum og þínum eigin sniðmátum í skrá og endurheimt þau þaðan. Stillingarnar þínar og skemmd mál fylgja ekki með. Við fáum ekki þessa skrá. Hún fer í það app eða á þann stað sem þú velur. Í henni eru líka upprunalegu myndirnar, þar á meðal staðsetning ef hún er vistuð í þeim.",
+        "Skráin er dulkóðuð með lykilorðinu þínu. Appið vistar ekki lykilorðið og við þekkjum það ekki. Ef þú gleymir því er ekki lengur hægt að opna skrána, við getum það ekki heldur. Án nothæfs afrits getur glatað tæki líka þýtt glötuð mál.",
+        "Í stillingunum getur þú læst appinu með Face ID, Touch ID, fingrafari eða kóða tækisins. Stýrikerfið sér um athugunina. Appið fær aðeins að vita hvort hún tókst. Lásinn kemur í veg fyrir að aðrir opni appið. Hann dulkóðar ekki gögnin þín. Ef enginn kóði er lengur á tækinu helst appið læst þar til þú setur nýjan. Málin þín varðveitast."
+      ]
+    },
+    {
+      "titel": "Undirskriftir",
+      "absaetze": [
+        "Undirskriftir eru vistaðar sem teiknaðar línur svo að þær birtist í skýrslunni. Við undirritun skráir appið hvorki þrýsting né hraða. Það ber ekki saman undirskriftir og þekkir engan af þeim. Hver undirskrift tilheyrir nákvæmlega einni útgáfu skýrslunnar."
+      ]
+    },
+    {
+      "titel": "Myndavél og myndir",
+      "absaetze": [
+        "Mynd fer aðeins í appið ef þú tekur hana eða velur hana. Appið leitar ekki í myndunum þínum.",
+        "Appið geymir frummyndina. Í henni getur verið staðsetning og upplýsingar um myndavélina ef tækið skrifar það í skrána. Til birtingar, í skýrslur og til að deila notar appið nýgerð afrit án þessara upplýsinga. Úr frummyndinni les það aðeins tökutímann.",
+        "Ef þú eyðir mynd eyðir appið bæði frummyndinni og afritunum. Skrárnar hverfa aðeins síðar svo að þú getir strax afturkallað eyðinguna. Ef myndin tilheyrir skýrslu sem er lokið varðveitist hún þar til þú eyðir málinu. Ef þú hefur búið til skil eða eftirskoðun út frá málinu heldur hún gögnunum og myndunum sem fylgdu með. Myndir í myndasafninu þínu haldast óbreyttar."
+      ]
+    },
+    {
+      "titel": "Upplýsingar um annað fólk",
+      "absaetze": [
+        "Í máli geta verið upplýsingar um annað fólk, til dæmis nöfn, yfirlýsingar, undirskriftir og myndir af íbúð þess eða ökutæki. Skráðu aðeins það sem málið þarf. Þú ræður yfir þessum upplýsingum, ekki við.",
+        "Ef þú notar appið í vinnu berð þú eða fyrirtækið þitt ábyrgð á þessum upplýsingum samkvæmt almennu persónuverndarreglugerðinni. Í því felst líka að upplýsa aðila málsins og virða réttindi þeirra.",
+        "Taktu ekki myndir af fólki án samþykkis þess og ekki af neinu sem er trúnaðarmál og tilheyrir ekki málinu."
+      ]
+    },
+    {
+      "titel": "Þegar þú deilir einhverju",
+      "absaetze": [
+        "Þegar þú deilir afhendir appið skýrsluna, útdráttinn eða myndirnar því appi sem þú velur, til dæmis tölvupóstforriti. Þaðan í frá gilda skilmálar þess aðila og viðtakandans.",
+        "Í heildarskýrslunni eru nöfn, yfirlýsingar og undirskriftir. Í útdrætti fyrir viðgerð og myndavali er aðeins það sem þú leyfir þar. Í verkefnaskýrslunni eru nöfn úr tengiliðareitum og heimilisfangið aðeins ef þú kveikir á því. Það sem þú skrifaðir í lýsingar og athugasemdir fylgir með.",
+        "Til að deila setur appið afrit í flýtiminni. Því er skipt út næst þegar þú deilir. Ef það er eldra en einn dagur eyðir appið því við næstu ræsingu. „Eyða öllum gögnum“ fjarlægir það líka."
+      ]
+    },
+    {
+      "titel": "Heimildir og tilkynningar",
+      "absaetze": [
+        "Appið notar myndavélina og myndirnar aðeins þegar þú bætir við mynd. Það hefur ekki aðgang að staðsetningu, hljóðnema eða tengiliðum.",
+        "Appið biður ekki um leyfi fyrir tilkynningum fyrr en þú kveikir á áminningu. Tækið sjálft tímasetur hana, án netþjóns. Í tilkynningunni stendur aðeins að komið sé að verkefni."
+      ]
+    },
+    {
+      "titel": "Engar auglýsingar, engin rakning",
+      "absaetze": [
+        "Í forritinu eru engar auglýsingar, engin greining og engin auðkenni sem hægt væri að þekkja þig á. Við búum ekki til prófíla og tökum engar sjálfvirkar ákvarðanir."
+      ]
+    },
+    {
+      "titel": "App Store og Google Play",
+      "absaetze": [
+        "Þú færð forritið úr App Store hjá Apple eða af Google Play. Við niðurhal, greiðslu og uppfærslur vinnur rekstraraðili verslunarinnar gögn eins og viðskiptareikninginn þinn, greiðsluupplýsingar og tíma. Hann ber ábyrgð á því. Persónuverndarstefnur Apple (apple.com/legal/privacy) og Google (policies.google.com/privacy) gilda.",
+        "Heildarútgáfuna kaupirðu í appinu hjá Apple eða Google. Við ræsingu, við kaup og þegar kaup eru endurheimt spyr appið verslunina hvort heildarútgáfan hafi verið keypt. Á meðan það er í gangi tekur það líka við skilaboðum frá versluninni um það, til dæmis þegar greiðsla fer í gegn eða er endurgreidd. Í tækinu man það aðeins já eða nei og hvort ókeypis málið hefur verið notað. Við fáum hvorki nafnið þitt né greiðsluupplýsingar og skráningarnar þínar fara ekki til verslunarinnar. Án nets gildir síðasta svarið. Þessi fyrirspurn er nauðsynleg til að þú getir notað það sem þú keyptir (§ 25 2. mgr. nr. 2 TDDDG, b-liður 1. mgr. 6. gr. almennu persónuverndarreglugerðarinnar).",
+        "Frá Apple og Google fáum við tölur um hve oft appið hefur verið sótt, keypt eða endurgreitt, til dæmis eftir löndum og tímabilum. Þau gefa okkur ekki upp nafnið þitt. Ef þú skrifar umsögn sjáum við hana með því nafni sem þú birtir hana undir og getum svarað. Lagagrundvöllurinn er lögmætir hagsmunir okkar af því að halda bókhald og bæta appið (f-liður 1. mgr. 6. gr. almennu persónuverndarreglugerðarinnar) og, þar sem lög skylda okkur til að varðveita gögn, c-liður 1. mgr. 6. gr.",
+        "Eftir nokkurn tíma getur appið beðið þig um einkunn. Glugginn fyrir það kemur frá Apple eða Google. Appið fær ekki að vita hvort þú gafst einkunn. Í tækinu man það aðeins hvenær það spurði.",
+        "Ef þú hefur leyft tækinu að deila greiningargögnum með þróunaraðilum appa láta Apple og Google okkur fá hrunskýrslur. Í þeim eru tæknilegar upplýsingar eins og gerð tækisins og útgáfa stýrikerfisins en engin mál. Lagagrundvöllurinn er lögmætir hagsmunir okkar af því að appið virki eins og það á að gera (f-liður 1. mgr. 6. gr. almennu persónuverndarreglugerðarinnar). Þú getur slökkt á þessu hvenær sem er í stillingum tækisins."
+      ]
+    },
+    {
+      "titel": "Þegar þú skrifar okkur eða hringir",
+      "absaetze": [
+        "Ef þú skrifar okkur eða hringir vinnum við samskiptaupplýsingar þínar og erindið til að svara. Lagagrundvöllurinn er b-liður 1. mgr. 6. gr. almennu persónuverndarreglugerðarinnar ef málið snýst um samning við þig, annars f-liður 1. mgr. 6. gr. Lögmætir hagsmunir okkar eru að svara fyrirspurnum og bæta appið. Þú þarft ekki að segja okkur neitt en án samskiptaupplýsinga getum við ekki svarað.",
+        "Ábendingar í stillingunum opna tölvupóstforritið þitt með netfanginu okkar. Aðeins útgáfa appsins, kerfi tækisins og tungumálið eru fyllt út. Þú sérð það áður en þú sendir og getur eytt því. Mál og myndir fylgja ekki með.",
+        "Pósthólfið okkar er hjá Google (Gmail). Gögn geta þá farið til Bandaríkjanna. Google er vottað samkvæmt persónuverndarramma ESB og Bandaríkjanna (EU-US Data Privacy Framework). Framkvæmdastjórn Evrópusambandsins hefur tekið ákvörðun um fullnægjandi vernd um hann (45. gr. almennu persónuverndarreglugerðarinnar). Meira um það er í persónuverndarstefnu Google (policies.google.com/privacy).",
+        "Við eyðum skilaboðum um leið og þeirra er ekki lengur þörf og enginn lögbundinn varðveislutími á við. Vinsamlegast sendu okkur ekki skýrslur eða myndir úr málunum þínum."
+      ]
+    },
+    {
+      "titel": "Hve lengi gögnin haldast",
+      "absaetze": [
+        "Skráningarnar þínar haldast í tækinu þar til þú eyðir þeim eða heilum málum. „Eyða öllum gögnum“ í stillingunum fjarlægir allt í einu. Eftir verður aðeins skráningin um að ókeypis málið þitt hafi verið notað. Skýrslur sem er lokið haldast þar til þú eyðir málinu. Ef þú fjarlægir appið eyðir tækið líka gögnum þess. Á iPhone verður aðeins eftir skráning um að ókeypis málið þitt hafi verið notað. Hún er í Keychain í tækinu þínu og getur orðið eftir þótt appinu sé eytt. Hún inniheldur engar upplýsingar um þig eða málin þín og appið sendir hana ekkert. Á Android er sama skráning hjá þjónustu Google Play í tækinu þínu. Hún verður aðeins eftir þegar appinu er eytt ef þú hefur kveikt þar á afritun Google. Appið tekur ekki afrit af henni í skýið.",
+        "Skrár sem þú hefur deilt eða tekið afrit af og afrit af tækinu haldast óbreytt."
+      ]
+    },
+    {
+      "titel": "Réttindi þín",
+      "absaetze": [
+        "Þú átt rétt á aðgangi (15. gr. almennu persónuverndarreglugerðarinnar), leiðréttingu (16. gr.), eyðingu (17. gr.), takmörkun á vinnslu (18. gr.) og flutningi eigin gagna (20. gr.).",
+        "Skráningarnar þínar í appinu skoðar þú, breytir þeim og eyðir í tækinu þínu. Við höfum þær ekki. Ef þú ert í skýrslu hjá einhverjum öðrum skaltu snúa þér til viðkomandi. Fyrir allt annað nægja óformleg skilaboð á {email}."
+      ]
+    },
+    {
+      "titel": "Réttur til að andmæla",
+      "absaetze": [
+        "Ef við vinnum gögn á grundvelli lögmætra hagsmuna (f-liður 1. mgr. 6. gr. almennu persónuverndarreglugerðarinnar) getur þú hvenær sem er andmælt af ástæðum sem varða sérstakar aðstæður þínar (21. gr.). Óformleg skilaboð á {email} nægja."
+      ]
+    },
+    {
+      "titel": "Réttur til að kvarta",
+      "absaetze": [
+        "Þú getur kvartað til persónuverndaryfirvalda, til dæmis þar sem þú býrð eða vinnur. Hjá okkur er það persónuverndar- og upplýsingafrelsisfulltrúi sambandslandsins Rínarland-Pfalz í Þýskalandi."
+      ]
+    },
+    {
+      "titel": "Breytingar",
+      "absaetze": [
+        "Við aðlögum þessa stefnu þegar appið eða lögin breytast. Gildandi útgáfu finnur þú hér.",
+        "Staða: desember 2026. Ef tungumálaútgáfum ber ekki saman gildir þýska útgáfan, nema ófrávíkjanleg lög kveði á um annað."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Um hvað þetta snýst",
+      "absaetze": [
+        "Þessir skilmálar gilda á milli þín og okkar um appið {app}, hvort sem þú notar það í einkaerindum eða í vinnu.",
+        "{firma}\nEigandi: {inhaber}\n{strasse}\n{ort}\nÞýskaland\nSími: {telefon}\nNetfang: {email}",
+        "Sem neytandi heldur þú öllum réttindum sem ófrávíkjanleg lög veita þér. Ekkert í þessum skilmálum takmarkar þau.",
+        "Ef þú ert ekki enn lögráða þarft þú samþykki foreldra eða forráðamanna fyrir kaupum."
+      ]
+    },
+    {
+      "titel": "Hvað appið gerir",
+      "absaetze": [
+        "Með {app} skráir þú afhendingar og tjón með upplýsingum, myndum og undirskriftum og sendir áfram sem PDF. Þú getur borið saman fyrra ástand, búið til verkefni og stillt áminningar.",
+        "Allt er vistað í tækinu þínu. Það er enginn reikningur og enginn netþjónn hjá okkur. Þú þarft ekki net til að vinna með appið en þú þarft það til að sækja appið, kaupa heildarútgáfuna og senda skýrslurnar."
+      ]
+    },
+    {
+      "titel": "Hvað appið gerir ekki",
+      "absaetze": [
+        "Appið athugar ekki hvort upplýsingarnar eru réttar. Það metur hvorki tjónið, orsökina, sökina, kostnaðinn né ábyrgðina. Það kemur ekki í stað lögfræðiráðgjafar eða sérfræðimats.",
+        "Dómstóll, tryggingafélag eða hinn aðilinn ákveður hvort skýrslan er viðurkennd. Því getum við ekki lofað.",
+        "Undirskriftin á skjánum er ekki fullgild rafræn undirskrift. Þar sem lög krefjast skriflegs forms nægir hún ekki. Appið athugar heldur ekki hver undirritar.",
+        "Tímar koma úr tækinu þínu eða úr myndskránni. Ef þeir eru rangir þar eru þeir líka rangir í skýrslunni.",
+        "Áminningar eru til aðstoðar. Tækið þitt getur tafið þær eða sleppt þeim. Treystu ekki eingöngu á þær þegar um mikilvæga fresti er að ræða.",
+        "Skýrslan er til á nokkrum tungumálum. Aðeins fastir textar appsins eru þýddir, ekki það sem þú skrifar."
+      ]
+    },
+    {
+      "titel": "Hvað þú gerir",
+      "absaetze": [
+        "Þú ákveður hvað er í máli. Farðu yfir upplýsingarnar áður en þú lætur undirrita skýrsluna, lýkur henni eða sendir hana áfram.",
+        "Sýndu öllum skýrsluna áður en þeir undirrita. Hver og einn undirritar í eigin persónu og af fúsum vilja.",
+        "Skráðu aðeins það um aðra sem málið þarf og virtu réttindi þeirra, til dæmis þegar þú tekur myndir og sendir þær áfram. Ef þú notar appið í vinnu þarft þú líka að uppfylla skyldur þínar samkvæmt persónuverndarlögum.",
+        "Notaðu appið ekki til að blekkja aðra, til dæmis með röngum upplýsingum eða undirskrift einhvers annars."
+      ]
+    },
+    {
+      "titel": "Afritun gagnanna þinna",
+      "absaetze": [
+        "Við höfum ekkert afrit af málunum þínum og getum ekki endurheimt þau. Ef tækið týnist, bilar eða ef þú fjarlægir appið geta þau glatast.",
+        "Taktu því reglulega afrit undir „Stillingar“ og geymdu það utan tækisins. Athugaðu hvort skráin er komin þangað. Án lykilorðsins er ekki hægt að opna hana, við getum það ekki heldur.",
+        "Lás appsins kemur í veg fyrir að aðrir opni það. Hann dulkóðar ekki gögnin þín. Verðu tækið því með kóða."
+      ]
+    },
+    {
+      "titel": "Hvað þú mátt gera við appið",
+      "absaetze": [
+        "Þú mátt nota appið um allan heim og án tímamarka, í einkaerindum og í vinnu, í öllum tækjum þar sem verslunin þín leyfir það. Þessi réttur er ekki einkaréttur, það er að segja við veitum hann líka öðrum.",
+        "Þú mátt hvorki selja né leigja út appið né láta breytta útgáfu af hendi. Það sem lög leyfa þér er áfram leyfilegt. Um íhluti frá öðrum sem fylgja með gilda þeirra eigin leyfi.",
+        "Við öðlumst engin réttindi yfir skýrslum þínum og myndum. Þú getur líka notað þær eftir að þú hættir að nota appið."
+      ]
+    },
+    {
+      "titel": "Verð, kaup og réttur til að falla frá kaupum",
+      "absaetze": [
+        "Þú getur prófað eitt heilt mál ókeypis, frá því að það er búið til þar til PDF-skjalið er undirritað. Verkefnin í því og leiðréttingar sem ný útgáfa fylgja með. Þú mátt hætta við drögin og byrja upp á nýtt. Ókeypis málið telst ekki notað fyrr en þú lýkur fyrstu skýrslunni og hún er vistuð. Ef þú eyðir málinu eftir það telst það áfram notað.",
+        "Fyrir hvert mál eftir það þarft þú heildarútgáfuna. Það á líka við um skil eða eftirskoðun því að það er nýtt mál með eigin skýrslu. Þú kaupir hana einu sinni í appinu. Þetta er ekki áskrift. Verslunin sýnir þér verðið fyrir kaupin. Greiðsla og reikningur fara í gegnum Apple eða Google.",
+        "Það sem þegar er til getur þú alltaf skoðað, unnið með, deilt, tekið afrit af, endurheimt og eytt án þess að kaupa. Þegar ókeypis málið hefur verið notað þarft þú heildarútgáfuna líka til að ljúka öðrum drögum, til dæmis úr afriti. Skýrslu sem er lokið getur þú alltaf leiðrétt.",
+        "Í nýju tæki gilda kaupin með sama verslunarreikningi. Ekki er hægt að flytja þau á milli Apple og Google. Ef þú færð endurgreitt getur heildarútgáfan læst aftur. Mál sem eru til verða áfram nothæf.",
+        "Ef þú kaupir sem neytandi í ESB getur þú að jafnaði fallið frá kaupum innan 14 daga án þess að gefa upp ástæðu. Þessi réttur getur fallið fyrr niður ef þú samþykkir sérstaklega að sækja strax og staðfestir að þú missir þar með réttinn. Verslunin sýnir þér hvort svo er um kaupin þín.",
+        "Þú fellur frá kaupum þar sem þú keyptir: hjá Apple í kaupsögu reikningsins þíns, hjá Google í hjálp Google Play. Þar óskar þú líka eftir endurgreiðslu. Ef það gengur ekki skaltu skrifa okkur."
+      ]
+    },
+    {
+      "titel": "Ef eitthvað virkar ekki",
+      "absaetze": [
+        "Skrifaðu okkur hvað gerðist, í hvaða tæki og í hvaða útgáfu. Við skoðum það.",
+        "Ef keypta heildarútgáfan er gölluð hefur þú lögbundin réttindi sem neytandi: fyrst bætum við úr gallanum ókeypis og innan hæfilegs tíma. Ef það tekst ekki getur þú samkvæmt lögum lækkað verðið eða slitið samningnum og fengið endurgreitt. Þú getur líka átt rétt á skaðabótum, um þær gildir hlutinn „Á hverju við berum ábyrgð“.",
+        "Almennt fyrnast þessi réttindi ekki fyrr en tveimur árum eftir að þú fékkst heildarútgáfuna. Ef gallinn kemur fram á fyrsta ári er almennt gengið út frá því að hann hafi verið til staðar frá upphafi.",
+        "Ef þú hefur fundið öryggisgalla skaltu láta okkur vita strax á {email}."
+      ]
+    },
+    {
+      "titel": "Uppfærslur og breytingar á appinu",
+      "absaetze": [
+        "Þú færð uppfærslur, líka öryggisuppfærslur, í gegnum verslunina. Settu þær upp fljótlega. Með þeim skilyrðum sem lög setja berum við ekki ábyrgð á göllum sem verða aðeins til vegna þess að tiltæka uppfærslu vantar.",
+        "Nýjar útgáfur geta breytt eiginleikum, til dæmis vegna öryggis, nýrra stýrikerfa, nýrra laga eða auðveldari notkunar. Það kostar þig ekkert. Ef breyting gerir appið merkjanlega verra fyrir þig hefur þú lögbundin réttindi þín."
+      ]
+    },
+    {
+      "titel": "Ef þú eða við hættum",
+      "absaetze": [
+        "Þú getur fjarlægt appið hvenær sem er. Deildu áður skýrslum sem þú þarft enn á að halda eða taktu öryggisafrit. Þú missir ekki keypta heildarútgáfu við það.",
+        "Ef við hættum einhvern tíma að bjóða appið eyðum við engu í tækinu þínu. Þú getur notað það eins lengi og það virkar þar. Ný stýrikerfi geta bundið enda á það og því skaltu deila mikilvægum skýrslum tímanlega sem PDF. Lögbundin réttindi þín haldast."
+      ]
+    },
+    {
+      "titel": "Á hverju við berum ábyrgð",
+      "absaetze": [
+        "Við berum ótakmarkaða ábyrgð á tjóni sem við völdum af ásetningi eða stórfelldu gáleysi og á tjóni á lífi, líkama eða heilsu. Hið sama gildir samkvæmt þýskum lögum um skaðsemisábyrgð, ef við leynum galla með svikum og að því marki sem við veitum ábyrgð.",
+        "Við almennt gáleysi berum við að öðru leyti aðeins ábyrgð ef við brjótum verulega samningsskyldu. Það er skylda sem er forsenda þess að þú getir notað appið eins og um var samið og þú mátt því treysta á. Þá bætum við það tjón sem er dæmigert og fyrirsjáanlegt við slíkan samning. Umfram það berum við ekki ábyrgð á almennu gáleysi.",
+        "Ef gögn glatast í tilviki samkvæmt málsgreininni á undan er dæmigerða tjónið almennt fyrirhöfnin við að endurheimta þau úr nýlegu öryggisafriti.",
+        "Allt þetta gildir líka þegar einhver kemur fram fyrir okkar hönd og um persónulega ábyrgð viðkomandi. Það breytir því ekki hver þarf að sanna hvað.",
+        "Þessar takmarkanir hafa ekki áhrif á rétt þinn til úrbóta á göllum, til verðlækkunar, til að slíta samningnum eða falla frá honum."
+      ]
+    },
+    {
+      "titel": "Ef þú sækir appið hjá Apple",
+      "absaetze": [
+        "Þessi samningur er á milli þín og okkar, ekki við Apple. Við berum ábyrgð á appinu, innihaldi þess, viðhaldi og aðstoð. Apple þarf ekki að veita neitt af þessu.",
+        "Þú mátt nota appið í Apple-tækjum sem þú átt eða ræður yfir eins og notkunarreglur Apple leyfa, líka með fjölskyldudeilingu. Réttinn er ekki hægt að framselja.",
+        "Ef appið uppfyllir ekki ábyrgð getur þú leitað til Apple. Apple endurgreiðir þá það kaupverð sem kann að hafa verið greitt. Apple ber ekki aðrar skyldur í því sambandi að því marki sem lög leyfa.",
+        "Beindu kröfum vegna appsins til okkar, til dæmis vegna skaðsemisábyrgðar, neytendaverndar, persónuverndar eða brota á réttindum annarra.",
+        "Þú staðfestir að þú sért ekki í landi sem sætir viðskiptabanni Bandaríkjanna eða Bandaríkin hafa skilgreint sem stuðningsland hryðjuverka og að þú sért ekki á neinum bandarískum lista yfir aðila sem sæta takmörkunum.",
+        "Farðu líka eftir samningum þínum við aðra þegar þú notar appið, til dæmis við símafyrirtækið. Apple og dótturfélög þess mega sjálf framfylgja þessum skilmálum gagnvart þér."
+      ]
+    },
+    {
+      "titel": "Ef þú sækir appið hjá Google Play",
+      "absaetze": [
+        "Um niðurhal og kaup gilda einnig notkunarskilmálar Google Play. Í ESB er Google seljandinn. Við berum ábyrgð á appinu, innihaldi þess og aðstoð við það.",
+        "Ef reglur Google Play um notkunarrétt þinn ganga framar þessum skilmálum gilda þær."
+      ]
+    },
+    {
+      "titel": "Lög og ágreiningur",
+      "absaetze": [
+        "Þýsk lög gilda. Ef þú býrð í öðru landi heldur þú líka þeirri vernd sem ófrávíkjanlegar neytendareglur þar veita þér.",
+        "Ef vandamál kemur upp skaltu skrifa okkur fyrst. Við tökum ekki þátt í málsmeðferð fyrir úrskurðarnefnd neytenda og okkur er það ekki skylt. Þú getur samt leitað til dómstóla."
+      ]
+    },
+    {
+      "titel": "Breytingar á þessum skilmálum",
+      "absaetze": [
+        "Um þig gildir sú útgáfa sem þú samþykktir. Ný útgáfa gildir aðeins ef þú samþykkir hana.",
+        "Ef eitthvert ákvæði hér er ógilt gilda lögin í staðinn. Annað heldur gildi sínu.",
+        "Staða: desember 2026. Ef tungumálaútgáfum ber ekki saman gildir þýska útgáfan, nema ófrávíkjanleg lög kveði á um annað."
+      ]
+    }
+  ]
+}

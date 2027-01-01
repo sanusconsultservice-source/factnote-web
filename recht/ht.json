@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Enfòmasyon dapre § 5 DDG (lwa alman sou sèvis dijital)",
+      "absaetze": [
+        "{firma}\nPwopriyetè: {inhaber}\n{strasse}\n{ort}\nAlmay"
+      ]
+    },
+    {
+      "titel": "Kontak",
+      "absaetze": [
+        "Telefòn: {telefon}\nImèl: {email}"
+      ]
+    },
+    {
+      "titel": "TVA",
+      "absaetze": [
+        "Nimewo idantifikasyon TVA dapre § 27 a lwa alman sou TVA a (UStG): {ustId}"
+      ]
+    },
+    {
+      "titel": "Responsab kontni an dapre § 18 (2) MStV (trete alman sou medya yo)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Rezolisyon litij konsomatè",
+      "absaetze": [
+        "Nou pa oblije epi nou pa dispoze patisipe nan pwosedi rezolisyon litij devan yon biwo abitraj pou konsomatè."
+      ]
+    },
+    {
+      "titel": "Sa aplikasyon an pa fè",
+      "absaetze": [
+        "{app} anrejistre sa ou antre ak sa ou pran foto. Aplikasyon an pa verifye antre ou yo epi li pa evalye ni domaj ni kòz ni responsablite. Li pa ranplase konsèy jiridik ni yon rapò ekspè. Nou pa ka pwomèt yo ap aksepte yon rapò kòm prèv.",
+        "Pou ki sa nou responsab ekri nan kondisyon itilizasyon yo."
+      ]
+    },
+    {
+      "titel": "Dwa otè",
+      "absaetze": [
+        "Tèks, imaj ak kòd pwogram aplikasyon an pwoteje pa dwa otè. Nenpòt moun ki vle sèvi avè yo plis pase sa lalwa pèmèt bezwen konsantman nou. Konpozan lòt moun ki ladan l yo swiv pwòp lisans yo.",
+        "Nou pa jwenn okenn dwa sou rapò ak foto ou yo. Lè ou bay yo, respekte dwa lòt moun, pa egzanp nan foto ak detay pèsonèl."
+      ]
+    },
+    {
+      "titel": "Dènye aktyalizasyon",
+      "absaetze": [
+        "Desanm 2026. Si vèsyon nan lang yo diferan, se vèsyon alman an ki valab, sof si yon lwa obligatwa di yon lòt bagay."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "An kout",
+      "absaetze": [
+        "{app} anrejistre dosye, foto ak rapò ou yo sou aparèy ou. Pa gen kont ni sèvè pa nou. Nou pa ka wè sa ou antre.",
+        "Aplikasyon an bay sèlman sa ou pataje oswa sovgade ou menm. Aplikasyon an pa gen piblisite ni zouti analiz."
+      ]
+    },
+    {
+      "titel": "Responsab tretman an",
+      "absaetze": [
+        "{firma}\nPwopriyetè: {inhaber}\n{strasse}\n{ort}\nAlmay\nTelefòn: {telefon}\nImèl: {email}",
+        "Nou responsab pou tretman nou fè nou menm, pa egzanp lè ou voye yon imèl ba nou. Sa ou antre nan aplikasyon an se nan men ou sèl li ye."
+      ]
+    },
+    {
+      "titel": "Ki done ki nan aplikasyon an",
+      "absaetze": [
+        "Aplikasyon an anrejistre sa ou antre, sa ou pran foto oswa sa ou chwazi. Li bay nimewo dosye tou epi li note kilè yon bagay te kreye, chanje oswa siyen.",
+        "Dosye: kote oswa machin, dat, pwen verifikasyon, chif kontè, kle, obsèvasyon, etikèt, ak travay pou fè ak moun kontak, dat limit ak rapèl. Paj “Dat yo” montre sèlman sa ki deja nan dosye ou yo.",
+        "Moun ki konsène: non, wòl, deklarasyon ak siyati ak lè li.",
+        "Foto ak lejand ak lè yo te pran, ak rapò ki fini yo. Pwòp modèl ak paramèt ou tou, tankou lang, aparans ak gwosè papye. Gen yon nòt tou ki di si dosye gratis ou a itilize ak si vèsyon konplè a achte. Aplikasyon an sonje yon antre ou kòmanse jiskaske ou anrejistre li oswa abandone li."
+      ]
+    },
+    {
+      "titel": "Anrejistreman sou aparèy la",
+      "absaetze": [
+        "Tout bagay rete nan espas pwoteje aplikasyon an. Aplikasyon an pa voye anyen nan sa ba nou oswa bay lòt moun epi li mache san entènèt. Aksè nan espas sa a nesesè pou aplikasyon an ka fè sa ou vle li fè (§ 25 (2) nimewo 2 TDDDG, lwa alman).",
+        "Sou iPhone, kopi sekirite iCloud aparèy ou ka gen done aplikasyon an ladan l. Se ou ki deside nan paramèt aparèy la si li fèt, epi kondisyon Apple yo valab. Sou Android, aplikasyon an pa ladan kopi sekirite nan kont Google ou.",
+        "Anba “Paramèt” ou ka sovgade dosye ou yo ak foto ak rapò, ak pwòp modèl ou yo, nan yon fichye epi retabli yo ladan l. Paramèt ou yo ak dosye ki domaje pa ladan l. Nou pa resevwa fichye sa a. Li ale nan aplikasyon oswa kote ou chwazi a. Li gen foto orijinal yo ladan l tou, ak kote yo te pran an si li anrejistre ladan yo.",
+        "Fichye a chifre ak modpas ou. Aplikasyon an pa anrejistre modpas la, epi nou pa konnen li. Si ou bliye li, fichye a pa ka louvri ankò, menm pa nou menm. San yon kopi sekirite ki bon, pèdi aparèy la ka vle di pèdi dosye ou yo.",
+        "Ou ka bloke aplikasyon an nan paramèt yo ak Face ID, Touch ID, anprent dwèt oswa kòd aparèy ou. Se sistèm nan ki fè verifikasyon an. Aplikasyon an aprann sèlman si li reyisi. Blokaj la anpeche lòt moun louvri aplikasyon an. Li pa chifre done ou. Si aparèy ou pa gen kòd ankò, aplikasyon an rete bloke jiskaske ou mete youn ankò. Dosye ou yo rete."
+      ]
+    },
+    {
+      "titel": "Siyati",
+      "absaetze": [
+        "Siyati yo anrejistre kòm liy ki desine pou yo ka parèt nan rapò a. Aplikasyon an pa anrejistre ni presyon ni vitès pandan w ap siyen. Li pa konpare siyati epi li pa idantifye pèsonn ak yo. Chak youn se pou egzakteman yon vèsyon yon rapò."
+      ]
+    },
+    {
+      "titel": "Kamera ak foto",
+      "absaetze": [
+        "Yon foto antre nan aplikasyon an sèlman si ou pran li oswa ou chwazi li ou menm. Aplikasyon an pa fouye nan foto ou yo.",
+        "Aplikasyon an kenbe orijinal la. Li ka gen kote foto a te pran ak detay kamera a si aparèy ou ekri yo nan fichye a. Pou montre, pou rapò ak pou pataje, aplikasyon an sèvi ak kopi ki refèt san detay sa yo. Nan orijinal la, li li sèlman lè foto a te pran.",
+        "Si ou efase yon foto, aplikasyon an efase orijinal la ak kopi yo tou. Fichye yo disparèt yon ti moman apre, pou ou ka toujou anile efasman an touswit. Si foto a nan yon rapò ki fini, li rete pou rapò sa a jiskaske ou efase dosye a. Si ou te kreye yon retou oswa yon kontwòl swivi apati dosye a, sa a kenbe detay ak foto li te pran yo. Imaj ki nan bibliyotèk foto ou pa chanje."
+      ]
+    },
+    {
+      "titel": "Detay sou lòt moun",
+      "absaetze": [
+        "Yon dosye ka gen detay sou lòt moun, tankou non, deklarasyon, siyati ak foto lojman oswa machin yo. Antre sèlman sa dosye a bezwen. Se ou ki deside sou detay sa yo, se pa nou.",
+        "Si ou sèvi ak aplikasyon an pou travay, se ou oswa konpayi ou ki responsab detay sa yo dapre RGPD. Sa gen ladan l enfòme moun ki konsène yo epi respekte dwa yo.",
+        "Pa pran foto pèsonn san konsantman li, ni foto anyen ki konfidansyèl ki pa gen pou wè ak dosye a."
+      ]
+    },
+    {
+      "titel": "Lè ou pataje yon bagay",
+      "absaetze": [
+        "Lè ou pataje, aplikasyon an bay aplikasyon ou chwazi a rapò a, ekstrè a oswa foto yo, pa egzanp yon pwogram imèl. Apati lè sa a, kondisyon founisè sa a ak kondisyon moun k ap resevwa a valab.",
+        "Rapò konplè a gen non, deklarasyon ak siyati. Ekstrè pou reparasyon an ak seleksyon foto a gen sèlman sa ou bay otorizasyon pou yo. Yon rapò travay pou fè gen non ki nan chan kontak yo ak adrès la sèlman si ou aktive yo. Sa ou te ekri nan deskripsyon ak remak ladan l.",
+        "Pou pataje, aplikasyon an mete yon kopi nan memwa tanporè li. Li ranplase pwochen fwa ou pataje. Si li gen plis pase yon jou, aplikasyon an efase li pwochen fwa li demare. “Efase tout done” retire li tou."
+      ]
+    },
+    {
+      "titel": "Otorizasyon ak notifikasyon",
+      "absaetze": [
+        "Aplikasyon an sèvi ak kamera a ak foto yo sèlman lè ou ajoute yon foto. Li pa jwenn aksè nan kote ou ye, mikwo ni kontak.",
+        "Aplikasyon an mande pèmisyon pou voye notifikasyon sèlman lè ou aktive yon rapèl. Aparèy ou pwograme li li menm, san sèvè. Notifikasyon an di sèlman gen yon travay ki pou fèt."
+      ]
+    },
+    {
+      "titel": "Pa gen piblisite, pa gen swivi",
+      "absaetze": [
+        "Aplikasyon an pa gen piblisite, pa gen zouti analiz ni idantifyan ki ta ka sèvi pou rekonèt ou. Nou pa kreye pwofil epi nou pa pran desizyon otomatik."
+      ]
+    },
+    {
+      "titel": "App Store ak Google Play",
+      "absaetze": [
+        "Ou jwenn aplikasyon an nan App Store Apple la oswa nan Google Play. Lè ou telechaje, peye ak mete ajou, konpayi ki jere magazen an trete done tankou kont kliyan ou, detay peman ak lè. Se li ki responsab pou sa. Règleman konfidansyalite Apple (apple.com/legal/privacy) ak Google (policies.google.com/privacy) yo valab.",
+        "Ou achte vèsyon konplè a nan aplikasyon an kay Apple oswa Google. Lè li demare, lè ou achte ak lè ou retabli yon acha, aplikasyon an mande magazen an si vèsyon konplè a achte. Pandan aplikasyon an ap mache, li resevwa mesaj nan men magazen an sou sa tou, pa egzanp lè yon peman pase oswa li ranbouse. Sou aparèy la, li sonje sèlman wi oswa non, ak si dosye gratis la itilize. Nou pa resevwa ni non ou ni detay peman ou nan pwosesis sa a, epi antre ou yo pa voye bay magazen an. San entènèt, se dènye repons lan ki valab. Verifikasyon sa a nesesè pou ou ka sèvi ak sa ou te achte (§ 25 (2) nimewo 2 TDDDG, atik 6 (1) (b) RGPD).",
+        "Apple ak Google ba nou estatistik sou konbyen fwa aplikasyon an te telechaje, achte oswa ranbouse, pa egzanp pa peyi ak peryòd. Yo pa ba nou non ou. Si ou ekri yon evalyasyon, nou wè li ak non ou pibliye li a, epi nou ka reponn. Baz legal la se enterè lejitim nou pou fè kont aplikasyon an epi amelyore li (atik 6 (1) (f) RGPD), ak atik 6 (1) (c) RGPD kote lalwa egzije nou kenbe dosye.",
+        "Apre kèk tan, aplikasyon an ka mande ou yon evalyasyon. Fenèt pou sa soti nan men Apple oswa Google. Aplikasyon an pa aprann si ou te kite yon evalyasyon. Li sonje sèlman sou aparèy la kilè li te mande.",
+        "Si ou pèmèt aparèy ou pataje done dyagnostik ak devlopè aplikasyon, Apple ak Google ba nou rapò sou pàn. Yo gen detay teknik tankou modèl aparèy ak vèsyon sistèm nan, men pa gen dosye. Baz legal la se enterè lejitim nou nan yon aplikasyon ki mache byen (atik 6 (1) (f) RGPD). Ou ka dezaktive sa nenpòt lè nan paramèt aparèy ou."
+      ]
+    },
+    {
+      "titel": "Lè ou ekri nou oswa ou rele nou",
+      "absaetze": [
+        "Si ou ekri nou oswa ou rele nou, nou trete detay kontak ou ak demann ou pou nou ka reponn. Baz legal la se atik 6 (1) (b) RGPD si se sou yon kontra avè w, sinon atik 6 (1) (f) RGPD. Enterè lejitim nou se reponn kesyon epi amelyore aplikasyon an. Ou pa oblije di nou anyen, men san detay kontak nou pa ka reponn.",
+        "Kòmantè nan paramèt yo louvri aplikasyon imèl ou ak adrès nou. Se sèlman vèsyon aplikasyon an, sistèm aparèy ou ak lang lan ki deja ranpli. Ou wè sa anvan ou voye li epi ou ka efase li. Dosye ak foto pa ladan l.",
+        "Bwat imèl nou an nan men Google (Gmail). Done yo ka transfere Ozetazini. Google sètifye dapre EU-US Data Privacy Framework. Komisyon Ewopeyen an pran yon desizyon adekwasyon pou sa (atik 45 RGPD). Detay yo nan règleman konfidansyalite Google la (policies.google.com/privacy).",
+        "Nou efase mesaj yo depi nou pa bezwen yo ankò epi pa gen okenn peryòd konsèvasyon legal ki valab. Tanpri pa voye rapò oswa foto dosye ou yo ba nou."
+      ]
+    },
+    {
+      "titel": "Konbyen tan done yo rete",
+      "absaetze": [
+        "Antre ou yo rete sou aparèy la jiskaske ou efase yo oswa ou efase tout yon dosye. “Efase tout done” nan paramèt yo retire tout bagay alafwa. Se sèlman nòt ki di dosye gratis ou a itilize a ki rete. Rapò ki fini yo rete jiskaske ou efase dosye a. Si ou retire aplikasyon an, aparèy ou efase done li yo tou. Sou yon iPhone, se sèlman yon nòt ki di dosye gratis ou a itilize ki rete. Li anrejistre nan Keychain aparèy ou epi li ka rete menm apre aplikasyon an efase. Li pa gen okenn enfòmasyon sou ou oswa sou dosye ou yo, epi aplikasyon an pa voye li okenn kote. Sou Android, Google Play services kenbe menm nòt la sou aparèy ou. Li rete apre aplikasyon an efase sèlman si ou te aktive kopi sekirite Google la. Aplikasyon an pa fè li sovgade nan nyaj la.",
+        "Fichye ou te pataje oswa sovgade ak kopi sekirite aparèy la pa chanje."
+      ]
+    },
+    {
+      "titel": "Dwa ou yo",
+      "absaetze": [
+        "Ou gen dwa aksè (atik 15 RGPD), koreksyon (atik 16), efasman (atik 17), limitasyon tretman (atik 18) ak pòtabilite done (atik 20).",
+        "Ou gade, chanje ak efase antre ou yo ou menm nan aplikasyon an sou aparèy ou. Nou pa genyen yo. Si ou parèt nan rapò yon lòt moun, tanpri kontakte moun sa a. Pou tout lòt bagay, yon senp mesaj bay {email} ase."
+      ]
+    },
+    {
+      "titel": "Dwa pou fè opozisyon",
+      "absaetze": [
+        "Si nou trete done sou baz yon enterè lejitim (atik 6 (1) (f) RGPD), ou ka fè opozisyon nenpòt lè pou rezon ki gen pou wè ak sitiyasyon patikilye ou (atik 21 RGPD). Yon senp mesaj bay {email} ase."
+      ]
+    },
+    {
+      "titel": "Dwa pou pote plent",
+      "absaetze": [
+        "Ou ka pote plent bay yon otorite pwoteksyon done, pa egzanp kote ou rete oswa kote ou travay. Otorite ki responsab pou nou an se Komisè Leta pou pwoteksyon done ak libète enfòmasyon nan Rhineland-Palatinate, Almay."
+      ]
+    },
+    {
+      "titel": "Chanjman",
+      "absaetze": [
+        "Nou mete règleman sa a ajou lè aplikasyon an oswa lalwa chanje. Ou jwenn vèsyon aktyèl la isit la.",
+        "Dènye aktyalizasyon: desanm 2026. Si vèsyon nan lang yo diferan, se vèsyon alman an ki valab, sof si yon lwa obligatwa di yon lòt bagay."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Sou ki sa li ye",
+      "absaetze": [
+        "Kondisyon sa yo valab ant ou menm ak nou menm pou aplikasyon {app}, kit ou sèvi avè l nan lavi prive, kit ou sèvi avè l pou travay.",
+        "{firma}\nPwopriyetè: {inhaber}\n{strasse}\n{ort}\nAlmay\nTelefòn: {telefon}\nImèl: {email}",
+        "Kòm konsomatè, ou kenbe tout dwa lalwa obligatwa ba ou. Anyen nan kondisyon sa yo pa limite yo.",
+        "Si ou poko majè, ou bezwen konsantman paran ou oswa moun ki responsab ou pou fè yon acha."
+      ]
+    },
+    {
+      "titel": "Ki sa aplikasyon an fè",
+      "absaetze": [
+        "Ak {app} ou anrejistre remiz ak domaj ak detay, foto ak siyati, epi ou bay yo kòm PDF. Ou ka konpare ansyen eta yo, kreye travay pou fè ak mete rapèl.",
+        "Tout bagay anrejistre sou aparèy ou. Pa gen kont ni sèvè pa nou. Ou pa bezwen entènèt pou travay ak aplikasyon an, men ou bezwen li pou telechaje aplikasyon an, pou achte vèsyon konplè a ak pou voye rapò."
+      ]
+    },
+    {
+      "titel": "Sa aplikasyon an pa fè",
+      "absaetze": [
+        "Aplikasyon an pa verifye si antre yo kòrèk. Li pa evalye ni domaj ni kòz ni fòt ni frè ni responsablite. Li pa ranplase konsèy jiridik ni yon rapò ekspè.",
+        "Se yon tribinal, yon konpayi asirans oswa lòt pati a ki deside si yo aksepte yon rapò. Nou pa ka pwomèt sa.",
+        "Siyati sou ekran an se pa yon siyati elektwonik kalifye. Kote lalwa egzije fòm ekri, li pa ase. Aplikasyon an pa verifye ki moun k ap siyen nonplis.",
+        "Lè yo soti nan aparèy ou oswa nan fichye imaj la. Si yo pa kòrèk la, yo pa kòrèk nan rapò a nonplis.",
+        "Rapèl yo se yon èd. Aparèy ou ka fè yo an reta oswa bloke yo. Pa konte sou yo sèlman pou dat limit ki enpòtan.",
+        "Rapò a disponib nan plizyè lang. Se sèlman tèks fiks aplikasyon an ki tradwi, pa sa ou antre ou menm."
+      ]
+    },
+    {
+      "titel": "Ki sa ou menm ou fè",
+      "absaetze": [
+        "Se ou ki deside sa yon dosye genyen ladan l. Verifye antre yo anvan ou fè yon moun siyen yon rapò, anvan ou fini li oswa bay li.",
+        "Montre tout moun rapò a anvan yo siyen. Chak moun siyen li menm epi volontèman.",
+        "Antre sou lòt moun sèlman sa dosye a bezwen epi respekte dwa yo, pa egzanp lè w ap pran ak bay foto. Si ou sèvi ak aplikasyon an pou travay, ou dwe respekte obligasyon ou dapre lalwa sou pwoteksyon done tou.",
+        "Pa sèvi ak aplikasyon an pou twonpe lòt moun, pa egzanp ak fo antre oswa ak siyati yon lòt moun."
+      ]
+    },
+    {
+      "titel": "Sovgade done ou",
+      "absaetze": [
+        "Nou pa gen okenn kopi dosye ou yo epi nou pa ka retabli yo. Si aparèy ou pèdi oswa li kraze, oswa si ou retire aplikasyon an, yo ka disparèt.",
+        "Kidonk kreye yon kopi sekirite regilyèman anba “Paramèt” epi kenbe li yon lòt kote ki pa sou aparèy ou. Verifye fichye a rive la. San modpas la, li pa ka louvri, menm pa nou menm.",
+        "Blokaj aplikasyon an anpeche lòt moun louvri aplikasyon an. Li pa chifre done ou. Kidonk pwoteje aparèy ou ak yon kòd."
+      ]
+    },
+    {
+      "titel": "Ki sa ou gen dwa fè ak aplikasyon an",
+      "absaetze": [
+        "Ou ka sèvi ak aplikasyon an nan lemonn antye ak san limit tan, nan lavi prive ak pou travay, sou tout aparèy magazen ou pèmèt. Dwa sa a pa eksklizif, sa vle di nou bay lòt moun li tou.",
+        "Ou pa gen dwa vann oswa lwe aplikasyon an ni bay yon vèsyon ki modifye. Tout sa lalwa pèmèt ou fè rete pèmèt. Konpozan lòt moun ki ladan l yo swiv pwòp lisans yo.",
+        "Nou pa jwenn okenn dwa sou rapò ak foto ou yo. Ou ka kontinye sèvi avè yo menm si ou pa sèvi ak aplikasyon an ankò."
+      ]
+    },
+    {
+      "titel": "Pri, acha ak anilasyon",
+      "absaetze": [
+        "Ou ka eseye yon dosye konplè gratis, depi lè ou kreye li jiska PDF ki siyen an. Travay pou fè li yo ak koreksyon kòm nouvo vèsyon ladan l. Ou gen dwa abandone bouyon an epi rekòmanse. Dosye gratis la itilize sèlman lè ou fini premye rapò a epi li anrejistre. Si ou efase dosye a apre sa, li rete itilize.",
+        "Ou bezwen vèsyon konplè a pou chak lòt dosye. Sa valab tou pou yon retou oswa yon kontwòl swivi, paske sa a se yon nouvo dosye ak pwòp rapò pa li. Ou achte li yon sèl fwa nan aplikasyon an. Se pa yon abònman. Magazen an montre ou pri a anvan ou achte. Se Apple oswa Google ki okipe peman ak fakti.",
+        "Ou ka toujou gade, modifye, pataje, sovgade, retabli ak efase sa ki la deja san achte anyen. Depi dosye gratis la itilize, ou bezwen vèsyon konplè a tou pou fini yon lòt bouyon, pa egzanp youn ki soti nan yon kopi sekirite. Ou ka toujou korije yon rapò ki fini.",
+        "Sou yon nouvo aparèy, acha a valab ak menm kont magazen an. Li pa ka transfere ant Apple ak Google. Si ou jwenn lajan ou tounen, vèsyon konplè a ka bloke ankò. Ou ka kontinye sèvi ak dosye ou genyen deja yo.",
+        "Si ou achte kòm konsomatè nan Inyon Ewopeyen an, anjeneral ou ka anile yon acha nan 14 jou san bay rezon. Dwa sa a ka fini pi bonè si ou dakò ekspreseman pou telechajman an fèt touswit epi ou konfime ou pèdi dwa a poutèt sa. Magazen an montre ou si sa valab pou acha ou a.",
+        "Ou anile yon acha kote ou te fè li a: kay Apple nan istorik acha kont ou, kay Google nan èd Google Play la. Se la tou ou mande yon ranbousman. Si ou bloke, ekri nou."
+      ]
+    },
+    {
+      "titel": "Si yon bagay pa mache",
+      "absaetze": [
+        "Di nou sa ki te rive, sou ki aparèy ak nan ki vèsyon. N ap gade sa.",
+        "Si vèsyon konplè ou te achte a gen yon defo, ou gen dwa lalwa ba ou kòm konsomatè: dabò nou repare defo a gratis epi nan yon tan rezonab. Si sa pa reyisi, lalwa pèmèt ou redui pri a oswa fini kontra a epi jwenn lajan ou tounen. Ou ka gen dwa a dedomajman tou, epi pou sa se seksyon “Pou ki sa nou responsab” ki valab.",
+        "An jeneral, dwa sa yo pa fini pi bonè pase dezan apre ou te resevwa vèsyon konplè a. Si defo a parèt nan premye ane a, anjeneral yo sipoze li te la depi nan kòmansman.",
+        "Si ou jwenn yon fay sekirite, tanpri fè nou konn sa touswit sou {email}."
+      ]
+    },
+    {
+      "titel": "Mizajou ak chanjman nan aplikasyon an",
+      "absaetze": [
+        "Ou resevwa mizajou, ak mizajou sekirite ladan yo, nan magazen an. Enstale yo byen vit. Dapre kondisyon lalwa fikse, nou pa responsab pou defo ki parèt sèlman paske yon mizajou ki disponib manke.",
+        "Nouvo vèsyon ka chanje fonksyon, pa egzanp pou sekirite, nouvo sistèm, nouvo lwa oswa yon itilizasyon ki pi fasil. Sa pa koute ou anyen. Si yon chanjman rann aplikasyon an pi mal pou ou yon fason ou ka remake, ou gen dwa lalwa ba ou yo."
+      ]
+    },
+    {
+      "titel": "Si ou menm oswa nou menm sispann",
+      "absaetze": [
+        "Ou ka retire aplikasyon an nenpòt lè. Anvan ou fè sa, pataje rapò ou bezwen toujou yo oswa kreye yon kopi sekirite. Ou pa pèdi vèsyon konplè ou te achte a lè ou fè sa.",
+        "Si yon jou nou sispann ofri aplikasyon an, nou pa efase anyen sou aparèy ou. Ou ka sèvi ak aplikasyon an toutotan li mache la. Nouvo sistèm ka mete fen nan sa, kidonk pataje rapò enpòtan yo kòm PDF alè. Dwa lalwa ba ou yo rete."
+      ]
+    },
+    {
+      "titel": "Pou ki sa nou responsab",
+      "absaetze": [
+        "Nou responsab san limit pou domaj nou lakòz ak entansyon oswa ak neglijans grav, ak pou domaj sou lavi, kò oswa sante. Se menm bagay la dapre lwa alman sou responsablite pou pwodui, si nou kache yon defo ak mal entansyon, ak nan limit yon garanti nou bay.",
+        "Nan ka neglijans senp, nou responsab sinon sèlman si nou vyole yon obligasyon esansyèl nan kontra a. Se yon obligasyon san li ou pa t ap ka sèvi ak aplikasyon an jan sa te fikse epi ou gen dwa konte sou li poutèt sa. Nan ka sa a, nou dedomaje domaj ki tipik epi ki previzib pou yon kontra konsa. Anplis sa, nou pa responsab pou neglijans senp.",
+        "Si done pèdi nan yon ka paragraf anvan an kouvri, domaj tipik la se anjeneral travay pou retabli yo apati yon kopi sekirite ki ajou.",
+        "Tout sa valab tou lè yon moun aji nan non nou, ak pou pwòp responsablite moun sa a. Sa pa chanje kiyès ki dwe pwouve kisa.",
+        "Limit sa yo pa gen efè sou dwa ou pou fè repare defo, pou redui pri a, pou fini kontra a oswa pou anile li."
+      ]
+    },
+    {
+      "titel": "Si ou telechaje aplikasyon an kay Apple",
+      "absaetze": [
+        "Kontra sa a se ant ou menm ak nou menm, se pa ak Apple. Nou responsab aplikasyon an, kontni li, antretyen li ak sipò li. Apple pa oblije bay okenn nan sa yo.",
+        "Ou ka sèvi ak aplikasyon an sou aparèy Apple ki pou ou oswa ou kontwole, jan règ itilizasyon Apple yo pèmèt sa, menm ak Pataj an fanmi. Dwa a pa ka transfere.",
+        "Si aplikasyon an pa respekte yon garanti, ou ka kontakte Apple. Apple ap ranbouse pri acha a si ou te peye youn. Apple pa gen okenn lòt obligasyon sou sa, nan limit lalwa pèmèt.",
+        "Voye reklamasyon sou aplikasyon an ba nou, pa egzanp sou responsablite pou pwodui, pwoteksyon konsomatè, pwoteksyon done oswa vyolasyon dwa lòt moun.",
+        "Ou konfime ou pa nan yon peyi ki anba yon anbago ameriken oswa Etazini deziyen kòm peyi ki sipòte teworis, epi ou pa sou okenn lis ameriken moun ki gen restriksyon.",
+        "Lè w ap sèvi ak aplikasyon an, respekte kontra ou ak lòt moun tou, pa egzanp ak konpayi telefòn ou. Apple ak filyal li yo ka fè respekte kondisyon sa yo kont ou yo menm."
+      ]
+    },
+    {
+      "titel": "Si ou telechaje aplikasyon an nan Google Play",
+      "absaetze": [
+        "Kondisyon itilizasyon Google Play yo valab tou pou telechajman ak acha. Nan Inyon Ewopeyen an, Google se vandè a. Nou responsab aplikasyon an, kontni li ak sipò pou li.",
+        "Kote règ Google Play sou dwa itilizasyon ou pase anvan kondisyon sa yo, se règ sa yo ki valab."
+      ]
+    },
+    {
+      "titel": "Lalwa ak litij",
+      "absaetze": [
+        "Se lalwa alman ki valab. Si ou rete nan yon lòt peyi, ou kenbe tou pwoteksyon règ obligatwa pou konsomatè peyi sa a ba ou.",
+        "Si gen yon pwoblèm, tanpri ekri nou dabò. Nou pa patisipe nan pwosedi devan yon biwo abitraj pou konsomatè epi nou pa oblije fè sa. Ou ka toujou ale nan tribinal."
+      ]
+    },
+    {
+      "titel": "Chanjman nan kondisyon sa yo",
+      "absaetze": [
+        "Vèsyon ou te dakò avè l la valab pou ou. Yon nouvo valab sèlman si ou dakò avè l.",
+        "Si yon fraz isit la pa valab, se lalwa ki ranplase li. Rès la rete valab.",
+        "Dènye aktyalizasyon: desanm 2026. Si vèsyon nan lang yo diferan, se vèsyon alman an ki valab, sof si yon lwa obligatwa di yon lòt bagay."
+      ]
+    }
+  ]
+}

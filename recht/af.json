@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Inligting ingevolge § 5 DDG (Duitse wet op digitale dienste)",
+      "absaetze": [
+        "{firma}\nEienaar: {inhaber}\n{strasse}\n{ort}\nDuitsland"
+      ]
+    },
+    {
+      "titel": "Kontak",
+      "absaetze": [
+        "Telefoon: {telefon}\nE-pos: {email}"
+      ]
+    },
+    {
+      "titel": "Belasting op toegevoegde waarde",
+      "absaetze": [
+        "BTW-identifikasienommer ingevolge § 27 a van die Duitse BTW-wet (UStG): {ustId}"
+      ]
+    },
+    {
+      "titel": "Verantwoordelik vir die inhoud ingevolge § 18 (2) MStV (Duitse staatsverdrag oor media)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Beslegting van verbruikersgeskille",
+      "absaetze": [
+        "Ons is nie verplig of bereid om aan geskilbeslegting voor ’n verbruikersarbitrasieraad deel te neem nie."
+      ]
+    },
+    {
+      "titel": "Wat die app nie doen nie",
+      "absaetze": [
+        "{app} teken aan wat jy invoer en fotografeer. Die app gaan nie jou inskrywings na nie en beoordeel nie skade, oorsaak of aanspreeklikheid nie. Dit vervang nie regsadvies of ’n deskundige verslag nie. Ons kan nie belowe dat ’n verslag as bewys aanvaar sal word nie.",
+        "Waarvoor ons aanspreeklik is, staan in die gebruiksvoorwaardes."
+      ]
+    },
+    {
+      "titel": "Kopiereg",
+      "absaetze": [
+        "Die tekste, beelde en programkode van die app word deur outeursreg beskerm. Wie dit wil gebruik buite wat die wet toelaat, het ons toestemming nodig. Ingeslote komponente van ander val onder hul eie lisensies.",
+        "Ons verkry geen regte op jou verslae en foto’s nie. Respekteer ander se regte wanneer jy dit aangee, byvoorbeeld by foto’s en persoonlike besonderhede."
+      ]
+    },
+    {
+      "titel": "Laas bygewerk",
+      "absaetze": [
+        "Desember 2026. As die taalweergawes verskil, geld die Duitse weergawe, tensy dwingende reg iets anders bepaal."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "In kort",
+      "absaetze": [
+        "{app} bewaar jou sake, foto’s en verslae op jou toestel. Daar is geen rekening en geen bediener van ons nie. Ons kan nie jou inskrywings sien nie.",
+        "Die app gee net aan wat jy self deel of rugsteun. Dit bevat geen advertensies en geen gebruiksontleding nie."
+      ]
+    },
+    {
+      "titel": "Verantwoordelike party",
+      "absaetze": [
+        "{firma}\nEienaar: {inhaber}\n{strasse}\n{ort}\nDuitsland\nTelefoon: {telefon}\nE-pos: {email}",
+        "Ons is verantwoordelik vir die verwerking wat ons self doen, byvoorbeeld wanneer jy vir ons ’n e-pos stuur. Die inskrywings in die app is net in jou hande."
+      ]
+    },
+    {
+      "titel": "Watter data in die app is",
+      "absaetze": [
+        "Die app bewaar wat jy invoer, fotografeer of kies. Dit ken ook saaknommers toe en hou by wanneer iets geskep, verander of geteken is.",
+        "Sake: plek of voertuig, datum, nagaanpunte, meterlesings, sleutels, bevindings, etikette, en take met kontakpersoon, sperdatum en herinnering. Die bladsy “Datums” wys net wat reeds in jou sake staan.",
+        "Betrokkenes: naam, rol, verklarings en handtekening met die tyd daarvan.",
+        "Foto’s met byskrif en opnametyd, en die voltooide verslae. Ook jou eie sjablone en instellings, soos taal, voorkoms en papiergrootte. Daar is ook ’n aantekening of jou gratis saak gebruik is en of die volledige weergawe gekoop is. Die app onthou ’n inskrywing waarmee jy begin het totdat jy dit bewaar of weggooi."
+      ]
+    },
+    {
+      "titel": "Berging op jou toestel",
+      "absaetze": [
+        "Alles lê in die app se beskermde berging. Die app stuur niks daarvan aan ons of aan derdes nie en werk sonder internet. Toegang tot hierdie berging is nodig sodat die app kan doen wat jy daarvan wil hê (§ 25 (2) no. 2 TDDDG, Duitse wet).",
+        "Op iPhone kan jou toestel se iCloud-rugsteun die app se data insluit. Of dit loop, besluit jy in die toestel se instellings, en Apple se bepalings geld daarvoor. Op Android is die app van die rugsteun in jou Google-rekening uitgesluit.",
+        "Onder “Instellings” kan jy jou sake met foto’s en verslae, en jou eie sjablone, na ’n lêer rugsteun en daaruit herstel. Jou instellings en beskadigde sake is nie ingesluit nie. Ons kry nie hierdie lêer nie. Dit gaan na die app of plek wat jy kies. Dit bevat ook die oorspronklike foto’s, met die ligging as dit daarin gestoor is.",
+        "Die lêer is met jou wagwoord geënkripteer. Die app stoor nie die wagwoord nie, en ons ken dit nie. As jy dit vergeet, kan niemand die lêer meer oopmaak nie, ook nie ons nie. Sonder ’n bruikbare rugsteun kan die verlies van die toestel beteken dat jy jou sake verloor.",
+        "In die instellings kan jy die app met Face ID, Touch ID, vingerafdruk of jou toestel se toegangskode sluit. Die bedryfstelsel doen die kontrole. Die app hoor net of dit geslaag het. Die slot keer dat ander die app oopmaak. Dit enkripteer nie jou data nie. As jou toestel nie meer ’n toegangskode het nie, bly die app gesluit totdat jy weer een opstel. Jou sake bly behoue."
+      ]
+    },
+    {
+      "titel": "Handtekeninge",
+      "absaetze": [
+        "Handtekeninge word as getekende lyne bewaar sodat hulle in die verslag verskyn. Die app teken nie druk of spoed tydens die tekening aan nie. Dit vergelyk nie handtekeninge nie en identifiseer niemand daaraan nie. Elkeen hoort by presies een weergawe van ’n verslag."
+      ]
+    },
+    {
+      "titel": "Kamera en foto’s",
+      "absaetze": [
+        "’n Foto kom net in die app as jy dit self neem of kies. Die app deursoek nie jou foto’s nie.",
+        "Die app behou die oorspronklike. Dit kan die ligging en kamerabesonderhede bevat as jou toestel dit in die lêer skryf. Vir vertoon, verslae en deel gebruik die app oorgetekende kopieë sonder hierdie besonderhede. Uit die oorspronklike lees dit net die opnametyd.",
+        "As jy ’n foto skrap, skrap die app ook die oorspronklike en die kopieë. Die lêers verdwyn kort daarna, sodat jy die skrapping nog dadelik kan ongedaan maak. As die foto by ’n voltooide verslag hoort, bly dit daarvoor behoue totdat jy die saak skrap. As jy ’n teruggawe of opvolginspeksie uit die saak geskep het, behou dié die besonderhede en foto’s wat dit oorgeneem het. Prente in jou fotobiblioteek word nie geraak nie."
+      ]
+    },
+    {
+      "titel": "Besonderhede oor ander mense",
+      "absaetze": [
+        "’n Saak kan besonderhede oor ander mense bevat, soos name, verklarings, handtekeninge en foto’s van hul woning of voertuig. Voer net in wat die saak nodig het. Jy besluit oor hierdie besonderhede, nie ons nie.",
+        "As jy die app vir jou werk gebruik, is jy of jou maatskappy ingevolge die GDPR vir hierdie besonderhede verantwoordelik. Dit sluit in dat julle die betrokkenes inlig en hul regte respekteer.",
+        "Moenie iemand sonder hul toestemming fotografeer nie, en ook niks vertrouliks wat nie by die saak hoort nie."
+      ]
+    },
+    {
+      "titel": "Wanneer jy iets deel",
+      "absaetze": [
+        "Wanneer jy deel, gee die app die verslag, die uittreksel of die foto’s aan die app wat jy kies, byvoorbeeld ’n e-posprogram. Van daar af geld die bepalings van daardie aanbieder en van die ontvanger.",
+        "Die volledige verslag bevat name, verklarings en handtekeninge. Die uittreksel vir herstelwerk en die fotokeuse bevat net wat jy daarvoor vrystel. ’n Taakverslag bevat name uit die kontakvelde en die adres net as jy dit aanskakel. Wat jy in beskrywings en opmerkings geskryf het, is ingesluit.",
+        "Om te deel, sit die app ’n kopie in sy kasgeheue. Dit word vervang wanneer jy weer deel. As dit ouer as ’n dag is, skrap die app dit met die volgende begin. “Skrap alle data” verwyder dit ook."
+      ]
+    },
+    {
+      "titel": "Toestemmings en kennisgewings",
+      "absaetze": [
+        "Die app gebruik die kamera en foto’s net wanneer jy ’n foto byvoeg. Dit het nie toegang tot ligging, mikrofoon of kontakte nie.",
+        "Die app vra eers vir toestemming om kennisgewings te stuur wanneer jy ’n herinnering aanskakel. Jou toestel skeduleer dit self, sonder ’n bediener. Die kennisgewing sê net dat ’n taak gedoen moet word."
+      ]
+    },
+    {
+      "titel": "Geen advertensies, geen nasporing nie",
+      "absaetze": [
+        "Die app bevat geen advertensies, geen ontledingsagteware en geen kenmerke waaraan jy herken kan word nie. Ons skep geen profiele nie en neem geen outomatiese besluite nie."
+      ]
+    },
+    {
+      "titel": "App Store en Google Play",
+      "absaetze": [
+        "Jy kry die app uit Apple se App Store of uit Google Play. By die aflaai, betaling en bywerking verwerk die winkel se operateur data soos jou kliënterekening, betaalbesonderhede en tyd. Die operateur is daarvoor verantwoordelik. Die privaatheidsverklarings van Apple (apple.com/legal/privacy) en Google (policies.google.com/privacy) geld.",
+        "Jy koop die volledige weergawe in die app deur Apple of Google. Wanneer die app begin, wanneer jy koop en wanneer jy ’n aankoop herstel, vra dit die winkel of die volledige weergawe gekoop is. Terwyl die app loop, kry dit ook boodskappe van die winkel hieroor, byvoorbeeld wanneer ’n betaling deurgaan of terugbetaal word. Op die toestel onthou dit net ja of nee, en of die gratis saak gebruik is. Ons kry nie jou naam of betaalbesonderhede nie, en jou inskrywings gaan nie na die winkel nie. Sonder internet geld die laaste antwoord. Hierdie navraag is nodig sodat jy kan gebruik wat jy gekoop het (§ 25 (2) no. 2 TDDDG, art. 6 (1) (b) GDPR).",
+        "Apple en Google gee ons statistiek oor hoe dikwels die app afgelaai, gekoop of terugbetaal is, byvoorbeeld volgens land en tydperk. Hulle gee ons nie jou naam nie. As jy ’n resensie skryf, sien ons dit met die naam waaronder jy dit publiseer, en ons kan daarop antwoord. Die regsgrondslag is ons regmatige belang om oor die app rekening te hou en dit te verbeter (art. 6 (1) (f) GDPR) en, waar ons volgens wet bewysstukke moet bewaar, art. 6 (1) (c) GDPR.",
+        "Na ’n ruk kan die app jou vir ’n resensie vra. Die venster daarvoor kom van Apple of Google. Die app weet nie of jy een gegee het nie. Dit onthou net op die toestel wanneer dit gevra het.",
+        "As jy toegelaat het dat jou toestel diagnostiese data met app-ontwikkelaars deel, stel Apple en Google omvalverslae aan ons beskikbaar. Dit bevat tegniese besonderhede soos toestelmodel en weergawe van die bedryfstelsel, maar geen sake nie. Die regsgrondslag is ons regmatige belang by ’n app wat foutloos werk (art. 6 (1) (f) GDPR). Jy kan dit enige tyd in jou toestel se instellings afskakel."
+      ]
+    },
+    {
+      "titel": "Wanneer jy vir ons skryf of ons bel",
+      "absaetze": [
+        "As jy vir ons skryf of ons bel, verwerk ons jou kontakbesonderhede en jou versoek om jou te antwoord. Die regsgrondslag is art. 6 (1) (b) GDPR as dit oor ’n kontrak met jou gaan, anders art. 6 (1) (f) GDPR. Ons regmatige belang is om navrae te beantwoord en die app te verbeter. Jy hoef niks vir ons te sê nie, maar sonder kontakbesonderhede kan ons nie antwoord nie.",
+        "Terugvoer in die instellings maak jou e-posprogram met ons adres oop. Net die app-weergawe, jou toestel se stelsel en die taal staan reeds daarin. Jy sien dit voordat jy stuur en kan dit uitvee. Sake en foto’s is nie ingesluit nie.",
+        "Ons posbus is by Google (Gmail). Data kan daarby na die VSA oorgedra word. Google is onder die EU-VSA-dataprivaatheidsraamwerk gesertifiseer. Daarvoor bestaan ’n toereikendheidsbesluit van die EU-kommissie (art. 45 GDPR). Besonderhede staan in Google se privaatheidsverklaring (policies.google.com/privacy).",
+        "Ons skrap boodskappe sodra ons hulle nie meer nodig het nie en geen wetlike bewaarplig geld nie. Moet asseblief nie verslae of foto’s uit jou sake vir ons stuur nie."
+      ]
+    },
+    {
+      "titel": "Hoe lank die data bly",
+      "absaetze": [
+        "Jou inskrywings bly op die toestel totdat jy hulle of hele sake skrap. “Skrap alle data” in die instellings verwyder alles op een slag. Net die aantekening dat jou gratis saak gebruik is, bly behoue. Voltooide verslae bly totdat jy die saak skrap. As jy die app verwyder, skrap jou toestel ook die data daarvan. Op iPhone bly dan net ’n aantekening oor dat jou gratis saak gebruik is. Dit lê in jou toestel se Sleutelhanger en kan die verwydering van die app oorleef. Dit bevat niks oor jou of jou sake nie, en die app stuur dit nêrens heen nie. Op Android lê dieselfde aantekening by Google Play-dienste op jou toestel. Dit oorleef die verwydering van die app net as jy Google se rugsteun daar aangeskakel het. Die app laat dit nie in die wolk rugsteun nie.",
+        "Lêers wat jy gedeel of gerugsteun het en toestelrugsteune word nie geraak nie."
+      ]
+    },
+    {
+      "titel": "Jou regte",
+      "absaetze": [
+        "Jy het die reg op toegang (art. 15 GDPR), regstelling (art. 16), uitwissing (art. 17), beperking van verwerking (art. 18) en dataportabiliteit (art. 20).",
+        "Die inskrywings in die app bekyk, verander en skrap jy self op jou toestel. Ons het hulle nie. As jy in iemand anders se verslag voorkom, wend jou asseblief tot daardie persoon. Vir alles anders is ’n informele boodskap aan {email} genoeg."
+      ]
+    },
+    {
+      "titel": "Reg om beswaar te maak",
+      "absaetze": [
+        "As ons data op grond van ’n regmatige belang verwerk (art. 6 (1) (f) GDPR), kan jy enige tyd beswaar maak om redes wat met jou besondere situasie verband hou (art. 21 GDPR). ’n Informele boodskap aan {email} is genoeg."
+      ]
+    },
+    {
+      "titel": "Reg om te kla",
+      "absaetze": [
+        "Jy kan by ’n databeskermingsowerheid kla, byvoorbeeld waar jy woon of werk. Die owerheid wat vir ons bevoeg is, is die Staatskommissaris vir Databeskerming en Vryheid van Inligting van Rynland-Palts, Duitsland."
+      ]
+    },
+    {
+      "titel": "Veranderinge",
+      "absaetze": [
+        "Ons pas hierdie verklaring aan wanneer die app of die reg verander. Jy vind die geldende weergawe hier.",
+        "Laas bygewerk: Desember 2026. As die taalweergawes verskil, geld die Duitse weergawe, tensy dwingende reg iets anders bepaal."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Waaroor dit gaan",
+      "absaetze": [
+        "Hierdie bepalings geld tussen jou en ons vir die app {app}, of jy dit privaat of vir jou werk gebruik.",
+        "{firma}\nEienaar: {inhaber}\n{strasse}\n{ort}\nDuitsland\nTelefoon: {telefon}\nE-pos: {email}",
+        "As verbruiker behou jy al die regte wat dwingende reg jou gee. Niks in hierdie bepalings beperk hulle nie.",
+        "As jy nog nie meerderjarig is nie, het jy vir ’n aankoop die toestemming van jou ouers of voogde nodig."
+      ]
+    },
+    {
+      "titel": "Wat die app doen",
+      "absaetze": [
+        "Met {app} leg jy oorhandigings en skade met besonderhede, foto’s en handtekeninge vas en gee dit as PDF aan. Jy kan vroeër toestande vergelyk, take skep en herinnerings stel.",
+        "Alles word op jou toestel bewaar. Daar is geen rekening en geen bediener van ons nie. Om met die app te werk, het jy nie internet nodig nie, maar wel om dit af te laai, die volledige weergawe te koop en verslae te stuur."
+      ]
+    },
+    {
+      "titel": "Wat die app nie doen nie",
+      "absaetze": [
+        "Die app gaan nie na of inskrywings korrek is nie. Dit beoordeel nie skade, oorsaak, skuld, koste of aanspreeklikheid nie. Dit vervang nie regsadvies of ’n deskundige verslag nie.",
+        "Of ’n hof, ’n versekeraar of die ander party ’n verslag aanvaar, besluit hulle self. Ons kan dit nie belowe nie.",
+        "Die handtekening op die skerm is nie ’n gekwalifiseerde elektroniese handtekening nie. Waar die wet skriftelike vorm vereis, is dit nie genoeg nie. Die app gaan ook nie na wie teken nie.",
+        "Tye kom van jou toestel of uit die beeldlêer. As hulle daar verkeerd is, is hulle ook in die verslag verkeerd.",
+        "Herinnerings is ’n hulpmiddel. Jou toestel kan hulle vertraag of onderdruk. Moenie by belangrike sperdatums net daarop staatmaak nie.",
+        "Die verslag is in verskeie tale beskikbaar. Net die app se vaste tekste is vertaal, nie wat jy self invoer nie."
+      ]
+    },
+    {
+      "titel": "Wat jy doen",
+      "absaetze": [
+        "Jy besluit wat in ’n saak kom. Gaan die inskrywings na voordat jy ’n verslag laat teken, voltooi of aangee.",
+        "Wys die verslag aan almal voordat hulle teken. Elke persoon teken persoonlik en vrywillig.",
+        "Voer oor ander mense net in wat die saak nodig het en respekteer hul regte, byvoorbeeld wanneer jy foto’s neem en aangee. As jy die app vir jou werk gebruik, moet jy ook jou pligte rakende databeskerming nakom.",
+        "Moenie die app gebruik om ander te mislei nie, byvoorbeeld met vals inskrywings of iemand anders se handtekening."
+      ]
+    },
+    {
+      "titel": "Rugsteun jou data",
+      "absaetze": [
+        "Ons het geen kopie van jou sake nie en kan hulle nie herstel nie. As jou toestel verlore raak of breek, of as jy die app verwyder, kan hulle weg wees.",
+        "Skep dus gereeld ’n rugsteun onder “Instellings” en bewaar dit op ’n ander plek as jou toestel. Gaan na of die lêer daar aangekom het. Sonder die wagwoord kan niemand dit oopmaak nie, ook nie ons nie.",
+        "Die app-slot keer dat ander die app oopmaak. Dit enkripteer nie jou data nie. Beskerm dus jou toestel met ’n toegangskode."
+      ]
+    },
+    {
+      "titel": "Wat jy met die app mag doen",
+      "absaetze": [
+        "Jy mag die app wêreldwyd en sonder tydsbeperking gebruik, privaat en vir jou werk, op alle toestelle waarop jou winkel dit toelaat. Hierdie reg is nie eksklusief nie, met ander woorde ons gee dit ook aan ander.",
+        "Jy mag nie die app verkoop of verhuur of ’n gewysigde weergawe aangee nie. Wat die wet jou toelaat, bly toegelaat. Ingeslote komponente van ander val onder hul eie lisensies.",
+        "Ons verkry geen regte op jou verslae en foto’s nie. Jy kan hulle bly gebruik, selfs al gebruik jy nie meer die app nie."
+      ]
+    },
+    {
+      "titel": "Prys, aankoop en herroeping",
+      "absaetze": [
+        "Jy kan een volledige saak gratis probeer, van die skep daarvan tot die getekende PDF. Die take daarvan en regstellings as ’n nuwe weergawe is ingesluit. Jy mag die konsep weggooi en van voor af begin. Die gratis saak is eers opgebruik wanneer jy die eerste verslag voltooi en dit bewaar is. As jy die saak daarna skrap, bly dit opgebruik.",
+        "Vir elke verdere saak het jy die volledige weergawe nodig. Dit geld ook vir ’n teruggawe of ’n opvolginspeksie, want dit is ’n nuwe saak met sy eie verslag. Jy koop dit een keer in die app. Dit is nie ’n intekening nie. Die winkel wys jou die prys voordat jy koop. Apple of Google hanteer die betaling en die faktuur.",
+        "Wat reeds daar is, kan jy altyd bekyk, wysig, deel, rugsteun, herstel en skrap sonder om iets te koop. Wanneer die gratis saak opgebruik is, het jy die volledige weergawe ook nodig om nog ’n konsep te voltooi, byvoorbeeld een uit ’n rugsteun. ’n Voltooide verslag kan jy altyd regstel.",
+        "Op ’n nuwe toestel geld die aankoop met dieselfde winkelrekening. Dit kan nie tussen Apple en Google oorgedra word nie. As jy jou geld terugkry, kan die volledige weergawe weer gesluit word. Jou bestaande sake bly bruikbaar.",
+        "As jy as verbruiker in die EU koop, kan jy ’n aankoop in die reël binne 14 dae sonder opgaaf van redes herroep. Hierdie reg kan vroeër verval as jy uitdruklik tot die onmiddellike aflaai instem en bevestig dat jy die reg daardeur verloor. Die winkel wys jou of dit vir jou aankoop geld.",
+        "Jy herroep ’n aankoop waar jy dit gedoen het: by Apple in jou rekening se aankoopgeskiedenis, by Google deur Google Play se hulp. Daar vra jy ook ’n terugbetaling aan. As jy nie verder kom nie, skryf vir ons."
+      ]
+    },
+    {
+      "titel": "As iets nie werk nie",
+      "absaetze": [
+        "Sê vir ons wat gebeur het, op watter toestel en in watter weergawe. Ons sal daarna kyk.",
+        "As die volledige weergawe wat jy gekoop het ’n gebrek het, het jy as verbruiker jou wetlike regte: eers maak ons die gebrek gratis en binne ’n redelike tyd reg. As dit nie slaag nie, laat die wet jou toe om die prys te verminder of die kontrak te beëindig en jou geld terug te kry. Jy kan ook op skadevergoeding geregtig wees; daarvoor geld die afdeling “Waarvoor ons aanspreeklik is”.",
+        "Hierdie regte verjaar in die reël nie vroeër nie as twee jaar nadat jy die volledige weergawe gekry het. As die gebrek in die eerste jaar voorkom, word in die reël aanvaar dat dit van die begin af daar was.",
+        "As jy ’n sekuriteitslek gevind het, meld dit asseblief onmiddellik by {email} aan."
+      ]
+    },
+    {
+      "titel": "Bywerkings en veranderinge aan die app",
+      "absaetze": [
+        "Jy kry bywerkings, ook sekuriteitsbywerkings, deur die winkel. Installeer hulle gou. Onder die voorwaardes wat die wet stel, is ons nie aanspreeklik vir gebreke wat net ontstaan omdat ’n beskikbare bywerking ontbreek nie.",
+        "Nuwe weergawes kan funksies verander, byvoorbeeld vir sekuriteit, nuwe bedryfstelsels, nuwe wette of makliker gebruik. Dit kos jou niks nie. As ’n verandering die app vir jou merkbaar swakker maak, het jy jou wetlike regte."
+      ]
+    },
+    {
+      "titel": "As jy of ons ophou",
+      "absaetze": [
+        "Jy kan die app enige tyd verwyder. Deel vooraf verslae wat jy nog nodig het, of skep ’n rugsteun. Jy verloor nie daardeur die volledige weergawe wat jy gekoop het nie.",
+        "As ons eendag ophou om die app aan te bied, skrap ons niks op jou toestel nie. Jy kan die app gebruik so lank as wat dit daar loop. Nuwe bedryfstelsels kan ’n einde daaraan maak, so deel belangrike verslae betyds as PDF. Jou wetlike regte bly behoue."
+      ]
+    },
+    {
+      "titel": "Waarvoor ons aanspreeklik is",
+      "absaetze": [
+        "Ons is onbeperk aanspreeklik vir skade wat ons opsetlik of deur growwe nalatigheid veroorsaak, en vir skade aan lewe, liggaam of gesondheid. Dieselfde geld ingevolge die Duitse wet op produkaanspreeklikheid, as ons ’n gebrek bedrieglik verswyg, en in die mate waarin ons ’n waarborg gee.",
+        "By ligte nalatigheid is ons verder net aanspreeklik as ons ’n wesenlike kontrakplig skend. Dit is ’n plig waarsonder jy die app nie soos ooreengekom sou kon gebruik nie en waarop jy dus mag vertrou. Ons vergoed dan die skade wat tipies en voorsienbaar vir so ’n kontrak is. Verder is ons nie vir ligte nalatigheid aanspreeklik nie.",
+        "As data in ’n geval van die vorige paragraaf verlore gaan, is die tipiese skade in die reël die moeite om dit uit ’n bygewerkte rugsteun te herstel.",
+        "Dit alles geld ook wanneer iemand namens ons optree, en vir daardie persoon se eie aanspreeklikheid. Dit verander nie wie wat moet bewys nie.",
+        "Hierdie beperkings raak nie jou reg om gebreke te laat regmaak, op ’n prysvermindering, om die kontrak te beëindig of om te herroep nie."
+      ]
+    },
+    {
+      "titel": "As jy die app by Apple aflaai",
+      "absaetze": [
+        "Hierdie kontrak is tussen jou en ons, nie met Apple nie. Ons is verantwoordelik vir die app, die inhoud, die onderhoud en die hulp daarmee. Apple hoef niks hiervan te verskaf nie.",
+        "Jy mag die app gebruik op Apple-toestelle wat aan jou behoort of wat jy beheer, soos Apple se gebruiksreëls dit toelaat, ook deur Gesinsdeling. Die reg is nie oordraagbaar nie.",
+        "As die app nie aan ’n waarborg voldoen nie, kan jy jou tot Apple wend. Apple betaal dan enige koopprys wat betaal is, terug. Apple het in hierdie verband geen verdere pligte nie, sover die wet dit toelaat.",
+        "Rig eise oor die app aan ons, byvoorbeeld oor produkaanspreeklikheid, verbruikersbeskerming, databeskerming of skending van ander se regte.",
+        "Jy bevestig dat jy nie in ’n land is wat onder ’n VSA-embargo val of wat die VSA as ’n ondersteuner van terrorisme aangewys het nie, en dat jy nie op ’n VSA-sperlys is nie.",
+        "Kom by die gebruik van die app ook jou kontrakte met ander na, byvoorbeeld met jou selfoonverskaffer. Apple en sy filiale mag hierdie bepalings self teenoor jou afdwing."
+      ]
+    },
+    {
+      "titel": "As jy die app by Google Play aflaai",
+      "absaetze": [
+        "Google Play se gebruiksvoorwaardes geld ook vir aflaai en koop. In die EU is Google die verkoper. Ons is verantwoordelik vir die app, die inhoud en die hulp daarmee.",
+        "Waar Google Play se reëls oor jou gebruiksreg voorrang bo hierdie bepalings het, geld daardie reëls."
+      ]
+    },
+    {
+      "titel": "Toepaslike reg en geskille",
+      "absaetze": [
+        "Duitse reg geld. As jy in ’n ander land woon, behou jy ook die beskerming wat die dwingende verbruikersreëls daar jou gee.",
+        "As daar ’n probleem is, skryf asseblief eers vir ons. Ons neem nie deel aan verrigtinge voor ’n verbruikersarbitrasieraad nie en is nie daartoe verplig nie. Jy kan nogtans hof toe gaan."
+      ]
+    },
+    {
+      "titel": "Veranderinge aan hierdie bepalings",
+      "absaetze": [
+        "Die weergawe waarmee jy ingestem het, geld vir jou. ’n Nuwe een geld net as jy daarmee instem.",
+        "As ’n sin hier ongeldig is, geld die wet in die plek daarvan. Die res bly geldig.",
+        "Laas bygewerk: Desember 2026. As die taalweergawes verskil, geld die Duitse weergawe, tensy dwingende reg iets anders bepaal."
+      ]
+    }
+  ]
+}

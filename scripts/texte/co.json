@@ -1,0 +1,281 @@
+{
+  "name": "Corsu",
+  "untertitel": "Cunsegne è danni in PDF",
+  "start": {
+    "titel": "FactNote: cunsegne è danni cù ritratti",
+    "beschreibung": "Nota un alloghju, una vittura o un dannu puntu per puntu cù ritratti, fà firmà nant’à u telefonu è sparti cum’è PDF. Nisun contu, i dati restanu nant’à u to apparechju.",
+    "h1": "Nota cum’ella era à a cunsegna",
+    "lead": "Passa per l’alloghju o a vittura cù u telefonu, fà ritratti di ciò ch’è tù osservi è fà firmà à tutti. À a fine hai un raportu prontu cum’è PDF.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "U puntu “Pavimentu” in l’appiecazione, marcatu cum’è anumalia, cù una custatazione è dui ritratti",
+      "seite": "Pagina di u raportu PDF cù i stessi ritratti",
+      "unterschrift": "Firma cù u ditu in l’appiecazione",
+      "bericht": "Raportu prontu in l’appiecazione",
+      "vergleich": "Restituzione in l’appiecazione: a fessura di l’ultima volta, oghje nutata senza cambiamentu",
+      "raum": "I punti di a cucina in l’appiecazione, u pavimentu hè marcatu cum’è anumalia"
+    },
+    "bilderHinweis": "Fiure da l’appiecazione. Tutti i nomi, i lochi è i ritratti sò inventati.",
+    "wegTitel": "Da a visita à u raportu",
+    "weg": [
+      [
+        "Fà un ritrattu",
+        "Spazii, punti, cuntatori è chjave sò digià pronti. Tocchi ciò chì và bè è fai ritratti di l’anumalie."
+      ],
+      [
+        "Fà firmà",
+        "Tutti vedenu u raportu prima di firmà cù u ditu. Dopu sta versione ùn si pò più cambià."
+      ],
+      [
+        "Mandà",
+        "Sparti u PDF per e-mail o missaghju. Una currezzione diventa una nova versione, è a vechja hè cunservata. S’è u schedariu hè troppu grande per a to posta, sparti una versione cumpatta cù ritratti più chjuchi."
+      ]
+    ],
+    "vorlagenTitel": "Trè mudelli, pronti subitu",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Alloghju",
+        "Stanza per stanza, cù cuntatori è chjave. Per l’entrata, l’esciuta è a gestione d’alloghji."
+      ],
+      [
+        "fahrzeug",
+        "Veiculu",
+        "Fora, dentru, chilometri, benzina o batteria è accessorii. Per u nuleghju, a vendita è e vitture d’impresa."
+      ],
+      [
+        "schaden",
+        "Dannu",
+        "Chì si vidia, quale dice chì, è chì hè statu fattu? Ogni nota hà a so ora è i so ritratti."
+      ]
+    ],
+    "vergleichTitel": "À a restituzione vedi u prima è l’avà",
+    "vergleichText": "Lancia una restituzione da a cunsegna di prima. Per ogni puntu FactNote mostra ciò chì hè statu nutatu tandu, cù i so ritratti. Inscrivi ciò chì hè listessu è ciò chì hè cambiatu, è u raportu mette i dui accantu. Accantu à u vechju ritrattu ne fai subitu unu novu da u stessu puntu.",
+    "kannTitel": "Ci hè ancu",
+    "kann": [
+      [
+        "Estrattu per e riparazioni",
+        "L’artisgianu riceve solu i punti è i ritratti chì li servenu, senza firme."
+      ],
+      [
+        "Compiti è date",
+        "Crea compiti cù persona di cuntattu è scadenza è verificheghja dopu ciò chì hè statu fattu. S’è tù voli, u telefonu ti ne ramenta. Per ogni ughjettu vedi tutti i casi è ciò chì hè sempre apertu."
+      ],
+      [
+        "I mo mudelli",
+        "Arregistreghja cum’è mudellu per u prossimu casu i spazii è i punti ch’è tù adopri spessu."
+      ],
+      [
+        "Salvaguardia è bloccu",
+        "Salva i to casi in un schedariu cifratu cù a to parolla d’intesa, è blucca l’appiecazione cù faccia, impronta o codice."
+      ],
+      [
+        "98 lingue",
+        "L’appiecazione è u raportu ponu esse in lingue differente. Cusì l’altra persona riceve un raportu ch’ella pò leghje."
+      ],
+      [
+        "Lingua neutrale",
+        "FactNote nota ciò chì si vede è quale dice chì. L’appiecazione ùn valuteghja nè causa, nè colpa, nè rispunsabilità."
+      ]
+    ],
+    "datenTitel": "I to casi restanu nant’à u to apparechju",
+    "datenText": "Nisun contu, nisun servore nostru, nisuna publicità, nisun seguitu. Ùn pudemu micca vede i to dati. L’appiecazione dà solu ciò ch’è tù sparti o salvi tù stessu.",
+    "datenLink": "Leghje a pulitica di cunfidenzialità",
+    "gruenderTitel": "Quale ci hè daretu",
+    "mehr": "Dumande frequente è cuntattu",
+    "preisZeile": "U primu casu hè gratisi. Versione cumpleta 9,99 € una volta sola, senza abbunamentu.",
+    "preis": {
+      "titel": "Prima pruvà, dopu cumprà una volta",
+      "karten": [
+        [
+          "Primu casu",
+          "gratisi",
+          [
+            "Da l’inscrizzione finu à u PDF firmatu",
+            "Cù ritratti, compiti è currezzioni",
+            "I raporti pronti restanu sempre aperti",
+            "Conta solu quandu u primu raportu hè prontu"
+          ]
+        ],
+        [
+          "Versione cumpleta",
+          "9,99 € una volta sola",
+          [
+            "Quanti casi ch’è tù voli",
+            "Restituzioni è visite di cuntrollu",
+            "Senza abbunamentu"
+          ]
+        ]
+      ],
+      "hinweis": "In altri paesi è munete u prezzu pò esse differente. Vale u prezzu chì a buttega ti mostra prima di a compra."
+    },
+    "preisOrt": "In altri paesi vale u prezzu mustratu da a to buttega."
+  },
+  "support": {
+    "titel": "Aiutu per FactNote",
+    "beschreibung": "Aiutu per FactNote: dumande frequente è cuntattu.",
+    "h1": "Aiutu",
+    "lead": "Quì trovi risposte à e dumande frequente. S’è a toia ùn ci hè micca, scrivici.",
+    "rolle": "Fundatore · Sanus Consult",
+    "motivation": "Vogliu rende e cunsegne più faciule: fighjà inseme u statu, nutallu cù ritratti, firmà subitu è dallu cum’è PDF. Cusì e duie parte ponu rileghje dopu cum’ella era. Ghjustu da u principiu.",
+    "email": "E-mail",
+    "telefon": "Telefonu",
+    "land": "Germania",
+    "hinweis": "In casu di sbagliu, ci aiutanu u mudellu di l’apparechju, a versione di u sistema è una corta discrizzione di quandu u sbagliu accade. Per piacè ùn ci mandà micca raporti o ritratti di i to casi.",
+    "faqTitel": "Dumande frequente",
+    "faq": [
+      [
+        "Raportu è firma",
+        [
+          [
+            "Possu ancu cambià un raportu firmatu?",
+            "A versione firmata resta cum’ella hè. Tocca “Curregge” per creà una nova versione, chì tutti firmanu torna. Poi sempre apre quella di prima."
+          ],
+          [
+            "È s’è qualchissia ùn vole micca firmà?",
+            "Poi compie u raportu quantunque. Prima l’appiecazione ti mostra di quale manca a firma."
+          ],
+          [
+            "U raportu vale cum’è prova?",
+            "Questu ùn u pudemu micca prumette. FactNote nota detaglii è ritratti è ùn rimpiazza nè un cunsigliu ghjuridicu nè una perizia. A firma nant’à u screnu ùn hè micca una firma elettronica qualificata."
+          ],
+          [
+            "U raportu hè troppu grande per a mo posta. Chì possu fà?",
+            "Apre u raportu prontu è scegli “Cumpatta”. L’appiecazione riduce i ritratti, testu è firme restanu cum’elli sò. A versione arregistrata in piena qualità ùn cambia micca. A scelta cumparisce per i raporti grandi."
+          ]
+        ]
+      ],
+      [
+        "Dati",
+        [
+          [
+            "Induve sò i mo casi?",
+            "Nant’à u to apparechju. Ùn ci hè nè contu nè servore nostru. Nant’à un iPhone, a salvaguardia iCloud di l’apparechju pò cuntene i dati di l’appiecazione."
+          ],
+          [
+            "Chì accade s’e perdu u mo telefonu?",
+            "Cù una salvaguardia poi purtà i to casi nant’à un altru apparechju. Creane una regularmente sottu à “Preferenze” è teni u schedariu in un altru locu ch’è u telefonu, per esempiu nant’à un urdinatore. Senza salvaguardia, i to casi ponu esse persi."
+          ],
+          [
+            "È s’e mi scordu di a parolla d’intesa di a salvaguardia?",
+            "Tandu u schedariu ùn si pò più apre. L’appiecazione ùn arregistreghja micca a parolla d’intesa, è mancu noi a pudemu rimette. S’è i to casi sò sempre nant’à u telefonu, crea una nova salvaguardia."
+          ],
+          [
+            "Chì prutege u bloccu di l’appiecazione?",
+            "Impedisce à l’altri d’apre FactNote, ancu quandu u to telefonu hè apertu. Ùn cifra micca i to dati. Prutegi dunque ancu u telefonu cù un codice."
+          ],
+          [
+            "I ritratti cuntenenu u locu?",
+            "Micca in ciò ch’è tù sparti. U raportu, l’estrattu è a scelta di ritratti cuntenenu copie ridisegnate senza u locu. L’uriginale nant’à u to apparechju u pò cuntene."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Nant’à chì apparechji funziona FactNote?",
+            "Nant’à iPhone è iPad cù iOS 16 o più novu è nant’à apparechji Android cù Android 8 o più novu. I to casi ùn sò micca sincrunizati autumaticamente trà l’apparechji."
+          ],
+          [
+            "L’altra persona hà bisognu ancu ella di l’appiecazione?",
+            "Innò. Firma nant’à u to telefonu è riceve u raportu cum’è PDF, per esempiu per e-mail."
+          ],
+          [
+            "Possu aduprà FactNote per u travagliu?",
+            "Iè, per esempiu per l’affittu, a gestione di case o u nuleghju di vitture. S’è tù l’adopri per u travagliu, devi rispettà ancu i to oblighi di prutezzione di i dati."
+          ],
+          [
+            "Aghju bisognu d’internet?",
+            "Innò. Nutà, firmà è creà u raportu funzionanu senza cunnessione. A cunnessione ci vole per mandallu è per cumprà a versione cumpleta."
+          ],
+          [
+            "In chì lingue ci hè FactNote?",
+            "In 98 lingue, e stesse ch’è quelle di stu situ. A lingua di u PDF a scegli indipendentemente da quella di l’appiecazione."
+          ]
+        ]
+      ],
+      [
+        "Prova gratisi è versione cumpleta",
+        [
+          [
+            "Quantu costa FactNote?",
+            "Un casu sanu hè gratisi, da a creazione finu à u PDF firmatu. Finu à chì u primu raportu sia compiu, poi scartà a bozza è principià torna. Per altri casi, compri una volta a versione cumpleta. Ùn hè micca un abbunamentu. A buttega ti mostra u prezzu prima di a compra. I raporti compii i poi sempre vede, curregge è sparte senza cumprà nunda. In Germania costa 9,99 € una volta sola. In altri paesi è munete u prezzu pò esse differente. Vale u prezzu chì a buttega ti mostra prima di a compra."
+          ],
+          [
+            "Mi ci vole a versione cumpleta per una restituzione?",
+            "Iè. Una restituzione o una visita di cuntrollu hè un novu casu cù u so raportu. Senza a versione cumpleta, poi sempre vede, curregge è sparte u to primu casu."
+          ],
+          [
+            "Possu prima pruvà una restituzione?",
+            "Iè, cù “Esempiu: restituzione” nant’à a pagina d’iniziu viota o in “Preferenze”. A vittura hè inventata. Nunda hè arregistratu, è u to casu gratisi ferma."
+          ],
+          [
+            "A compra vale ancu nant’à un telefonu novu?",
+            "Iè, cù u listessu contu Apple o Google. Ùn si pò micca passà da Apple à Google o à l’inversu. I to casi i porti nant’à u telefonu novu cù una salvaguardia. S’è quallà manca a versione cumpleta, tocca “Ristabilisce a compra”."
+          ],
+          [
+            "Possu avè i mo soldi in daretu?",
+            "Cuntatta per piacè a buttega induve tù hai cumpratu. S’è quallà ùn vai micca avanti, scrivici. Dopu à un rimbursamentu a versione cumpleta pò esse torna chjosa, ma i to casi restanu aduprevuli. I to diritti quandu tù compri sò in e cundizioni d’usu."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Temi d’aiutu",
+      "kauf": "Compra",
+      "sicherung": "Salvaguardia",
+      "kontakt": "Cuntattu"
+    }
+  },
+  "ort": "co_FR",
+  "zumInhalt": "Andà à u cuntenutu",
+  "sprache": "Lingua",
+  "menue": "Pagine",
+  "nav": {
+    "start": "Iniziu",
+    "support": "Aiutu",
+    "datenschutz": "Cunfidenzialità",
+    "impressum": "Mintuvazioni legale",
+    "nutzung": "Cundizioni"
+  },
+  "datenschutz": {
+    "titel": "Pulitica di cunfidenzialità di FactNote",
+    "beschreibung": "Pulitica di cunfidenzialità di l’appiecazione FactNote è di stu situ.",
+    "h1": "Pulitica di cunfidenzialità",
+    "lead": "Vale per l’appiecazione FactNote è per stu situ."
+  },
+  "impressum": {
+    "titel": "Infurmazioni legali di FactNote",
+    "beschreibung": "Infurmazioni legali di l’appiecazione FactNote è di stu situ.",
+    "h1": "Mintuvazioni legale",
+    "lead": "Vale per l’appiecazione FactNote è per stu situ."
+  },
+  "webDatenschutz": {
+    "titel": "Stu situ",
+    "absaetze": [
+      "U situ hè allughjatu ind’è GitHub Pages, un serviziu di GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Quandu tù apri una pagina, GitHub tratta in i so registri di servore dati tecnicamente necessarii, trà l’altri u to indirizzu IP, l’ora, a pagina aperta, u navigatore è u sistema.",
+      "Hè necessariu perchè u situ sia dispunibile è sicuru. A basa ghjuridica hè u nostru interessu legittimu à quessa (articulu 6, paragrafu 1, lettera f) di u RGPD). Ùn pudemu micca influenzà quantu larghi sò sti registri nè quantu tempu sò cunservati. I dati ponu esse trasferiti à i Stati Uniti. Di più in a dichjarazione di cunfidenzialità di GitHub (docs.github.com/site-policy). GitHub hè certificatu secondu u quadru di prutezzione di i dati UE-Stati Uniti. A Cummissione europea hà pigliatu per quessa una decisione d’adeguatezza (articulu 45 di u RGPD).",
+      "U situ ùn mette nisun cookie, ùn misura micca e visite è ùn carica nisun caratteru, fiura o script d’altri fornitori. Solu quandu tù tocchi un ligame versu una pagina esterna, valenu e regule di quella pagina."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Ligami",
+    "absaetze": [
+      "Stu situ cuntene ligami versu pagine d’altri fornitori. Di u so cuntenutu sò rispunsevuli elli. Quandu i ligami sò stati messi, ùn ci era nisun segnu di viulazione di a lege. S’è no ne vinimu à sapè una, cacciemu u ligame."
+    ]
+  },
+  "fehlt": {
+    "titel": "Pagina micca trova",
+    "text": "Sta pagina ùn esiste micca o ùn esiste più.",
+    "link": "À a pagina d’iniziu"
+  },
+  "storeApple": "Scaricà FactNote in l’App Store",
+  "storeGoogle": "Scaricà FactNote in Google Play",
+  "nutzung": {
+    "titel": "FactNote: Cundizione d’usu",
+    "beschreibung": "FactNote: Cundizione d’usu.",
+    "h1": "Cundizione d’usu",
+    "lead": "Vale per l’appiecazione FactNote."
+  }
+}

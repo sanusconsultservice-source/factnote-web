@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Informoj laŭ § 5 DDG (germana leĝo pri ciferecaj servoj)",
+      "absaetze": [
+        "{firma}\nPosedanto: {inhaber}\n{strasse}\n{ort}\nGermanio"
+      ]
+    },
+    {
+      "titel": "Kontakto",
+      "absaetze": [
+        "Telefono: {telefon}\nRetpoŝto: {email}"
+      ]
+    },
+    {
+      "titel": "Aldonvalora imposto",
+      "absaetze": [
+        "Identiga numero por aldonvalora imposto laŭ § 27 a de la germana leĝo pri aldonvalora imposto: {ustId}"
+      ]
+    },
+    {
+      "titel": "Respondeca pri la enhavo laŭ § 18 al. 2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Solvado de konsumantaj disputoj",
+      "absaetze": [
+        "Ni estas nek devigataj nek pretaj partopreni en procedoj por solvado de disputoj antaŭ konsumanta arbitracia instanco."
+      ]
+    },
+    {
+      "titel": "Kion la aplikaĵo ne faras",
+      "absaetze": [
+        "{app} registras, kion vi enskribas kaj fotas. La aplikaĵo ne kontrolas viajn informojn kaj taksas nek damaĝon nek kaŭzon aŭ respondecon. Ĝi ne anstataŭas juran konsiladon aŭ fakulan ekspertizon. Ni ne povas promesi, ke raporto estos akceptata kiel pruvo.",
+        "Pri kio ni respondecas, tio estas en la uzkondiĉoj."
+      ]
+    },
+    {
+      "titel": "Aŭtorrajto",
+      "absaetze": [
+        "La tekstoj, bildoj kaj programkodo de la aplikaĵo estas protektataj de aŭtorrajto. Kiu volas uzi ilin trans tio, kion la leĝo permesas, tiu bezonas nian konsenton. Por inkluzivitaj komponantoj de aliaj validas iliaj propraj permesiloj.",
+        "Pri viaj raportoj kaj fotoj ni akiras neniujn rajtojn. Kiam vi pludonas ilin, respektu la rajtojn de aliaj, ekzemple ĉe fotoj kaj personaj informoj."
+      ]
+    },
+    {
+      "titel": "Lasta ĝisdatigo",
+      "absaetze": [
+        "Decembro 2026. Se la lingvaj versioj diferencas, validas la germana versio, krom se deviga juro diras alion."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Mallonge dirite",
+      "absaetze": [
+        "{app} konservas viajn kazojn, fotojn kaj raportojn sur via aparato. Ne ekzistas konto kaj neniu nia servilo. Ni ne povas vidi viajn enskribojn.",
+        "La aplikaĵo pludonas nur tion, kion vi mem kunhavigas aŭ sekurkopias. Ĝi enhavas neniun reklamon kaj neniun analizadon."
+      ]
+    },
+    {
+      "titel": "Respondeculo pri datumtraktado",
+      "absaetze": [
+        "{firma}\nPosedanto: {inhaber}\n{strasse}\n{ort}\nGermanio\nTelefono: {telefon}\nRetpoŝto: {email}",
+        "Ni respondecas pri la traktado, kiun ni mem faras, ekzemple kiam vi sendas al ni retmesaĝon. Pri la enskriboj en la aplikaĵo disponas nur vi."
+      ]
+    },
+    {
+      "titel": "Kiuj datumoj estas en la aplikaĵo",
+      "absaetze": [
+        "La aplikaĵo konservas, kion vi enskribas, fotas aŭ elektas. Krome ĝi donas numerojn al kazoj kaj notas, kiam io estis kreita, ŝanĝita aŭ subskribita.",
+        "Kazoj: loko aŭ veturilo, dato, kontrolendaj punktoj, mezurilstatoj, ŝlosiloj, rimarkoj, etikedoj, kaj taskoj kun kontaktpersono, limdato kaj memorigo. La paĝo “Datoj” montras nur, kio jam estas en viaj kazoj.",
+        "Koncernatoj: nomo, rolo, deklaroj kaj subskribo kun ĝia tempo.",
+        "Fotoj kun priskribo kaj tempo de fotado, kaj la finitaj raportoj. Ankaŭ viaj propraj ŝablonoj kaj agordoj, ekzemple lingvo, aspekto kaj papergrandeco. Krome estas noto, ĉu via senpaga kazo estas uzita kaj ĉu la plena versio estas aĉetita. Komencitan enskribon la aplikaĵo memoras, ĝis vi konservas aŭ forĵetas ĝin."
+      ]
+    },
+    {
+      "titel": "Konservado sur via aparato",
+      "absaetze": [
+        "Ĉio estas en la protektita memoro de la aplikaĵo. La aplikaĵo sendas nenion el tio al ni aŭ al triaj kaj funkcias sen interreto. La aliro al la memoro necesas, por ke la aplikaĵo faru, kion vi volas de ĝi (§ 25 al. 2 n-ro 2 TDDDG, germana juro).",
+        "Ĉe iPhone la iCloud-sekurkopio de via aparato povas inkluzivi la datumojn de la aplikaĵo. Ĉu ĝi funkcias, tion vi decidas en la agordoj de la aparato, kaj validas la kondiĉoj de Apple. Ĉe Android la aplikaĵo estas ekskludita de la sekurkopio en via Google-konto.",
+        "Sub “Agordoj” vi povas sekurkopii viajn kazojn kun fotoj kaj raportoj kaj viajn proprajn ŝablonojn en dosieron kaj restaŭri ilin el ĝi. Viaj agordoj kaj difektitaj kazoj ne estas inkluzivitaj. Ni ne ricevas ĉi tiun dosieron. Ĝi iras al la aplikaĵo aŭ loko, kiun vi elektas. Ĝi enhavas ankaŭ la originalajn fotojn, do ankaŭ la lokon, se ĝi estas konservita en ili.",
+        "La dosiero estas ĉifrita per via pasvorto. La aplikaĵo ne konservas la pasvorton, kaj ni ne konas ĝin. Se vi forgesas ĝin, neniu plu povas malfermi la dosieron, ankaŭ ni ne. Sen uzebla sekurkopio viaj kazoj povas esti perditaj, se vi perdas la aparaton.",
+        "Vi povas ŝlosi la aplikaĵon en la agordoj per Face ID, Touch ID, fingrospuro aŭ la kodo de via aparato. La kontrolon faras la operaciumo. La aplikaĵo ekscias nur, ĉu ĝi sukcesis. La ŝloso malhelpas, ke aliaj malfermu la aplikaĵon. Ĝi ne ĉifras viajn datumojn. Se via aparato ne plu havas kodon, la aplikaĵo restas ŝlosita, ĝis vi denove starigas kodon. Viaj kazoj restas."
+      ]
+    },
+    {
+      "titel": "Subskriboj",
+      "absaetze": [
+        "Subskriboj estas konservataj kiel desegnitaj linioj, por ke ili aperu en la raporto. Premon aŭ rapidecon dum la subskribado la aplikaĵo ne registras. Ĝi ne komparas subskribojn kaj neniun identigas per ili. Ĉiu apartenas al precize unu versio de raporto."
+      ]
+    },
+    {
+      "titel": "Fotilo kaj fotoj",
+      "absaetze": [
+        "Foto venas en la aplikaĵon nur, se vi mem faras aŭ elektas ĝin. La aplikaĵo ne traserĉas viajn fotojn.",
+        "La aplikaĵo konservas la originalon. Ĝi povas enhavi la lokon kaj informojn pri la fotilo, se via aparato skribas ilin en la dosieron. Por montrado, raportoj kaj kunhavigo la aplikaĵo uzas redesegnitajn kopiojn sen ĉi tiuj informoj. El la originalo ĝi legas nur la tempon de la fotado.",
+        "Se vi forigas foton, la aplikaĵo forigas ankaŭ la originalon kaj la kopiojn. La dosieroj malaperas iom poste, por ke vi ankoraŭ povu tuj malfari la forigon. Se la foto apartenas al finita raporto, ĝi restas por tiu raporto, ĝis vi forigas la kazon. Se vi kreis el la kazo redonon aŭ postan kontrolon, tiu konservas la transprenitajn informojn kaj fotojn. Bildoj en via fotokolekto restas netuŝitaj."
+      ]
+    },
+    {
+      "titel": "Informoj pri aliaj homoj",
+      "absaetze": [
+        "Kazo povas enhavi informojn pri aliaj homoj, ekzemple nomojn, deklarojn, subskribojn kaj fotojn de ilia loĝejo aŭ veturilo. Enskribu nur, kion la kazo bezonas. Pri ĉi tiuj informoj decidas vi, ne ni.",
+        "Se vi uzas la aplikaĵon profesie, vi aŭ via firmao respondecas pri ĉi tiuj informoj laŭ la GDPR. Al tio apartenas informi la koncernatojn kaj respekti iliajn rajtojn.",
+        "Fotu neniun sen konsento kaj nenion konfidencan, kio ne apartenas al la kazo."
+      ]
+    },
+    {
+      "titel": "Kiam vi kunhavigas ion",
+      "absaetze": [
+        "Ĉe kunhavigo la aplikaĵo donas la raporton, la eltiraĵon aŭ la fotojn al la aplikaĵo, kiun vi elektas, ekzemple retpoŝta programo. De tiam validas la kondiĉoj de tiu provizanto kaj de la ricevanto.",
+        "La plena raporto enhavas nomojn, deklarojn kaj subskribojn. La eltiraĵo por riparo kaj la fotoelekto enhavas nur, kion vi liberigas por ili. Raporto pri taskoj enhavas nomojn el la kontaktaj kampoj kaj la adreson nur, se vi ŝaltas ilin. Kion vi skribis en priskriboj kaj komentoj, tio estas inkluzivita.",
+        "Por kunhavigi la aplikaĵo metas kopion en sian provizoran memoron. Ĝi estas anstataŭigata ĉe la sekva kunhavigo. Se ĝi aĝas pli ol unu tagon, la aplikaĵo forigas ĝin ĉe la sekva starto. Ankaŭ “Forigi ĉiujn datumojn” forigas ĝin."
+      ]
+    },
+    {
+      "titel": "Permesoj kaj sciigoj",
+      "absaetze": [
+        "Fotilon kaj fotojn la aplikaĵo uzas nur, kiam vi aldonas foton. Ĝi ne aliras lokon, mikrofonon aŭ kontaktojn.",
+        "La aplikaĵo petas permeson por sciigoj nur, kiam vi ŝaltas memorigon. Via aparato mem planas ĝin, sen servilo. La sciigo diras nur, ke tasko limdatiĝas."
+      ]
+    },
+    {
+      "titel": "Neniu reklamo, neniu spurado",
+      "absaetze": [
+        "La aplikaĵo enhavas neniun reklamon, neniun analizadon kaj neniujn identigilojn, per kiuj oni povus rekoni vin. Ni kreas neniujn profilojn kaj faras neniujn aŭtomatajn decidojn."
+      ]
+    },
+    {
+      "titel": "App Store kaj Google Play",
+      "absaetze": [
+        "Vi ricevas la aplikaĵon el la App Store de Apple aŭ el Google Play. Ĉe elŝuto, pago kaj ĝisdatigo la funkciiganto de la vendejo traktas datumojn, ekzemple vian klientan konton, pagajn datumojn kaj la tempon. Pri tio respondecas la funkciiganto. Validas la deklaroj pri privateco de Apple (apple.com/legal/privacy) kaj Google (policies.google.com/privacy).",
+        "La plenan version vi aĉetas en la aplikaĵo ĉe Apple aŭ Google. Ĉe la starto, ĉe la aĉeto kaj ĉe la restaŭro de aĉeto la aplikaĵo demandas la vendejon, ĉu la plena versio estas aĉetita. Dum ĝi funkcias, ĝi krome ricevas mesaĝojn de la vendejo pri tio, ekzemple kiam pago sukcesas aŭ estas repagita. Sur la aparato ĝi memoras nur jes aŭ ne kaj ĉu la senpaga kazo estas uzita. Vian nomon kaj viajn pagajn datumojn ni ne ricevas, kaj viaj enskriboj ne iras al la vendejo. Sen interreto validas la lasta respondo. Ĉi tiu kontrolo necesas, por ke vi povu uzi, kion vi aĉetis (§ 25 al. 2 n-ro 2 TDDDG, Art. 6 al. 1 lit. b GDPR).",
+        "Apple kaj Google donas al ni statistikojn pri tio, kiom ofte la aplikaĵo estis elŝutita, aĉetita aŭ repagita, ekzemple laŭ lando kaj periodo. Vian nomon ili ne donas al ni. Se vi skribas recenzon, ni vidas ĝin kun la nomo, sub kiu vi publikigas ĝin, kaj povas respondi. La jura bazo estas nia legitima intereso kalkuli pri la aplikaĵo kaj plibonigi ĝin (Art. 6 al. 1 lit. f GDPR), kaj Art. 6 al. 1 lit. c GDPR, kie la leĝo postulas konservadon de dokumentoj.",
+        "Post ioma tempo la aplikaĵo povas peti vin pri recenzo. La fenestro por tio venas de Apple aŭ Google. La aplikaĵo ne ekscias, ĉu vi recenzis. Ĝi nur memoras sur la aparato, kiam ĝi demandis.",
+        "Se vi permesis ĉe via aparato, ke diagnozaj datumoj estu kunhavigataj kun programistoj, Apple kaj Google disponigas al ni raportojn pri kolapsoj. Ili enhavas teknikajn informojn kiel modelon de la aparato kaj version de la operaciumo, sed neniujn kazojn. La jura bazo estas nia legitima intereso pri bone funkcianta aplikaĵo (Art. 6 al. 1 lit. f GDPR). Vi povas malŝalti tion iam ajn en la agordoj de via aparato."
+      ]
+    },
+    {
+      "titel": "Kiam vi skribas aŭ telefonas al ni",
+      "absaetze": [
+        "Se vi skribas aŭ telefonas al ni, ni traktas viajn kontaktajn datumojn kaj vian peton por respondi. La jura bazo estas Art. 6 al. 1 lit. b GDPR, se temas pri kontrakto kun vi, alie Art. 6 al. 1 lit. f GDPR. Nia legitima intereso estas respondi demandojn kaj plibonigi la aplikaĵon. Vi devas diri al ni nenion, sed sen kontaktaj datumoj ni ne povas respondi.",
+        "Komentoj en la agordoj malfermas vian retpoŝtan aplikaĵon kun nia adreso. Jam enskribitaj estas nur la versio de la aplikaĵo, la sistemo de via aparato kaj la lingvo. Vi vidas tion antaŭ la sendo kaj povas forigi ĝin. Kazoj kaj fotoj ne estas inkluzivitaj.",
+        "Nia poŝtkesto estas ĉe Google (Gmail). Datumoj povas esti transdonataj al Usono. Google estas atestita laŭ la EU-US Data Privacy Framework. La EU-Komisiono faris por tio decidon pri adekvateco (Art. 45 GDPR). Detaloj estas en la deklaro pri privateco de Google (policies.google.com/privacy).",
+        "Mesaĝojn ni forigas, tuj kiam ni ne plu bezonas ilin kaj neniu laŭleĝa devo pri konservado validas. Bonvolu ne sendi al ni raportojn aŭ fotojn el viaj kazoj."
+      ]
+    },
+    {
+      "titel": "Kiom longe restas la datumoj",
+      "absaetze": [
+        "Viaj enskriboj restas sur la aparato, ĝis vi forigas ilin aŭ tutajn kazojn. “Forigi ĉiujn datumojn” en la agordoj forigas ĉion samtempe. Restas nur la noto, ke via senpaga kazo estas uzita. Finitaj raportoj restas, ĝis vi forigas la kazon. Se vi forigas la aplikaĵon, via aparato forigas ankaŭ ĝiajn datumojn. Ĉe iPhone restas nur noto, ke via senpaga kazo estas uzita. Ĝi estas en la ŝlosilaro de via aparato kaj povas resti post la forigo de la aplikaĵo. Ĝi enhavas neniujn informojn pri vi aŭ viaj kazoj, kaj la aplikaĵo sendas ĝin nenien. Ĉe Android la saman noton tenas la servoj de Google Play sur via aparato. Ĝi restas post la forigo de la aplikaĵo nur, se vi ŝaltis tie la sekurkopion de Google. La aplikaĵo ne sekurkopiigas ĝin en la nubo.",
+        "Dosieroj, kiujn vi kunhavigis aŭ sekurkopiis, kaj aparataj sekurkopioj ne estas koncernataj."
+      ]
+    },
+    {
+      "titel": "Viaj rajtoj",
+      "absaetze": [
+        "Vi havas la rajton je informo (Art. 15 GDPR), korekto (Art. 16), forigo (Art. 17), limigo de la traktado (Art. 18) kaj porteblo de datumoj (Art. 20).",
+        "Viajn enskribojn en la aplikaĵo vi mem vidas, ŝanĝas kaj forigas sur via aparato. Ni ne havas ilin. Se vi aperas en la raporto de alia persono, bonvolu turni vin al tiu persono. Por ĉio alia sufiĉas senforma mesaĝo al {email}."
+      ]
+    },
+    {
+      "titel": "Rajto kontraŭstari",
+      "absaetze": [
+        "Se ni traktas datumojn surbaze de legitima intereso (Art. 6 al. 1 lit. f GDPR), vi povas iam ajn kontraŭstari pro kialoj, kiuj rezultas el via aparta situacio (Art. 21 GDPR). Sufiĉas senforma mesaĝo al {email}."
+      ]
+    },
+    {
+      "titel": "Rajto plendi",
+      "absaetze": [
+        "Vi povas plendi ĉe aŭtoritato pri datumprotektado, ekzemple tie, kie vi loĝas aŭ laboras. Por ni kompetentas la Ŝtata Komisiito pri Datumprotektado kaj Informlibereco de Rejnlando-Palatinato, Germanio."
+      ]
+    },
+    {
+      "titel": "Ŝanĝoj",
+      "absaetze": [
+        "Ni ĝisdatigas ĉi tiun deklaron, kiam la aplikaĵo aŭ la juro ŝanĝiĝas. La aktualan version vi trovas ĉi tie.",
+        "Stato: decembro 2026. Se la lingvaj versioj diferencas, validas la germana versio, krom se deviga juro diras alion."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Pri kio temas",
+      "absaetze": [
+        "Ĉi tiuj kondiĉoj validas inter vi kaj ni por la aplikaĵo {app}, egale ĉu vi uzas ĝin private aŭ profesie.",
+        "{firma}\nPosedanto: {inhaber}\n{strasse}\n{ort}\nGermanio\nTelefono: {telefon}\nRetpoŝto: {email}",
+        "Kiel konsumanto vi konservas ĉiujn rajtojn, kiujn deviga juro donas al vi. Nenio en ĉi tiuj kondiĉoj limigas ilin.",
+        "Se vi ankoraŭ ne estas plenaĝa, vi bezonas por aĉeto la konsenton de viaj gepatroj aŭ kuratoroj."
+      ]
+    },
+    {
+      "titel": "Kion la aplikaĵo faras",
+      "absaetze": [
+        "Per {app} vi registras transdonojn kaj damaĝojn kun informoj, fotoj kaj subskriboj kaj pludonas ilin kiel PDF. Vi povas kompari pli fruajn statojn, krei taskojn kaj starigi memorigojn.",
+        "Ĉio estas konservata sur via aparato. Ne ekzistas konto kaj neniu nia servilo. Por labori per la aplikaĵo vi ne bezonas interreton, sed jes por elŝuti la aplikaĵon, aĉeti la plenan version kaj sendi raportojn."
+      ]
+    },
+    {
+      "titel": "Kion la aplikaĵo ne faras",
+      "absaetze": [
+        "La aplikaĵo ne kontrolas, ĉu informoj ĝustas. Ĝi taksas nek damaĝon nek kaŭzon, kulpon, kostojn aŭ respondecon. Ĝi ne anstataŭas juran konsiladon aŭ fakulan ekspertizon.",
+        "Ĉu tribunalo, asekuristo aŭ la alia flanko akceptas raporton, tion decidas ili. Ni ne povas promesi ĝin.",
+        "La subskribo sur la ekrano ne estas kvalifikita elektronika subskribo. Kie la leĝo postulas skriban formon, ĝi ne sufiĉas. La aplikaĵo ankaŭ ne kontrolas, kiu subskribas.",
+        "Horoj venas de via aparato aŭ el la bilddosiero. Se ili tie estas malĝustaj, ili estas malĝustaj ankaŭ en la raporto.",
+        "Memorigoj estas helpo. Via aparato povas prokrasti aŭ subpremi ilin. Ĉe gravaj limdatoj ne fidu nur al ili.",
+        "La raporto ekzistas en pluraj lingvoj. Tradukitaj estas nur la fiksaj tekstoj de la aplikaĵo, ne tio, kion vi mem enskribas."
+      ]
+    },
+    {
+      "titel": "Kion vi faras",
+      "absaetze": [
+        "Vi decidas, kio estas en kazo. Kontrolu la informojn, antaŭ ol vi subskribigas, finas aŭ pludonas raporton.",
+        "Montru al ĉiuj la raporton, antaŭ ol ili subskribas. Ĉiu subskribas persone kaj libervole.",
+        "Enskribu pri aliaj homoj nur, kion la kazo bezonas, kaj respektu iliajn rajtojn, ekzemple kiam vi faras kaj pludonas fotojn. Se vi uzas la aplikaĵon profesie, vi krome devas plenumi viajn devojn laŭ la leĝaro pri datumprotektado.",
+        "Ne uzu la aplikaĵon por trompi aliajn, ekzemple per malveraj informoj aŭ fremda subskribo."
+      ]
+    },
+    {
+      "titel": "Sekurkopii viajn datumojn",
+      "absaetze": [
+        "Ni havas neniun kopion de viaj kazoj kaj ne povas reakiri ilin. Se via aparato perdiĝas aŭ rompiĝas aŭ se vi forigas la aplikaĵon, ili povas esti perditaj.",
+        "Tial regule kreu sekurkopion sub “Agordoj” kaj konservu ĝin aliloke ol sur via aparato. Kontrolu, ĉu la dosiero alvenis tie. Sen la pasvorto neniu povas malfermi ĝin, ankaŭ ni ne.",
+        "La ŝloso de la aplikaĵo malhelpas, ke aliaj malfermu la aplikaĵon. Ĝi ne ĉifras viajn datumojn. Tial protektu vian aparaton per kodo."
+      ]
+    },
+    {
+      "titel": "Kion vi rajtas fari per la aplikaĵo",
+      "absaetze": [
+        "Vi rajtas uzi la aplikaĵon tutmonde kaj sen tempolimo, private kaj profesie, sur ĉiuj aparatoj, sur kiuj via vendejo permesas tion. Ĉi tiu rajto estas neekskluziva, do ni donas ĝin ankaŭ al aliaj.",
+        "Vi ne rajtas vendi aŭ luigi la aplikaĵon nek pludoni ŝanĝitan version. Kion la leĝo permesas al vi, tio restas permesita. Por inkluzivitaj komponantoj de aliaj validas iliaj propraj permesiloj.",
+        "Pri viaj raportoj kaj fotoj ni akiras neniujn rajtojn. Vi povas plu uzi ilin, eĉ se vi ne plu uzas la aplikaĵon."
+      ]
+    },
+    {
+      "titel": "Prezo, aĉeto kaj retiriĝo",
+      "absaetze": [
+        "Unu kompletan kazon vi povas senpage provi, de la kreo ĝis la subskribita PDF. Ĝiaj taskoj kaj korektoj kiel nova versio estas inkluzivitaj. Vi rajtas forĵeti la skizon kaj rekomenci. Uzita la senpaga kazo estas nur, kiam vi finas la unuan raporton kaj ĝi estas konservita. Se vi poste forigas la kazon, ĝi restas uzita.",
+        "Por ĉiu plia kazo vi bezonas la plenan version. Tio validas ankaŭ por redono aŭ posta kontrolo, ĉar tio estas nova kazo kun propra raporto. Vi aĉetas ĝin unufoje en la aplikaĵo. Ĝi ne estas abono. La vendejo montras al vi la prezon antaŭ la aĉeto. Pagon kaj fakturon prizorgas Apple aŭ Google.",
+        "Kio jam ekzistas, tion vi ĉiam povas vidi, redakti, kunhavigi, sekurkopii, restaŭri kaj forigi sen aĉeto. Kiam la senpaga kazo estas uzita, vi bezonas la plenan version ankaŭ por fini alian skizon, ekzemple el sekurkopio. Finitan raporton vi ĉiam povas korekti.",
+        "Sur nova aparato la aĉeto validas per la sama vendeja konto. Inter Apple kaj Google ĝi ne estas transigebla. Se vi ricevas vian monon reen, la plena versio povas denove esti ŝlosita. Viaj ekzistantaj kazoj restas uzeblaj.",
+        "Se vi aĉetas kiel konsumanto en la EU, vi ĝenerale povas retiriĝi de aĉeto ene de 14 tagoj sen indiki kialon. Ĉi tiu rajto povas finiĝi pli frue, se vi esprime konsentas pri la tuja elŝuto kaj konfirmas, ke vi per tio perdas la rajton. La vendejo montras al vi, ĉu tio validas por via aĉeto.",
+        "De aĉeto vi retiriĝas tie, kie vi faris ĝin: ĉe Apple en la aĉethistorio de via konto, ĉe Google per la helpo de Google Play. Tie vi petas ankaŭ repagon. Se vi ne progresas, skribu al ni."
+      ]
+    },
+    {
+      "titel": "Se io ne funkcias",
+      "absaetze": [
+        "Skribu al ni, kio okazis, sur kiu aparato kaj en kiu versio. Ni okupiĝos pri tio.",
+        "Se la aĉetita plena versio havas difekton, vi havas viajn laŭleĝajn rajtojn kiel konsumanto: unue ni riparas la difekton senpage kaj ene de konvena tempo. Se tio malsukcesas, vi laŭleĝe povas malaltigi la prezon aŭ fini la kontrakton kaj ricevi vian monon reen. Eble vi ankaŭ rajtas je kompenso, por kio validas la sekcio “Pri kio ni respondecas”.",
+        "Ĉi tiuj rajtoj ĝenerale senvalidiĝas ne pli frue ol du jarojn post kiam vi ricevis la plenan version. Se la difekto montriĝas en la unua jaro, oni kutime supozas, ke ĝi ekzistis de la komenco.",
+        "Se vi trovis sekurecan breĉon, bonvolu tuj sciigi ĝin al ni ĉe {email}."
+      ]
+    },
+    {
+      "titel": "Ĝisdatigoj kaj ŝanĝoj de la aplikaĵo",
+      "absaetze": [
+        "Ĝisdatigojn, ankaŭ sekurecajn, vi ricevas per la vendejo. Instalu ilin baldaŭ. Laŭ la laŭleĝaj kondiĉoj ni ne respondecas pri difektoj, kiuj estiĝas nur, ĉar disponebla ĝisdatigo mankas.",
+        "Novaj versioj povas ŝanĝi funkciojn, ekzemple por sekureco, novaj operaciumoj, novaj leĝoj aŭ pli facila uzado. Tio kostas al vi nenion. Se ŝanĝo konsiderinde malbonigas la aplikaĵon por vi, vi havas viajn laŭleĝajn rajtojn."
+      ]
+    },
+    {
+      "titel": "Se vi aŭ ni ĉesas",
+      "absaetze": [
+        "Vi povas forigi la aplikaĵon iam ajn. Antaŭe kunhavigu raportojn, kiujn vi ankoraŭ bezonas, aŭ kreu sekurkopion. La aĉetitan plenan version vi per tio ne perdas.",
+        "Se ni iam ĉesos oferti la aplikaĵon, ni forigos nenion sur via aparato. Vi povas uzi la aplikaĵon tiel longe, kiel ĝi tie funkcias. Novaj operaciumoj povas fini tion, do ĝustatempe kunhavigu gravajn raportojn kiel PDF. Viaj laŭleĝaj rajtoj restas."
+      ]
+    },
+    {
+      "titel": "Pri kio ni respondecas",
+      "absaetze": [
+        "Ni senlime respondecas pri damaĝo, kiun ni kaŭzas intence aŭ per kruda malzorgo, kaj pri vundo de vivo, korpo aŭ sano. La samo validas laŭ la germana leĝo pri produkta respondeco, se ni ruze kaŝas difekton, kaj en la amplekso de garantio, kiun ni donas.",
+        "Ĉe simpla malzorgo ni alie respondecas nur, se ni malobservas esencan kontraktan devon. Tio estas devo, sen kiu vi ne povus uzi la aplikaĵon kiel interkonsentite kaj je kiu vi tial rajtas fidi. Ni tiam kompensas la damaĝon, kiu estas tipa kaj antaŭvidebla por tia kontrakto. Krom tio ni ne respondecas pri simpla malzorgo.",
+        "Se datumoj perdiĝas en kazo laŭ la antaŭa alineo, la tipa damaĝo kutime estas la laboro por restaŭri ilin el aktuala sekurkopio.",
+        "Ĉio tio validas ankaŭ, kiam iu agas por ni, kaj por ties propra respondeco. Kiu kion devas pruvi, tio per tio ne ŝanĝiĝas.",
+        "Ĉi tiuj limigoj ne koncernas viajn rajtojn je riparo de difektoj, malaltigo de la prezo, fino de la kontrakto aŭ retiriĝo."
+      ]
+    },
+    {
+      "titel": "Se vi elŝutas la aplikaĵon de Apple",
+      "absaetze": [
+        "Ĉi tiu kontrakto validas inter vi kaj ni, ne kun Apple. Pri la aplikaĵo, ĝia enhavo, prizorgado kaj subteno respondecas ni. Apple devas liveri nenion el tio.",
+        "Vi rajtas uzi la aplikaĵon sur aparatoj de Apple, kiuj apartenas al vi aŭ kiujn vi kontrolas, kiel permesas la uzreguloj de Apple, ankaŭ per Familia Kunhavigo. La rajto ne estas transigebla.",
+        "Se la aplikaĵo ne plenumas garantion, vi povas turni vin al Apple. Apple tiam repagas al vi eventualan aĉetprezon. Pliajn devojn Apple ĉi-rilate ne havas, kiom la leĝo permesas tion.",
+        "Postulojn pri la aplikaĵo direktu al ni, ekzemple pri produkta respondeco, protekto de konsumantoj, datumprotektado aŭ malobservo de rajtoj de aliaj.",
+        "Vi konfirmas, ke vi ne estas en lando, kiu estas sub embargo de Usono aŭ kiun Usono nomis subtenanto de terorismo, kaj ke vi estas sur neniu usona listo de limigitaj personoj.",
+        "Dum la uzo observu ankaŭ viajn kontraktojn kun aliaj, ekzemple kun via poŝtelefona provizanto. Apple kaj ĝiaj filiaj firmaoj rajtas mem postuli de vi la plenumon de ĉi tiuj kondiĉoj."
+      ]
+    },
+    {
+      "titel": "Se vi elŝutas la aplikaĵon de Google Play",
+      "absaetze": [
+        "Por elŝuto kaj aĉeto krome validas la uzkondiĉoj de Google Play. En la EU Google estas la vendanto. Pri la aplikaĵo, ĝia enhavo kaj la subteno respondecas ni.",
+        "Kie reguloj de Google Play pri via rajto de uzo havas prioritaton antaŭ ĉi tiuj kondiĉoj, validas tiuj reguloj."
+      ]
+    },
+    {
+      "titel": "Juro kaj disputoj",
+      "absaetze": [
+        "Validas la germana juro. Se vi loĝas en alia lando, restas al vi krome la protekto, kiun la devigaj reguloj por konsumantoj tie donas al vi.",
+        "Se estas problemo, bonvolu unue skribi al ni. Ni ne partoprenas en procedoj antaŭ konsumanta arbitracia instanco kaj ne estas devigataj al tio. La vojo al la tribunaloj restas malferma al vi."
+      ]
+    },
+    {
+      "titel": "Ŝanĝoj de ĉi tiuj kondiĉoj",
+      "absaetze": [
+        "Por vi validas la versio, pri kiu vi konsentis. Nova validas nur, se vi konsentas pri ĝi.",
+        "Se iu frazo ĉi tie estas nevalida, anstataŭe validas la leĝo. La cetero restas valida.",
+        "Stato: decembro 2026. Se la lingvaj versioj diferencas, validas la germana versio, krom se deviga juro diras alion."
+      ]
+    }
+  ]
+}

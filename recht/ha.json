@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Bayani bisa ga § 5 DDG (Dokar Ayyukan Dijital ta Jamus)",
+      "absaetze": [
+        "{firma}\nMai shi: {inhaber}\n{strasse}\n{ort}\nGermany"
+      ]
+    },
+    {
+      "titel": "Tuntuɓa",
+      "absaetze": [
+        "Waya: {telefon}\nImel: {email}"
+      ]
+    },
+    {
+      "titel": "Harajin kayayyaki (VAT)",
+      "absaetze": [
+        "Lambar gane VAT bisa ga § 27 a na Dokar VAT ta Jamus: {ustId}"
+      ]
+    },
+    {
+      "titel": "Mai alhakin abun ciki bisa ga § 18 (2) MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Sasanta rikicin masu saye",
+      "absaetze": [
+        "Ba a tilasta mana ba kuma ba mu yarda mu shiga shirin sasanta rikici a gaban hukumar sulhun masu saye ba."
+      ]
+    },
+    {
+      "titel": "Abin da manhajar ba ta yi",
+      "absaetze": [
+        "{app} yana rubuta abin da kuka shigar da wanda kuka ɗauki hotonsa. Manhajar ba ta duba abubuwan da kuka shigar kuma ba ta tantance ɓarna, sanadi ko alhaki. Ba ta maye gurbin shawarar shari’a ko rahoton ƙwararre ba. Ba za mu iya yin alkawarin cewa za a karɓi rahoto a matsayin shaida ba.",
+        "Abin da muke da alhakinsa yana bayyane a sharuɗɗan amfani."
+      ]
+    },
+    {
+      "titel": "Haƙƙin mallaka",
+      "absaetze": [
+        "Rubutu, hotuna da lambar shirin manhajar suna da kariyar haƙƙin mallaka. Duk wanda yake so ya yi amfani da su fiye da abin da doka ta yarda yana buƙatar yardarmu. Sassan wasu da aka haɗa suna ƙarƙashin lasisin kansu.",
+        "Ba ma samun wani haƙƙi a kan rahotanninku da hotunanku. Lokacin da kuke ba da su, ku mutunta haƙƙin wasu, misali a hotuna da bayanan mutum."
+      ]
+    },
+    {
+      "titel": "Sabuntawa ta ƙarshe",
+      "absaetze": [
+        "December 2026. Idan sigar harsuna sun bambanta, sigar Jamusanci ce take aiki sai dai idan doka ta tilas ta ce wani abu dabam."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "A taƙaice",
+      "absaetze": [
+        "{app} yana adana lamuranku, hotuna da rahotanni a na’urarku. Babu asusu kuma babu sabar namu. Ba za mu iya ganin abubuwan da kuka shigar ba.",
+        "Manhajar tana ba da abin da kuka raba ko kuka yi kwafin ajiyarsa da kanku kawai. Manhajar ba ta da talla kuma ba ta da binciken amfani."
+      ]
+    },
+    {
+      "titel": "Mai kula da bayanai",
+      "absaetze": [
+        "{firma}\nMai shi: {inhaber}\n{strasse}\n{ort}\nGermany\nWaya: {telefon}\nImel: {email}",
+        "Muna da alhakin sarrafa bayanan da muke yi da kanmu, misali idan kun aiko mana da imel. Abubuwan da aka shigar a manhajar suna hannunku ku kaɗai."
+      ]
+    },
+    {
+      "titel": "Wane bayanai ne suke manhajar",
+      "absaetze": [
+        "Manhajar tana adana abin da kuka shigar, kuka ɗauki hotonsa ko kuka zaɓa. Tana kuma ba da lambobin lamari da rubuta lokacin da aka ƙirƙira, aka canza ko aka sa wa wani abu hannu.",
+        "Lamura: wuri ko mota, kwanan wata, abubuwan dubawa, karatun mita, makullai, abubuwan da aka lura da su, alamu, da ayyuka masu abokin tuntuɓa, ranar ƙarshe da tunatarwa. Shafin “Ranaku” yana nuna abin da yake lamuranku tuni kawai.",
+        "Mutanen da abin ya shafa: suna, matsayi, maganganu da sa hannu da lokacinsa.",
+        "Hotuna da rubutunsu da lokacin ɗauka, da rahotannin da aka gama. Haka kuma samfuranku da saituna, kamar harshe, kamanni da girman takarda. Akwai kuma bayanin ko an yi amfani da lamarinku na kyauta da ko an sayi cikakkiyar siga. Manhajar tana tuna shigarwar da kuka fara har sai kun ajiye ko kun watsar da ita."
+      ]
+    },
+    {
+      "titel": "Adanawa a na’urarku",
+      "absaetze": [
+        "Ana adana komai a ma’adanar manhajar mai kariya. Manhajar ba ta aika ko ɗaya zuwa gare mu ko zuwa wasu ba kuma tana aiki ba tare da intanet ba. Samun damar wannan ma’adanar ya zama dole domin manhajar ta yi abin da kuke so ta yi (§ 25 (2) no. 2 TDDDG, dokar Jamus).",
+        "A iPhone, kwafin ajiyar iCloud na na’urarku zai iya haɗa da bayanan manhajar. Kuna yanke shawara a saitunan na’ura ko yana gudana, kuma sharuɗɗan Apple suna aiki. A Android, an ware manhajar daga kwafin ajiya a asusunku na Google.",
+        "A ƙarƙashin “Saituna” kuna iya yin kwafin ajiyar lamuranku da hotuna da rahotanni, da samfuranku, zuwa fayil ku kuma dawo da su daga gare shi. Ba a haɗa saitunanku da lamuran da suka lalace ba. Ba ma karɓar wannan fayil. Yana zuwa manhaja ko wurin da kuka zaɓa. Yana ɗauke da hotunan asali ma, har da wurin idan an adana shi a cikinsu.",
+        "An ɓoye fayil ɗin da kalmar sirrinku. Manhajar ba ta adana kalmar sirrin, kuma ba mu san ta ba. Idan kun manta ta, ba za a iya ƙara buɗe fayil ɗin ba, har mu ma ba za mu iya ba. Ba tare da kwafin ajiya mai amfani ba, rasa na’urar zai iya nufin rasa lamuranku.",
+        "Kuna iya kulle manhajar a saituna da Face ID, Touch ID, hoton yatsa ko lambar sirrin na’urarku. Tsarin aiki ne yake yin dubawar. Manhajar tana sanin ko an wuce kawai. Kullen yana hana wasu buɗe manhajar. Ba ya ɓoye bayananku da sirri. Idan na’urarku ba ta da lambar sirri kuma, manhajar za ta kasance a kulle har sai kun sake saita ɗaya. Ana riƙe lamuranku."
+      ]
+    },
+    {
+      "titel": "Sa hannaye",
+      "absaetze": [
+        "Ana adana sa hannu a matsayin layukan da aka zana domin su bayyana a rahoton. Manhajar ba ta rubuta matsin lamba ko sauri yayin da kuke sa hannu. Ba ta kwatanta sa hannu kuma ba ta gane kowa da su. Kowanne na siga ɗaya ta rahoto ne kawai."
+      ]
+    },
+    {
+      "titel": "Kyamara da hotuna",
+      "absaetze": [
+        "Hoto yana shiga manhajar ne kawai idan kun ɗauke shi ko kun zaɓe shi da kanku. Manhajar ba ta bincika hotunanku.",
+        "Manhajar tana riƙe da na asali. Zai iya ɗauke da wuri da bayanan kyamara idan na’urarku ta rubuta su a fayil ɗin. Don nunawa, rahotanni da rabawa, manhajar tana amfani da kwafin da aka sake zanawa ba tare da waɗannan bayanan ba. Daga na asali tana karanta lokacin ɗauka kawai.",
+        "Idan kun goge hoto, manhajar tana goge na asali da kwafin ma. Fayilolin suna ɓacewa jim kaɗan bayan haka, domin har yanzu ku iya soke gogewar nan da nan. Idan hoton na rahoton da aka kammala ne, ana riƙe shi don wannan rahoton har sai kun goge lamarin. Idan kun ƙirƙiri mayarwa ko dubawar bibiya daga lamarin, wannan yana riƙe da bayanai da hotunan da ya karɓa. Hotunan da suke laburaren hotunanku ba sa shafuwa."
+      ]
+    },
+    {
+      "titel": "Bayanai game da wasu mutane",
+      "absaetze": [
+        "Lamari zai iya ƙunsar bayanai game da wasu mutane, kamar sunaye, maganganu, sa hannu da hotunan gidansu ko motarsu. Ku shigar da abin da lamarin yake buƙata kawai. Ku ne kuke yanke shawara game da waɗannan bayanan, ba mu ba.",
+        "Idan kuna amfani da manhajar don aiki, ku ko kamfaninku ne da alhakin waɗannan bayanan a ƙarƙashin GDPR. Wannan ya haɗa da sanar da mutanen da abin ya shafa da mutunta haƙƙoƙinsu.",
+        "Kada ku ɗauki hoton kowa ba tare da yardarsa ba, ko wani abu na sirri da ba na lamarin ba."
+      ]
+    },
+    {
+      "titel": "Idan kun raba wani abu",
+      "absaetze": [
+        "Idan kun raba, manhajar tana miƙa rahoton, tsakuren ko hotunan ga manhajar da kuka zaɓa, misali manhajar imel. Daga nan sharuɗɗan wannan mai bayarwa da na mai karɓa suna aiki.",
+        "Cikakken rahoto yana ɗauke da sunaye, maganganu da sa hannu. Tsakuren gyara da zaɓin hotuna suna ɗauke da abin da kuka saki dominsu kawai. Rahoton ayyuka yana ɗauke da sunaye daga filayen abokan tuntuɓa da adireshi ne kawai idan kun kunna su. An haɗa abin da kuka rubuta a bayani da sharhi.",
+        "Don rabawa, manhajar tana sa kwafi a ma’adanarta ta wucin gadi. Ana maye gurbinsa lokacin da kuka sake rabawa. Idan ya wuce kwana ɗaya, manhajar tana goge shi lokacin da ta sake farawa. “Goge duk bayanai” yana cire shi ma."
+      ]
+    },
+    {
+      "titel": "Izini da sanarwa",
+      "absaetze": [
+        "Manhajar tana amfani da kyamara da hotuna ne kawai idan kun ƙara hoto. Ba ta shiga wurin da kuke, makirufo ko lambobin sadarwa.",
+        "Manhajar tana neman izinin aika sanarwa ne kawai idan kun kunna tunatarwa. Na’urarku tana tsara ta da kanta, ba tare da sabar ba. Sanarwar tana cewa kawai lokacin wani aiki ya yi."
+      ]
+    },
+    {
+      "titel": "Babu talla, babu bin diddigi",
+      "absaetze": [
+        "Manhajar ba ta da talla, binciken amfani ko alamomin ganewa da za a iya amfani da su don gane ku. Ba ma ƙirƙirar bayanan halaye kuma ba ma yanke shawara ta atomatik."
+      ]
+    },
+    {
+      "titel": "App Store da Google Play",
+      "absaetze": [
+        "Kuna samun manhajar daga App Store na Apple ko daga Google Play. Lokacin da kuka sauke, kuka biya da kuka sabunta, mai gudanar da kantin yana sarrafa bayanai kamar asusun abokin cinikinku, bayanan biya da lokaci. Mai gudanarwar ne yake da alhakin wannan. Manufofin sirri na Apple (apple.com/legal/privacy) da Google (policies.google.com/privacy) suna aiki.",
+        "Kuna sayen cikakkiyar siga a manhajar ta Apple ko Google. Lokacin da ta fara, lokacin da kuka saya da lokacin da kuka dawo da saye, manhajar tana tambayar kantin ko an sayi cikakkiyar siga. Yayin da manhajar take gudana, tana karɓar saƙonni daga kantin game da wannan ma, misali lokacin da biya ya yi nasara ko aka mayar da shi. A na’urar tana tuna e ko a’a kawai, da ko an yi amfani da lamarin kyauta. Ba ma karɓar sunanku ko bayanan biya a wannan, kuma ba a aika abubuwan da kuka shigar zuwa kantin. Ba tare da intanet ba, amsar ƙarshe ce take aiki. Wannan dubawar ta zama dole domin ku iya amfani da abin da kuka saya (§ 25 (2) no. 2 TDDDG, Art. 6 (1) (b) GDPR).",
+        "Apple da Google suna ba mu ƙididdiga kan sau nawa aka sauke manhajar, aka saya ko aka mayar da kuɗinta, misali bisa ƙasa da lokaci. Ba sa ba mu sunanku. Idan kun rubuta ra’ayi, muna ganinsa da sunan da kuka wallafa shi da shi, kuma muna iya ba da amsa. Tushen shari’a shi ne halalcin sha’awarmu ga lissafin kuɗi da inganta manhajar (Art. 6 (1) (f) GDPR), da Art. 6 (1) (c) GDPR inda doka ta buƙaci mu adana takardu.",
+        "Bayan ɗan lokaci, manhajar za ta iya neman ra’ayinku. Tagar wannan tana zuwa daga Apple ko Google. Manhajar ba ta san ko kun bar ra’ayi ba. Tana tuna lokacin da ta tambaya kawai a na’urar.",
+        "Idan kun yarda na’urarku ta raba bayanan bincike da masu haɓaka manhajoji, Apple da Google suna ba mu rahotannin faɗuwar manhaja. Suna ɗauke da bayanan fasaha kamar samfurin na’ura da sigar tsarin aiki, amma babu lamura. Tushen shari’a shi ne halalcin sha’awarmu ga manhajar da take aiki yadda ya kamata (Art. 6 (1) (f) GDPR). Kuna iya kashe wannan a saitunan na’urarku a kowane lokaci."
+      ]
+    },
+    {
+      "titel": "Idan kun rubuta mana ko kun kira mu",
+      "absaetze": [
+        "Idan kun rubuta mana ko kun kira mu, muna sarrafa bayanan tuntuɓarku da buƙatarku don mu ba da amsa. Tushen shari’a shi ne Art. 6 (1) (b) GDPR idan ya shafi kwantiragi da ku, in ba haka ba Art. 6 (1) (f) GDPR. Halalcin sha’awarmu shi ne amsa tambayoyi da inganta manhajar. Ba dole ba ne ku gaya mana komai, amma ba tare da bayanan tuntuɓa ba ba za mu iya ba da amsa ba.",
+        "Ra’ayi a saituna yana buɗe manhajar imel ɗinku da adireshinmu. Sigar manhajar, tsarin na’urarku da harshe ne kawai aka riga aka cika. Kuna ganin wannan kafin aikawa kuma kuna iya goge shi. Ba a haɗa lamura da hotuna ba.",
+        "Google ne yake ɗaukar nauyin akwatin imel ɗinmu (Gmail). Ana iya tura bayanai zuwa Amurka. Google yana da takardar shaida a ƙarƙashin EU-US Data Privacy Framework. Hukumar EU ta amince da shawarar isasshiyar kariya kan wannan (Art. 45 GDPR). Cikakken bayani yana manufar sirri ta Google (policies.google.com/privacy).",
+        "Muna goge saƙonni da zarar ba ma buƙatarsu kuma babu lokacin adanawa da doka ta ƙayyade. Don Allah kada ku aiko mana da rahotanni ko hotuna daga lamuranku."
+      ]
+    },
+    {
+      "titel": "Tsawon lokacin da ake adana bayanan",
+      "absaetze": [
+        "Abubuwan da kuka shigar suna nan a na’urar har sai kun goge su ko duka lamura. “Goge duk bayanai” a saituna yana cire komai lokaci guda. Ana riƙe bayanin cewa an yi amfani da lamarinku na kyauta kawai. Rahotannin da aka kammala suna nan har sai kun goge lamarin. Idan kun cire manhajar, na’urarku tana goge bayananta ma. A iPhone, bayanin cewa an yi amfani da lamarinku na kyauta ne kawai yake saura. Ana adana shi a Keychain na na’urarku kuma zai iya wanzuwa bayan goge manhajar. Ba ya ɗauke da komai game da ku ko lamuranku, kuma manhajar ba ta aika shi ko’ina. A Android, ayyukan Google Play a na’urarku ne suke riƙe da irin wannan bayanin. Yana wanzuwa bayan goge manhajar ne kawai idan kun kunna kwafin ajiyar Google a can. Manhajar ba ta yin kwafin ajiyarsa zuwa gajimare.",
+        "Fayilolin da kuka raba ko kuka yi kwafin ajiyarsu da kwafin ajiyar na’ura ba sa shafuwa."
+      ]
+    },
+    {
+      "titel": "Haƙƙoƙinku",
+      "absaetze": [
+        "Kuna da haƙƙin samun bayani (Art. 15 GDPR), gyara (Art. 16), gogewa (Art. 17), taƙaita sarrafawa (Art. 18) da ɗaukar bayanai (Art. 20).",
+        "Kuna duba, canza da goge abubuwan da kuka shigar a manhajar da kanku a na’urarku. Ba mu da su. Idan kun bayyana a rahoton wani mutum, da fatan za ku tuntuɓi wannan mutumin. Ga duk sauran abubuwa, saƙo na yau da kullum zuwa {email} ya isa."
+      ]
+    },
+    {
+      "titel": "Haƙƙin ƙin yarda",
+      "absaetze": [
+        "Idan muna sarrafa bayanai bisa halalcin sha’awa (Art. 6 (1) (f) GDPR), kuna iya ƙin yarda a kowane lokaci bisa dalilan da suka shafi yanayinku na musamman (Art. 21 GDPR). Saƙo na yau da kullum zuwa {email} ya isa."
+      ]
+    },
+    {
+      "titel": "Haƙƙin yin ƙorafi",
+      "absaetze": [
+        "Kuna iya yin ƙorafi ga hukumar kare bayanai, misali inda kuke zaune ko aiki. Hukumar da take da alhakinmu ita ce Kwamishinan Jiha na Kare Bayanai da ’Yancin Samun Bayani na Rhineland-Palatinate, Jamus."
+      ]
+    },
+    {
+      "titel": "Canje-canje",
+      "absaetze": [
+        "Muna sabunta wannan manufar idan manhajar ko doka ta canza. Za ku sami sigar yanzu a nan.",
+        "Sabuntawa ta ƙarshe: December 2026. Idan sigar harsuna sun bambanta, sigar Jamusanci ce take aiki sai dai idan doka ta tilas ta ce wani abu dabam."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Abin da wannan yake magana a kai",
+      "absaetze": [
+        "Waɗannan sharuɗɗa suna aiki tsakaninku da mu ga manhajar {app}, ko kuna amfani da ita don kanku ko don aiki.",
+        "{firma}\nMai shi: {inhaber}\n{strasse}\n{ort}\nGermany\nWaya: {telefon}\nImel: {email}",
+        "A matsayin mai saye, kuna riƙe da duk haƙƙoƙin da dokar tilas take ba ku. Babu abin da yake waɗannan sharuɗɗa da ya taƙaita su.",
+        "Idan ba ku kai shekarun girma na doka ba tukuna, kuna buƙatar yardar iyayenku ko masu kula da ku don yin saye."
+      ]
+    },
+    {
+      "titel": "Abin da manhajar take yi",
+      "absaetze": [
+        "Da {app} kuna rubuta miƙawa da ɓarna da bayanai, hotuna da sa hannu, ku ba da su a matsayin PDF. Kuna iya kwatanta yanayin baya, ƙirƙirar ayyuka da saita tunatarwa.",
+        "Ana adana komai a na’urarku. Babu asusu kuma babu sabar namu. Ba kwa buƙatar intanet don aiki da manhajar, amma kuna buƙatarsa don sauke manhajar, sayen cikakkiyar siga da aika rahotanni."
+      ]
+    },
+    {
+      "titel": "Abin da manhajar ba ta yi",
+      "absaetze": [
+        "Manhajar ba ta duba ko abubuwan da aka shigar daidai ne. Ba ta tantance ɓarna, sanadi, laifi, kuɗi ko alhaki. Ba ta maye gurbin shawarar shari’a ko rahoton ƙwararre ba.",
+        "Ko kotu, kamfanin inshora ko ɗayan ɓangaren ya karɓi rahoto ya rage gare su. Ba za mu iya yin alkawarinsa ba.",
+        "Sa hannu a allo ba sa hannun lantarki ne mai cikakken inganci ba. Inda doka ta buƙaci rubutacciyar takarda, bai isa ba. Manhajar ba ta duba wanda yake sa hannu ma.",
+        "Lokuta suna zuwa daga na’urarku ko daga fayil ɗin hoto. Idan ba daidai ba ne a can, ba daidai ba ne a rahoton ma.",
+        "Tunatarwa taimako ne. Na’urarku za ta iya jinkirta su ko hana su. Kada ku dogara da su kaɗai don muhimman ranakun ƙarshe.",
+        "Ana samun rahoton a harsuna da yawa. Ana fassara tsayayyun rubutun manhajar kawai, ba abin da kuka shigar da kanku ba."
+      ]
+    },
+    {
+      "titel": "Abin da kuke yi",
+      "absaetze": [
+        "Ku ne kuke yanke shawarar abin da lamari ya ƙunsa. Ku duba abubuwan da aka shigar kafin a sa wa rahoto hannu, ku kammala shi ko ku ba da shi.",
+        "Ku nuna wa kowa rahoton kafin ya sa hannu. Kowane mutum yana sa hannu da kansa kuma da son ransa.",
+        "Ku shigar da abin da lamarin yake buƙata kawai game da wasu mutane ku mutunta haƙƙoƙinsu, misali lokacin ɗaukar hotuna da ba da su. Idan kuna amfani da manhajar don aiki, dole ne ku cika wajibanku na dokar kare bayanai ma.",
+        "Kada ku yi amfani da manhajar don yaudarar wasu, misali da shigarwar ƙarya ko sa hannun wani."
+      ]
+    },
+    {
+      "titel": "Yin kwafin ajiyar bayananku",
+      "absaetze": [
+        "Ba mu da kwafin lamuranku kuma ba za mu iya dawo da su ba. Idan na’urarku ta ɓace ko ta lalace, ko idan kun cire manhajar, za su iya ɓacewa.",
+        "Don haka ku ƙirƙiri kwafin ajiya akai-akai a ƙarƙashin “Saituna” ku ajiye shi a wani wuri ban da na’urarku. Ku duba cewa fayil ɗin ya isa can. Ba tare da kalmar sirrin ba ba za a iya buɗe shi ba, har mu ma ba za mu iya ba.",
+        "Kullen manhaja yana hana wasu buɗe manhajar. Ba ya ɓoye bayananku da sirri. Don haka ku kare na’urarku da lambar sirri."
+      ]
+    },
+    {
+      "titel": "Abin da za ku iya yi da manhajar",
+      "absaetze": [
+        "Kuna iya amfani da manhajar a duk duniya ba tare da iyakar lokaci ba, don kanku da don aiki, a duk na’urorin da kantinku ya yarda. Wannan haƙƙin ba naku kaɗai ba ne, wato muna ba wasu ma.",
+        "Ba za ku iya sayarwa ko ba da hayar manhajar ko ba da sigar da aka canza ba. Duk abin da doka ta yarda ku yi yana nan da izini. Sassan wasu da aka haɗa suna ƙarƙashin lasisin kansu.",
+        "Ba ma samun wani haƙƙi a kan rahotanninku da hotunanku. Kuna iya ci gaba da amfani da su ko da ba kwa amfani da manhajar kuma."
+      ]
+    },
+    {
+      "titel": "Farashi, saye da janyewa",
+      "absaetze": [
+        "Kuna iya gwada cikakken lamari ɗaya kyauta, tun daga ƙirƙira har zuwa PDF mai sa hannu. An haɗa ayyukansa da gyare-gyare a matsayin sabuwar siga. Kuna iya watsar da daftarin ku sake farawa. Ana ƙirga lamarin kyauta a matsayin wanda aka yi amfani da shi ne kawai bayan kun kammala rahoton farko kuma an ajiye shi. Idan kun goge lamarin bayan haka, yana nan a matsayin wanda aka yi amfani da shi.",
+        "Kuna buƙatar cikakkiyar siga don kowane ƙarin lamari. Wannan ya shafi mayarwa ko dubawar bibiya ma, saboda sabon lamari ne mai rahotonsa. Kuna sayenta sau ɗaya a manhajar. Ba biyan wata-wata ba ne. Kantin yana nuna muku farashin kafin ku saya. Apple ko Google ne suke kula da biya da rasit.",
+        "Koyaushe kuna iya duba, gyara, raba, yin kwafin ajiya, dawowa da goge abin da yake nan tuni ba tare da sayen komai ba. Da zarar an yi amfani da lamarin kyauta, kuna buƙatar cikakkiyar siga don kammala wani daftari ma, misali wanda ya fito daga kwafin ajiya. Koyaushe kuna iya gyara rahoton da aka kammala.",
+        "A sabuwar na’ura, sayen yana aiki da asusun kanti ɗaya. Ba za a iya tura shi tsakanin Apple da Google ba. Idan kun sami kuɗinku, ana iya sake kulle cikakkiyar siga. Lamuranku na yanzu za su ci gaba da amfani.",
+        "Idan kun saya a matsayin mai saye a EU, gabaɗaya kuna iya janyewa daga saye cikin kwana 14 ba tare da ba da dalili ba. Wannan haƙƙin zai iya ƙarewa da wuri idan kun yarda a fili da saukewa nan da nan kuma kun tabbatar cewa kuna rasa haƙƙin saboda haka. Kantin yana nuna muku ko wannan ya shafi sayenku.",
+        "Kuna janyewa daga saye a inda kuka yi shi: a Apple a tarihin sayen asusunku, a Google ta taimakon Google Play. Kuna neman mayar da kuɗi a can ma. Idan kun makale, ku rubuta mana."
+      ]
+    },
+    {
+      "titel": "Idan wani abu bai yi aiki ba",
+      "absaetze": [
+        "Ku gaya mana abin da ya faru, a wace na’ura da a wace siga. Za mu duba shi.",
+        "Idan cikakkiyar sigar da kuka saya tana da lahani, kuna da haƙƙoƙinku na doka a matsayin mai saye: da farko muna gyara lahanin kyauta kuma cikin lokacin da ya dace. Idan hakan ya gaza, doka ta yarda ku rage farashin ko ku kawo ƙarshen kwantiragin ku sami kuɗinku. Kuna iya samun haƙƙin diyya ma, wanda sashen “Abin da muke da alhakinsa” yake aiki a kansa.",
+        "A matsayin ƙa’ida, waɗannan haƙƙoƙin ba sa ƙarewa kafin shekara biyu bayan kun karɓi cikakkiyar siga. Idan lahanin ya bayyana a shekarar farko, gabaɗaya ana ɗauka cewa yana nan tun farko.",
+        "Idan kun gano raunin tsaro, da fatan za ku sanar da mu nan da nan a {email}."
+      ]
+    },
+    {
+      "titel": "Sabuntawa da canje-canje ga manhajar",
+      "absaetze": [
+        "Kuna samun sabuntawa, har da na tsaro, ta kantin. Ku shigar da su da wuri. A ƙarƙashin sharuɗɗan da doka ta kafa, ba mu da alhaki kan lahanin da ya faru kawai saboda ba a shigar da sabuntawar da take akwai ba.",
+        "Sababbin sigogi za su iya canza fasaloli, misali don tsaro, sababbin tsarin aiki, sababbin dokoki ko sauƙin amfani. Wannan ba zai ci muku komai ba. Idan canji ya sa manhajar ta yi muni a gare ku sosai, kuna da haƙƙoƙinku na doka."
+      ]
+    },
+    {
+      "titel": "Idan ku ko mu muka daina",
+      "absaetze": [
+        "Kuna iya cire manhajar a kowane lokaci. Kafin haka, ku raba duk rahotannin da kuke buƙata har yanzu ko ku ƙirƙiri kwafin ajiya. Ba za ku rasa cikakkiyar sigar da kuka saya ba saboda haka.",
+        "Idan wata rana muka daina ba da manhajar, ba ma goge komai a na’urarku. Kuna iya amfani da manhajar muddin tana aiki a can. Sababbin tsarin aiki za su iya kawo ƙarshen hakan, don haka ku raba muhimman rahotanni a matsayin PDF da wuri. Haƙƙoƙinku na doka suna nan."
+      ]
+    },
+    {
+      "titel": "Abin da muke da alhakinsa",
+      "absaetze": [
+        "Muna da alhaki marar iyaka kan ɓarnar da muka yi da gangan ko ta babban sakaci, da kan rauni ga rai, jiki ko lafiya. Haka yake a ƙarƙashin Dokar Alhakin Kayayyaki ta Jamus, idan mun ɓoye lahani da yaudara, da kuma gwargwadon garantin da muka bayar.",
+        "A yanayin ƙaramin sakaci, in ba haka ba muna da alhaki ne kawai idan muka karya muhimmin wajibin kwantiragi. Wannan wajibi ne da ba za ku iya amfani da manhajar kamar yadda aka yi yarjejeniya ba tare da shi ba kuma wanda saboda haka za ku iya dogaro da shi. A nan muna biyan asarar da aka saba gani kuma ake iya hangowa ga kwantiragi irin wannan. Fiye da haka, ba mu da alhaki kan ƙaramin sakaci.",
+        "Idan bayanai sun ɓace a yanayin da sakin layi na baya ya shafa, asarar da aka saba gani gabaɗaya ita ce aikin dawo da su daga kwafin ajiya na baya-bayan nan.",
+        "Duk wannan yana aiki ma idan wani yana aiki a madadinmu, da kuma ga alhakin wannan mutumin. Ba ya canza wanda dole ne ya tabbatar da me.",
+        "Waɗannan iyakoki ba sa shafar haƙƙinku na gyara lahani, na rage farashi, na kawo ƙarshen kwantiragi ko na janyewa."
+      ]
+    },
+    {
+      "titel": "Idan kun sauke manhajar daga Apple",
+      "absaetze": [
+        "Wannan kwantiragin tsakaninku ne da mu, ba da Apple ba. Mu ne muke da alhakin manhajar, abin da yake cikinta, kula da ita da tallafi. Ba dole ba ne Apple ya ba da ko ɗaya daga cikin waɗannan.",
+        "Kuna iya amfani da manhajar a na’urorin Apple da kuka mallaka ko kuke sarrafawa, kamar yadda ƙa’idojin amfani na Apple suka yarda, har da ta rabawa na iyali (Family Sharing). Ba za a iya tura wannan haƙƙin ga wani ba.",
+        "Idan manhajar ba ta cika garanti ba, kuna iya tuntuɓar Apple. Sannan Apple zai mayar da duk farashin da aka biya. Apple ba shi da wani ƙarin wajibi a wannan, gwargwadon yadda doka ta yarda.",
+        "Ku kawo mana da’awa game da manhajar, misali game da alhakin kayayyaki, kare masu saye, kare bayanai ko keta haƙƙin wasu.",
+        "Kuna tabbatar da cewa ba ku cikin ƙasar da take ƙarƙashin takunkumin Amurka ko wadda Amurka ta ayyana a matsayin mai tallafa wa ta’addanci, kuma ba ku cikin kowane jerin Amurka na mutanen da aka taƙaita.",
+        "Lokacin amfani da manhajar, ku bi kwantiraginku da wasu ma, misali kamfanin sadarwar wayarku. Apple da rassansa za su iya aiwatar da waɗannan sharuɗɗa a kanku da kansu."
+      ]
+    },
+    {
+      "titel": "Idan kun sauke manhajar daga Google Play",
+      "absaetze": [
+        "Sharuɗɗan hidima na Google Play ma suna aiki ga saukewa da saye. A EU, Google ne mai sayarwa. Mu ne muke da alhakin manhajar, abin da yake cikinta da tallafinta.",
+        "Inda ƙa’idojin Google Play kan haƙƙinku na amfani suka fi waɗannan sharuɗɗa ƙarfi, waɗannan ƙa’idojin ne suke aiki."
+      ]
+    },
+    {
+      "titel": "Doka da rikici",
+      "absaetze": [
+        "Dokar Jamus ce take aiki. Idan kuna zaune a wata ƙasa, kuna riƙe da kariyar da ƙa’idojin tilas na masu saye na can suke ba ku ma.",
+        "Idan akwai matsala, da fatan za ku fara rubuta mana. Ba ma shiga shirin gaban hukumar sulhun masu saye kuma ba a tilasta mana ba. Har yanzu kuna iya zuwa kotu."
+      ]
+    },
+    {
+      "titel": "Canje-canje ga waɗannan sharuɗɗa",
+      "absaetze": [
+        "Sigar da kuka yarda da ita ce take aiki a gare ku. Sabuwa tana aiki ne kawai idan kun yarda da ita.",
+        "Idan wata jimla a nan ba ta da inganci, doka ce take aiki a madadinta. Sauran suna nan da inganci.",
+        "Sabuntawa ta ƙarshe: December 2026. Idan sigar harsuna sun bambanta, sigar Jamusanci ce take aiki sai dai idan doka ta tilas ta ce wani abu dabam."
+      ]
+    }
+  ]
+}

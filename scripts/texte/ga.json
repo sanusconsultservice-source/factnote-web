@@ -1,0 +1,281 @@
+{
+  "name": "Gaeilge",
+  "untertitel": "Tabhairt ar láimh agus damáiste mar PDF",
+  "start": {
+    "titel": "FactNote: tabhairt ar láimh agus damáiste le grianghraif",
+    "beschreibung": "Taifead árasán, feithicil nó damáiste pointe ar phointe le grianghraif, sínigh ar an bhfón agus roinn mar PDF. Gan chuntas, fanann na sonraí ar do ghléas.",
+    "h1": "Taifead an staid a bhí ann ag an tabhairt ar láimh",
+    "lead": "Siúil tríd an árasán nó timpeall na feithicle le d’fhón, tóg grianghraf d’aon rud a thugann tú faoi deara agus faigh síniú ó gach duine. Ag an deireadh bíonn tuairisc PDF chríochnaithe agat.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Pointe “Urlár” san aip, marcáilte mar rud le tabhairt faoi deara, le breathnú amháin agus dhá ghrianghraf",
+      "seite": "Leathanach den tuairisc PDF leis na grianghraif chéanna",
+      "unterschrift": "Síniú leis an méar san aip",
+      "bericht": "Tuairisc chríochnaithe san aip",
+      "vergleich": "Tabhairt ar ais san aip: an scoilt roimhe sin, taifeadta inniu mar gan athrú",
+      "raum": "Pointí na cistine san aip, tá an t-urlár marcáilte mar rud le tabhairt faoi deara"
+    },
+    "bilderHinweis": "Íomhánna ón aip. Tá gach ainm, áit agus grianghraf cumtha.",
+    "wegTitel": "Ón tsiúlóid go dtí an tuairisc",
+    "weg": [
+      [
+        "Tóg grianghraf",
+        "Tá limistéir, pointí, méadair agus eochracha ann cheana. Tapálann tú a bhfuil ceart agus tógann tú grianghraf de na rudaí a thugann tú faoi deara."
+      ],
+      [
+        "Sínigh",
+        "Feiceann gach duine an tuairisc sula síníonn siad leis an méar. Ina dhiaidh sin ní athraíonn an leagan sin a thuilleadh."
+      ],
+      [
+        "Seol",
+        "Roinn an PDF trí ríomhphost nó teachtaireacht. Déantar leagan nua de cheartúchán, agus coinnítear an seancheann. Má tá an comhad rómhór do do ríomhphost, roinn an leagan dlúth le grianghraif níos lú."
+      ]
+    ],
+    "vorlagenTitel": "Trí theimpléad, réidh ón tús",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Teach nó árasán",
+        "Seomra ar sheomra, le léamha méadair agus eochracha. Chun bogadh isteach, bogadh amach agus bainistiú árasán."
+      ],
+      [
+        "fahrzeug",
+        "Feithicil",
+        "Taobh amuigh, taobh istigh, míleáiste, umar nó ceallra agus gabhálais. Do chíos, díolachán agus feithiclí cuideachta."
+      ],
+      [
+        "schaden",
+        "Damáiste",
+        "Cad a bhí le feiceáil, cé a deir cad é agus cad a rinneadh? Tá a am féin agus a ghrianghraif féin ag gach iontráil."
+      ]
+    ],
+    "vergleichTitel": "Ag an tabhairt ar ais feiceann tú roimhe seo agus anois",
+    "vergleichText": "Cuir tús le tabhairt ar ais ón tabhairt ar láimh roimhe sin. Ag gach pointe, taispeánann FactNote duit cad a taifeadadh an uair sin agus na grianghraif. Nótáil cad atá mar an gcéanna agus cad a d’athraigh, agus cuireann an tuairisc iad taobh le taobh. In aice leis an seanghrianghraf is féidir leat ceann nua a thógáil láithreach ón áit chéanna.",
+    "kannTitel": "Cad eile a fhaigheann tú",
+    "kann": [
+      [
+        "Sliocht le haghaidh deisiúcháin",
+        "Ní thugann tú don cheardlann ach na pointí agus na grianghraif a theastaíonn uaithi, gan sínithe."
+      ],
+      [
+        "Tascanna agus dátaí",
+        "Cruthaigh tascanna le duine teagmhála agus spriocdháta agus seiceáil níos déanaí cad a rinneadh. Más mian leat, cuireann d’fhón i gcuimhne duit é. Do gach réad feiceann tú gach cás agus a bhfuil fós oscailte."
+      ],
+      [
+        "Mo theimpléid",
+        "Sábháil limistéir agus pointí a úsáideann tú go minic mar theimpléad don chéad chás eile."
+      ],
+      [
+        "Cúltaca agus glas",
+        "Cúltacaigh do chásanna i gcomhad atá criptithe le do phasfhocal agus glasáil an aip le d’aghaidh, le méarlorg nó le paschód an ghléis."
+      ],
+      [
+        "98 teanga",
+        "Is féidir leis an aip agus an tuairisc a bheith i dteangacha éagsúla. Ar an mbealach sin faigheann an taobh eile tuairisc is féidir leo a léamh."
+      ],
+      [
+        "Teanga neodrach",
+        "Taifeadann FactNote cad atá le feiceáil agus cé a deir cad é. Ní dhéanann an aip measúnú ar chúis, ar locht ná ar dhliteanas."
+      ]
+    ],
+    "datenTitel": "Fanann do chásanna ar do ghléas",
+    "datenText": "Gan chuntas, gan freastalaí dár gcuid, gan fógraíocht, gan rianú. Ní féidir linn do shonraí a fheiceáil. Ní chuireann an aip ar aghaidh ach a roinneann nó a chúltacaíonn tú féin.",
+    "datenLink": "Léigh an beartas príobháideachais",
+    "gruenderTitel": "Cé atá taobh thiar de",
+    "mehr": "Ceisteanna coitianta agus teagmháil",
+    "preisZeile": "Tá an chéad chás saor in aisce. Leagan iomlán 9,99 € uair amháin, gan síntiús.",
+    "preis": {
+      "titel": "Triail ar dtús, ansin ceannaigh uair amháin",
+      "karten": [
+        [
+          "An chéad chás",
+          "saor in aisce",
+          [
+            "Ó na sonraí go dtí an PDF sínithe",
+            "Le grianghraif, tascanna agus ceartúcháin",
+            "Fanann tuairiscí críochnaithe ar fáil i gcónaí",
+            "Ní áirítear é ach nuair atá an chéad tuairisc críochnaithe"
+          ]
+        ],
+        [
+          "Leagan iomlán",
+          "9,99 € uair amháin",
+          [
+            "An méid cásanna is mian leat",
+            "Tabhairt ar ais agus athsheiceálacha",
+            "Gan síntiús"
+          ]
+        ]
+      ],
+      "hinweis": "I dtíortha agus in airgeadraí eile is féidir leis an bpraghas a bheith difriúil. Is é an praghas a thaispeánann an siopa duit sula gceannaíonn tú atá i bhfeidhm."
+    },
+    "preisOrt": "I dtíortha eile tá feidhm ag an bpraghas a thaispeánann do shiopa."
+  },
+  "support": {
+    "titel": "Cabhair le FactNote",
+    "beschreibung": "Cabhair le FactNote: ceisteanna coitianta agus teagmháil.",
+    "h1": "Cabhair",
+    "lead": "Anseo gheobhaidh tú freagraí ar cheisteanna coitianta. Má tá do cheist ar iarraidh, scríobh chugainn.",
+    "rolle": "Bunaitheoir · Sanus Consult",
+    "motivation": "Is mian liom tabhairt ar láimh a dhéanamh níos simplí: breathnú ar an staid le chéile, í a thaifeadadh le grianghraif, síniú láithreach agus í a chur ar aghaidh mar PDF. Ar an mbealach sin is féidir leis an dá thaobh seiceáil níos déanaí conas a bhí. Cothrom ón tús.",
+    "email": "Ríomhphost",
+    "telefon": "Fón",
+    "land": "An Ghearmáin",
+    "hinweis": "I gcás earráide, cabhraíonn samhail an ghléis, leagan an chórais oibriúcháin agus cur síos gairid ar cathain a tharlaíonn sí linn. Ná seol tuairiscí ná grianghraif ó do chásanna chugainn, le do thoil.",
+    "faqTitel": "Ceisteanna coitianta",
+    "faq": [
+      [
+        "Tuairisc agus síniú",
+        [
+          [
+            "An féidir liom tuairisc shínithe a athrú fós?",
+            "Fanann an leagan sínithe mar atá sé. Tapáil “Ceartaigh” chun leagan nua a chruthú, a shíníonn gach duine arís. Is féidir leat an leagan níos luaithe a oscailt fós."
+          ],
+          [
+            "Cad a tharlaíonn mura bhfuil duine ag iarraidh síniú?",
+            "Is féidir leat an tuairisc a chríochnú ar aon nós. Taispeánann an aip duit ar dtús cén síniú atá ar iarraidh."
+          ],
+          [
+            "An mbíonn an tuairisc bailí mar fhianaise?",
+            "Ní féidir linn é sin a ghealladh. Taifeadann FactNote sonraí agus grianghraif agus ní ghlacann sé áit comhairle dlí ná tuairisc saineolaí. Ní síniú leictreonach cáilithe é an síniú ar an scáileán."
+          ],
+          [
+            "Tá an tuairisc rómhór do mo ríomhphost. Cad is féidir liom a dhéanamh?",
+            "Oscail an tuairisc chríochnaithe agus roghnaigh “Dlúth”. Laghdaíonn an aip na grianghraif, agus fanann an téacs agus na sínithe mar an gcéanna. Ní athraítear an leagan atá sábháilte ar cháilíocht iomlán. Bíonn an rogha le feiceáil i gcás tuairiscí móra."
+          ]
+        ]
+      ],
+      [
+        "Sonraí",
+        [
+          [
+            "Cá stóráiltear mo chásanna?",
+            "Ar do ghléas. Níl aon chuntas ná freastalaí dár gcuid ann. Ar iPhone, d’fhéadfadh sonraí na haipe a bheith i gcúltaca iCloud do ghléis."
+          ],
+          [
+            "Cad a tharlaíonn má chaillim m’fhón?",
+            "Le cúltaca, is féidir leat do chásanna a bhogadh chuig gléas nua. Cruthaigh ceann go rialta faoi “Socruithe” agus coinnigh an comhad in áit eile seachas d’fhón, mar shampla ar ríomhaire. Gan chúltaca, d’fhéadfaí do chásanna a chailleadh."
+          ],
+          [
+            "Cad a tharlaíonn má dhéanaim dearmad ar phasfhocal an chúltaca?",
+            "Ní féidir an comhad a oscailt a thuilleadh ansin. Ní stórálann an aip an pasfhocal, agus ní féidir linne é a athshocrú ach an oiread. Má tá do chásanna ar an bhfón fós, cruthaigh cúltaca nua."
+          ],
+          [
+            "Cad a chosnaíonn glas na haipe?",
+            "Coscann sé daoine eile ar FactNote a oscailt, fiú nuair atá d’fhón díghlasáilte. Ní chriptíonn sé do shonraí. Mar sin cosain d’fhón le paschód freisin."
+          ],
+          [
+            "An bhfuil an suíomh sna grianghraif?",
+            "Níl sé sa mhéid a roinneann tú. Tá cóipeanna athdhéanta gan é sa tuairisc, sa sliocht agus sa rogha grianghraf. D’fhéadfadh sé a bheith sa bhunchóip ar do ghléas."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Cé na gléasanna a ritheann FactNote orthu?",
+            "Ar iPhone agus iPad le iOS 16 nó níos déanaí agus ar ghléasanna Android le Android 8 nó níos déanaí. Ní shioncrónaítear do chásanna go huathoibríoch idir gléasanna."
+          ],
+          [
+            "An dteastaíonn an aip ón duine eile freisin?",
+            "Ní theastaíonn. Síníonn an duine eile ar d’fhón agus faigheann an tuairisc mar PDF, mar shampla trí ríomhphost."
+          ],
+          [
+            "An féidir liom FactNote a úsáid don obair?",
+            "Is féidir, mar shampla do ligean ar cíos, bainistíocht réadmhaoine nó cíos feithiclí. Má úsáideann tú don obair é, ní mór duit d’oibleagáidí faoin dlí cosanta sonraí a chomhlíonadh freisin."
+          ],
+          [
+            "An dteastaíonn an t-idirlíon uaim?",
+            "Ní theastaíonn. Oibríonn taifeadadh, síniú agus cruthú na tuairisce as líne. Teastaíonn ceangal chun í a sheoladh agus chun an leagan iomlán a cheannach."
+          ],
+          [
+            "Cé na teangacha ina bhfuil FactNote ar fáil?",
+            "I 98 teanga, na cinn chéanna atá ar an suíomh gréasáin seo. Roghnaíonn tú teanga an PDF ar leithligh ó theanga na haipe."
+          ]
+        ]
+      ],
+      [
+        "Triail saor in aisce agus leagan iomlán",
+        [
+          [
+            "Cé mhéad a chosnaíonn FactNote?",
+            "Tá cás iomlán amháin saor in aisce, óna chruthú go dtí an PDF sínithe. Go dtí go gcríochnaítear an chéad tuairisc, is féidir leat an dréacht a chaitheamh amach agus tosú arís. Do chásanna eile, ceannaíonn tú an leagan iomlán uair amháin. Ní síntiús é. Taispeánann an siopa an praghas duit sula gceannaíonn tú. Is féidir leat tuairiscí críochnaithe a fheiceáil, a cheartú agus a roinnt i gcónaí gan aon rud a cheannach. Sa Ghearmáin cosnaíonn sé 9,99 € uair amháin. I dtíortha agus in airgeadraí eile is féidir leis an bpraghas a bheith difriúil. Is é an praghas a thaispeánann an siopa duit sula gceannaíonn tú atá i bhfeidhm."
+          ],
+          [
+            "An dteastaíonn an leagan iomlán uaim do thabhairt ar ais?",
+            "Teastaíonn. Is cás nua lena thuairisc féin é tabhairt ar ais nó athsheiceáil. Gan an leagan iomlán, is féidir leat do chéad chás a fheiceáil, a cheartú agus a roinnt fós."
+          ],
+          [
+            "An féidir liom tabhairt ar ais a thriail roimh ré?",
+            "Is féidir, le “Sampla: tabhairt ar ais” ar an leathanach baile folamh nó faoi “Socruithe”. Tá an carr cumtha. Ní shábháiltear aon rud agus fanann do chás saor in aisce ar fáil."
+          ],
+          [
+            "An bhfuil an ceannach bailí ar fhón nua freisin?",
+            "Tá, leis an gcuntas Apple nó Google céanna. Ní féidir é a aistriú ó Apple go Google ná a mhalairt. Bogann tú do chásanna chuig an bhfón nua le cúltaca. Má tá an leagan iomlán ar iarraidh ansin, tapáil “Athchóirigh an ceannach”."
+          ],
+          [
+            "An féidir liom mo chuid airgid a fháil ar ais?",
+            "Téigh i dteagmháil leis an siopa inar cheannaigh tú é. Má theipeann ort ansin, scríobh chugainn. Tar éis aisíocaíochta, d’fhéadfaí an leagan iomlán a ghlasáil arís, ach fanann na cásanna atá agat inúsáidte. Tá do chearta agus tú ag ceannach leagtha amach sna téarmaí úsáide."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Ábhair chabhrach",
+      "kauf": "Ceannach",
+      "sicherung": "Cúltaca",
+      "kontakt": "Teagmháil"
+    }
+  },
+  "ort": "ga_IE",
+  "zumInhalt": "Téigh go dtí an t-ábhar",
+  "sprache": "Teanga",
+  "menue": "Leathanaigh",
+  "nav": {
+    "start": "Baile",
+    "support": "Cabhair",
+    "datenschutz": "Príobháideachas",
+    "impressum": "Fógra dlíthiúil",
+    "nutzung": "Téarmaí"
+  },
+  "datenschutz": {
+    "titel": "Beartas príobháideachais FactNote",
+    "beschreibung": "Beartas príobháideachais don aip FactNote agus don suíomh gréasáin seo.",
+    "h1": "Beartas príobháideachais",
+    "lead": "Baineann sé leis an aip FactNote agus leis an suíomh gréasáin seo."
+  },
+  "impressum": {
+    "titel": "Fógra dlíthiúil FactNote",
+    "beschreibung": "Fógra dlíthiúil don aip FactNote agus don suíomh gréasáin seo.",
+    "h1": "Fógra dlíthiúil",
+    "lead": "Baineann sé leis an aip FactNote agus leis an suíomh gréasáin seo."
+  },
+  "webDatenschutz": {
+    "titel": "An suíomh gréasáin seo",
+    "absaetze": [
+      "Tá an suíomh gréasáin óstáilte ag GitHub Pages, seirbhís de chuid GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, SAM. Nuair a osclaíonn tú leathanach, próiseálann GitHub na sonraí is gá go teicniúil ina loganna, lena n-áirítear do sheoladh IP, an t-am, an leathanach a osclaíodh, an brabhsálaí agus an córas oibriúcháin.",
+      "Tá sé seo riachtanach ionas go mbeidh an suíomh gréasáin ar fáil agus slán. Is é an bunús dlí ná ár leas dlisteanach ann (Airteagal 6(1)(f) GDPR). Níl aon tionchar againn ar raon ná ar fhad stórála na loganna seo. D’fhéadfaí sonraí a aistriú go SAM. Tá tuilleadh eolais i ráiteas príobháideachais GitHub (docs.github.com/site-policy). Tá GitHub deimhnithe faoi Chreat Príobháideachais Sonraí AE-SAM, a bhfuil cinneadh leordhóthanachta ón gCoimisiún Eorpach ann ina leith (Airteagal 45 GDPR).",
+      "Ní shocraíonn an suíomh gréasáin fianáin, ní chomhaireann sé cuairteanna agus ní lódálann sé clónna, íomhánna ná scripteanna ó sholáthraithe eile. Ní bhíonn rialacha leathanaigh sheachtraigh i bhfeidhm ach nuair a thapálann tú nasc chuig an leathanach sin."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Naisc",
+    "absaetze": [
+      "Tá naisc chuig leathanaigh soláthraithe eile ar an suíomh gréasáin seo. Tá na soláthraithe sin freagrach as a n-ábhar. Ní raibh aon sáruithe dlí le feiceáil nuair a cuireadh na naisc leis. Má chloisimid fúthu, bainimid an nasc."
+    ]
+  },
+  "fehlt": {
+    "titel": "Níor aimsíodh an leathanach",
+    "text": "Níl an leathanach seo ann nó níl sé ann a thuilleadh.",
+    "link": "Chuig an leathanach baile"
+  },
+  "storeApple": "Íoslódáil FactNote ón App Store",
+  "storeGoogle": "Íoslódáil FactNote ó Google Play",
+  "nutzung": {
+    "titel": "FactNote: Téarmaí úsáide",
+    "beschreibung": "FactNote: Téarmaí úsáide.",
+    "h1": "Téarmaí úsáide",
+    "lead": "Baineann siad leis an aip FactNote."
+  }
+}

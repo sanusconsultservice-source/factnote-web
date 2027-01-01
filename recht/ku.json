@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Agahî li gorî § 5 DDG (Qanûna Xizmetên Dîjîtal a Almanyayê)",
+      "absaetze": [
+        "{firma}\nXwedî: {inhaber}\n{strasse}\n{ort}\nAlmanya"
+      ]
+    },
+    {
+      "titel": "Têkilî",
+      "absaetze": [
+        "Telefon: {telefon}\nE-name: {email}"
+      ]
+    },
+    {
+      "titel": "Baca nirxa zêdekirî",
+      "absaetze": [
+        "Hejmara nasnameya baca nirxa zêdekirî li gorî § 27 a ya Qanûna Baca Firotinê ya Almanyayê: {ustId}"
+      ]
+    },
+    {
+      "titel": "Berpirsiyarê naverokê li gorî § 18 (2) MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Çareserkirina nakokiyên xerîdaran",
+      "absaetze": [
+        "Em ne mecbûr in û ne jî amade ne ku beşdarî pêvajoyên çareserkirina nakokiyan li ber desteyeke hakemiyê ya xerîdaran bibin."
+      ]
+    },
+    {
+      "titel": "Sepan çi nake",
+      "absaetze": [
+        "{app} tiştê ku tu dinivîsî û wêneyê wê dikişînî tomar dike. Sepan nivîsên te kontrol nake û ne zirarê, ne sedem an berpirsiyariyê dinirxîne. Ew şûna şêwirmendiya hiqûqî an rapora pisporan nagire. Em nikarin soz bidin ku raporek dê wek delîl were qebûlkirin.",
+        "Em ji çi berpirsiyar in, di mercên bikaranînê de ye."
+      ]
+    },
+    {
+      "titel": "Mafê nivîskariyê",
+      "absaetze": [
+        "Nivîs, wêne û koda bernameyê ya sepanê bi mafê nivîskariyê parastî ne. Kî bixwaze wan ji ya ku qanûn destûrê dide zêdetir bi kar bîne destûra me jê re pêwîst e. Beşên yên din ên ku tê de ne di bin lîsansên xwe de ne.",
+        "Em tu mafî li ser rapor û wêneyên te nastînin. Gava ku tu wan didî, rêzê li mafên yên din bigire, ji bo nimûne di wêne û agahiyên kesane de."
+      ]
+    },
+    {
+      "titel": "Rojanekirina dawî",
+      "absaetze": [
+        "Kanûna Pêşîn 2026. Eger guhertoyên zimanan ji hev cuda bin, guhertoya almanî derbas dibe, heta ku qanûna mecbûrî tiştekî din nebêje."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Bi kurtî",
+      "absaetze": [
+        "{app} dosya, wêne û raporên te li ser amûra te diparêze. Hesab û servereke me tune. Em nikarin nivîsên te bibînin.",
+        "Sepan tenê tiştê ku tu bi xwe parve an yedek dikî derdixe. Di sepanê de reklam û analîz tune ne."
+      ]
+    },
+    {
+      "titel": "Berpirsiyarê daneyan",
+      "absaetze": [
+        "{firma}\nXwedî: {inhaber}\n{strasse}\n{ort}\nAlmanya\nTelefon: {telefon}\nE-name: {email}",
+        "Em ji bo pêvajokirina ku em bi xwe dikin berpirsiyar in, ji bo nimûne gava ku tu ji me re e-nameyekê dişînî. Nivîsên di sepanê de tenê di destê te de ne."
+      ]
+    },
+    {
+      "titel": "Kîjan dane di sepanê de ne",
+      "absaetze": [
+        "Sepan tiştê ku tu dinivîsî, wêneyê wê dikişînî an hildibijêrî diparêze. Ew hejmarên dosyayan jî dide û tomar dike ka tiştek kengî hatiye çêkirin, guhertin an îmzekirin.",
+        "Dosya: cih an wesayît, dîrok, xal, nirxên jimêrkan, kilît, çavdêrî, etîket, û peywir bi kesê têkiliyê, mohlet û bîranînê. Rûpela “Dîrok” tenê tiştê ku jixwe di dosyayên te de ye nîşan dide.",
+        "Kesên beşdar: nav, erk, gotin û îmze bi dema wê.",
+        "Wêne bi binnivîs û dema kişandinê, û raporên temamkirî. Her wiha şablonên te bi xwe û mîheng, wek ziman, xuyabûn û mezinahiya kaxezê. Nîşeyek jî heye ka dosyaya te ya belaş hatiye bikaranîn û ka guhertoya tam hatiye kirîn. Sepan nivîseke ku te dest pê kiriye bi bîr tîne heta ku tu wê tomar bikî an bavêjî."
+      ]
+    },
+    {
+      "titel": "Parastina li ser amûra te",
+      "absaetze": [
+        "Her tişt di cihê parastî yê sepanê de tê parastin. Sepan tiştekî ji vê ne ji me re ne jî ji kesên sêyem re naşîne û bê înternet dixebite. Gihîştina vî cihê parastinê pêwîst e da ku sepan tiştê ku tu dixwazî bike (§ 25 (2) hejmar 2 TDDDG, qanûna Almanyayê).",
+        "Li ser iPhone yedekkirina iCloud a amûra te dikare daneyên sepanê bigire. Tu di mîhengên amûrê de biryar didî ka ew dixebite, û mercên Apple derbas dibin. Li Android sepan ji yedekkirina di hesabê te yê Google de hatiye derxistin.",
+        "Di “Mîheng” de tu dikarî dosyayên xwe bi wêne û raporan, û şablonên xwe, di pelekî de yedek bikî û ji wî vegerînî. Mîhengên te û dosyayên xerabûyî tê de nînin. Em vî pelî nastînin. Ew diçe sepan an cihê ku tu hilbijêrî. Ew wêneyên orîjînal jî digire, bi cihê kişandinê eger di wan de hatibe tomarkirin.",
+        "Pel bi şîfreya te hatiye şîfrekirin. Sepan şîfreyê tomar nake û em wê nizanin. Eger tu wê ji bîr bikî, pel êdî nayê vekirin, ji aliyê me ve jî. Bê kopiyeke yedek a ku tê bikaranîn, windabûna amûrê dikare bibe windabûna dosyayên te.",
+        "Tu dikarî sepanê di mîhengan de bi Face ID, Touch ID, şopa tiliyê an koda amûra xwe kilît bikî. Kontrolê pergala xebitandinê dike. Sepan tenê fêr dibe ka ew bi ser ketiye. Kilît nahêle yên din sepanê vekin. Ew daneyên te şîfre nake. Eger êdî koda amûra te tune be, sepan kilîtkirî dimîne heta ku tu dîsa yekê deynî. Dosyayên te dimînin."
+      ]
+    },
+    {
+      "titel": "Îmze",
+      "absaetze": [
+        "Îmze wek xêzên xêzkirî tên parastin da ku di raporê de xuya bibin. Sepan dema îmzekirinê zext an leza tomar nake. Ew îmzeyan nade ber hev û kesî pê nas nake. Her yek aîdî tenê guhertoyeke raporekê ye."
+      ]
+    },
+    {
+      "titel": "Kamera û wêne",
+      "absaetze": [
+        "Wêneyek tenê gava ku tu bi xwe wî bikişînî an hilbijêrî dikeve sepanê. Sepan li wêneyên te nagere.",
+        "Sepan orîjînalê diparêze. Ew dikare cih û agahiyên kamerayê bigire eger amûra te wan di pelî de binivîse. Ji bo nîşandan, rapor û parvekirinê sepan kopiyên ji nû ve çêkirî yên bê van agahiyan bi kar tîne. Ji orîjînalê ew tenê dema kişandinê dixwîne.",
+        "Eger tu wêneyekî jê bibî, sepan orîjînal û kopiyan jî jê dibe. Pel hinekî paşê winda dibin, da ku tu hê karibî jêbirinê yekser paşve bînî. Eger wêne aîdî raporeke temamkirî be, ew ji bo wê raporê tê parastin heta ku tu dosyayê jê bibî. Eger te ji dosyayê vegerandinek an kontroleke paşê çêkiribe, ew agahî û wêneyên ku girtine diparêze. Wêneyên di pirtûkxaneya te ya wêneyan de naguherin."
+      ]
+    },
+    {
+      "titel": "Agahî li ser kesên din",
+      "absaetze": [
+        "Dosyayek dikare agahiyên li ser kesên din bigire, wek nav, gotin, îmze û wêneyên xanî an wesayîta wan. Tenê tiştê ku ji bo dosyayê pêwîst e binivîse. Li ser van agahiyan tu biryar didî, ne em.",
+        "Eger tu sepanê ji bo kar bi kar bînî, tu an şîrketa te li gorî GDPR ji van agahiyan berpirsiyar in. Agahdarkirina kesên têkildar û rêzgirtina mafên wan jî tê de ye.",
+        "Wêneya kesî bê destûra wî an tiştekî nepenî yê ku ne aîdî dosyayê ye nekişîne."
+      ]
+    },
+    {
+      "titel": "Gava ku tu tiştekî parve dikî",
+      "absaetze": [
+        "Gava ku tu parve dikî, sepan raporê, jêgirtinê an wêneyan dide sepana ku tu hilbijêrî, ji bo nimûne bernameyeke e-nameyê. Ji wê demê ve mercên wî pêşkêşkarî û wergir derbas dibin.",
+        "Rapora tam nav, gotin û îmzeyan digire. Jêgirtina ji bo tamîrkirinê û hilbijartina wêneyan tenê tiştê ku tu ji bo wan destûr didî digirin. Rapora peywiran navên ji qadên têkiliyê û navnîşanê tenê eger tu wan vekî digire. Tiştê ku te di danasîn û têbiniyan de nivîsandiye tê de ye.",
+        "Ji bo parvekirinê sepan kopiyekê datîne bîra xwe ya demkî. Cara din a ku tu parve dikî ew tê guhertin. Eger ji rojekê kevntir be, sepan di destpêka paşîn de wê jê dibe. “Hemû daneyan jê bibe” jî wê radike."
+      ]
+    },
+    {
+      "titel": "Destûr û agahdarî",
+      "absaetze": [
+        "Sepan kamera û wêneyan tenê gava ku tu wêneyekî lê zêde dikî bi kar tîne. Ew nagihîje cih, mîkrofon an têkiliyan.",
+        "Sepan tenê gava ku tu bîranînekê vedikî destûra şandina agahdariyan dixwaze. Amûra te wê bi xwe, bê server plan dike. Agahdarî tenê dibêje ku dema peywirekê hatiye."
+      ]
+    },
+    {
+      "titel": "Bê reklam, bê şopandin",
+      "absaetze": [
+        "Di sepanê de reklam, analîz û nasnameyên ku dikarin ji bo naskirina te bên bikaranîn tune ne. Em profîlan çênakin û biryarên xweber nadin."
+      ]
+    },
+    {
+      "titel": "App Store û Google Play",
+      "absaetze": [
+        "Tu sepanê ji App Storea Apple an ji Google Play distînî. Dema ku tu dadixî, didî û rojane dikî, xebitînerê dikanê daneyan wek hesabê te yê xerîdar, agahiyên dayînê û dem pêvajo dike. Ji vê xebitîner berpirsiyar e. Siyasetên nepeniyê yên Apple (apple.com/legal/privacy) û Google (policies.google.com/privacy) derbas dibin.",
+        "Guhertoya tam tu di sepanê de bi Apple an Google dikirî. Di destpêkê de, dema kirînê û dema vegerandina kirînekê sepan ji dikanê dipirse ka guhertoya tam hatiye kirîn. Dema ku sepan dixebite, ew li ser vê ji dikanê peyaman jî distîne, ji bo nimûne gava ku dayînek bi ser dikeve an pere tê vegerandin. Li ser amûrê ew tenê erê an na, û ka dosyaya belaş hatiye bikaranîn bi bîr tîne. Em di vê de ne navê te ne jî agahiyên te yên dayînê nastînin, û nivîsên te ji dikanê re nayên şandin. Bê înternet bersiva dawî derbas dibe. Ev kontrol pêwîst e da ku tu karibî tiştê ku te kiriye bi kar bînî (§ 25 (2) hejmar 2 TDDDG, xala 6 (1) (b) GDPR).",
+        "Apple û Google statîstîkan didin me ka sepan çiqas caran hatiye daxistin, kirîn an pere hatiye vegerandin, ji bo nimûne li gorî welat û demê. Ew navê te nadin me. Eger tu nirxandinekê binivîsî, em wê bi navê ku tu pê diweşînî dibînin û dikarin bersiv bidin. Bingeha hiqûqî berjewendiya me ya rewa ya di hesabdan û baştirkirina sepanê de ye (xala 6 (1) (f) GDPR), û xala 6 (1) (c) GDPR li cihê ku qanûn ji me dixwaze ku em tomaran biparêzin.",
+        "Piştî demekê dibe ku sepan ji te nirxandinekê bixwaze. Pencereya ji bo vê ji Apple an Google tê. Sepan fêr nabe ka te nirxandinek daye. Ew tenê li ser amûrê bi bîr tîne ka kengî pirsiye.",
+        "Eger te destûr daye ku amûra te daneyên tespîtkirinê bi pêşdebirên sepanan re parve bike, Apple û Google raporên hilweşînê didin me. Ew agahiyên teknîkî wek modela amûrê û guhertoya pergala xebitandinê digirin, lê dosyayan na. Bingeha hiqûqî berjewendiya me ya rewa ya di sepaneke ku baş dixebite de ye (xala 6 (1) (f) GDPR). Tu dikarî vê her gav di mîhengên amûra xwe de bigirî."
+      ]
+    },
+    {
+      "titel": "Gava ku tu ji me re dinivîsî an telefon dikî",
+      "absaetze": [
+        "Eger tu ji me re binivîsî an telefon bikî, em agahiyên te yên têkiliyê û daxwaza te ji bo bersivdayînê pêvajo dikin. Bingeha hiqûqî xala 6 (1) (b) GDPR e eger li ser peymaneke bi te re be, wekî din xala 6 (1) (f) GDPR. Berjewendiya me ya rewa bersivdana pirsan û baştirkirina sepanê ye. Tu ne mecbûr î ku tiştekî ji me re bibêjî, lê bê agahiyên têkiliyê em nikarin bersiv bidin.",
+        "“Nêrîn” di mîhengan de sepana te ya e-nameyê bi navnîşana me vedike. Tenê guhertoya sepanê, pergala amûra te û ziman jixwe hatine nivîsandin. Tu vê berî şandinê dibînî û dikarî jê bibî. Dosya û wêne tê de nînin.",
+        "Qutiya me ya posteyê li cem Google (Gmail) ye. Dibe ku dane bên veguhastin DYAyê. Google li gorî EU-US Data Privacy Framework sertîfîkakirî ye. Komîsyona YEyê ji bo vê biryareke bestbûnê daye (xala 45 GDPR). Hûragahî di siyaseta nepeniyê ya Google de ne (policies.google.com/privacy).",
+        "Em peyaman jê dibin gava ku êdî ji me re ne pêwîst bin û dema parastinê ya qanûnî tune be. Ji kerema xwe rapor an wêneyên dosyayên xwe ji me re neşîne."
+      ]
+    },
+    {
+      "titel": "Dane çiqas dimînin",
+      "absaetze": [
+        "Nivîsên te li ser amûrê dimînin heta ku tu wan an dosyayên tam jê bibî. “Hemû daneyan jê bibe” di mîhengan de her tiştî bi carekê radike. Tenê nîşeya ku dosyaya te ya belaş hatiye bikaranîn dimîne. Raporên temamkirî dimînin heta ku tu dosyayê jê bibî. Eger tu sepanê rakî, amûra te daneyên wê jî jê dibe. Li ser iPhone tenê nîşeya ku dosyaya te ya belaş hatiye bikaranîn dimîne. Ew di keychaina amûra te de tê parastin û dikare piştî jêbirina sepanê jî bimîne. Ew agahiyan li ser te an dosyayên te nagire û sepan wê li tu cihî naşîne. Li Android heman nîşe li cem xizmetên Google Play li ser amûra te ye. Ew tenê eger te li wir yedekkirina Google vekiribe piştî jêbirina sepanê dimîne. Sepan nahêle ew di cloudê de were yedekkirin.",
+        "Pelên ku te parve an yedek kirine û yedekkirinên amûrê naguherin."
+      ]
+    },
+    {
+      "titel": "Mafên te",
+      "absaetze": [
+        "Mafê te yê gihîştina agahiyan (xala 15 GDPR), rastkirinê (xala 16), jêbirinê (xala 17), sînordarkirina pêvajokirinê (xala 18) û veguhêzbariya daneyan (xala 20) heye.",
+        "Nivîsên xwe di sepanê de tu bi xwe li ser amûra xwe dibînî, diguherînî û jê dibî. Ew li cem me nînin. Eger tu di rapora kesekî din de xuya bibî, ji kerema xwe bi wî kesî re têkilî dayne. Ji bo her tiştê din peyameke asayî ji {email} re bes e."
+      ]
+    },
+    {
+      "titel": "Mafê îtirazê",
+      "absaetze": [
+        "Eger em daneyan li ser bingeha berjewendiyeke rewa pêvajo bikin (xala 6 (1) (f) GDPR), tu dikarî her gav ji ber sedemên rewşa te ya taybet îtiraz bikî (xala 21 GDPR). Peyameke asayî ji {email} re bes e."
+      ]
+    },
+    {
+      "titel": "Mafê gilîkirinê",
+      "absaetze": [
+        "Tu dikarî li cem desteyeke parastina daneyan gilî bikî, ji bo nimûne li cihê ku tu lê dijî an dixebitî. Desteya ji bo me berpirsiyar Komîserê Eyaletê ji bo Parastina Daneyan û Azadiya Agahiyan ê Rhineland-Palatinate, Almanya ye."
+      ]
+    },
+    {
+      "titel": "Guhertin",
+      "absaetze": [
+        "Em vê siyasetê nû dikin gava ku sepan an qanûn biguhere. Tu guhertoya niha li vir dibînî.",
+        "Rojanekirina dawî: Kanûna Pêşîn 2026. Eger guhertoyên zimanan ji hev cuda bin, guhertoya almanî derbas dibe, heta ku qanûna mecbûrî tiştekî din nebêje."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Ev li ser çi ye",
+      "absaetze": [
+        "Ev merc di navbera te û me de ji bo sepana {app} derbas dibin, tu wê ji bo jiyana kesane an ji bo kar bi kar bînî.",
+        "{firma}\nXwedî: {inhaber}\n{strasse}\n{ort}\nAlmanya\nTelefon: {telefon}\nE-name: {email}",
+        "Wek xerîdar tu hemû mafên ku qanûna mecbûrî dide te diparêzî. Di van mercan de tiştek wan sînordar nake.",
+        "Eger tu hê di temenê qanûnî de nebî, ji bo kirînê destûra dê û bav an sexbêrên te pêwîst e."
+      ]
+    },
+    {
+      "titel": "Sepan çi dike",
+      "absaetze": [
+        "Bi {app} tu radestkirin û ziraran bi agahî, wêne û îmzeyan tomar dikî û wek PDF didî. Tu dikarî rewşên berê bidî ber hev, peywiran çêkî û bîranînan deynî.",
+        "Her tişt li ser amûra te tê parastin. Hesab û servereke me tune. Ji bo xebata bi sepanê re înternet ne pêwîst e, lê ji bo daxistina sepanê, kirîna guhertoya tam û şandina raporan pêwîst e."
+      ]
+    },
+    {
+      "titel": "Tiştên ku sepan nake",
+      "absaetze": [
+        "Sepan kontrol nake ka nivîs rast in. Ew ne zirarê, ne sedem, sûc, lêçûn an berpirsiyariyê dinirxîne. Ew şûna şêwirmendiya hiqûqî an rapora pisporan nagire.",
+        "Ka dadgehek, sîgortekarek an aliyê din raporekê qebûl dike, biryara wan e. Em nikarin vê soz bidin.",
+        "Îmzeya li ser ekranê ne îmzeyeke elektronîkî ya pejirandî ye. Li cihê ku qanûn forma nivîskî dixwaze, ew ne bes e. Sepan kontrol jî nake ka kî îmze dike.",
+        "Dem ji amûra te an ji pelê wêneyê tên. Eger ew li wir şaş bin, di raporê de jî şaş in.",
+        "Bîranîn alîkariyek in. Amûra te dikare wan dereng bixe an rawestîne. Ji bo mohletên girîng tenê bi wan bawer nebe.",
+        "Rapor bi çend zimanan heye. Tenê nivîsên sabît ên sepanê hatine wergerandin, ne tiştê ku tu bi xwe dinivîsî."
+      ]
+    },
+    {
+      "titel": "Tu çi dikî",
+      "absaetze": [
+        "Tu biryar didî ku dosyayek çi digire. Berî ku tu raporekê bidî îmzekirin, temam bikî an bidî, nivîsan kontrol bike.",
+        "Berî îmzekirinê raporê nîşanî her kesî bide. Her kes bi xwe û bi dilxwazî îmze dike.",
+        "Li ser kesên din tenê tiştê ku ji bo dosyayê pêwîst e binivîse û rêzê li mafên wan bigire, ji bo nimûne dema kişandin û dayîna wêneyan. Eger tu sepanê ji bo kar bi kar bînî, divê tu erkên xwe yên li gorî qanûna parastina daneyan jî bi cih bînî.",
+        "Sepanê ji bo xapandina yên din bi kar neyne, ji bo nimûne bi nivîsên derew an îmzeya kesekî din."
+      ]
+    },
+    {
+      "titel": "Yedekkirina daneyên te",
+      "absaetze": [
+        "Kopiyeke dosyayên te li cem me tune û em nikarin wan vegerînin. Eger amûra te winda bibe an bişkê, an eger tu sepanê rakî, dibe ku ew biçin.",
+        "Ji ber vê yekê di “Mîheng” de bi rêkûpêk kopiyeke yedek çêke û wê li cihekî din ji amûra xwe biparêze. Kontrol bike ka pel gihîştiye wir. Bê şîfre ew nayê vekirin, ji aliyê me ve jî.",
+        "Kilîta sepanê nahêle yên din sepanê vekin. Ew daneyên te şîfre nake. Ji ber vê yekê amûra xwe bi kodekê biparêze."
+      ]
+    },
+    {
+      "titel": "Tu dikarî bi sepanê çi bikî",
+      "absaetze": [
+        "Tu dikarî sepanê li tevahiya cîhanê û bê sînorê demê, ji bo jiyana kesane û ji bo kar, li ser hemû amûrên ku dikana te destûrê dide bi kar bînî. Ev maf ne taybet e, ango em wî didin yên din jî.",
+        "Tu nikarî sepanê bifiroşî, kirê bidî an guhertoyeke guherandî bidî. Tiştê ku qanûn destûrê dide destûrdayî dimîne. Beşên yên din ên ku tê de ne di bin lîsansên xwe de ne.",
+        "Em tu mafî li ser rapor û wêneyên te nastînin. Tu dikarî wan hê bi kar bînî heke tu êdî sepanê bi kar neynî jî."
+      ]
+    },
+    {
+      "titel": "Biha, kirîn û vekişîn",
+      "absaetze": [
+        "Tu dikarî dosyayeke tam belaş biceribînî, ji çêkirinê heta PDFa îmzekirî. Peywirên wê û rastkirinên wek guhertoyeke nû tê de ne. Tu dikarî reşnivîsê bavêjî û ji nû ve dest pê bikî. Dosyaya belaş tenê gava ku tu rapora yekem temam dikî û ew tê tomarkirin tê hejmartin. Eger tu piştî wê dosyayê jê bibî, ew bikaranî dimîne.",
+        "Ji bo her dosyaya din guhertoya tam pêwîst e. Ev ji bo vegerandin an kontrola paşê jî derbas dibe, ji ber ku ew dosyayeke nû ye bi rapora xwe. Tu wê di sepanê de carekê dikirî. Ew ne abonetî ye. Dikan berî kirînê biha nîşanî te dide. Dayîn û fatûreyê Apple an Google bi rê ve dibe.",
+        "Tu her tim dikarî tiştê ku jixwe heye bê kirînê bibînî, biguherînî, parve bikî, yedek bikî, vegerînî û jê bibî. Gava ku dosyaya belaş hatibe bikaranîn, ji bo temamkirina reşnivîseke din jî, ji bo nimûne yeke ji kopiya yedek, guhertoya tam pêwîst e. Raporeke temamkirî tu her tim dikarî rast bikî.",
+        "Li ser amûreke nû kirîn bi heman hesabê dikanê derbasdar e. Ew di navbera Apple û Google de nayê veguhastin. Eger pereyê te vegere, dibe ku guhertoya tam dîsa were kilîtkirin. Dosyayên te yên heyî dikarin hê bên bikaranîn.",
+        "Eger tu wek xerîdar di YEyê de bikirî, tu bi giştî dikarî di nav 14 rojan de bêyî ku tu sedemekê bibêjî ji kirînê vekişî. Ev maf dikare zûtir biqede eger tu bi eşkereyî daxistina yekser qebûl bikî û piştrast bikî ku tu bi vê mafê xwe winda dikî. Dikan nîşanî te dide ka ev ji bo kirîna te derbas dibe.",
+        "Tu ji kirînê li cihê ku te lê kiriye vedikişî: li cem Apple di dîroka kirînên hesabê xwe de, li cem Google bi alîkariya Google Play. Vegerandina pereyan jî tu li wir dixwazî. Eger tu bi pêş nekevî, ji me re binivîse."
+      ]
+    },
+    {
+      "titel": "Eger tiştek nexebite",
+      "absaetze": [
+        "Ji me re bibêje ka çi qewimî, li ser kîjan amûrê û di kîjan guhertoyê de. Em ê lê binêrin.",
+        "Eger kêmasiyeke guhertoya tam a ku te kiriye hebe, mafên te yên qanûnî yên wek xerîdar hene: pêşî em kêmasiyê belaş û di demeke maqûl de rast dikin. Eger ew bi ser nekeve, qanûn destûrê dide te ku tu biha kêm bikî an peymanê biqedînî û pereyê xwe paşve bistînî. Dibe ku mafê te yê tazmînatê jî hebe, ku ji bo wê beşa “Em ji çi berpirsiyar in” derbas dibe.",
+        "Wek qaîde ev maf zûtirî du salan piştî ku te guhertoya tam wergirt naqedin. Heke kêmasî di sala pêşîn de xuya bibe, bi gelemperî tê texmînkirin ku ew ji destpêkê ve hebû.",
+        "Heke te valahiyeke ewlehiyê dîtibe, ji kerema xwe wê tavilê li {email} ji me re ragihîne."
+      ]
+    },
+    {
+      "titel": "Nûvekirin û guhertinên sepanê",
+      "absaetze": [
+        "Tu nûvekirinan, nûvekirinên ewlehiyê jî di nav de, bi rêya dikanê werdigirî. Wan zû saz bike. Di bin mercên ku qanûn diyar dike de em ji kêmasiyên ku tenê ji ber nebûna nûvekirineke berdest çêdibin ne berpirsiyar in.",
+        "Guhertoyên nû dikarin taybetmendiyan biguherînin, mînak ji bo ewlehiyê, pergalên xebitandinê yên nû, qanûnên nû an bikaranîna hêsantir. Ev ji bo te bê pere ye. Heke guhertinek sepanê ji bo te bi awayekî berbiçav xerabtir bike, mafên te yên qanûnî hene."
+      ]
+    },
+    {
+      "titel": "Heke tu an em dev jê berdin",
+      "absaetze": [
+        "Tu dikarî sepanê her gav rakî. Berî wê raporên ku tu hîn hewce dikî parve bike an kopiyeke yedek çêke. Tu bi vê guhertoya tam a ku te kiriye winda nakî.",
+        "Heke em rojekê dev ji pêşkêşkirina sepanê berdin, em li ser amûra te tiştekî jê nabin. Tu dikarî sepanê bi kar bînî heta ku ew li wir bixebite. Pergalên xebitandinê yên nû dikarin dawî li vê bînin, ji ber vê raporên girîng di wextê xwe de wek PDF parve bike. Mafên te yên qanûnî dimînin."
+      ]
+    },
+    {
+      "titel": "Em ji çi berpirsiyar in",
+      "absaetze": [
+        "Em bêsînor berpirsiyar in ji bo zirara ku em bi qest an bi xemsariya giran çêdikin, û ji bo zirara li jiyan, beden an tenduristiyê. Heman tişt li gorî Qanûna Berpirsiyariya Hilberê ya Almanyayê derbas dibe, heke em kêmasiyekê bi hîle veşêrin û bi qasî ku em garantiyekê bidin.",
+        "Di xemsariya sivik de em wekî din tenê berpirsiyar in heke em erkeke bingehîn a peymanê binpê bikin. Ev erkek e ku bêyî wê tu nikarî sepanê wek ku hatiye lihevkirin bi kar bînî û ji ber vê tu dikarî pişta xwe bidî wê. Wê demê em wê zirarê didin ku ji bo peymaneke wiha tîpîk û pêşbînîkirî ye. Ji bilî vê em ji xemsariya sivik ne berpirsiyar in.",
+        "Heke dane di rewşeke paragrafa berê de winda bibin, zirara tîpîk bi gelemperî keda vegerandina wan ji kopiyeke yedek a rojane ye.",
+        "Ev hemû her wiha derbas dibe dema kesek li ser navê me tevbigere, û ji bo berpirsiyariya wî kesî bi xwe jî. Ew naguherîne ka kî divê çi îspat bike.",
+        "Ev sînor bandorê li mafê te yê sererastkirina kêmasiyan, kêmkirina bihayê, bidawîkirina peymanê an vekişînê nakin."
+      ]
+    },
+    {
+      "titel": "Heke tu sepanê ji Apple dadixî",
+      "absaetze": [
+        "Ev peyman di navbera te û me de ye, ne bi Apple re. Em ji sepanê, naveroka wê, lênêrîn û piştgiriyê berpirsiyar in. Apple ne mecbûr e yek ji van bide.",
+        "Tu dikarî sepanê li ser amûrên Apple yên ku yên te ne an di bin kontrola te de ne bi kar bînî, wek ku qaîdeyên bikaranînê yên Apple destûrê didin, bi parvekirina malbatê jî. Ev maf nayê veguhestin.",
+        "Heke sepan garantiyekê bi cih neyne, tu dikarî serî li Apple bidî. Wê demê Apple bihayê kirînê yê hatî dayîn vedigerîne. Di vê barê de tu erkên din ên Apple tune ne, bi qasî ku qanûn destûrê dide.",
+        "Daxwazên xwe yên li ser sepanê ji me re bişîne, mînak li ser berpirsiyariya hilberê, parastina xerîdaran, parastina daneyan an binpêkirina mafên kesên din.",
+        "Tu piştrast dikî ku tu ne li welatekî yî ku di bin ambargoya DYA de ye an DYA ew wek piştgirê terorê bi nav kiriye, û ku tu ne di tu lîsteya DYA ya kesên qedexekirî de yî.",
+        "Dema tu sepanê bi kar tînî, peymanên xwe yên bi kesên din re jî bi cih bîne, mînak yên bi pêşkêşkarê tora xwe ya telefonê re. Apple û şîrketên wê yên girêdayî dikarin van mercan bi xwe li hemberî te bi cih bînin."
+      ]
+    },
+    {
+      "titel": "Heke tu sepanê ji Google Play dadixî",
+      "absaetze": [
+        "Ji bo daxistin û kirînê mercên xizmetê yên Google Play jî derbas dibin. Di YE de Google firoşkar e. Em ji sepanê, naveroka wê û piştgiriya ji bo wê berpirsiyar in.",
+        "Li cihê ku qaîdeyên Google Play yên li ser mafê te yê bikaranînê li pêşiya van mercan in, ew qaîde derbas dibin."
+      ]
+    },
+    {
+      "titel": "Qanûn û nakokî",
+      "absaetze": [
+        "Qanûna Almanyayê derbas dibe. Heke tu li welatekî din dijî, tu her wiha wê parastinê diparêzî ku qaîdeyên mecbûrî yên xerîdaran li wir didin te.",
+        "Heke pirsgirêkek hebe, ji kerema xwe pêşî ji me re binivîse. Em beşdarî prosedurên li ber desteyeke hakemiyê ya xerîdaran nabin û ne mecbûr in jî. Tu dîsa jî dikarî serî li dadgehê bidî."
+      ]
+    },
+    {
+      "titel": "Guhertinên van mercan",
+      "absaetze": [
+        "Ji bo te ew guherto derbas dibe ya ku te qebûl kiriye. Yeke nû tenê wê demê derbas dibe dema tu wê qebûl bikî.",
+        "Heke hevokek li vir nederbasdar be, li şûna wê qanûn derbas dibe. Yên mayî derbasdar dimînin.",
+        "Rojanekirina dawî: Kanûna Pêşîn 2026. Eger guhertoyên zimanan ji hev cuda bin, guhertoya almanî derbas dibe, heta ku qanûna mecbûrî tiştekî din nebêje."
+      ]
+    }
+  ]
+}

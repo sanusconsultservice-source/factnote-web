@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Të dhëna sipas § 5 DDG (Ligji gjerman për shërbimet digjitale)",
+      "absaetze": [
+        "{firma}\nPronari: {inhaber}\n{strasse}\n{ort}\nGjermani"
+      ]
+    },
+    {
+      "titel": "Kontakti",
+      "absaetze": [
+        "Telefoni: {telefon}\nEmaili: {email}"
+      ]
+    },
+    {
+      "titel": "Tatimi mbi vlerën e shtuar",
+      "absaetze": [
+        "Numri i identifikimit të TVSH-së sipas § 27 a të Ligjit gjerman për tatimin mbi qarkullimin: {ustId}"
+      ]
+    },
+    {
+      "titel": "Përgjegjës për përmbajtjen sipas § 18 par. 2 MStV (Traktati ndërshtetëror gjerman i medias)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Zgjidhja e mosmarrëveshjeve me konsumatorët",
+      "absaetze": [
+        "Nuk jemi të detyruar dhe as të gatshëm të marrim pjesë në procedura për zgjidhjen e mosmarrëveshjeve para një organi pajtimi për konsumatorët."
+      ]
+    },
+    {
+      "titel": "Çfarë nuk bën aplikacioni",
+      "absaetze": [
+        "{app} regjistron atë që shënoni dhe fotografoni. Aplikacioni nuk i kontrollon të dhënat tuaja dhe nuk vlerëson as dëmin, as shkakun, as përgjegjësinë. Nuk zëvendëson këshillën ligjore ose një raport ekspertize. Nuk mund të premtojmë se një raport do të pranohet si provë.",
+        "Për çfarë përgjigjemi, shkruhet në kushtet e përdorimit."
+      ]
+    },
+    {
+      "titel": "E drejta e autorit",
+      "absaetze": [
+        "Tekstet, imazhet dhe kodi i programit të aplikacionit mbrohen nga e drejta e autorit. Kush do t’i përdorë më shumë se sa e lejon ligji, ka nevojë për pëlqimin tonë. Për përbërësit e përfshirë të të tjerëve vlejnë licencat e tyre.",
+        "Mbi raportet dhe fotot tuaja nuk fitojmë asnjë të drejtë. Kur i përcillni, respektoni të drejtat e të tjerëve, për shembull te fotot dhe të dhënat personale."
+      ]
+    },
+    {
+      "titel": "Gjendja",
+      "absaetze": [
+        "Dhjetor 2026. Nëse versionet gjuhësore ndryshojnë, vlen versioni në gjermanisht, përveç kur ligji i detyrueshëm parashikon ndryshe."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Shkurtimisht",
+      "absaetze": [
+        "{app} i ruan rastet, fotot dhe raportet tuaja në pajisjen tuaj. Nuk ka llogari dhe as server tonin. Shënimet tuaja nuk mund t’i shohim.",
+        "Aplikacioni përcjell vetëm atë që e ndani ose e ruani vetë si kopje. Aplikacioni nuk përmban reklama dhe as analitikë."
+      ]
+    },
+    {
+      "titel": "Kontrolluesi",
+      "absaetze": [
+        "{firma}\nPronari: {inhaber}\n{strasse}\n{ort}\nGjermani\nTelefoni: {telefon}\nEmaili: {email}",
+        "Jemi përgjegjës për përpunimin që kryejmë vetë, për shembull kur na dërgoni një email. Shënimet në aplikacion janë vetëm në duart tuaja."
+      ]
+    },
+    {
+      "titel": "Cilat të dhëna ndodhen në aplikacion",
+      "absaetze": [
+        "Aplikacioni ruan atë që shënoni, fotografoni ose zgjidhni. Përveç kësaj cakton numra rastesh dhe regjistron kur diçka u krijua, u ndryshua ose u nënshkrua.",
+        "Rastet: vendi ose automjeti, data, pikat e kontrollit, leximet e matësve, çelësat, konstatimet, shenjat, si dhe detyrat me person kontakti, afat dhe kujtesë. Faqja “Datat” tregon vetëm atë që është tashmë në rastet tuaja.",
+        "Të përfshirët: emri, roli, deklaratat dhe nënshkrimi me orën.",
+        "Fotot me përshkrim dhe orën e shkrepjes dhe raportet e gatshme. Përveç kësaj modelet tuaja dhe cilësimet, si gjuha, pamja dhe formati i letrës. Ka edhe një shënim nëse rasti juaj falas është përdorur dhe nëse versioni i plotë është blerë. Një shënim të nisur aplikacioni e mban mend derisa ta ruani ose ta hidhni poshtë."
+      ]
+    },
+    {
+      "titel": "Ruajtja në pajisje",
+      "absaetze": [
+        "Gjithçka ndodhet në hapësirën e mbrojtur të aplikacionit. Aplikacioni nuk dërgon asgjë prej saj as te ne, as te të tretë dhe funksionon pa internet. Qasja në këtë hapësirë është e nevojshme që aplikacioni të bëjë atë që i kërkoni (§ 25 par. 2 nr. 2 TDDDG, ligj gjerman).",
+        "Në iPhone, kopja rezervë iCloud e pajisjes mund të përmbajë të dhënat e aplikacionit. Nëse është e ndezur, e caktoni në cilësimet e pajisjes, dhe për të vlejnë kushtet e Apple. Në Android aplikacioni përjashtohet nga kopja rezervë në llogarinë tuaj Google.",
+        "Te “Cilësimet” mund t’i ruani rastet tuaja me foto dhe raporte, si dhe modelet tuaja, në një skedar dhe t’i riktheni prej tij. Cilësimet tuaja dhe rastet e dëmtuara nuk përfshihen. Këtë skedar ne nuk e marrim. Shkon te aplikacioni ose vendi që zgjidhni. Përmban edhe fotot origjinale, përfshirë vendndodhjen nëse është ruajtur në to.",
+        "Skedari është i koduar me fjalëkalimin tuaj. Aplikacioni nuk e ruan fjalëkalimin dhe ne nuk e dimë. Nëse e harroni, skedari nuk mund të hapet më, as nga ne. Pa një kopje rezervë të përdorshme, humbja e pajisjes mund të nënkuptojë edhe humbjen e rasteve tuaja.",
+        "Te cilësimet mund ta kyçni aplikacionin me Face ID, Touch ID, gjurmën e gishtit ose kodin e pajisjes. Kontrollin e kryen sistemi operativ. Aplikacioni merr vesh vetëm nëse pati sukses. Kyçja i pengon të tjerët ta hapin aplikacionin. Nuk i kodon të dhënat tuaja. Nëse pajisja nuk ka më kod, aplikacioni mbetet i kyçur derisa të vendosni një tjetër. Rastet tuaja ruhen."
+      ]
+    },
+    {
+      "titel": "Nënshkrimet",
+      "absaetze": [
+        "Nënshkrimet ruhen si vija të vizatuara që të shfaqen në raport. Gjatë nënshkrimit aplikacioni nuk regjistron shtypjen ose shpejtësinë. Nuk i krahason nënshkrimet dhe nuk njeh askënd prej tyre. Secili i përket saktësisht një versioni të raportit."
+      ]
+    },
+    {
+      "titel": "Kamera dhe fotot",
+      "absaetze": [
+        "Një foto hyn në aplikacion vetëm nëse e bëni ose e zgjidhni vetë. Aplikacioni nuk kërkon nëpër fotot tuaja.",
+        "Aplikacioni e ruan origjinalin. Ai mund të përmbajë vendndodhjen dhe të dhëna të kamerës nëse pajisja juaj i shkruan në skedar. Për shfaqje, raporte dhe ndarje aplikacioni përdor kopje të rikrijuara pa këto të dhëna. Nga origjinali lexon vetëm orën e shkrepjes.",
+        "Nëse fshini një foto, aplikacioni fshin edhe origjinalin dhe kopjet. Skedarët zhduken pak më vonë, që ta zhbëni dot fshirjen menjëherë. Nëse fotoja i përket një raporti të përfunduar, ajo ruhet për të derisa ta fshini rastin. Nëse nga rasti keni krijuar një kthim ose kontroll të mëvonshëm, ai i mban të dhënat dhe fotot e marra. Imazhet në bibliotekën tuaj të fotove nuk preken."
+      ]
+    },
+    {
+      "titel": "Të dhëna për persona të tjerë",
+      "absaetze": [
+        "Në një rast mund të ketë të dhëna për persona të tjerë, si emra, deklarata, nënshkrime dhe foto të banesës ose automjetit të tyre. Shënoni vetëm atë që i duhet rastit. Për këto të dhëna vendosni ju, jo ne.",
+        "Nëse e përdorni aplikacionin për punë, për këto të dhëna sipas GDPR përgjigjeni ju ose firma juaj. Kjo përfshin edhe t’i informoni të përfshirët dhe t’i respektoni të drejtat e tyre.",
+        "Mos fotografoni njerëz pa pëlqimin e tyre dhe as asgjë konfidenciale që nuk i përket rastit."
+      ]
+    },
+    {
+      "titel": "Kur ndani diçka",
+      "absaetze": [
+        "Kur ndani, aplikacioni ia jep raportin, ekstraktin ose fotot aplikacionit që zgjidhni, për shembull një programi emaili. Që nga ai çast vlejnë kushtet e atij ofruesi dhe të marrësit.",
+        "Raporti i plotë përmban emra, deklarata dhe nënshkrime. Ekstrakti për riparim dhe përzgjedhja e fotove përmbajnë vetëm atë që lejoni për to. Raporti i detyrave përmban emra nga fushat e kontaktit dhe adresën vetëm nëse i ndizni. Ajo që keni shkruar në përshkrime dhe vërejtje përfshihet.",
+        "Për ndarje aplikacioni vendos një kopje në memorien e përkohshme. Ajo zëvendësohet herën tjetër që ndani. Nëse është më e vjetër se një ditë, aplikacioni e fshin në nisjen tjetër. E heq edhe “Fshi të gjitha të dhënat”."
+      ]
+    },
+    {
+      "titel": "Lejet dhe njoftimet",
+      "absaetze": [
+        "Aplikacioni e përdor kamerën dhe fotot vetëm kur shtoni një foto. Nuk ka qasje në vendndodhje, mikrofon ose kontakte.",
+        "Aplikacioni kërkon leje për njoftime vetëm kur ndizni një kujtesë. Atë e planifikon vetë pajisja, pa server. Në njoftim shkruhet vetëm që një detyre i erdhi afati."
+      ]
+    },
+    {
+      "titel": "Pa reklama, pa gjurmim",
+      "absaetze": [
+        "Aplikacioni nuk përmban reklama, analitikë dhe as identifikues me të cilët mund të njiheni. Nuk krijojmë profile dhe nuk marrim vendime të automatizuara."
+      ]
+    },
+    {
+      "titel": "App Store dhe Google Play",
+      "absaetze": [
+        "Aplikacionin e merrni nga App Store i Apple ose nga Google Play. Gjatë shkarkimit, pagesës dhe përditësimit operatori i dyqanit përpunon të dhëna si llogaria juaj e klientit, të dhënat e pagesës dhe koha. Për këtë përgjigjet ai. Vlejnë politikat e privatësisë të Apple (apple.com/legal/privacy) dhe Google (policies.google.com/privacy).",
+        "Versionin e plotë e blini në aplikacion përmes Apple ose Google. Në nisje, gjatë blerjes dhe kur riktheni një blerje, aplikacioni e pyet dyqanin nëse versioni i plotë është blerë. Ndërsa punon, ai merr edhe mesazhe nga dyqani për këtë, për shembull kur një pagesë kalon ose kthehet. Në pajisje mban mend vetëm po ose jo, dhe nëse rasti falas është përdorur. Emrin dhe të dhënat tuaja të pagesës ne nuk i marrim, dhe shënimet tuaja nuk shkojnë te dyqani. Pa internet vlen përgjigjja e fundit. Kjo pyetje është e nevojshme që të përdorni atë që keni blerë (§ 25 par. 2 nr. 2 TDDDG, neni 6 par. 1 shkronja b GDPR).",
+        "Nga Apple dhe Google marrim statistika se sa herë aplikacioni u shkarkua, u ble ose u rimbursua, për shembull sipas shteteve dhe periudhave. Emrin tuaj nuk na e japin. Nëse shkruani një vlerësim, e shohim me emrin me të cilin e publikoni dhe mund të përgjigjemi. Baza ligjore është interesi ynë i ligjshëm për të mbajtur llogaritë dhe për ta përmirësuar aplikacionin (neni 6 par. 1 shkronja f GDPR), dhe kur ligji na detyron të ruajmë dokumentacion, neni 6 par. 1 shkronja c GDPR.",
+        "Pas njëfarë kohe aplikacioni mund t’ju kërkojë një vlerësim. Dritarja për këtë vjen nga Apple ose Google. Aplikacioni nuk merr vesh nëse keni lënë vlerësim. Në pajisje mban mend vetëm kur ka pyetur.",
+        "Nëse i keni lejuar pajisjes të ndajë të dhëna diagnostike me zhvilluesit e aplikacioneve, Apple dhe Google na japin raporte ndërprerjesh. Ato përmbajnë të dhëna teknike si modeli i pajisjes dhe versioni i sistemit operativ, por jo raste. Baza ligjore është interesi ynë i ligjshëm që aplikacioni të funksionojë si duhet (neni 6 par. 1 shkronja f GDPR). Këtë mund ta fikni në çdo kohë në cilësimet e pajisjes."
+      ]
+    },
+    {
+      "titel": "Kur na shkruani ose na telefononi",
+      "absaetze": [
+        "Nëse na shkruani ose na telefononi, përpunojmë të dhënat tuaja të kontaktit dhe kërkesën tuaj për t’u përgjigjur. Baza ligjore është neni 6 par. 1 shkronja b GDPR nëse bëhet fjalë për një kontratë me ju, përndryshe neni 6 par. 1 shkronja f GDPR. Interesi ynë i ligjshëm është t’u përgjigjemi kërkesave dhe ta përmirësojmë aplikacionin. Nuk jeni të detyruar të na thoni asgjë, por pa të dhëna kontakti nuk mund të përgjigjemi.",
+        "Komentet te cilësimet hapin aplikacionin tuaj të emailit me adresën tonë. Janë plotësuar vetëm versioni i aplikacionit, sistemi i pajisjes suaj dhe gjuha. Këtë e shihni para dërgimit dhe mund ta fshini. Rastet dhe fotot nuk përfshihen.",
+        "Kutia jonë postare është te Google (Gmail). Të dhënat mund të kalojnë në SHBA. Google është i certifikuar sipas Kuadrit BE-SHBA për privatësinë e të dhënave (EU-US Data Privacy Framework). Komisioni Evropian ka miratuar për këtë një vendim përshtatshmërie (neni 45 GDPR). Më shumë për këtë gjeni te politika e privatësisë e Google (policies.google.com/privacy).",
+        "Mesazhet i fshijmë sapo të mos na duhen më dhe nëse nuk ka afat ligjor ruajtjeje. Ju lutemi mos na dërgoni raporte ose foto nga rastet tuaja."
+      ]
+    },
+    {
+      "titel": "Sa kohë mbeten të dhënat",
+      "absaetze": [
+        "Shënimet tuaja mbeten në pajisje derisa t’i fshini ato ose raste të tëra. “Fshi të gjitha të dhënat” te cilësimet heq gjithçka njëherësh. Mbetet vetëm shënimi që rasti juaj falas është përdorur. Raportet e përfunduara mbeten derisa ta fshini rastin. Nëse e hiqni aplikacionin, pajisja fshin edhe të dhënat e tij. Në iPhone mbetet vetëm një shënim që rasti juaj falas është përdorur. Ai ndodhet te Keychain i pajisjes suaj dhe mund të mbetet edhe pas fshirjes së aplikacionit. Nuk përmban të dhëna për ju ose rastet tuaja, dhe aplikacioni nuk e dërgon askund. Në Android i njëjti shënim ndodhet te shërbimet e Google Play në pajisjen tuaj. Mbetet pas fshirjes së aplikacionit vetëm nëse keni ndezur atje kopjen rezervë të Google. Aplikacioni nuk e ruan në re.",
+        "Skedarët që keni ndarë ose ruajtur si kopje dhe kopjet rezervë të pajisjes nuk preken."
+      ]
+    },
+    {
+      "titel": "Të drejtat tuaja",
+      "absaetze": [
+        "Keni të drejtën e qasjes (neni 15 GDPR), korrigjimit (neni 16), fshirjes (neni 17), kufizimit të përpunimit (neni 18) dhe bartshmërisë së të dhënave (neni 20).",
+        "Shënimet tuaja në aplikacion i shihni, ndryshoni dhe fshini vetë në pajisjen tuaj. Ne nuk i kemi. Nëse jeni në raportin e një personi tjetër, drejtohuni atij. Për gjithçka tjetër mjafton një mesazh i lirë te {email}."
+      ]
+    },
+    {
+      "titel": "E drejta e kundërshtimit",
+      "absaetze": [
+        "Nëse përpunojmë të dhëna në bazë të një interesi të ligjshëm (neni 6 par. 1 shkronja f GDPR), mund të kundërshtoni në çdo kohë për arsye që lidhen me situatën tuaj të veçantë (neni 21 GDPR). Mjafton një mesazh i lirë te {email}."
+      ]
+    },
+    {
+      "titel": "E drejta e ankesës",
+      "absaetze": [
+        "Mund të ankoheni te një autoritet për mbrojtjen e të dhënave, për shembull atje ku jetoni ose punoni. Për ne është kompetent Komisioneri i landit për mbrojtjen e të dhënave dhe lirinë e informacionit të Rajnland-Pfalcit, Gjermani."
+      ]
+    },
+    {
+      "titel": "Ndryshimet",
+      "absaetze": [
+        "Këtë politikë e përshtatim kur ndryshon aplikacioni ose ligji. Versionin në fuqi e gjeni këtu.",
+        "Gjendja: dhjetor 2026. Nëse versionet gjuhësore ndryshojnë, vlen versioni në gjermanisht, përveç kur ligji i detyrueshëm parashikon ndryshe."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Për çfarë bëhet fjalë",
+      "absaetze": [
+        "Këto kushte vlejnë mes jush dhe nesh për aplikacionin {app}, pavarësisht nëse e përdorni privatisht apo për punë.",
+        "{firma}\nPronari: {inhaber}\n{strasse}\n{ort}\nGjermani\nTelefoni: {telefon}\nEmaili: {email}",
+        "Si konsumator i ruani të gjitha të drejtat që ju jep ligji i detyrueshëm. Asgjë në këto kushte nuk i kufizon ato.",
+        "Nëse nuk jeni ende në moshë madhore, për një blerje ju duhet pëlqimi i prindërve ose kujdestarëve."
+      ]
+    },
+    {
+      "titel": "Çfarë bën aplikacioni",
+      "absaetze": [
+        "Me {app} regjistroni dorëzime dhe dëme me të dhëna, foto dhe nënshkrime dhe i përcillni si PDF. Mund të krahasoni gjendje të mëparshme, të krijoni detyra dhe të vendosni kujtesa.",
+        "Gjithçka ruhet në pajisjen tuaj. Nuk ka llogari dhe as server tonin. Për të punuar me aplikacionin nuk ju duhet interneti, por ju duhet për ta shkarkuar, për të blerë versionin e plotë dhe për të dërguar raportet."
+      ]
+    },
+    {
+      "titel": "Çfarë nuk bën aplikacioni",
+      "absaetze": [
+        "Aplikacioni nuk kontrollon nëse të dhënat janë të sakta. Nuk vlerëson as dëmin, as shkakun, fajin, kostot ose përgjegjësinë. Nuk zëvendëson këshillën ligjore ose një raport ekspertize.",
+        "Nëse një gjykatë, sigurues ose pala tjetër e pranon raportin, e vendosin ata. Këtë nuk mund ta premtojmë.",
+        "Nënshkrimi në ekran nuk është nënshkrim elektronik i kualifikuar. Aty ku ligji kërkon formë të shkruar, ai nuk mjafton. Aplikacioni nuk kontrollon as kush nënshkruan.",
+        "Orët vijnë nga pajisja juaj ose nga skedari i imazhit. Nëse janë gabim atje, janë gabim edhe në raport.",
+        "Kujtesat janë ndihmë. Pajisja juaj mund t’i vonojë ose t’i ndalë. Për afate të rëndësishme mos u mbështetni vetëm te ato.",
+        "Raporti ofrohet në disa gjuhë. Janë përkthyer vetëm tekstet e qëndrueshme të aplikacionit, jo ato që shënoni vetë."
+      ]
+    },
+    {
+      "titel": "Çfarë bëni ju",
+      "absaetze": [
+        "Ju caktoni çfarë përmban një rast. Kontrolloni të dhënat para se ta jepni raportin për nënshkrim, ta përfundoni ose ta përcillni.",
+        "Tregojuani raportin të gjithëve para se të nënshkruajnë. Secili nënshkruan personalisht dhe vullnetarisht.",
+        "Për të tjerët shënoni vetëm atë që i duhet rastit dhe respektoni të drejtat e tyre, për shembull kur bëni dhe përcillni foto. Nëse e përdorni aplikacionin për punë, duhet të përmbushni edhe detyrimet tuaja sipas ligjit për mbrojtjen e të dhënave.",
+        "Mos e përdorni aplikacionin për të mashtruar të tjerët, për shembull me të dhëna të rreme ose nënshkrimin e dikujt tjetër."
+      ]
+    },
+    {
+      "titel": "Ruajtja e të dhënave tuaja",
+      "absaetze": [
+        "Ne nuk kemi kopje të rasteve tuaja dhe nuk mund t’i rikthejmë. Nëse pajisja humbet, prishet ose nëse e hiqni aplikacionin, ato mund të zhduken.",
+        "Prandaj krijoni rregullisht një kopje rezervë te “Cilësimet” dhe ruajeni jashtë pajisjes. Kontrolloni nëse skedari ka mbërritur atje. Pa fjalëkalimin ai nuk hapet, as nga ne.",
+        "Kyçja e aplikacionit i pengon të tjerët ta hapin. Nuk i kodon të dhënat tuaja. Prandaj mbrojeni pajisjen me kod."
+      ]
+    },
+    {
+      "titel": "Çfarë ju lejohet të bëni me aplikacionin",
+      "absaetze": [
+        "Mund ta përdorni aplikacionin në mbarë botën dhe pa afat, privatisht dhe për punë, në të gjitha pajisjet ku e lejon dyqani juaj. Kjo e drejtë nuk është ekskluzive, pra ua japim edhe të tjerëve.",
+        "Nuk ju lejohet ta shisni ose ta jepni me qira aplikacionin, as të përcillni një version të ndryshuar. Ajo që jua lejon ligji mbetet e lejuar. Për përbërësit e përfshirë të të tjerëve vlejnë licencat e tyre.",
+        "Mbi raportet dhe fotot tuaja nuk fitojmë asnjë të drejtë. Mund t’i përdorni edhe kur nuk e përdorni më aplikacionin."
+      ]
+    },
+    {
+      "titel": "Çmimi, blerja dhe tërheqja",
+      "absaetze": [
+        "Një rast të plotë mund ta provoni falas, nga krijimi deri te PDF-ja e nënshkruar. Përfshihen edhe detyrat e tij dhe korrigjimet si version i ri. Draftin mund ta hidhni poshtë dhe të filloni nga e para. Rasti falas konsumohet vetëm kur e përfundoni raportin e parë dhe ai ruhet. Nëse më pas e fshini rastin, ai mbetet i konsumuar.",
+        "Për çdo rast tjetër ju duhet versioni i plotë. Kjo vlen edhe për një kthim ose kontroll të mëvonshëm, sepse ai është rast i ri me raport të vetin. E blini një herë në aplikacion. Nuk është abonim. Dyqani jua tregon çmimin para blerjes. Pagesa dhe fatura kryhen nga Apple ose Google.",
+        "Atë që ekziston tashmë mund ta shihni, përpunoni, ndani, ruani si kopje, riktheni dhe fshini gjithmonë pa blerë. Pasi të jetë konsumuar rasti falas, versioni i plotë ju duhet edhe për të përfunduar një draft tjetër, për shembull nga një kopje rezervë. Një raport të përfunduar mund ta korrigjoni gjithmonë.",
+        "Në një pajisje të re blerja vlen me të njëjtën llogari të dyqanit. Nuk mund të bartet mes Apple dhe Google. Nëse i merrni paratë mbrapsht, versioni i plotë mund të kyçet përsëri. Rastet ekzistuese mbeten të përdorshme.",
+        "Nëse blini si konsumator në BE, në parim mund të tërhiqeni nga një blerje brenda 14 ditësh pa dhënë arsye. Kjo e drejtë mund të mbarojë më herët nëse pranoni shprehimisht shkarkimin e menjëhershëm dhe konfirmoni që kështu e humbni të drejtën. Nëse kjo vlen për blerjen tuaj, jua tregon dyqani.",
+        "Nga një blerje tërhiqeni atje ku e keni bërë: te Apple në historikun e blerjeve të llogarisë suaj, te Google përmes ndihmës së Google Play. Atje kërkoni edhe kthimin e parave. Nëse nuk ia dilni, na shkruani."
+      ]
+    },
+    {
+      "titel": "Nëse diçka nuk funksionon",
+      "absaetze": [
+        "Na shkruani çfarë ndodhi, në cilën pajisje dhe në cilin version. Ne do ta shohim.",
+        "Nëse versioni i plotë i blerë ka një të metë, si konsumator keni të drejtat tuaja ligjore: së pari e ndreqim të metën falas dhe brenda një kohe të arsyeshme. Nëse kjo nuk ia del, sipas ligjit mund ta ulni çmimin ose ta zgjidhni kontratën dhe t’i merrni paratë mbrapsht. Mund të keni të drejtë edhe për dëmshpërblim, për të cilin vlen pjesa “Për çfarë përgjigjemi”.",
+        "Zakonisht këto të drejta nuk parashkruhen më herët se dy vjet pasi të keni marrë versionin e plotë. Nëse e meta shfaqet në vitin e parë, zakonisht supozohet se ka ekzistuar që në fillim.",
+        "Nëse keni gjetur një dobësi sigurie, ju lutemi na e raportoni menjëherë te {email}."
+      ]
+    },
+    {
+      "titel": "Përditësimet dhe ndryshimet e aplikacionit",
+      "absaetze": [
+        "Përditësimet, përfshirë ato të sigurisë, i merrni përmes dyqanit. Instalojini shpejt. Në kushtet e parashikuara me ligj nuk përgjigjemi për të meta që lindin vetëm sepse mungon një përditësim i disponueshëm.",
+        "Versionet e reja mund të ndryshojnë funksione, për shembull për sigurinë, sisteme të reja operative, ligje të reja ose përdorim më të lehtë. Kjo nuk ju kushton asgjë. Nëse një ndryshim jua përkeqëson ndjeshëm aplikacionin, keni të drejtat tuaja ligjore."
+      ]
+    },
+    {
+      "titel": "Nëse ju ose ne ndalojmë",
+      "absaetze": [
+        "Aplikacionin mund ta hiqni në çdo kohë. Para kësaj ndani raportet që ju duhen ende ose krijoni një kopje rezervë. Versionin e plotë të blerë nuk e humbni me këtë.",
+        "Nëse një ditë e ndërpresim ofrimin e aplikacionit, nuk fshijmë asgjë në pajisjen tuaj. Mund ta përdorni për aq kohë sa funksionon atje. Sistemet e reja operative mund t’i japin fund kësaj, prandaj ndajini raportet e rëndësishme me kohë si PDF. Të drejtat tuaja ligjore mbeten."
+      ]
+    },
+    {
+      "titel": "Për çfarë përgjigjemi",
+      "absaetze": [
+        "Përgjigjemi pa kufizim për dëmet që i shkaktojmë me dashje ose me pakujdesi të rëndë, si dhe për dëmtimin e jetës, trupit ose shëndetit. E njëjta gjë vlen sipas Ligjit gjerman për përgjegjësinë për produktet, nëse fshehim me mashtrim një të metë dhe në masën që japim një garanci.",
+        "Te pakujdesia e lehtë përndryshe përgjigjemi vetëm nëse shkelim një detyrim thelbësor të kontratës. Ky është një detyrim pa të cilin nuk do ta përdornit dot aplikacionin siç është rënë dakord dhe tek i cili prandaj mund të mbështeteni. Atëherë kompensojmë dëmin që është tipik dhe i parashikueshëm për një kontratë të tillë. Përtej kësaj nuk përgjigjemi për pakujdesi të lehtë.",
+        "Nëse në një rast sipas paragrafit të mësipërm humbasin të dhëna, dëmi tipik zakonisht është mundi për t’i rikthyer ato nga një kopje rezervë aktuale.",
+        "E gjithë kjo vlen edhe kur dikush vepron në emrin tonë, si dhe për përgjegjësinë personale të atij personi. Kjo nuk ndryshon kush çfarë duhet të provojë.",
+        "Këto kufizime nuk prekin të drejtën tuaj për ndreqjen e të metave, për uljen e çmimit, për zgjidhjen e kontratës ose për tërheqje."
+      ]
+    },
+    {
+      "titel": "Nëse e shkarkoni aplikacionin nga Apple",
+      "absaetze": [
+        "Kjo kontratë është mes jush dhe nesh, jo me Apple. Për aplikacionin, përmbajtjen, mirëmbajtjen dhe ndihmën përgjigjemi ne. Apple nuk ka pse të ofrojë asgjë prej tyre.",
+        "Aplikacionin mund ta përdorni në pajisje Apple që ju përkasin ose që i kontrolloni, siç lejojnë rregullat e përdorimit të Apple, edhe përmes ndarjes familjare. E drejta nuk mund t’i kalohet dikujt tjetër.",
+        "Nëse aplikacioni nuk përmbush një garanci, mund t’i drejtoheni Apple. Apple atëherë e kthen çmimin e paguar, nëse ka. Apple nuk ka detyrime të tjera për këtë, për aq sa lejon ligji.",
+        "Kërkesat për aplikacionin na i drejtoni ne, për shembull për përgjegjësinë për produktet, mbrojtjen e konsumatorit, mbrojtjen e të dhënave ose shkeljen e të drejtave të të tjerëve.",
+        "Konfirmoni se nuk ndodheni në një shtet nën embargon e SHBA-së ose që SHBA-ja e ka cilësuar si mbështetës të terrorizmit, dhe se nuk jeni në asnjë listë amerikane të marrësve të ndaluar.",
+        "Gjatë përdorimit të aplikacionit respektoni edhe kontratat tuaja me të tjerët, për shembull me operatorin celular. Apple dhe filialet e saj mund t’i zbatojnë vetë këto kushte ndaj jush."
+      ]
+    },
+    {
+      "titel": "Nëse e shkarkoni aplikacionin nga Google Play",
+      "absaetze": [
+        "Për shkarkimin dhe blerjen vlejnë edhe kushtet e përdorimit të Google Play. Në BE shitësi është Google. Për aplikacionin, përmbajtjen dhe ndihmën përgjigjemi ne.",
+        "Kur rregullat e Google Play për të drejtën tuaj të përdorimit kanë përparësi ndaj këtyre kushteve, vlejnë ato."
+      ]
+    },
+    {
+      "titel": "E drejta dhe mosmarrëveshjet",
+      "absaetze": [
+        "Zbatohet e drejta gjermane. Nëse jetoni në një shtet tjetër, e ruani edhe mbrojtjen që ju japin dispozitat e tij të detyrueshme për konsumatorët.",
+        "Nëse ka një problem, na shkruani së pari neve. Nuk marrim pjesë në procedura para një organi pajtimi për konsumatorët dhe nuk jemi të detyruar. Gjykatës mund t’i drejtoheni gjithsesi."
+      ]
+    },
+    {
+      "titel": "Ndryshimet e këtyre kushteve",
+      "absaetze": [
+        "Për ju vlen versioni me të cilin keni rënë dakord. Një i ri vlen vetëm nëse e pranoni.",
+        "Nëse një dispozitë këtu është e pavlefshme, në vend të saj vlen ligji. Pjesa tjetër mbetet në fuqi.",
+        "Gjendja: dhjetor 2026. Nëse versionet gjuhësore ndryshojnë, vlen versioni në gjermanisht, përveç kur ligji i detyrueshëm parashikon ndryshe."
+      ]
+    }
+  ]
+}

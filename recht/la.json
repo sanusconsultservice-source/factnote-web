@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Indicia secundum § 5 DDG (lex Germanica de ministeriis digitalibus)",
+      "absaetze": [
+        "{firma}\nDominus: {inhaber}\n{strasse}\n{ort}\nGermania"
+      ]
+    },
+    {
+      "titel": "Contactus",
+      "absaetze": [
+        "Telephonum: {telefon}\nCursus electronicus: {email}"
+      ]
+    },
+    {
+      "titel": "Tributum venditionum",
+      "absaetze": [
+        "Numerus identitatis tributi venditionum secundum § 27 a legis Germanicae de tributo venditionum: {ustId}"
+      ]
+    },
+    {
+      "titel": "Responsabilis de contento secundum § 18 al. 2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Controversiae cum emptoribus componendae",
+      "absaetze": [
+        "Nec obligati nec parati sumus ut compositioni controversiarum coram arbitrio emptorum intersimus."
+      ]
+    },
+    {
+      "titel": "Quid applicatio non praestet",
+      "absaetze": [
+        "{app} notat quod inscribis et photographas. Applicatio indicia tua non inspicit nec damnum nec causam nec responsabilitatem aestimat. Consilium iuris aut iudicium periti non supplet. Promittere non possumus relationem ut probationem acceptum iri.",
+        "De quibus responsabiles simus in condicionibus usus scriptum est."
+      ]
+    },
+    {
+      "titel": "Ius auctoris",
+      "absaetze": [
+        "Textus, imagines et codex programmatis applicationis iure auctoris proteguntur. Qui eis ultra quod lex permittit uti vult, consensu nostro eget. Ad partes inclusas aliorum propriae eorum licentiae valent.",
+        "In relationibus et photographematis tuis nulla iura acquirimus. Cum ea tradis, iura aliorum observa, exempli gratia in photographematis et indiciis de hominibus."
+      ]
+    },
+    {
+      "titel": "Ultimo renovatum",
+      "absaetze": [
+        "Decembri 2026. Si versiones linguarum inter se differunt, versio Germanica valet, nisi ius cogens aliud dicit."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Breviter dictum",
+      "absaetze": [
+        "{app} casus, photographemata et relationes tuas in instrumento tuo servat. Nulla ratio et nullum servitorium nostrum est. Inscripta tua videre non possumus.",
+        "Applicatio tantum tradit quod ipse communicas aut servas. Nullam praeconiam et nullam usus observationem continet."
+      ]
+    },
+    {
+      "titel": "Responsabilis de datis",
+      "absaetze": [
+        "{firma}\nDominus: {inhaber}\n{strasse}\n{ort}\nGermania\nTelephonum: {telefon}\nCursus electronicus: {email}",
+        "Responsabiles sumus de tractatione quam ipsi facimus, exempli gratia cum epistulam electronicam nobis mittis. Inscripta in applicatione in tua sola potestate sunt."
+      ]
+    },
+    {
+      "titel": "Quae data in applicatione sint",
+      "absaetze": [
+        "Applicatio servat quod inscribis, photographas aut eligis. Praeterea numeros casuum dat et notat quando aliquid creatum, mutatum aut subscriptum sit.",
+        "Casus: locus aut vehiculum, dies, res inspiciendae, numeri mensorum, claves, observationes, notae, et pensa cum persona adeunda, termino et admonitione. Pagina “Dies” tantum ostendit quae iam in casibus tuis sunt.",
+        "Homines quorum interest: nomen, munus, declarationes et subscriptio cum tempore suo.",
+        "Photographemata cum descriptione et tempore quo facta sunt, et relationes perfectae. Etiam formae tuae et optiones, velut lingua, aspectus et magnitudo chartae. Praeterea nota est num casus gratuitus tuus consumptus et num editio plena empta sit. Inscriptum inceptum applicatio meminit donec id servas aut abicis."
+      ]
+    },
+    {
+      "titel": "Data in instrumento tuo servata",
+      "absaetze": [
+        "Omnia in memoria protecta applicationis sunt. Applicatio nihil horum ad nos aut ad tertios mittit et sine interreti operatur. Aditus ad memoriam necessarius est ut applicatio faciat quod ab ea vis (§ 25 al. 2 n. 2 TDDDG, ius Germanicum).",
+        "In iPhone exemplar subsidiarium iCloud instrumenti tui data applicationis continere potest. Num fiat in optionibus instrumenti decernis, et condiciones Apple valent. In Android applicatio ab exemplari subsidiario in ratione tua Google exclusa est.",
+        "Sub “Optiones” casus tuos cum photographematis et relationibus et formas tuas in documentum servare et ex eo restituere potes. Optiones tuae et casus laesi non insunt. Hoc documentum nos non accipimus. Ad applicationem aut locum it quem eligis. Etiam photographemata prima continet, itaque etiam locum si in eis servatus est.",
+        "Documentum tessera tua cryptatum est. Applicatio tesseram non servat, et nos eam non novimus. Si eam obliviscoris, nemo iam documentum aperire potest, ne nos quidem. Sine exemplari subsidiario utili casus tui cum instrumento amitti possunt.",
+        "Applicationem in optionibus per Face ID, Touch ID, vestigium digiti aut codicem instrumenti claudere potes. Inspectionem systema operandi facit. Applicatio tantum cognoscit num successerit. Sera impedit ne alii applicationem aperiant. Data tua non cryptat. Si instrumentum tuum codicem iam non habet, applicatio clausa manet donec iterum codicem constituas. Casus tui manent."
+      ]
+    },
+    {
+      "titel": "Subscriptiones",
+      "absaetze": [
+        "Subscriptiones ut lineae ductae servantur, ut in relatione appareant. Pressionem aut celeritatem in subscribendo applicatio non notat. Subscriptiones non comparat nec quemquam ex eis agnoscit. Quaeque ad unam tantum versionem relationis pertinet."
+      ]
+    },
+    {
+      "titel": "Camera et photographemata",
+      "absaetze": [
+        "Photographema tantum in applicationem venit si ipse id facis aut eligis. Applicatio photographemata tua non perquirit.",
+        "Applicatio photographema primum servat. Locum et indicia camerae continere potest, si instrumentum tuum ea in documentum scribit. Ad ostendendum, ad relationes et ad communicandum applicatio exemplaribus de novo pictis sine his indiciis utitur. Ex photographemate primo tantum tempus legit quo factum est.",
+        "Si photographema deles, applicatio etiam photographema primum et exemplaria delet. Documenta paulo post evanescunt, ut deletionem statim adhuc revocare possis. Si photographema ad relationem perfectam pertinet, ad hanc relationem manet donec casum deles. Si ex casu redditionem aut inspectionem posteriorem creavisti, illa indicia et photographemata accepta retinet. Imagines in collectione tua intactae manent."
+      ]
+    },
+    {
+      "titel": "Indicia de aliis hominibus",
+      "absaetze": [
+        "Casus indicia de aliis hominibus continere potest, velut nomina, declarationes, subscriptiones et photographemata habitationis aut vehiculi eorum. Tantum inscribe quo casus eget. De his indiciis tu decernis, non nos.",
+        "Si applicatione in opere uteris, tu aut societas tua de his indiciis secundum GDPR responsabiles estis. Huc pertinet eos quorum interest certiores facere et iura eorum observare.",
+        "Neminem sine consensu photographa, nec quicquam secretum quod ad casum non pertinet."
+      ]
+    },
+    {
+      "titel": "Cum aliquid communicas",
+      "absaetze": [
+        "Cum communicas, applicatio relationem, excerptum aut photographemata ei applicationi tradit quam eligis, exempli gratia programmati epistularum. Ex eo tempore condiciones illius praebitoris et destinatarii valent.",
+        "Relatio plena nomina, declarationes et subscriptiones continet. Excerptum ad reparationem et photographemata electa tantum ea continent quae ad hoc permittis. Relatio de pensis nomina ex campis contactuum et inscriptionem cursualem tantum continet si ea excitas. Quod in descriptionibus et annotationibus scripsisti inest.",
+        "Ad communicandum applicatio exemplar in memoriam temporariam suam ponit. Cum iterum communicas, substituitur. Si plus quam unum diem vetus est, applicatio id proximo initio delet. Etiam “Omnia data delere” id removet."
+      ]
+    },
+    {
+      "titel": "Permissiones et nuntii",
+      "absaetze": [
+        "Camera et photographematis applicatio tantum utitur cum photographema addis. Ad situm, microphonum aut contactus aditum non habet.",
+        "Applicatio permissionem nuntiorum tantum petit cum admonitionem excitas. Instrumentum tuum ipsum eam destinat, sine servitorio. Nuntius tantum dicit pensum instare."
+      ]
+    },
+    {
+      "titel": "Nulla praeconia, nulla vestigatio",
+      "absaetze": [
+        "Applicatio nullam praeconiam, nullam usus observationem et nulla signa continet quibus agnosci possis. Nullas descriptiones hominum facimus nec ulla decreta per machinam."
+      ]
+    },
+    {
+      "titel": "App Store et Google Play",
+      "absaetze": [
+        "Applicationem ex App Store apud Apple aut ex Google Play accipis. Cum eam accipis, solvis et renovas, administrator tabernae data tractat, velut rationem tuam, data solutionis et tempus. De hoc administrator responsabilis est. Declarationes de datis tuendis Apple (apple.com/legal/privacy) et Google (policies.google.com/privacy) valent.",
+        "Editionem plenam in applicatione apud Apple aut Google emis. Cum incipit, cum emis et cum emptionem restituis, applicatio tabernam interrogat num editio plena empta sit. Dum currit, etiam nuntios tabernae de hac re accipit, exempli gratia cum solutio succedit aut redditur. In instrumento tantum ita aut non meminit et num casus gratuitus consumptus sit. Nomen et data solutionis tua non accipimus, et inscripta tua ad tabernam non eunt. Sine interreti ultimum responsum valet. Haec inspectio necessaria est ut eo quod emisti uti possis (§ 25 al. 2 n. 2 TDDDG, art. 6 al. 1 lit. b GDPR).",
+        "Apple et Google nobis statistica dant quotiens applicatio accepta, empta aut reddita sit, exempli gratia secundum civitatem et spatium temporis. Nomen tuum nobis non dant. Si iudicium scribis, id cum nomine videmus quo id publicas, et respondere possumus. Fundamentum iuris est commodum nostrum legitimum in rationibus applicationis faciendis et in ea melius facienda (art. 6 al. 1 lit. f GDPR), et art. 6 al. 1 lit. c GDPR ubi lex documenta servari iubet.",
+        "Post aliquod tempus applicatio iudicium a te petere potest. Fenestra ad hoc ab Apple aut Google venit. Applicatio non cognoscit num iudicium dederis. Tantum in instrumento meminit quando rogaverit.",
+        "Si in instrumento tuo permisisti ut data diagnostica cum creatoribus applicationum communicentur, Apple et Google nobis relationes de defectibus praebent. Indicia technica continent velut exemplar instrumenti et versionem systematis operandi, sed nullos casus. Fundamentum iuris est commodum nostrum legitimum in applicatione bene operante (art. 6 al. 1 lit. f GDPR). Hoc in optionibus instrumenti tui semper exstinguere potes."
+      ]
+    },
+    {
+      "titel": "Cum nobis scribis aut nos vocas",
+      "absaetze": [
+        "Si nobis scribis aut nos vocas, contactus tuos et petitionem tuam tractamus ut respondeamus. Fundamentum iuris est art. 6 al. 1 lit. b GDPR si de contractu tecum agitur, aliter art. 6 al. 1 lit. f GDPR. Commodum nostrum legitimum est quaestionibus respondere et applicationem meliorem facere. Nihil nobis dicere debes, sed sine contactu respondere non possumus.",
+        "Sententia tua in optionibus applicationem epistularum tuam cum inscriptione nostra aperit. Tantum editio applicationis, systema instrumenti tui et lingua iam inscripta sunt. Hoc ante missionem vides et delere potes. Casus et photographemata non insunt.",
+        "Cista epistularum nostra apud Google (Gmail) est. Data in Civitates Foederatas Americae transmitti possunt. Google secundum EU-US Data Privacy Framework certificatum est. Commissio EU de hoc decretum adaequationis fecit (art. 45 GDPR). Singula in declaratione de datis tuendis Google (policies.google.com/privacy) scripta sunt.",
+        "Nuntios delemus simul ac eis iam non egemus et nullum officium legis eos servandi est. Quaeso noli nobis relationes aut photographemata ex casibus tuis mittere."
+      ]
+    },
+    {
+      "titel": "Quam diu data maneant",
+      "absaetze": [
+        "Inscripta tua in instrumento manent donec ea aut totos casus deles. “Omnia data delere” in optionibus omnia simul removet. Tantum nota manet casum gratuitum tuum consumptum esse. Relationes perfectae manent donec casum deles. Si applicationem removes, instrumentum tuum etiam data eius delet. In iPhone tantum nota manet casum gratuitum tuum consumptum esse. In fasciculo clavium instrumenti tui est et post applicationem deletam manere potest. Nulla indicia de te aut casibus tuis continet, et applicatio eam nusquam mittit. In Android eandem notam ministeria Google Play in instrumento tuo tenent. Post applicationem deletam tantum manet si ibi exemplar subsidiarium Google excitavisti. Applicatio eam in nubem servari non iubet.",
+        "Documenta quae communicavisti aut servavisti et exemplaria subsidiaria instrumenti non afficiuntur."
+      ]
+    },
+    {
+      "titel": "Iura tua",
+      "absaetze": [
+        "Ius habes accedendi ad data (art. 15 GDPR), corrigendi (art. 16), delendi (art. 17), tractationem circumscribendi (art. 18) et data transferendi (art. 20).",
+        "Inscripta tua in applicatione ipse in instrumento tuo vides, mutas et deles. Nos ea non habemus. Si in relatione alterius appares, quaeso ad illum te verte. Ad cetera omnia nuntius sine certa forma ad {email} sufficit."
+      ]
+    },
+    {
+      "titel": "Ius contradicendi",
+      "absaetze": [
+        "Si data propter commodum legitimum tractamus (art. 6 al. 1 lit. f GDPR), semper contradicere potes ob causas ex condicione tua singulari ortas (art. 21 GDPR). Nuntius sine certa forma ad {email} sufficit."
+      ]
+    },
+    {
+      "titel": "Ius querendi",
+      "absaetze": [
+        "Apud auctoritatem datis tuendis praepositam queri potes, exempli gratia ubi habitas aut laboras. De nobis competens est Praepositus datis tuendis et libertati informationis Rhenaniae-Palatinatus in Germania."
+      ]
+    },
+    {
+      "titel": "Mutationes",
+      "absaetze": [
+        "Hanc declarationem renovamus cum applicatio aut ius mutatur. Versionem praesentem hic invenis.",
+        "Status: December 2026. Si versiones linguarum inter se differunt, versio Germanica valet, nisi ius cogens aliud dicit."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "De qua re agatur",
+      "absaetze": [
+        "Hae condiciones inter te et nos de applicatione {app} valent, sive ea privatim sive in opere uteris.",
+        "{firma}\nDominus: {inhaber}\n{strasse}\n{ort}\nGermania\nTelephonum: {telefon}\nCursus electronicus: {email}",
+        "Ut emptor omnia iura retines quae ius cogens tibi dat. Nihil in his condicionibus ea minuit.",
+        "Si nondum adultae aetatis es, ad emptionem consensu parentum aut tutorum eges."
+      ]
+    },
+    {
+      "titel": "Quid applicatio agat",
+      "absaetze": [
+        "Per {app} traditiones et damna cum indiciis, photographematis et subscriptionibus notas et ut PDF tradis. Condiciones priores comparare, pensa creare et admonitiones constituere potes.",
+        "Omnia in instrumento tuo servantur. Nulla ratio et nullum servitorium nostrum est. Ad laborandum in applicatione interreti non eges, sed eges ad applicationem accipiendam, ad editionem plenam emendam et ad relationes mittendas."
+      ]
+    },
+    {
+      "titel": "Quid applicatio non faciat",
+      "absaetze": [
+        "Applicatio non inspicit num indicia recta sint. Nec damnum nec causam, culpam, sumptus aut responsabilitatem aestimat. Consilium iuris aut iudicium periti non supplet.",
+        "Num iudicium, societas assecurationis aut altera pars relationem accipiat, ipsi decernunt. Hoc promittere non possumus.",
+        "Subscriptio in quadro non est subscriptio electronica qualificata. Ubi lex formam scriptam postulat, non sufficit. Applicatio etiam non inspicit quis subscribat.",
+        "Horae ex instrumento tuo aut ex documento imaginis veniunt. Si ibi falsae sunt, etiam in relatione falsae sunt.",
+        "Admonitiones auxilium sunt. Instrumentum tuum eas morari aut supprimere potest. In terminis magni momenti noli eis solis confidere.",
+        "Relatio pluribus linguis praesto est. Tantum textus fixi applicationis versi sunt, non quod ipse inscribis."
+      ]
+    },
+    {
+      "titel": "Quid tu facias",
+      "absaetze": [
+        "Tu decernis quid in casu sit. Indicia inspice antequam relationem subscribi iubeas, perficias aut tradas.",
+        "Ostende omnibus relationem antequam subscribant. Quisque ipse et sua sponte subscribit.",
+        "De aliis hominibus tantum inscribe quo casus eget, et iura eorum observa, exempli gratia cum photographemata facis et tradis. Si applicatione in opere uteris, praeterea officia iuris de datis tuendis implere debes.",
+        "Noli applicatione uti ut alios decipias, exempli gratia falsis indiciis aut aliena subscriptione."
+      ]
+    },
+    {
+      "titel": "Data tua servare",
+      "absaetze": [
+        "Nullum exemplar casuum tuorum habemus nec eos recuperare possumus. Si instrumentum tuum amittitur aut frangitur, aut si applicationem removes, perditi esse possunt.",
+        "Ideo saepe sub “Optiones” exemplar subsidiarium crea et alibi quam in instrumento tuo custodi. Inspice num documentum eo pervenerit. Sine tessera nemo id aperire potest, ne nos quidem.",
+        "Sera applicationis impedit ne alii applicationem aperiant. Data tua non cryptat. Ideo instrumentum tuum codice protege."
+      ]
+    },
+    {
+      "titel": "Quid applicatione facere tibi liceat",
+      "absaetze": [
+        "Applicatione ubique terrarum et sine fine temporis uti potes, privatim et in opere, in omnibus instrumentis in quibus taberna tua id permittit. Hoc ius exclusivum non est, id est etiam aliis id damus.",
+        "Applicationem vendere aut locare aut mutatam tradere tibi non licet. Quod lex tibi permittit, permissum manet. Ad partes inclusas aliorum propriae eorum licentiae valent.",
+        "In relationibus et photographematis tuis nulla iura acquirimus. Eis uti pergere potes, etiam si applicatione iam non uteris."
+      ]
+    },
+    {
+      "titel": "Pretium, emptio et recessus",
+      "absaetze": [
+        "Unum casum totum gratis temptare potes, a creatione usque ad PDF subscriptum. Pensa eius et correctiones ut nova versio insunt. Adumbrationem abicere et denuo incipere tibi licet. Casus gratuitus tum demum consumptus est cum primam relationem perficis et ea servata est. Si casum postea deles, consumptus manet.",
+        "Ad quemque alium casum editione plena eges. Hoc etiam ad redditionem aut inspectionem posteriorem pertinet, quia novus casus cum propria relatione est. Semel eam in applicatione emis. Subnotatio non est. Taberna tibi pretium ante emptionem ostendit. Solutionem et rationem Apple aut Google curat.",
+        "Quod iam exstat semper sine emptione videre, recensere, communicare, servare, restituere et delere potes. Cum casus gratuitus consumptus est, editione plena etiam eges ut aliam adumbrationem perficias, exempli gratia ex exemplari subsidiario. Relationem perfectam semper corrigere potes.",
+        "In novo instrumento emptio eadem ratione tabernae valet. Inter Apple et Google transferri non potest. Si pecuniam tuam recipis, editio plena iterum claudi potest. Casus tui qui iam exstant utiles manent.",
+        "Si ut emptor in EU emis, plerumque ab emptione intra 14 dies sine causa indicata recedere potes. Hoc ius prius finiri potest, si expresse consentis ut applicatio statim tradatur et confirmas te eo ius amittere. Taberna tibi ostendit num hoc ad emptionem tuam pertineat.",
+        "Ab emptione ibi recedis ubi eam fecisti: apud Apple in historia emptionum rationis tuae, apud Google per auxilium Google Play. Ibi etiam restitutionem pecuniae petis. Si non procedis, scribe nobis."
+      ]
+    },
+    {
+      "titel": "Si aliquid non operatur",
+      "absaetze": [
+        "Scribe nobis quid acciderit, in quo instrumento et in qua versione. Rem inspiciemus.",
+        "Si editio plena a te empta vitium habet, iura tua legitima ut emptoris habes: primum vitium gratis et intra iustum tempus tollimus. Si hoc non succedit, ex lege pretium minuere aut contractum finire et pecuniam tuam recipere potes. Fortasse etiam ius ad damnum resarciendum habes, de quo pars “De quibus responsabiles simus” valet.",
+        "Haec iura plerumque non prius exstinguuntur quam duobus annis postquam editionem plenam accepisti. Si vitium primo anno apparet, plerumque sumitur id ab initio fuisse.",
+        "Si lacunam securitatis invenisti, quaeso statim eam nobis ad {email} nuntia."
+      ]
+    },
+    {
+      "titel": "Renovationes et mutationes applicationis",
+      "absaetze": [
+        "Renovationes, etiam ad securitatem, per tabernam accipis. Accipe eas mox. Sub condicionibus legis de vitiis responsabiles non sumus quae tantum oriuntur quia renovatio praesto deest.",
+        "Novae versiones functiones mutare possunt, exempli gratia propter securitatem, nova systemata operandi, novas leges aut usum faciliorem. Hoc tibi nihil constat. Si mutatio applicationem tibi notabiliter peiorem facit, iura tua legitima habes."
+      ]
+    },
+    {
+      "titel": "Si tu aut nos desinimus",
+      "absaetze": [
+        "Applicationem semper removere potes. Antea relationes quibus adhuc eges communica aut exemplar subsidiarium crea. Editionem plenam emptam eo non amittis.",
+        "Si aliquando applicationem offerre desinimus, nihil in instrumento tuo delemus. Applicatione tam diu uti potes quam ibi currit. Nova systemata operandi hoc finire possunt, ideo relationes magni momenti in tempore ut PDF communica. Iura tua legitima manent."
+      ]
+    },
+    {
+      "titel": "De quibus responsabiles simus",
+      "absaetze": [
+        "Sine fine responsabiles sumus de damno quod dolo aut culpa lata facimus, et de laesione vitae, corporis aut valetudinis. Idem valet secundum legem Germanicam de responsabilitate productorum, si vitium fraude celamus, et quatenus cautionem damus.",
+        "In culpa levi ceterum tantum responsabiles sumus si officium contractus essentiale violamus. Hoc officium est sine quo applicatione sicut pactum est uti non posses et cui ideo confidere tibi licet. Tum damnum resarcimus quod in tali contractu solitum est et praevideri potest. Ultra hoc de culpa levi responsabiles non sumus.",
+        "Si in casu paragraphi prioris data amittuntur, damnum solitum plerumque labor est ea ex exemplari subsidiario recenti restituendi.",
+        "Haec omnia etiam valent cum aliquis pro nobis agit, et de propria eius responsabilitate. Quis quid probare debeat eo non mutatur.",
+        "Hi fines iura tua non tangunt ad vitia tollenda, ad pretium minuendum, ad contractum finiendum aut ad recedendum."
+      ]
+    },
+    {
+      "titel": "Si applicationem ab Apple accipis",
+      "absaetze": [
+        "Hic contractus inter te et nos est, non cum Apple. De applicatione, contento eius, cura et auxilio nos responsabiles sumus. Apple nihil horum praestare debet.",
+        "Applicatione in instrumentis Apple uti potes quae tua sunt aut quae in potestate habes, sicut regulae usus Apple permittunt, etiam per Communicationem Familiarem. Ius transferri non potest.",
+        "Si applicatio cautionem non implet, ad Apple te vertere potes. Apple tum pretium emptionis, si quod est, tibi reddit. Alia officia in hac re Apple non habet, quatenus lex id permittit.",
+        "Postulata de applicatione ad nos dirige, exempli gratia de responsabilitate productorum, de emptoribus tuendis, de datis tuendis aut de violatis iuribus aliorum.",
+        "Confirmas te non in civitate esse quae embargo Civitatum Foederatarum Americae subiecta est aut quam Civitates Foederatae fautricem terrorismi nominaverunt, et te in nullo earum indice hominum exclusorum esse.",
+        "In utendo etiam contractus tuos cum aliis observa, exempli gratia cum praebitore telephoni tui. Apple et societates ei subiectae has condiciones ipsae adversus te exsequi possunt."
+      ]
+    },
+    {
+      "titel": "Si applicationem ex Google Play accipis",
+      "absaetze": [
+        "Ad accipiendum et emendum praeterea condiciones usus Google Play valent. In EU Google venditor est. De applicatione, contento eius et auxilio nos responsabiles sumus.",
+        "Ubi regulae Google Play de iure tuo utendi his condicionibus praeferuntur, illae regulae valent."
+      ]
+    },
+    {
+      "titel": "Ius et controversiae",
+      "absaetze": [
+        "Ius Germanicum valet. Si in alia civitate habitas, praeterea praesidium tibi manet quod regulae cogentes de emptoribus ibi tibi dant.",
+        "Si difficultas est, quaeso primum nobis scribe. Actionibus coram arbitrio emptorum non intersumus nec ad id obligati sumus. Via ad iudicia tibi aperta manet."
+      ]
+    },
+    {
+      "titel": "Mutationes harum condicionum",
+      "absaetze": [
+        "Ad te versio valet cui consensisti. Nova tantum valet si ei consentis.",
+        "Si qua sententia hic invalida est, pro ea lex valet. Cetera valida manent.",
+        "Status: December 2026. Si versiones linguarum inter se differunt, versio Germanica valet, nisi ius cogens aliud dicit."
+      ]
+    }
+  ]
+}

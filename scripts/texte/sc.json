@@ -1,0 +1,281 @@
+{
+  "name": "Sardu",
+  "untertitel": "Cunsignas e dannos in PDF",
+  "start": {
+    "titel": "FactNote: cunsignas e dannos cun fotografias",
+    "beschreibung": "Annota una domo, una màchina o unu dannu puntu pro puntu cun fotografias, faghe firmare in su telèfonu e cumpartzi comente PDF. Perunu contu, sos datos abarrant in su dispositivu tuo.",
+    "h1": "Annota comente fiat a sa cunsigna",
+    "lead": "Passa in sa domo o in sa màchina cun su telèfonu, faghe fotografias de su chi notas e faghe firmare a totus. A sa fine as unu raportu prontu comente PDF.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Su puntu “Pamentu” in s’aplicatzione, marcadu comente anomalia, cun una rilevatzione e duas fotografias",
+      "seite": "Pàgina de su raportu PDF cun sas matessi fotografias",
+      "unterschrift": "Firma cun su pòddighe in s’aplicatzione",
+      "bericht": "Raportu prontu in s’aplicatzione",
+      "vergleich": "Restitutzione in s’aplicatzione: sa sicadura de s’ùrtima borta, oe annotada sena càmbios",
+      "raum": "Sos puntos de sa coghina in s’aplicatzione, su pamentu est marcadu comente anomalia"
+    },
+    "bilderHinweis": "Immàgines dae s’aplicatzione. Totu sos nùmenes, sos logos e sas fotografias sunt imbentados.",
+    "wegTitel": "Dae sa bìsita a su raportu",
+    "weg": [
+      [
+        "Faghe una foto",
+        "Àreas, puntos, contadores e craes sunt giai prontos. Tocas su chi andat bene e faghes fotografias de sas anomalias."
+      ],
+      [
+        "Fàghere firmare",
+        "Totus bident su raportu in antis de firmare cun su pòddighe. A pustis custa versione non si podet prus cambiare."
+      ],
+      [
+        "Imbiare",
+        "Cumpartzi su PDF pro posta eletrònica o messàgiu. Una curretzione diventat una versione noa, e sa betza est mantesa. Si su documentu est tropu mannu pro sa posta tua, cumpartzi una versione cumpata cun fotografias prus minores."
+      ]
+    ],
+    "vorlagenTitel": "Tres modellos, prontos deretu",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Domo",
+        "Aposentu pro aposentu, cun contadores e craes. Pro s’intrada, s’essida e sa gestione de domos."
+      ],
+      [
+        "fahrzeug",
+        "Veìculu",
+        "Fora, intro, chilòmetros, benzina o bateria e atzessòrios. Pro su nolègiu, sa bèndida e sas màchinas de dita."
+      ],
+      [
+        "schaden",
+        "Dannu",
+        "Ite si bidiat, chie narat ite e ite est istadu fatu? Cada annotatzione tenet s’ora sua e sas fotografias suas."
+      ]
+    ],
+    "vergleichTitel": "A sa restitutzione bides su in antis e su como",
+    "vergleichText": "Cumintza una restitutzione dae sa cunsigna de in antis. Pro cada puntu FactNote ammustrat su chi est istadu annotadu tando, cun sas fotografias suas. Insertas su chi est uguale e su chi est cambiadu, e su raportu ponet sos duos a costàgiu. A costàgiu de sa fotografia betza nde faghes deretu una noa dae su matessi puntu.",
+    "kannTitel": "B’at fintzas",
+    "kann": [
+      [
+        "Estratu pro sas acontzaduras",
+        "S’artesanu retzit petzi sos puntos e sas fotografias chi li serbint, sena firmas."
+      ],
+      [
+        "Cumpitos e datas",
+        "Crea cumpitos cun persone de cuntatu e iscadèntzia e averìgua a pustis su chi est istadu fatu. Si cheres, su telèfonu ti l’ammentat. Pro cada ogetu bides totu sos casos e su chi est galu abertu."
+      ],
+      [
+        "Sos modellos meos",
+        "Sarva comente modellu pro su casu imbeniente sas àreas e sos puntos chi impreas a fitianu."
+      ],
+      [
+        "Còpia de seguresa e blocu",
+        "Sarva sos casos tuos in unu documentu tzifradu cun sa crae tua, e bloca s’aplicatzione cun cara, imprenta o còdighe."
+      ],
+      [
+        "98 limbas",
+        "S’aplicatzione e su raportu podent èssere in limbas diferentes. Gasi s’àtera persone retzit unu raportu chi podet lèghere."
+      ],
+      [
+        "Limba neutrale",
+        "FactNote annotat su chi si bidet e chie narat ite. S’aplicatzione non valutat nen càusa, nen curpa, nen responsabilidade."
+      ]
+    ],
+    "datenTitel": "Sos casos tuos abarrant in su dispositivu tuo",
+    "datenText": "Perunu contu, perunu servidore nostru, peruna publitzidade, perunu sighimentu. Non podimus bìdere sos datos tuos. S’aplicatzione dat petzi su chi cumpartzis o sarvas tue matessi.",
+    "datenLink": "Leghe s’informativa de riservadesa",
+    "gruenderTitel": "Chie b’at daesegus",
+    "mehr": "Pregontas fitianas e cuntatu",
+    "preisZeile": "Su primu casu est de badas. Versione cumpleta 9,99 € una borta ebbia, sena abbonamentu.",
+    "preis": {
+      "titel": "In antis proare, a pustis comporare una borta",
+      "karten": [
+        [
+          "Primu casu",
+          "de badas",
+          [
+            "Dae s’insertada finas a su PDF firmadu",
+            "Cun fotografias, cumpitos e curretziones",
+            "Sos raportos prontos abarrant semper abertos",
+            "Contat petzi cando su primu raportu est prontu"
+          ]
+        ],
+        [
+          "Versione cumpleta",
+          "9,99 € una borta ebbia",
+          [
+            "Cantos casos cheres",
+            "Restitutziones e bìsitas de controllu",
+            "Sena abbonamentu"
+          ]
+        ]
+      ],
+      "hinweis": "In àteros paisos e valutas su prètziu podet èssere diferente. Balet su prètziu chi sa butega t’ammustrat in antis de sa còmpora."
+    },
+    "preisOrt": "In àteros paisos balet su prètziu ammustradu dae sa butega tua."
+  },
+  "support": {
+    "titel": "Agiudu pro FactNote",
+    "beschreibung": "Agiudu pro FactNote: pregontas fitianas e cuntatu.",
+    "h1": "Agiudu",
+    "lead": "Inoghe agatas rispostas a sas pregontas fitianas. Si sa tua non b’est, iscrie·nos.",
+    "rolle": "Fundadore · Sanus Consult",
+    "motivation": "Chèrgio fàghere prus fàtziles sas cunsignas: abbaidare impare s’istadu, annotare·lu cun fotografias, firmare deretu e lu dare comente PDF. Gasi sas duas partes podent torrare a lèghere a pustis comente fiat. Giustu dae su cumintzu.",
+    "email": "Posta eletrònica",
+    "telefon": "Telèfonu",
+    "land": "Germània",
+    "hinweis": "Si b’at un’errore, nos agiudant su modellu de su dispositivu, sa versione de su sistema e una descritzione curtza de cando capitat. Pro praghere, no nos imbies raportos o fotografias de sos casos tuos.",
+    "faqTitel": "Pregontas fitianas",
+    "faq": [
+      [
+        "Raportu e firma",
+        [
+          [
+            "Potzo ancora cambiare unu raportu firmadu?",
+            "Sa versione firmada abarrat comente est. Toca “Curregi” pro creare una versione noa, chi totus torrant a firmare. Sa versione de in antis la podes semper abèrrere."
+          ],
+          [
+            "E si calicunu non cheret firmare?",
+            "Podes serrare su raportu su matessi. In antis s’aplicatzione t’ammustrat de chie mancat sa firma."
+          ],
+          [
+            "Su raportu balet comente proa?",
+            "Custu no lu podimus promìtere. FactNote registrat datos e fotografias e non sostituit ne unu cussìgiu legale ne una perìtzia. Sa firma in s’ischermu no est una firma eletrònica cualificada."
+          ],
+          [
+            "Su raportu est tropu mannu pro sa posta mea. Ite potzo fàghere?",
+            "Aberi su raportu prontu e sèbera “Cumpata”. S’aplicatzione minimat sas fotografias, testu e firmas abarrant comente sunt. Sa versione sarvada in calidade prena non càmbiat. Su sèberu s’ammustrat in sos raportos mannos."
+          ]
+        ]
+      ],
+      [
+        "Datos",
+        [
+          [
+            "In ue sunt sos casos meos?",
+            "In su dispositivu tuo. Non b’at ne contu ne serbidore nostru. In un’iPhone, sa còpia de seguresa iCloud de su dispositivu podet inclùdere sos datos de s’aplicatzione."
+          ],
+          [
+            "Ite capitat si perdo su telèfonu?",
+            "Cun una còpia de seguresa podes mòvere sos casos tuos a unu dispositivu nou. Crea·nde una a s’ispissu suta de “Optziones” e mantene su documentu in un’àteru logu, pro esempru in un’elaboradore. Sena còpia de seguresa, sos casos tuos si podent pèrdere."
+          ],
+          [
+            "E si m’ismèntigo sa crae de intrada de sa còpia de seguresa?",
+            "Tando su documentu non si podet abèrrere prus. S’aplicatzione no sarvat sa crae de intrada, e nemmancu nois la podimus torrare a pònnere. Si sos casos tuos sunt galu in su telèfonu, crea una còpia de seguresa noa."
+          ],
+          [
+            "Ite bardat su blocu de s’aplicatzione?",
+            "Impedit a sos àteros de abèrrere FactNote, fintzas cando su telèfonu tuo est isblocadu. Non tzifrat sos datos tuos. Duncas barda fintzas su telèfonu cun unu còdighe."
+          ],
+          [
+            "Sas fotografias cuntenent su logu?",
+            "No in su chi cumpartzis. Su raportu, s’estratu e sa seletzione de fotografias cuntenent còpias torradas a disinnare sena su logu. S’originale in su dispositivu tuo lu podet cuntènnere."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "In cales dispositivos funtzionat FactNote?",
+            "In iPhone e iPad cun iOS 16 o prus nou e in dispositivos Android cun Android 8 o prus nou. Sos casos tuos no sunt sincronizados in automàticu intre dispositivos."
+          ],
+          [
+            "S’àtera persone tenet bisòngiu de s’aplicatzione?",
+            "Nono. Firmat in su telèfonu tuo e retzit su raportu comente PDF, pro esempru cun s’e-mail."
+          ],
+          [
+            "Potzo impreare FactNote pro traballu?",
+            "Eja, pro esempru pro afitos, amministratzione de domos o allogu de màchinas. Si l’impreas pro traballu, depes rispetare fintzas sos òbligos tuos de protetzione de sos datos."
+          ],
+          [
+            "Tèngio bisòngiu de internet?",
+            "Nono. Registrare, firmare e creare su raportu funtzionant sena connessione. Sa connessione bi cheret pro lu imbiare e pro comporare sa versione cumpleta."
+          ],
+          [
+            "In cales limbas b’est FactNote?",
+            "In 98 limbas, sas matessi de custu situ. Sa limba de su PDF la sèberas a parte dae cussa de s’aplicatzione."
+          ]
+        ]
+      ],
+      [
+        "Proa de badas e versione cumpleta",
+        [
+          [
+            "Cantu costat FactNote?",
+            "Unu casu intreu est de badas, dae sa creatzione finas a su PDF firmadu. Finas a cando su primu raportu no est acabadu, podes iscartare sa brutacòpia e cumintzare torra. Pro àteros casos còmporas una borta sa versione cumpleta. No est un’abbonamentu. Sa butega t’ammustrat su prètziu in antis de sa còmpora. Sos raportos serrados los podes semper bìdere, currègere e cumpartzire sena comporare nudda. In Germània costat 9,99 € una borta ebbia. In àteros paisos e valutas su prètziu podet èssere diferente. Balet su prètziu chi sa butega t’ammustrat in antis de sa còmpora."
+          ],
+          [
+            "Mi bi cheret sa versione cumpleta pro una restitutzione?",
+            "Eja. Una restitutzione o una bìsita de controllu est unu casu nou cun su raportu suo. Sena sa versione cumpleta podes semper bìdere, currègere e cumpartzire su primu casu tuo."
+          ],
+          [
+            "Potzo in antis proare una restitutzione?",
+            "Eja, cun “Esempru: restitutzione” in sa pàgina de incumintzu bòida o in “Optziones”. Sa màchina est imbentada. Nudda est sarvadu, e su casu tuo de badas abarrat."
+          ],
+          [
+            "Sa còmpora balet fintzas in unu telèfonu nou?",
+            "Eja, cun su matessi contu Apple o Google. Non si podet mòvere dae Apple a Google o a s’imbesse. Sos casos tuos los moves a su telèfonu nou cun una còpia de seguresa. Si in cue mancat sa versione cumpleta, toca “Recùpera sa còmpora”."
+          ],
+          [
+            "Potzo àere su dinari meu in segus?",
+            "Cuntata pro praghere sa butega in ue as comporadu. Si in cue non renesses, iscrie·nos. A pustis de unu rimborsu sa versione cumpleta podet èssere torra blocada, ma sos casos chi tenes giai si podent ancora impreare. Sos deretos tuos cando còmporas sunt in sas cunditziones de impreu."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Temas de agiudu",
+      "kauf": "Còmpora",
+      "sicherung": "Còpia de seguresa",
+      "kontakt": "Cuntatu"
+    }
+  },
+  "ort": "sc_IT",
+  "zumInhalt": "Bae a su cuntenutu",
+  "sprache": "Limba",
+  "menue": "Pàginas",
+  "nav": {
+    "start": "Incumintzu",
+    "support": "Agiudu",
+    "datenschutz": "Riservadesa",
+    "impressum": "Notas legales",
+    "nutzung": "Cunditziones"
+  },
+  "datenschutz": {
+    "titel": "Informativa de riservadesa de FactNote",
+    "beschreibung": "Informativa de riservadesa de s’aplicatzione FactNote e de custu situ.",
+    "h1": "Informativa de riservadesa",
+    "lead": "Balet pro s’aplicatzione FactNote e pro custu situ."
+  },
+  "impressum": {
+    "titel": "Informatziones legales de FactNote",
+    "beschreibung": "Informatziones legales de s’aplicatzione FactNote e de custu situ.",
+    "h1": "Notas legales",
+    "lead": "Balet pro s’aplicatzione FactNote e pro custu situ."
+  },
+  "webDatenschutz": {
+    "titel": "Custu situ",
+    "absaetze": [
+      "Su situ est allogiadu in GitHub Pages, unu servìtziu de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Cando aberis una pàgina, GitHub tratat in sos registros de su servidore datos tecnicamente netzessàrios, intre àteros s’indiritzu IP tuo, s’ora, sa pàgina aberta, su navigadore e su sistema.",
+      "Custu est netzessàriu pro chi su situ siat disponìbile e seguru. Sa base giurìdica est s’interessu legìtimu nostru a custu (artìculu 6, paràgrafu 1, lìtera f) de su RGPD). Non podimus influentzare cantu sunt largos custos registros nen cantu tempus sunt mantesos. Sos datos podent èssere trasferidos a sos Istados Unidos. De prus in sa decraratzione de riservadesa de GitHub (docs.github.com/site-policy). GitHub est tzertificadu segundu su cuadru de riservadesa de sos datos UE-Istados Unidos. Sa Cummissione europea at leadu pro custu una detzisione de adeguatesa (artìculu 45 de su RGPD).",
+      "Su situ non ponet perunu cookie, non medit sas bìsitas e non càrrigat perunu caràtere, immàgine o script de àteros frunidores. Petzi cando tocas unu ligàmene a una pàgina esterna balent sas règulas de cussa pàgina."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Ligàmenes",
+    "absaetze": [
+      "Custu situ cuntenet ligàmenes a pàginas de àteros frunidores. De su cuntenutu issoro sunt responsàbiles issos. Cando sos ligàmenes sunt istados postos, non bi fiat perunu signale de violatzione de sa lege. Si nd’ischimus una, nche bogamus su ligàmene."
+    ]
+  },
+  "fehlt": {
+    "titel": "Pàgina no agatada",
+    "text": "Custa pàgina no esistit o no esistit prus.",
+    "link": "A sa pàgina de incumintzu"
+  },
+  "storeApple": "Iscàrriga FactNote in s’App Store",
+  "storeGoogle": "Iscàrriga FactNote in Google Play",
+  "nutzung": {
+    "titel": "FactNote: Cunditziones de impreu",
+    "beschreibung": "FactNote: Cunditziones de impreu.",
+    "h1": "Cunditziones de impreu",
+    "lead": "Balet pro s’aplicatzione FactNote."
+  }
+}

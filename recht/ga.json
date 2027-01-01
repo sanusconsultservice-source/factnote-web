@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Faisnéis de réir § 5 DDG (Acht na Gearmáine um Sheirbhísí Digiteacha)",
+      "absaetze": [
+        "{firma}\nÚinéir: {inhaber}\n{strasse}\n{ort}\nAn Ghearmáin"
+      ]
+    },
+    {
+      "titel": "Teagmháil",
+      "absaetze": [
+        "Fón: {telefon}\nRíomhphost: {email}"
+      ]
+    },
+    {
+      "titel": "Cáin bhreisluacha",
+      "absaetze": [
+        "Uimhir aitheantais CBL de réir § 27 a d’Acht CBL na Gearmáine: {ustId}"
+      ]
+    },
+    {
+      "titel": "Freagrach as an ábhar de réir § 18 (2) MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Réiteach díospóidí tomhaltóirí",
+      "absaetze": [
+        "Níl oibleagáid orainn ná níl muid toilteanach páirt a ghlacadh in imeachtaí réitigh díospóide os comhair bord eadrána do thomhaltóirí."
+      ]
+    },
+    {
+      "titel": "Cad nach ndéanann an aip",
+      "absaetze": [
+        "Taifeadann {app} a gcuireann tú isteach agus a bhfuil grianghrafaithe agat. Ní sheiceálann an aip do shonraí agus ní dhéanann sí measúnú ar dhamáiste, ar chúis ná ar dhliteanas. Ní ghlacann sí áit comhairle dlí ná tuairisc saineolaí. Ní féidir linn a ghealladh go nglacfar le tuairisc mar fhianaise.",
+        "Tá an méid a bhfuil muid faoi dhliteanas ina leith leagtha amach sna téarmaí úsáide."
+      ]
+    },
+    {
+      "titel": "Cóipcheart",
+      "absaetze": [
+        "Tá téacsanna, íomhánna agus cód cláir na haipe cosanta ag cóipcheart. Teastaíonn ár dtoiliú ó aon duine ar mian leis iad a úsáid thar a gceadaíonn an dlí. Tá comhpháirteanna ó dhaoine eile atá san áireamh faoi réir a gceadúnas féin.",
+        "Ní fhaighimid aon chearta ar do thuairiscí ná ar do ghrianghraif. Nuair a chuireann tú ar aghaidh iad, tabhair urraim do chearta daoine eile, mar shampla i gcás grianghraf agus sonraí pearsanta."
+      ]
+    },
+    {
+      "titel": "Nuashonraithe",
+      "absaetze": [
+        "Nollaig 2026. Má tá difríocht idir na leaganacha teanga, tá feidhm ag an leagan Gearmáinise mura bhforálann dlí sainordaitheach a mhalairt."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Go hachomair",
+      "absaetze": [
+        "Stórálann {app} do chásanna, do ghrianghraif agus do thuairiscí ar do ghléas. Níl aon chuntas ná freastalaí dár gcuid ann. Ní féidir linn d’iontrálacha a fheiceáil.",
+        "Ní chuireann an aip ar aghaidh ach a roinneann nó a chúltacaíonn tú féin. Níl aon fhógraíocht ná anailísíocht san aip."
+      ]
+    },
+    {
+      "titel": "Rialaitheoir",
+      "absaetze": [
+        "{firma}\nÚinéir: {inhaber}\n{strasse}\n{ort}\nAn Ghearmáin\nFón: {telefon}\nRíomhphost: {email}",
+        "Tá muid freagrach as an bpróiseáil a dhéanaimid féin, mar shampla nuair a sheolann tú ríomhphost chugainn. Is fútsa amháin atá na hiontrálacha san aip."
+      ]
+    },
+    {
+      "titel": "Cad iad na sonraí atá san aip",
+      "absaetze": [
+        "Stórálann an aip a gcuireann tú isteach, a ngrianghrafann nó a roghnaíonn tú. Tugann sí uimhreacha do chásanna freisin agus taifeadann sí cathain a cruthaíodh, a athraíodh nó a síníodh rud.",
+        "Cásanna: áit nó feithicil, dáta, pointí seiceála, léamha méadair, eochracha, breathnuithe, clibeanna, agus tascanna le duine teagmhála, spriocdháta agus meabhrúchán. Ní thaispeánann an leathanach “Dátaí” ach a bhfuil i do chásanna cheana.",
+        "Daoine i láthair: ainm, ról, ráitis agus síniú lena am.",
+        "Grianghraif le ceannscríbhinn agus am a dtógála, agus na tuairiscí críochnaithe. Do theimpléid féin agus do shocruithe freisin, mar shampla teanga, cuma agus méid páipéir. Tá nóta ann freisin faoi cé acu ar úsáideadh do chás saor in aisce agus ar ceannaíodh an leagan iomlán. Cuimhníonn an aip ar iontráil a thosaigh tú go dtí go sábhálann nó go gcaitheann tú amach í."
+      ]
+    },
+    {
+      "titel": "Stóráil ar do ghléas",
+      "absaetze": [
+        "Coinnítear gach rud i stóras cosanta na haipe. Ní sheolann an aip aon chuid de chugainne ná chuig tríú páirtithe agus oibríonn sí gan an t-idirlíon. Tá rochtain ar an stóras seo riachtanach chun go ndéanfaidh an aip a n-iarrann tú uirthi (§ 25 (2) uimh. 2 TDDDG, dlí na Gearmáine).",
+        "Ar iPhone, d’fhéadfadh sonraí na haipe a bheith i gcúltaca iCloud do ghléis. Socraíonn tú i socruithe an ghléis an ritheann sé, agus tá feidhm ag téarmaí Apple. Ar Android, tá an aip eisiata ón gcúltaca i do chuntas Google.",
+        "Faoi “Socruithe” is féidir leat do chásanna le grianghraif agus tuairiscí, agus do theimpléid féin, a chúltacú i gcomhad agus iad a athchóiriú uaidh. Níl do shocruithe ná cásanna damáistithe san áireamh. Ní fhaighimid an comhad seo. Téann sé chuig an aip nó an áit a roghnaíonn tú. Tá na grianghraif bhunaidh ann freisin, an suíomh san áireamh má tá sé stóráilte iontu.",
+        "Tá an comhad criptithe le do phasfhocal. Ní stórálann an aip an pasfhocal, agus níl sé ar eolas againn. Má dhéanann tú dearmad air, ní féidir an comhad a oscailt a thuilleadh, fiú linne. Gan chúltaca inúsáidte, d’fhéadfadh cailleadh an ghléis a chiallú go gcaillfear do chásanna.",
+        "Is féidir leat an aip a ghlasáil sna socruithe le Face ID, Touch ID, méarlorg nó paschód do ghléis. Is é an córas oibriúcháin a dhéanann an tseiceáil. Ní fhaigheann an aip amach ach ar éirigh léi. Coscann an glas daoine eile ar an aip a oscailt. Ní chriptíonn sé do shonraí. Mura bhfuil paschód ar do ghléas a thuilleadh, fanann an aip faoi ghlas go dtí go socraíonn tú ceann arís. Coinnítear do chásanna."
+      ]
+    },
+    {
+      "titel": "Sínithe",
+      "absaetze": [
+        "Stóráiltear sínithe mar línte tarraingthe ionas go mbeidh siad sa tuairisc. Ní thaifeadann an aip brú ná luas agus tú ag síniú. Ní chuireann sí sínithe i gcomparáid agus ní aithníonn sí aon duine leo. Baineann gach ceann le leagan amháin go beacht de thuairisc."
+      ]
+    },
+    {
+      "titel": "Ceamara agus grianghraif",
+      "absaetze": [
+        "Ní théann grianghraf isteach san aip ach má thógann nó má roghnaíonn tú féin é. Ní chuardaíonn an aip do ghrianghraif.",
+        "Coinníonn an aip an bhunchóip. D’fhéadfadh an suíomh agus sonraí ceamara a bheith inti má scríobhann do ghléas sa chomhad iad. Le haghaidh taispeána, tuairiscí agus roinnte, úsáideann an aip cóipeanna athdhéanta gan na sonraí seo. Ón mbunchóip ní léann sí ach an t-am a tógadh an grianghraf.",
+        "Má scriosann tú grianghraf, scriosann an aip an bhunchóip agus na cóipeanna freisin. Imíonn na comhaid go luath ina dhiaidh sin, ionas gur féidir leat an scriosadh a chealú láithreach. Má bhaineann an grianghraf le tuairisc chríochnaithe, coinnítear é don tuairisc sin go dtí go scriosann tú an cás. Má chruthaigh tú tabhairt ar ais nó athsheiceáil ón gcás, coinníonn sí na sonraí agus na grianghraif a tugadh anonn. Ní chuirtear isteach ar phictiúir i do leabharlann grianghraf."
+      ]
+    },
+    {
+      "titel": "Sonraí faoi dhaoine eile",
+      "absaetze": [
+        "D’fhéadfadh sonraí faoi dhaoine eile a bheith i gcás, mar shampla ainmneacha, ráitis, sínithe agus grianghraif dá mbaile nó dá bhfeithicil. Ná cuir isteach ach a dteastaíonn ón gcás. Is tusa a shocraíonn faoi na sonraí seo, ní sinne.",
+        "Má úsáideann tú an aip don obair, is tusa nó do chuideachta atá freagrach as na sonraí seo faoin GDPR. Áirítear leis sin na daoine lena mbaineann a chur ar an eolas agus a gcearta a urramú.",
+        "Ná tóg grianghraf d’aon duine gan a thoiliú, ná d’aon rud rúnda nach mbaineann leis an gcás."
+      ]
+    },
+    {
+      "titel": "Nuair a roinneann tú rud",
+      "absaetze": [
+        "Nuair a roinneann tú, tugann an aip an tuairisc, an sliocht nó na grianghraif don aip a roghnaíonn tú, mar shampla clár ríomhphoist. Ón am sin ar aghaidh tá feidhm ag téarmaí an tsoláthraí sin agus an fhaighteora.",
+        "Tá ainmneacha, ráitis agus sínithe sa tuairisc iomlán. Níl sa sliocht le haghaidh deisiúchán ná sa rogha grianghraf ach a gceadaíonn tú dóibh. Níl ainmneacha ó na réimsí teagmhála ná an seoladh i dtuairisc ar thasc ach má chuireann tú ar siúl iad. Tá an méid a scríobh tú i gcur síos agus i nótaí san áireamh.",
+        "Chun roinnt, cuireann an aip cóip ina stóras sealadach. Cuirtear ceann nua ina háit an chéad uair eile a roinneann tú. Má tá sí níos sine ná lá amháin, scriosann an aip í ag an gcéad tosú eile. Baineann “Scrios na sonraí go léir” amach í freisin."
+      ]
+    },
+    {
+      "titel": "Ceadanna agus fógraí",
+      "absaetze": [
+        "Ní úsáideann an aip an ceamara agus grianghraif ach nuair a chuireann tú grianghraf leis. Níl rochtain aici ar shuíomh, ar mhicreafón ná ar theagmhálaithe.",
+        "Ní iarrann an aip cead chun fógraí a sheoladh ach nuair a chuireann tú meabhrúchán ar siúl. Sceidealaíonn do ghléas é féin, gan freastalaí. Ní deir an fógra ach go bhfuil tasc dlite."
+      ]
+    },
+    {
+      "titel": "Gan fógraíocht, gan rianú",
+      "absaetze": [
+        "Níl aon fhógraíocht, anailísíocht ná aitheantóirí san aip a d’fhéadfaí a úsáid chun tú a aithint. Ní chruthaímid próifílí agus ní dhéanaimid cinntí uathoibrithe."
+      ]
+    },
+    {
+      "titel": "App Store agus Google Play",
+      "absaetze": [
+        "Faigheann tú an aip ó App Store Apple nó ó Google Play. Nuair a íoslódálann, a íocann agus a nuashonraíonn tú, próiseálann oibreoir an tsiopa sonraí mar do chuntas custaiméara, sonraí íocaíochta agus am. Is é an t-oibreoir atá freagrach as seo. Tá feidhm ag beartais phríobháideachais Apple (apple.com/legal/privacy) agus Google (policies.google.com/privacy).",
+        "Ceannaíonn tú an leagan iomlán san aip trí Apple nó Google. Nuair a thosaíonn sí, nuair a cheannaíonn tú agus nuair a athchóiríonn tú ceannach, fiafraíonn an aip den siopa ar ceannaíodh an leagan iomlán. Fad atá an aip ag rith, faigheann sí teachtaireachtaí ón siopa faoi seo freisin, mar shampla nuair a théann íocaíocht tríd nó nuair a aisíoctar í. Ar an ngléas ní chuimhníonn sí ach ar tá nó níl, agus ar úsáideadh an cás saor in aisce. Ní fhaighimid d’ainm ná do shonraí íocaíochta leis seo, agus ní sheoltar d’iontrálacha chuig an siopa. Gan idirlíon, tá feidhm ag an bhfreagra deireanach. Tá an tseiceáil seo riachtanach ionas gur féidir leat an rud a cheannaigh tú a úsáid (§ 25 (2) uimh. 2 TDDDG, dlí na Gearmáine, Airteagal 6(1)(b) GDPR).",
+        "Tugann Apple agus Google staitisticí dúinn faoi cé chomh minic a íoslódáladh, a ceannaíodh nó a aisíocadh an aip, mar shampla de réir tíre agus tréimhse. Ní thugann siad d’ainm dúinn. Má scríobhann tú léirmheas, feicimid é leis an ainm faoina bhfoilsíonn tú é, agus is féidir linn freagra a thabhairt. Is é an bunús dlí ná ár leas dlisteanach san aip a chur sna cuntais agus í a fheabhsú (Airteagal 6(1)(f) GDPR), agus Airteagal 6(1)(c) GDPR sa chás go gceanglaíonn an dlí orainn taifid a choinneáil.",
+        "Tar éis tamaill, d’fhéadfadh an aip rátáil a iarraidh ort. Is ó Apple nó Google an fhuinneog dó seo. Ní fhaigheann an aip amach ar thug tú rátáil. Ní chuimhníonn sí ar an ngléas ach ar cathain a d’iarr sí.",
+        "Má cheadaigh tú do do ghléas sonraí diagnóiseacha a roinnt le forbróirí aipeanna, tugann Apple agus Google tuarascálacha tuairteála dúinn. Tá sonraí teicniúla iontu, mar shampla samhail an ghléis agus leagan an chórais oibriúcháin, ach níl aon chásanna iontu. Is é an bunús dlí ná ár leas dlisteanach in aip a oibríonn i gceart (Airteagal 6(1)(f) GDPR). Is féidir leat é seo a mhúchadh i socruithe do ghléis am ar bith."
+      ]
+    },
+    {
+      "titel": "Nuair a scríobhann tú chugainn nó a ghlaonn tú orainn",
+      "absaetze": [
+        "Má scríobhann tú chugainn nó má ghlaonn tú orainn, próiseálaimid do shonraí teagmhála agus d’iarratas chun freagra a thabhairt. Is é an bunús dlí ná Airteagal 6(1)(b) GDPR má bhaineann sé le conradh leat, nó Airteagal 6(1)(f) GDPR i gcásanna eile. Is é ár leas dlisteanach ná fiosruithe a fhreagairt agus an aip a fheabhsú. Ní gá duit aon rud a insint dúinn, ach gan sonraí teagmhála ní féidir linn freagra a thabhairt.",
+        "Osclaíonn aiseolas sna socruithe d’aip ríomhphoist lenár seoladh. Níl líonta isteach cheana ach leagan na haipe, córas do ghléis agus an teanga. Feiceann tú é seo roimh sheoladh agus is féidir leat é a scriosadh. Níl cásanna ná grianghraif san áireamh.",
+        "Tá ár mbosca poist ag Google (Gmail). D’fhéadfaí sonraí a aistriú go SAM. Tá Google deimhnithe faoi Chreat Príobháideachais Sonraí AE-SAM (EU-US Data Privacy Framework). Ghlac an Coimisiún Eorpach cinneadh leordhóthanachta ina leith seo (Airteagal 45 GDPR). Tá sonraí i mbeartas príobháideachais Google (policies.google.com/privacy).",
+        "Scriosaimid teachtaireachtaí a luaithe nach dteastaíonn siad uainn a thuilleadh agus nach bhfuil aon tréimhse choinneála reachtúil i bhfeidhm. Ná seol tuairiscí ná grianghraif ó do chásanna chugainn, le do thoil."
+      ]
+    },
+    {
+      "titel": "Cá fhad a choinnítear na sonraí",
+      "absaetze": [
+        "Fanann d’iontrálacha ar an ngléas go dtí go scriosann tú iad nó cásanna iomlána. Baineann “Scrios na sonraí go léir” sna socruithe gach rud amach in éineacht. Ní choinnítear ach an nóta gur úsáideadh do chás saor in aisce. Fanann tuairiscí críochnaithe go dtí go scriosann tú an cás. Má bhaineann tú an aip, scriosann do ghléas a cuid sonraí freisin. Ar iPhone, ní fhanann ach nóta gur úsáideadh do chás saor in aisce. Tá sé stóráilte i Keychain do ghléis agus is féidir leis fanacht tar éis scriosadh na haipe. Níl aon fhaisnéis fút ná faoi do chásanna ann, agus ní sheolann an aip áit ar bith é. Ar Android, coinníonn seirbhísí Google Play ar do ghléas an nóta céanna. Ní fhanann sé tar éis scriosadh na haipe ach má tá cúltaca Google curtha ar siúl agat ann. Ní chúltacaíonn an aip sa néal é.",
+        "Ní bhaineann sé seo le comhaid atá roinnte nó cúltacaithe agat ná le cúltacaí gléis."
+      ]
+    },
+    {
+      "titel": "Do chearta",
+      "absaetze": [
+        "Tá ceart agat rochtain a fháil ar do shonraí (Airteagal 15 GDPR), iad a cheartú (Airteagal 16), iad a léirscriosadh (Airteagal 17), a bpróiseáil a shrianadh (Airteagal 18) agus iniomparthacht sonraí (Airteagal 20).",
+        "Féachann tú ar d’iontrálacha san aip, athraíonn agus scriosann tú iad tú féin ar do ghléas. Níl siad againn. Má tá sonraí fút i dtuairisc duine eile, téigh i dteagmháil leis an duine sin, le do thoil. I gcás gach rud eile, is leor teachtaireacht neamhfhoirmiúil chuig {email}."
+      ]
+    },
+    {
+      "titel": "An ceart chun agóid a dhéanamh",
+      "absaetze": [
+        "Má phróiseálaimid sonraí ar bhonn leas dlisteanach (Airteagal 6(1)(f) GDPR), is féidir leat agóid a dhéanamh am ar bith ar fhorais a bhaineann le do staid ar leith (Airteagal 21 GDPR). Is leor teachtaireacht neamhfhoirmiúil chuig {email}."
+      ]
+    },
+    {
+      "titel": "An ceart chun gearán a dhéanamh",
+      "absaetze": [
+        "Is féidir leat gearán a dhéanamh le húdarás cosanta sonraí, mar shampla san áit ina gcónaíonn nó ina n-oibríonn tú. Is é an t-údarás atá freagrach asainne ná Coimisinéir Cosanta Sonraí agus Saorála Faisnéise stát Rheinland-Pfalz sa Ghearmáin."
+      ]
+    },
+    {
+      "titel": "Athruithe",
+      "absaetze": [
+        "Nuashonraímid an beartas seo nuair a athraíonn an aip nó an dlí. Gheobhaidh tú an leagan reatha anseo.",
+        "Nuashonraithe: Nollaig 2026. Má tá difríocht idir na leaganacha teanga, tá feidhm ag an leagan Gearmáinise mura bhforálann dlí sainordaitheach a mhalairt."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Cad é atá i gceist",
+      "absaetze": [
+        "Tá feidhm ag na téarmaí seo idir tusa agus sinne don aip {app}, cibé acu go príobháideach nó don obair a úsáideann tú í.",
+        "{firma}\nÚinéir: {inhaber}\n{strasse}\n{ort}\nAn Ghearmáin\nFón: {telefon}\nRíomhphost: {email}",
+        "Mar thomhaltóir, coinníonn tú na cearta go léir a thugann dlí sainordaitheach duit. Ní chuireann aon rud sna téarmaí seo teorainn leo.",
+        "Mura bhfuil tú in aois dlí go fóill, teastaíonn toiliú do thuismitheoirí nó do chaomhnóirí uait chun ceannach a dhéanamh."
+      ]
+    },
+    {
+      "titel": "Cad a dhéanann an aip",
+      "absaetze": [
+        "Le {app} taifeadann tú tabhairt ar láimh agus damáiste le sonraí, grianghraif agus sínithe, agus cuireann tú ar aghaidh iad mar PDF. Is féidir leat staideanna níos luaithe a chur i gcomparáid, tascanna a chruthú agus meabhrúcháin a shocrú.",
+        "Stóráiltear gach rud ar do ghléas. Níl aon chuntas ná freastalaí dár gcuid ann. Ní theastaíonn an t-idirlíon uait chun oibriú leis an aip, ach teastaíonn sé chun an aip a íoslódáil, chun an leagan iomlán a cheannach agus chun tuairiscí a sheoladh."
+      ]
+    },
+    {
+      "titel": "Cad nach ndéanann an aip",
+      "absaetze": [
+        "Ní sheiceálann an aip an bhfuil sonraí ceart. Ní dhéanann sí measúnú ar dhamáiste, ar chúis, ar locht, ar chostais ná ar dhliteanas. Ní ghlacann sí áit comhairle dlí ná tuairisc saineolaí.",
+        "Is faoi chúirt, faoi árachóir nó faoin bpáirtí eile atá sé glacadh le tuairisc nó gan glacadh léi. Ní féidir linn é a ghealladh.",
+        "Ní síniú leictreonach cáilithe é an síniú ar an scáileán. San áit a n-éilíonn an dlí foirm scríofa, ní leor é. Ní sheiceálann an aip ach an oiread cé atá ag síniú.",
+        "Tagann amanna ó do ghléas nó ón gcomhad íomhá. Má tá siad mícheart ansin, tá siad mícheart sa tuairisc freisin.",
+        "Is cabhair iad meabhrúcháin. D’fhéadfadh do ghléas moill a chur orthu nó gan iad a thaispeáint. Ná bí ag brath orthu amháin i gcás spriocdhátaí tábhachtacha.",
+        "Tá an tuairisc ar fáil i roinnt teangacha. Ní aistrítear ach téacsanna seasta na haipe, ní a gcuireann tú féin isteach."
+      ]
+    },
+    {
+      "titel": "Cad a dhéanann tusa",
+      "absaetze": [
+        "Is tusa a shocraíonn cad atá i gcás. Seiceáil na sonraí sula ndéantar tuairisc a shíniú, sula gcríochnaíonn tú í nó sula gcuireann tú ar aghaidh í.",
+        "Taispeáin an tuairisc do gach duine sula síníonn siad. Síníonn gach duine go pearsanta agus go deonach.",
+        "Ná cuir isteach faoi dhaoine eile ach a dteastaíonn ón gcás agus tabhair urraim dá gcearta, mar shampla agus tú ag tógáil agus ag cur grianghraf ar aghaidh. Má úsáideann tú an aip don obair, ní mór duit d’oibleagáidí faoin dlí cosanta sonraí a chomhlíonadh freisin.",
+        "Ná húsáid an aip chun daoine eile a mhealladh, mar shampla le sonraí bréagacha nó le síniú duine eile."
+      ]
+    },
+    {
+      "titel": "Do shonraí a chúltacú",
+      "absaetze": [
+        "Níl aon chóip de do chásanna againn agus ní féidir linn iad a athchóiriú. Má chailltear nó má bhriseann do ghléas, nó má bhaineann tú an aip, d’fhéadfadh siad a bheith imithe.",
+        "Mar sin cruthaigh cúltaca go rialta faoi “Socruithe” agus coinnigh in áit eile seachas do ghléas é. Seiceáil gur shroich an comhad an áit sin. Gan an pasfhocal ní féidir é a oscailt, fiú linne.",
+        "Coscann glas na haipe daoine eile ar an aip a oscailt. Ní chriptíonn sé do shonraí. Mar sin cosain do ghléas le paschód."
+      ]
+    },
+    {
+      "titel": "Cad is féidir leat a dhéanamh leis an aip",
+      "absaetze": [
+        "Is féidir leat an aip a úsáid ar fud an domhain agus gan teorainn ama, go príobháideach agus don obair, ar gach gléas ar a gceadaíonn do shiopa é. Tá an ceart seo neamheisiach, rud a chiallaíonn go dtugaimid do dhaoine eile é freisin.",
+        "Ní féidir leat an aip a dhíol ná a ligean ar cíos ná leagan athraithe a chur ar aghaidh. Fanann aon rud a cheadaíonn an dlí duit ceadaithe. Tá comhpháirteanna ó dhaoine eile atá san áireamh faoi réir a gceadúnas féin.",
+        "Ní fhaighimid aon chearta ar do thuairiscí ná ar do ghrianghraif. Is féidir leat leanúint de bheith á n-úsáid fiú mura n-úsáideann tú an aip a thuilleadh."
+      ]
+    },
+    {
+      "titel": "Praghas, ceannach agus tarraingt siar",
+      "absaetze": [
+        "Is féidir leat cás iomlán amháin a thriail saor in aisce, óna chruthú go dtí an PDF sínithe. Tá a thascanna agus a cheartúcháin mar leagan nua san áireamh. Is féidir leat an dréacht a chaitheamh amach agus tosú arís. Ní mheastar an cás saor in aisce a bheith úsáidte ach nuair a chríochnaíonn tú an chéad tuairisc agus nuair a shábháiltear í. Má scriosann tú an cás ina dhiaidh sin, fanann sé úsáidte.",
+        "Teastaíonn an leagan iomlán uait do gach cás eile. Baineann sé seo freisin le tabhairt ar ais nó le hathsheiceáil, mar gur cás nua lena thuairisc féin é. Ceannaíonn tú uair amháin san aip é. Ní síntiús é. Taispeánann an siopa an praghas duit sula gceannaíonn tú. Is é Apple nó Google a láimhseálann an íocaíocht agus an sonrasc.",
+        "Is féidir leat a bhfuil ann cheana a fheiceáil, a chur in eagar, a roinnt, a chúltacú, a athchóiriú agus a scriosadh i gcónaí gan aon rud a cheannach. Nuair atá an cás saor in aisce úsáidte, teastaíonn an leagan iomlán uait freisin chun dréacht eile a chríochnú, mar shampla ceann ó chúltaca. Is féidir leat tuairisc chríochnaithe a cheartú i gcónaí.",
+        "Ar ghléas nua, tá an ceannach bailí leis an gcuntas siopa céanna. Ní féidir é a aistriú idir Apple agus Google. Má fhaigheann tú do chuid airgid ar ais, d’fhéadfaí an leagan iomlán a ghlasáil arís. Fanann na cásanna atá agat inúsáidte.",
+        "Má cheannaíonn tú mar thomhaltóir san AE, is féidir leat de ghnáth tarraingt siar as ceannach laistigh de 14 lá gan cúis a thabhairt. Is féidir leis an gceart seo dul in éag go luath má aontaíonn tú go sainráite leis an íoslódáil láithreach agus má dheimhníonn tú go gcailleann tú an ceart dá bharr. Taispeánann an siopa duit an mbaineann sé seo le do cheannach.",
+        "Tarraingíonn tú siar as ceannach san áit a ndearna tú é: le Apple i stair cheannaigh do chuntais, le Google trí chabhair Google Play. Iarrann tú aisíocaíocht ansin freisin. Má theipeann ort, scríobh chugainn."
+      ]
+    },
+    {
+      "titel": "Mura n-oibríonn rud éigin",
+      "absaetze": [
+        "Inis dúinn cad a tharla, ar cén gléas agus i cén leagan. Breathnóimid air.",
+        "Má tá locht ar an leagan iomlán a cheannaigh tú, tá do chearta reachtúla mar thomhaltóir agat: ar dtús ceartaímid an locht saor in aisce agus laistigh de thréimhse réasúnta. Mura n-éiríonn leis sin, ceadaíonn an dlí duit an praghas a laghdú nó deireadh a chur leis an gconradh agus do chuid airgid a fháil ar ais. D’fhéadfadh damáistí a bheith dlite duit freisin, agus tá feidhm ag an gcuid “Cad a bhfuil muid faoi dhliteanas ina leith” maidir leo.",
+        "De ghnáth, ní théann na cearta seo in éag níos luaithe ná dhá bhliain tar éis duit an leagan iomlán a fháil. Má thagann an locht chun solais sa chéad bhliain, glactar leis de ghnáth go raibh sé ann ón tús.",
+        "Má d’aimsigh tú leochaileacht slándála, tuairiscigh láithreach dúinn í ag {email}, le do thoil."
+      ]
+    },
+    {
+      "titel": "Nuashonruithe agus athruithe ar an aip",
+      "absaetze": [
+        "Faigheann tú nuashonruithe, nuashonruithe slándála san áireamh, tríd an siopa. Suiteáil go luath iad. Faoi na coinníollacha a leagtar síos sa dlí, níl muid faoi dhliteanas i leith lochtanna nach dtagann chun cinn ach toisc go bhfuil nuashonrú atá ar fáil in easnamh.",
+        "Is féidir le leaganacha nua feidhmeanna a athrú, mar shampla ar mhaithe le slándáil, córais oibriúcháin nua, dlíthe nua nó úsáid níos éasca. Ní chosnaíonn sé seo aon rud ort. Má dhéanann athrú an aip níos measa duit go suntasach, tá do chearta reachtúla agat."
+      ]
+    },
+    {
+      "titel": "Má stopann tusa nó sinne",
+      "absaetze": [
+        "Is féidir leat an aip a bhaint am ar bith. Roimhe sin, roinn aon tuairiscí a theastaíonn uait fós nó cruthaigh cúltaca. Ní chailleann tú an leagan iomlán a cheannaigh tú dá bharr.",
+        "Má stopaimid den aip a thairiscint riamh, ní scriosaimid aon rud ar do ghléas. Is féidir leat an aip a úsáid fad a ritheann sí ann. D’fhéadfadh córais oibriúcháin nua deireadh a chur leis sin, mar sin roinn tuairiscí tábhachtacha mar PDF in am. Fanann do chearta reachtúla."
+      ]
+    },
+    {
+      "titel": "Cad a bhfuil muid faoi dhliteanas ina leith",
+      "absaetze": [
+        "Tá muid faoi dhliteanas gan teorainn i leith damáiste a dhéanaimid d’aon ghnó nó trí mhórfhaillí, agus i leith díobháil do bheatha, do chorp nó do shláinte. Tá feidhm aige seo freisin faoi Acht na Gearmáine um Dhliteanas Táirgí, má cheilimid locht go calaoiseach, agus a mhéid a thugaimid ráthaíocht.",
+        "I gcás faillí shimplí, níl muid faoi dhliteanas seachas sin ach amháin má sháraímid oibleagáid riachtanach chonarthach. Is oibleagáid í seo nach bhféadfá an aip a úsáid mar a comhaontaíodh gan í agus ar féidir leat brath uirthi dá bhrí sin. Cúitímid ansin an damáiste atá tipiciúil agus intuartha do chonradh den chineál seo. Thairis sin, níl muid faoi dhliteanas i leith faillí shimplí.",
+        "Má chailltear sonraí i gcás a chumhdaítear sa mhír roimhe seo, is é an damáiste tipiciúil de ghnáth ná an iarracht iad a athchóiriú ó chúltaca cothrom le dáta.",
+        "Tá feidhm aige seo ar fad freisin nuair a ghníomhaíonn duine thar ár gceann, agus maidir le dliteanas an duine sin féin. Ní athraíonn sé cé a chaithfidh cad a chruthú.",
+        "Ní chuireann na teorainneacha seo isteach ar do cheart go gceartófaí lochtanna, ar do cheart chun laghdú praghais, chun deireadh a chur leis an gconradh ná chun tarraingt siar."
+      ]
+    },
+    {
+      "titel": "Má íoslódálann tú an aip ó Apple",
+      "absaetze": [
+        "Tá an conradh seo idir tusa agus sinne, ní le Apple. Is sinne atá freagrach as an aip, as a hábhar, as cothabháil agus as tacaíocht. Ní gá do Apple aon cheann díobh seo a sholáthar.",
+        "Is féidir leat an aip a úsáid ar ghléasanna Apple atá i do sheilbh nó faoi do rialú, mar a cheadaíonn rialacha úsáide Apple, lena n-áirítear trí Chomhroinnt Teaghlaigh (Family Sharing). Níl an ceart seo inaistrithe.",
+        "Mura gcomhlíonann an aip barántas, is féidir leat dul i dteagmháil le Apple. Aisíocfaidh Apple ansin aon phraghas ceannaigh a íocadh. Níl aon oibleagáidí eile ar Apple ina leith seo, a mhéid a cheadaíonn an dlí.",
+        "Seol éilimh faoin aip chugainne, mar shampla maidir le dliteanas táirgí, cosaint tomhaltóirí, cosaint sonraí nó sárú ar chearta daoine eile.",
+        "Deimhníonn tú nach bhfuil tú i dtír atá faoi lánchosc SAM nó atá ainmnithe ag SAM mar thír a thacaíonn le sceimhlitheoireacht, agus nach bhfuil tú ar aon liosta de chuid SAM de pháirtithe srianta.",
+        "Agus an aip á húsáid agat, comhlíon do chonarthaí le daoine eile freisin, mar shampla le do sholáthraí gutháin phóca. Is féidir le Apple agus a fhochuideachtaí na téarmaí seo a fhorfheidhmiú i d’aghaidh iad féin."
+      ]
+    },
+    {
+      "titel": "Má íoslódálann tú an aip ó Google Play",
+      "absaetze": [
+        "Tá feidhm freisin ag téarmaí Google Play maidir le híoslódáil agus ceannach. San AE, is é Google an díoltóir. Is sinne atá freagrach as an aip, as a hábhar agus as tacaíocht di.",
+        "Nuair atá tosaíocht ag rialacha Google Play faoi do cheart úsáide ar na téarmaí seo, tá feidhm ag na rialacha sin."
+      ]
+    },
+    {
+      "titel": "Dlí agus díospóidí",
+      "absaetze": [
+        "Tá feidhm ag dlí na Gearmáine. Má tá cónaí ort i dtír eile, coinníonn tú freisin an chosaint a thugann rialacha sainordaitheacha tomhaltóirí na tíre sin duit.",
+        "Má tá fadhb ann, scríobh chugainn ar dtús, le do thoil. Ní ghlacaimid páirt in imeachtaí os comhair bord eadrána do thomhaltóirí agus níl oibleagáid orainn é sin a dhéanamh. Is féidir leat dul chun na cúirte fós."
+      ]
+    },
+    {
+      "titel": "Athruithe ar na téarmaí seo",
+      "absaetze": [
+        "Is é an leagan ar aontaigh tú leis atá i bhfeidhm duitse. Níl feidhm ag ceann nua ach má aontaíonn tú leis.",
+        "Má tá abairt anseo neamhbhailí, tá feidhm ag an dlí ina háit. Fanann an chuid eile bailí.",
+        "Nuashonraithe: Nollaig 2026. Má tá difríocht idir na leaganacha teanga, tá feidhm ag an leagan Gearmáinise mura bhforálann dlí sainordaitheach a mhalairt."
+      ]
+    }
+  ]
+}

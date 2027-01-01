@@ -1,0 +1,281 @@
+{
+  "name": "Shqip",
+  "untertitel": "Dorëzime dhe dëme në PDF",
+  "start": {
+    "titel": "FactNote: dorëzime dhe dëme me foto",
+    "beschreibung": "Dokumentoni banesën, automjetin ose dëmin pikë për pikë me foto, nënshkruani në telefon dhe ndani si PDF. Pa llogari, të dhënat mbeten në pajisjen tuaj.",
+    "h1": "Shënoni si dukej gjithçka në dorëzim",
+    "lead": "Kaloni me telefon nëpër banesë ose rreth automjetit, fotografoni çfarë bie në sy dhe merrni nënshkrimin e të gjithëve. Në fund keni një raport të gatshëm në PDF.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Pika „Dyshemeja“ në aplikacion, e shënuar si e dukshme, me një vëzhgim dhe dy foto",
+      "seite": "Faqe nga raporti PDF me të njëjtat foto",
+      "unterschrift": "Nënshkrimi me gisht në aplikacion",
+      "bericht": "Raport i gatshëm në aplikacion",
+      "vergleich": "Kthimi në aplikacion: plasaritja e mëparshme, sot e shënuar si e pandryshuar",
+      "raum": "Pikat e kuzhinës në aplikacion, dyshemeja është shënuar si e dukshme"
+    },
+    "bilderHinweis": "Pamje nga aplikacioni. Të gjithë emrat, vendet dhe fotot janë të trilluar.",
+    "wegTitel": "Nga kontrolli te raporti",
+    "weg": [
+      [
+        "Bëj foto",
+        "Dhomat, pikat, matësit dhe çelësat janë krijuar tashmë. Prekni atë që është në rregull dhe fotografoni atë që bie në sy."
+      ],
+      [
+        "Nënshkruani",
+        "Të gjithë e shohin raportin para se të nënshkruajnë me gisht. Pas kësaj ky version nuk ndryshon më."
+      ],
+      [
+        "Dërgoni",
+        "Ndajeni PDF-në me email ose mesazh. Një korrigjim bëhet version i ri dhe i vjetri ruhet. Nëse skedari është tepër i madh për postën tuaj, ndani një version kompakt me foto më të vogla."
+      ]
+    ],
+    "vorlagenTitel": "Tri modele, gati menjëherë",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Banesa",
+        "Dhomë për dhomë, me leximet e matësve dhe çelësat. Për hyrje, dalje dhe administrim pronash."
+      ],
+      [
+        "fahrzeug",
+        "Automjeti",
+        "Jashtë, brenda, kilometrazhi, rezervuari ose bateria dhe pajisjet. Për qiradhënie, shitje dhe makina pune."
+      ],
+      [
+        "schaden",
+        "Dëmi",
+        "Çfarë dukej, kush thotë çfarë dhe çfarë u bë? Çdo shënim ka kohën dhe fotot e veta."
+      ]
+    ],
+    "vergleichTitel": "Në kthim shihni atëherë dhe tani",
+    "vergleichText": "Niseni kthimin nga dorëzimi i mëparshëm. FactNote ju tregon për çdo pikë çfarë ishte shënuar atëherë, edhe fotot. Ju shënoni çfarë ka mbetur njësoj dhe çfarë ka ndryshuar, dhe raporti i vendos krah për krah. Pranë fotos së mëparshme bëni menjëherë të renë nga i njëjti vend.",
+    "kannTitel": "Çfarë tjetër përfshihet",
+    "kann": [
+      [
+        "Pjesë për riparimin",
+        "Servisit i jepni vetëm vendet dhe fotot që i duhen, pa nënshkrime."
+      ],
+      [
+        "Detyrat dhe afatet",
+        "Krijoni detyra me person kontakti dhe afat dhe kontrolloni më vonë. Po të doni, telefoni ju kujton. Për çdo objekt shihni të gjitha rastet dhe çfarë është ende e hapur."
+      ],
+      [
+        "Modelet e mia",
+        "Ruani dhomat dhe pikat që ju duhen shpesh si model për rastin e ardhshëm."
+      ],
+      [
+        "Kopja rezervë dhe kyçja",
+        "Ruani rastet në një skedar të koduar me fjalëkalimin tuaj dhe kyçeni aplikacionin me fytyrë, gjurmë gishti ose kodin e pajisjes."
+      ],
+      [
+        "98 gjuhë",
+        "Aplikacioni dhe raporti mund të jenë në gjuhë të ndryshme. Kështu pala tjetër merr një raport që mund ta lexojë."
+      ],
+      [
+        "Shprehje neutrale",
+        "FactNote shënon çfarë shihet dhe kush thotë çfarë. Aplikacioni nuk vlerëson shkakun, fajin apo përgjegjësinë."
+      ]
+    ],
+    "datenTitel": "Rastet tuaja mbeten në pajisjen tuaj",
+    "datenText": "Pa llogari, pa server tonin, pa reklama, pa gjurmim. Ne nuk mund t’i shohim shënimet tuaja. Aplikacioni përcjell vetëm atë që ndani ose ruani vetë si kopje rezervë.",
+    "datenLink": "Lexoni deklaratën e privatësisë",
+    "gruenderTitel": "Kush qëndron pas",
+    "mehr": "Pyetje të shpeshta dhe kontakti",
+    "preisZeile": "Rasti i parë është falas. Versioni i plotë një herë 9,99 €, pa abonim.",
+    "preis": {
+      "titel": "Provojeni më parë, pastaj blini një herë",
+      "karten": [
+        [
+          "Rasti i parë",
+          "falas",
+          [
+            "Nga krijimi deri te PDF-ja e nënshkruar",
+            "Me foto, detyra dhe korrigjime",
+            "Raportet e gatshme mbeten gjithmonë të përdorshme",
+            "Llogaritet vetëm kur të jetë përfunduar raporti i parë"
+          ]
+        ],
+        [
+          "Versioni i plotë",
+          "9,99 € një herë",
+          [
+            "Sa raste të tjera të doni",
+            "Kthime dhe kontrolle pasuese",
+            "Pa abonim"
+          ]
+        ]
+      ],
+      "hinweis": "Në vende dhe monedha të tjera çmimi mund të jetë ndryshe. Vlen çmimi që ju tregon dyqani para blerjes."
+    },
+    "preisOrt": "Në vende të tjera vlen çmimi që tregon dyqani juaj."
+  },
+  "support": {
+    "titel": "Ndihmë për FactNote",
+    "beschreibung": "Ndihmë për FactNote: pyetje të shpeshta dhe kontakti.",
+    "h1": "Ndihmë",
+    "lead": "Këtu janë përgjigjet e pyetjeve të shpeshta. Nëse pyetja juaj mungon, na shkruani.",
+    "rolle": "Themelues · Sanus Consult",
+    "motivation": "Dua që dorëzimet të bëhen më të thjeshta: ta shihni gjendjen së bashku, ta shënoni me foto, të nënshkruani në vend dhe ta ndani si PDF. Kështu të dyja palët mund ta shohin më vonë si ishte. Me drejtësi që nga fillimi.",
+    "email": "Email",
+    "telefon": "Telefoni",
+    "land": "Gjermani",
+    "hinweis": "Në rast gabimi na ndihmojnë modeli i pajisjes, versioni i sistemit operativ dhe një përshkrim i shkurtër se kur ndodh. Ju lutemi mos na dërgoni raporte ose foto nga rastet tuaja.",
+    "faqTitel": "Pyetje të shpeshta",
+    "faq": [
+      [
+        "Raporti dhe nënshkrimi",
+        [
+          [
+            "A mund ta ndryshoj ende një raport të nënshkruar?",
+            "Versioni i nënshkruar mbetet siç është. Prekni “Korrigjo” për të krijuar një version të ri, që të gjithë e nënshkruajnë përsëri. Versionin e mëparshëm mund ta hapni ende."
+          ],
+          [
+            "Po nëse dikush nuk do të nënshkruajë?",
+            "Mund ta përfundoni raportin gjithsesi. Aplikacioni ju tregon më parë nënshkrimi i kujt mungon."
+          ],
+          [
+            "A vlen raporti si provë?",
+            "Këtë nuk mund ta premtojmë. FactNote regjistron të dhëna dhe foto dhe nuk zëvendëson këshillën ligjore ose një raport ekspertize. Nënshkrimi në ekran nuk është nënshkrim elektronik i kualifikuar."
+          ],
+          [
+            "Raporti është tepër i madh për emailin tim. Çfarë mund të bëj?",
+            "Hapni raportin e gatshëm dhe zgjidhni „Kompakt“. Aplikacioni i zvogëlon fotot, ndërsa teksti dhe nënshkrimet mbeten njësoj. Versioni i ruajtur me cilësi të plotë nuk ndryshon. Zgjedhja shfaqet te raportet e mëdha."
+          ]
+        ]
+      ],
+      [
+        "Të dhënat",
+        [
+          [
+            "Ku ruhen rastet e mia?",
+            "Në pajisjen tuaj. Nuk ka llogari dhe as server tonin. Në iPhone, kopja rezervë iCloud e pajisjes mund të përmbajë të dhënat e aplikacionit."
+          ],
+          [
+            "Çfarë ndodh nëse e humb telefonin?",
+            "Me një kopje rezervë mund t’i kaloni rastet në një pajisje të re. Krijojeni rregullisht te “Cilësimet” dhe ruajeni skedarin jashtë telefonit, për shembull në kompjuter. Pa kopje rezervë rastet mund të humbasin."
+          ],
+          [
+            "Po nëse e harroj fjalëkalimin e kopjes rezervë?",
+            "Atëherë skedari nuk mund të hapet më. Aplikacioni nuk e ruan fjalëkalimin dhe as ne nuk mund ta rivendosim. Nëse rastet janë ende në telefon, krijoni një kopje të re rezervë."
+          ],
+          [
+            "Çfarë mbron kyçja e aplikacionit?",
+            "I pengon të tjerët ta hapin FactNote, edhe kur telefoni është i shkyçur. Nuk i kodon të dhënat tuaja. Prandaj mbrojeni edhe telefonin me kod."
+          ],
+          [
+            "A e përmbajnë fotot vendndodhjen?",
+            "Jo në atë që ndani. Raporti, ekstrakti dhe përzgjedhja e fotove përmbajnë kopje të rikrijuara pa të. Origjinali në pajisjen tuaj mund ta përmbajë."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Në cilat pajisje funksionon FactNote?",
+            "Në iPhone dhe iPad me iOS 16 ose më të ri dhe në pajisje Android me Android 8 ose më të ri. Rastet tuaja nuk sinkronizohen automatikisht mes pajisjeve."
+          ],
+          [
+            "A i duhet aplikacioni edhe palës tjetër?",
+            "Jo. Ajo nënshkruan në telefonin tuaj dhe e merr raportin si PDF, për shembull me email."
+          ],
+          [
+            "A mund ta përdor FactNote për punë?",
+            "Po, për shembull për dhënie me qira, administrim pronash ose qira automjetesh. Nëse e përdorni për punë, duhet të përmbushni edhe detyrimet tuaja sipas ligjit për mbrojtjen e të dhënave."
+          ],
+          [
+            "A më duhet interneti?",
+            "Jo. Regjistrimi, nënshkrimi dhe krijimi i raportit funksionojnë pa internet. Lidhja ju duhet për dërgim dhe për të blerë versionin e plotë."
+          ],
+          [
+            "Në cilat gjuhë ofrohet FactNote?",
+            "Në 98 gjuhë, të njëjtat si kjo faqe interneti. Gjuhën e PDF-së e zgjidhni veçmas nga gjuha e aplikacionit."
+          ]
+        ]
+      ],
+      [
+        "Prova falas dhe versioni i plotë",
+        [
+          [
+            "Sa kushton FactNote?",
+            "Një rast i plotë është falas, nga krijimi deri te PDF-ja e nënshkruar. Derisa raporti i parë të përfundojë, mund ta hidhni poshtë draftin dhe të filloni nga e para. Për raste të tjera e blini versionin e plotë një herë. Nuk është abonim. Dyqani jua tregon çmimin para blerjes. Raportet e përfunduara mund t’i shihni, korrigjoni dhe ndani gjithmonë, edhe pa blerë. Në Gjermani kushton 9,99 € një herë. Në vende dhe monedha të tjera çmimi mund të jetë ndryshe. Vlen çmimi që ju tregon dyqani para blerjes."
+          ],
+          [
+            "A më duhet versioni i plotë për një kthim?",
+            "Po. Një kthim ose kontroll i mëvonshëm është një rast i ri me raport të vetin. Pa versionin e plotë mund ta shihni, korrigjoni dhe ndani ende rastin tuaj të parë."
+          ],
+          [
+            "A mund ta provoj më parë një kthim?",
+            "Po, me „Shembull: kthim“ në faqen kryesore bosh ose te „Cilësimet“. Makina është e trilluar. Asgjë nuk ruhet dhe rasti juaj falas mbetet në dispozicion."
+          ],
+          [
+            "A vlen blerja edhe në një telefon të ri?",
+            "Po, me të njëjtën llogari Apple ose Google. Nuk mund të bartet nga Apple te Google ose anasjelltas. Rastet i kaloni në telefonin e ri me një kopje rezervë. Nëse atje mungon versioni i plotë, prekni “Rikthe blerjen”."
+          ],
+          [
+            "A mund t’i marr paratë mbrapsht?",
+            "Ju lutemi drejtohuni te dyqani ku keni blerë. Nëse atje nuk ia dilni, na shkruani. Pas rimbursimit versioni i plotë mund të kyçet përsëri, por rastet ekzistuese mbeten të përdorshme. Të drejtat tuaja për blerjen janë në kushtet e përdorimit."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Ndihmë për",
+      "kauf": "Blerja",
+      "sicherung": "Kopja rezervë",
+      "kontakt": "Kontakti"
+    }
+  },
+  "ort": "sq_AL",
+  "zumInhalt": "Kalo te përmbajtja",
+  "sprache": "Gjuha",
+  "menue": "Faqet",
+  "nav": {
+    "start": "Kreu",
+    "support": "Ndihmë",
+    "datenschutz": "Privatësia",
+    "impressum": "Të dhënat e botuesit",
+    "nutzung": "Kushtet"
+  },
+  "datenschutz": {
+    "titel": "Deklarata e privatësisë për FactNote",
+    "beschreibung": "Deklarata e privatësisë për aplikacionin FactNote dhe këtë faqe interneti.",
+    "h1": "Politika e privatësisë",
+    "lead": "Vlen për aplikacionin FactNote dhe për këtë faqe interneti."
+  },
+  "impressum": {
+    "titel": "Të dhënat ligjore për FactNote",
+    "beschreibung": "Të dhënat ligjore për aplikacionin FactNote dhe këtë faqe interneti.",
+    "h1": "Të dhënat e botuesit",
+    "lead": "Vlejnë për aplikacionin FactNote dhe për këtë faqe interneti."
+  },
+  "webDatenschutz": {
+    "titel": "Kjo faqe interneti",
+    "absaetze": [
+      "Faqja e internetit ndodhet në GitHub Pages, një shërbim i GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, SHBA. Kur hapni një faqe, GitHub përpunon në regjistra të dhënat teknikisht të nevojshme, ndër to adresën tuaj IP, kohën, faqen e hapur, shfletuesin dhe sistemin operativ.",
+      "Kjo është e nevojshme që faqja të jetë e arritshme dhe e sigurt. Baza ligjore është interesi ynë legjitim për këtë (neni 6 par. 1 shkronja f GDPR). Nuk kemi ndikim në shtrirjen dhe kohën e ruajtjes së regjistrave. Gjatë kësaj të dhënat mund të transferohen në SHBA. Më shumë shkruan në deklaratën e privatësisë së GitHub (docs.github.com/site-policy). GitHub është i certifikuar sipas EU-US Data Privacy Framework, për të cilën ekziston një vendim i Komisionit Evropian për përshtatshmërinë (neni 45 GDPR).",
+      "Faqja e internetit nuk vendos cookie, nuk i mat vizitat dhe nuk ngarkon shkronja, pamje ose skripte nga ofrues të tjerë. Vetëm kur prekni një lidhje drejt një faqeje të jashtme, vlejnë kushtet e asaj faqeje."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Lidhjet",
+    "absaetze": [
+      "Kjo faqe interneti përmban lidhje drejt faqeve të ofruesve të tjerë. Për përmbajtjen e tyre përgjigjen ata ofrues. Kur u vendosën lidhjet, nuk dukeshin shkelje të ligjit. Nëse marrim vesh për ndonjë, do ta heqim lidhjen."
+    ]
+  },
+  "fehlt": {
+    "titel": "Faqja nuk u gjet",
+    "text": "Kjo faqe nuk ekziston ose nuk ekziston më.",
+    "link": "Te faqja kryesore"
+  },
+  "storeApple": "Shkarkoni FactNote nga App Store",
+  "storeGoogle": "Shkarkoni FactNote nga Google Play",
+  "nutzung": {
+    "titel": "FactNote: Kushtet e përdorimit",
+    "beschreibung": "FactNote: Kushtet e përdorimit.",
+    "h1": "Kushtet e përdorimit",
+    "lead": "Vlejnë për aplikacionin FactNote."
+  }
+}

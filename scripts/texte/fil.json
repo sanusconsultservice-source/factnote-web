@@ -1,0 +1,281 @@
+{
+  "name": "Filipino",
+  "untertitel": "Mga turnover at pinsala sa PDF",
+  "start": {
+    "titel": "FactNote: mga turnover at pinsala na may litrato",
+    "beschreibung": "Idokumento ang tirahan, sasakyan o pinsala nang isa-isa kasama ang mga litrato, pumirma sa telepono at ibahagi bilang PDF. Walang account, nananatili sa device mo ang data.",
+    "h1": "Itala kung ano ang lagay nito noong turnover",
+    "lead": "Libutin ang tirahan o sasakyan dala ang telepono, kunan ng litrato ang mga napansin at papirmahin ang lahat. Sa huli, may tapos ka nang ulat na PDF.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Ang item na “Sahig” sa app, minarkahang may napansin, may isang obserbasyon at dalawang litrato",
+      "seite": "Pahina ng ulat na PDF na may parehong mga litrato",
+      "unterschrift": "Pirma gamit ang daliri sa app",
+      "bericht": "Tapos na ulat sa app",
+      "vergleich": "Pagsasauli sa app: ang dating bitak, itinala ngayon na walang pagbabago",
+      "raum": "Mga item ng kusina sa app, may napansin sa sahig"
+    },
+    "bilderHinweis": "Mga larawan mula sa app. Gawa-gawa lang ang lahat ng pangalan, lugar at litrato.",
+    "wegTitel": "Mula sa paglilibot hanggang sa ulat",
+    "weg": [
+      [
+        "Kumuha ng litrato",
+        "Nakahanda na ang mga bahagi, item, metro at susi. Pindutin ang maayos, at kunan ng litrato ang may napansin."
+      ],
+      [
+        "Pumirma",
+        "Nakikita ng lahat ang ulat bago sila pumirma gamit ang daliri. Pagkatapos, hindi na nagbabago ang bersyong iyon."
+      ],
+      [
+        "Ipadala",
+        "Ibahagi ang PDF sa email o mensahe. Nagiging bagong bersyon ang pagwawasto at nananatili ang luma. Kung masyadong malaki ang file para sa email mo, ibahagi ang siksik na bersyon na may mas maliliit na litrato."
+      ]
+    ],
+    "vorlagenTitel": "Tatlong template, handa na sa simula",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Bahay",
+        "Kuwarto por kuwarto, may mga reading ng metro at susi. Para sa paglipat, pag-alis at pamamahala ng mga tirahan."
+      ],
+      [
+        "fahrzeug",
+        "Sasakyan",
+        "Labas, loob, kilometrahe, tangke o baterya at mga gamit. Para sa paupahan, bentahan at mga sasakyan ng kompanya."
+      ],
+      [
+        "schaden",
+        "Pinsala",
+        "Ano ang nakita, sino ang nagsabi at ano ang ginawa? May sariling oras at sariling mga litrato ang bawat tala."
+      ]
+    ],
+    "vergleichTitel": "Sa pagsasauli, makikita mo ang dati at ngayon",
+    "vergleichText": "Simulan ang pagsasauli mula sa naunang turnover. Sa bawat item, ipinapakita ng FactNote kung ano ang itinala noon at ang mga litrato. Itala kung ano ang pareho pa rin at ano ang nagbago, at pagtatabihin ng ulat ang dalawa. Sa tabi ng lumang litrato, makakakuha ka agad ng bago mula sa parehong puwesto.",
+    "kannTitel": "Ano pa ang makukuha mo",
+    "kann": [
+      [
+        "Sipi para sa pagkukumpuni",
+        "Ang mga item at litratong kailangan lang ang ibibigay mo sa talyer, walang mga pirma."
+      ],
+      [
+        "Mga gawain at petsa",
+        "Gumawa ng mga gawain na may contact person at takdang petsa at tingnan kalaunan kung ano ang nagawa. Kung gusto mo, paaalalahanan ka ng telepono. Para sa bawat pinag-uusapan, makikita mo ang lahat ng kaso at ang mga hindi pa tapos."
+      ],
+      [
+        "Mga template ko",
+        "I-save bilang template ang mga bahagi at item na madalas mong ginagamit para sa susunod na kaso."
+      ],
+      [
+        "Backup at lock",
+        "I-backup ang mga kaso mo sa isang file na naka-encrypt gamit ang password mo, at i-lock ang app gamit ang mukha, fingerprint o passcode ng device."
+      ],
+      [
+        "98 wika",
+        "Maaaring magkaiba ang wika ng app at ng ulat. Kaya makakakuha ang kabilang panig ng ulat na mababasa nila."
+      ],
+      [
+        "Walang kinikilingang pananalita",
+        "Itinatala ng FactNote kung ano ang nakikita at kung sino ang nagsabi ng ano. Hindi tinatasa ng app ang sanhi, kasalanan o pananagutan."
+      ]
+    ],
+    "datenTitel": "Nananatili sa device mo ang mga kaso mo",
+    "datenText": "Walang account, wala kaming server, walang ad, walang tracking. Hindi namin makikita ang mga inilagay mo. Ang ikaw mismo ang nagbahagi o nag-backup lang ang ipinapasa ng app.",
+    "datenLink": "Basahin ang patakaran sa privacy",
+    "gruenderTitel": "Sino ang nasa likod nito",
+    "mehr": "Mga madalas itanong at contact",
+    "preisZeile": "Libre ang unang kaso. Buong bersyon 9,99 € nang isang beses, walang subscription.",
+    "preis": {
+      "titel": "Subukan muna, saka bumili nang isang beses",
+      "karten": [
+        [
+          "Unang kaso",
+          "libre",
+          [
+            "Mula sa data hanggang sa napirmahang PDF",
+            "May mga litrato, gawain at pagwawasto",
+            "Laging nabubuksan ang mga tapos na ulat",
+            "Binibilang lang kapag natapos ang unang ulat"
+          ]
+        ],
+        [
+          "Buong bersyon",
+          "9,99 € nang isang beses",
+          [
+            "Kahit ilang kaso",
+            "Mga pagsasauli at kasunod na inspeksyon",
+            "Walang subscription"
+          ]
+        ]
+      ],
+      "hinweis": "Maaaring iba ang presyo sa ibang bansa at currency. Ang presyong ipinapakita ng store bago ka bumili ang may bisa."
+    },
+    "preisOrt": "Sa ibang bansa, ang presyong ipinapakita ng store mo ang may bisa."
+  },
+  "support": {
+    "titel": "Tulong para sa FactNote",
+    "beschreibung": "Tulong para sa FactNote: mga madalas itanong at contact.",
+    "h1": "Tulong",
+    "lead": "Narito ang mga sagot sa mga madalas itanong. Kung wala ang sa iyo, sumulat sa amin.",
+    "rolle": "Tagapagtatag · Sanus Consult",
+    "motivation": "Gusto kong gawing mas simple ang mga turnover: sabay na tingnan ang kalagayan, itala ito kasama ang mga litrato, pumirma agad at ibigay bilang PDF. Kaya matitingnan ng magkabilang panig kalaunan kung ano ang lagay noon. Patas mula sa simula.",
+    "email": "Email",
+    "telefon": "Telepono",
+    "land": "Germany",
+    "hinweis": "Kung may mali, makakatulong sa amin ang modelo ng device, ang bersyon ng operating system at maikling paglalarawan kung kailan ito nangyayari. Huwag magpadala sa amin ng mga ulat o litrato mula sa mga kaso mo.",
+    "faqTitel": "Mga madalas itanong",
+    "faq": [
+      [
+        "Ulat at pirma",
+        [
+          [
+            "Mababago ko pa ba ang napirmahang ulat?",
+            "Mananatili ang napirmahang bersyon. I-tap ang “Iwasto” para gumawa ng bagong bersyon na pipirmahan ulit ng lahat. Mabubuksan mo pa rin ang naunang bersyon."
+          ],
+          [
+            "Paano kung may ayaw pumirma?",
+            "Matatapos mo pa rin ang ulat. Ipapakita muna ng app kung kaninong pirma ang kulang."
+          ],
+          [
+            "Patunay ba ang ulat?",
+            "Hindi namin iyon maipapangako. Nagtatala ang FactNote ng mga detalye at litrato at hindi nito pinapalitan ang payong legal o ulat ng eksperto. Hindi kwalipikadong electronic signature ang pirma sa screen."
+          ],
+          [
+            "Masyadong malaki ang ulat para sa email ko. Ano ang magagawa ko?",
+            "Buksan ang tapos na ulat at piliin ang “Compact”. Pinapaliit ng app ang mga litrato, at pareho pa rin ang teksto at mga pirma. Hindi nagbabago ang naka-save na bersyon na buo ang kalidad. Lumalabas ang pagpipiliang ito sa malalaking ulat."
+          ]
+        ]
+      ],
+      [
+        "Data",
+        [
+          [
+            "Saan naka-store ang mga kaso ko?",
+            "Sa device mo. Walang account at wala kaming server. Sa iPhone, maaaring kasama sa iCloud backup ng device ang data ng app."
+          ],
+          [
+            "Ano ang mangyayari kung mawala ang telepono ko?",
+            "Kung may backup, maililipat mo ang mga kaso sa bagong device. Regular na gumawa nito sa “Mga Setting” at itago ang file sa labas ng telepono, halimbawa sa computer. Kung walang backup, maaaring mawala ang mga kaso mo."
+          ],
+          [
+            "Paano kung makalimutan ko ang password ng backup?",
+            "Hindi na mabubuksan ang file. Hindi itinatago ng app ang password, at hindi rin namin ito mare-reset. Kung nasa telepono pa ang mga kaso mo, gumawa ng bagong backup."
+          ],
+          [
+            "Ano ang pinoprotektahan ng lock ng app?",
+            "Pinipigilan nito ang iba na buksan ang FactNote, kahit naka-unlock ang telepono mo. Hindi nito ini-encrypt ang data mo. Kaya protektahan din ang telepono gamit ang passcode."
+          ],
+          [
+            "May lokasyon ba sa mga litrato?",
+            "Wala sa ibinabahagi mo. Mga muling iginuhit na kopyang walang lokasyon ang nasa ulat, sipi at mga piniling litrato. Maaaring mayroon nito ang orihinal sa device mo."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Saang mga device gumagana ang FactNote?",
+            "Sa iPhone at iPad na may iOS 16 o mas bago at sa mga Android device na may Android 8 o mas bago. Hindi awtomatikong sini-sync ang mga kaso mo sa pagitan ng mga device."
+          ],
+          [
+            "Kailangan din ba ng kabilang tao ang app?",
+            "Hindi. Sa telepono mo siya pipirma at matatanggap niya ang ulat bilang PDF, halimbawa sa email."
+          ],
+          [
+            "Magagamit ko ba ang FactNote sa trabaho?",
+            "Oo, halimbawa sa pagpapaupa, pamamahala ng property o pagpaparenta ng sasakyan. Kung gagamitin mo ito sa trabaho, kailangan mo ring tuparin ang mga obligasyon mo ayon sa batas sa proteksyon ng data."
+          ],
+          [
+            "Kailangan ko ba ng internet?",
+            "Hindi. Gumagana offline ang pagtatala, pagpirma at paggawa ng ulat. Kailangan ang koneksyon para ipadala ito at para bilhin ang buong bersyon."
+          ],
+          [
+            "Sa aling mga wika available ang FactNote?",
+            "Sa 98 wika, ang parehong mga wika ng website na ito. Hiwalay mong pinipili ang wika ng PDF sa wika ng app."
+          ]
+        ]
+      ],
+      [
+        "Libreng pagsubok at buong bersyon",
+        [
+          [
+            "Magkano ang FactNote?",
+            "Libre ang isang kumpletong kaso, mula sa paggawa hanggang sa napirmahang PDF. Hangga’t hindi pa tapos ang unang ulat, puwede mong itapon ang draft at magsimula ulit. Para sa mga susunod na kaso, isang beses mong bibilhin ang buong bersyon. Hindi ito subscription. Ipinapakita ng store ang presyo bago ka bumili. Palagi mong matitingnan, maiwawasto at maibabahagi ang mga natapos na ulat nang walang binibili. Sa Germany, 9,99 € ito nang isang beses. Maaaring iba ang presyo sa ibang bansa at currency. Ang presyong ipinapakita ng store bago ka bumili ang may bisa."
+          ],
+          [
+            "Kailangan ko ba ang buong bersyon para sa pagsasauli?",
+            "Oo. Bagong kaso na may sariling ulat ang pagsasauli o kasunod na inspeksyon. Kahit wala ang buong bersyon, matitingnan, maiwawasto at maibabahagi mo pa rin ang unang kaso."
+          ],
+          [
+            "Masusubukan ko ba muna ang pagsasauli?",
+            "Oo, gamit ang “Halimbawa: pagsasauli” sa walang-lamang panimulang pahina o sa “Mga Setting”. Gawa-gawa lang ang sasakyan. Walang nase-save, at magagamit mo pa rin ang libreng kaso mo."
+          ],
+          [
+            "May bisa ba ang pagbili sa bagong telepono?",
+            "Oo, sa parehong account sa Apple o Google. Hindi ito maililipat mula Apple papuntang Google o pabaliktad. Backup ang gamit para ilipat ang mga kaso sa bagong telepono. Kung wala roon ang buong bersyon, i-tap ang “I-restore ang binili”."
+          ],
+          [
+            "Maibabalik ba ang pera ko?",
+            "Makipag-ugnayan sa store kung saan ka bumili. Kung hindi ka makausad doon, sumulat sa amin. Pagkatapos ng refund, maaaring ma-lock ulit ang buong bersyon, pero magagamit pa rin ang mga umiiral mong kaso. Nasa mga tuntunin ng paggamit ang mga karapatan mo sa pagbili."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Mga paksa ng tulong",
+      "kauf": "Pagbili",
+      "sicherung": "Backup",
+      "kontakt": "Contact"
+    }
+  },
+  "ort": "fil_PH",
+  "zumInhalt": "Pumunta sa nilalaman",
+  "sprache": "Wika",
+  "menue": "Mga pahina",
+  "nav": {
+    "start": "Simula",
+    "support": "Tulong",
+    "datenschutz": "Privacy",
+    "impressum": "Legal na abiso",
+    "nutzung": "Mga tuntunin"
+  },
+  "datenschutz": {
+    "titel": "Patakaran sa privacy ng FactNote",
+    "beschreibung": "Patakaran sa privacy para sa app na FactNote at sa website na ito.",
+    "h1": "Patakaran sa Privacy",
+    "lead": "Para sa app na FactNote at sa website na ito."
+  },
+  "impressum": {
+    "titel": "Legal na impormasyon ng FactNote",
+    "beschreibung": "Legal na impormasyon ng app na FactNote at ng website na ito.",
+    "h1": "Legal na abiso",
+    "lead": "Para sa app na FactNote at sa website na ito."
+  },
+  "webDatenschutz": {
+    "titel": "Ang website na ito",
+    "absaetze": [
+      "Naka-host ang website sa GitHub Pages, isang serbisyo ng GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Kapag nagbukas ka ng pahina, pinoproseso ng GitHub sa mga log nito ang data na teknikal na kailangan, kasama ang IP address mo, ang oras, ang binuksang pahina, ang browser at ang operating system.",
+      "Kailangan ito para maging available at ligtas ang website. Ang legal na batayan ay ang lehitimong interes namin dito (Art. 6 (1) (f) GDPR). Wala kaming impluwensya sa saklaw at tagal ng mga log na ito. Maaaring mailipat ang data sa USA. Higit pa sa patakaran sa privacy ng GitHub (docs.github.com/site-policy). Sertipikado ang GitHub sa ilalim ng EU-US Data Privacy Framework, na may desisyon ng kasapatan ng European Commission (Art. 45 GDPR).",
+      "Hindi naglalagay ng cookies ang website, hindi nagbibilang ng mga bisita at hindi naglo-load ng mga font, larawan o script mula sa ibang provider. Saka lang malalapat ang mga panuntunan ng panlabas na pahina kapag pinindot mo ang link papunta roon."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Mga link",
+    "absaetze": [
+      "May mga link papunta sa mga pahina ng ibang provider ang website na ito. Ang mga provider na iyon ang responsable sa nilalaman ng mga ito. Walang nakitang paglabag sa batas noong inilagay ang mga link. Kung may malaman kami, aalisin namin ang link."
+    ]
+  },
+  "fehlt": {
+    "titel": "Hindi nahanap ang pahina",
+    "text": "Wala o wala na ang pahinang ito.",
+    "link": "Sa panimulang pahina"
+  },
+  "storeApple": "I-download ang FactNote sa App Store",
+  "storeGoogle": "I-download ang FactNote sa Google Play",
+  "nutzung": {
+    "titel": "FactNote: Mga tuntunin ng paggamit",
+    "beschreibung": "FactNote: Mga tuntunin ng paggamit.",
+    "h1": "Mga tuntunin ng paggamit",
+    "lead": "Para sa app na FactNote."
+  }
+}

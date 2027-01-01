@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Ìsọfúnni gẹ́gẹ́ bí § 5 DDG (Òfin Iṣẹ́ Oní-nọ́ńbà ti Jẹ́mánì)",
+      "absaetze": [
+        "{firma}\nOnílé-iṣẹ́: {inhaber}\n{strasse}\n{ort}\nGermany"
+      ]
+    },
+    {
+      "titel": "Ìkànsí",
+      "absaetze": [
+        "Fóònù: {telefon}\nÍmeèlì: {email}"
+      ]
+    },
+    {
+      "titel": "Owó orí ọjà (VAT)",
+      "absaetze": [
+        "Nọ́ńbà ìdánimọ̀ VAT gẹ́gẹ́ bí § 27 a ti Òfin VAT ti Jẹ́mánì: {ustId}"
+      ]
+    },
+    {
+      "titel": "Ẹni tó ń dáhùn fún àkóónú gẹ́gẹ́ bí § 18 (2) MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Ìyanjú àríyànjiyàn oníbàárà",
+      "absaetze": [
+        "A kò ní ọ̀ranyàn, a kò sì ṣetán láti kópa nínú ìlànà ìyanjú àríyànjiyàn níwájú ìgbìmọ̀ ìlàjà oníbàárà."
+      ]
+    },
+    {
+      "titel": "Ohun tí áàpù náà kì í ṣe",
+      "absaetze": [
+        "{app} ń kọ ohun tí o tẹ̀ àti èyí tí o ya fọ́tò rẹ̀ sílẹ̀. Áàpù náà kì í yẹ ohun tí o tẹ̀ wò, kì í sì í ṣe ìdíwọ̀n ìbàjẹ́, ohun tó fà á tàbí ojúṣe. Kò lè rọ́pò ìmọ̀ràn òfin tàbí ìròyìn ògbógi. A kò lè ṣèlérí pé a máa gba ìròyìn kan gẹ́gẹ́ bí ẹ̀rí.",
+        "Ohun tí a ní ojúṣe fún wà nínú àdéhùn ìlò."
+      ]
+    },
+    {
+      "titel": "Ẹ̀tọ́ àdàkọ",
+      "absaetze": [
+        "Ẹ̀tọ́ àdàkọ dáàbò bo ọ̀rọ̀, àwòrán àti kóòdù áàpù náà. Ẹnikẹ́ni tó bá fẹ́ lò wọ́n ju bí òfin ṣe gbà á láyè lọ nílò ìyọ̀ǹda wa. Àwọn apá tó wá láti ọ̀dọ̀ àwọn ẹlòmíràn wà lábẹ́ ìwé àṣẹ tiwọn.",
+        "A kì í gba ẹ̀tọ́ kankan lórí ìròyìn àti fọ́tò rẹ. Nígbà tí o bá ń fi wọ́n fúnni, bọ̀wọ̀ fún ẹ̀tọ́ àwọn ẹlòmíràn, bí àpẹẹrẹ nínú fọ́tò àti àlàyé ara ẹni."
+      ]
+    },
+    {
+      "titel": "Ìmúdójúìwọ̀n tó kẹ́yìn",
+      "absaetze": [
+        "December 2026. Bí ẹ̀yà èdè bá yàtọ̀ síra, ẹ̀yà Jẹ́mánì ló ń ṣiṣẹ́ àyàfi bí òfin ọ̀ranyàn bá sọ ohun mìíràn."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Ní kúkúrú",
+      "absaetze": [
+        "{app} ń tọ́jú ọ̀ràn, fọ́tò àti ìròyìn rẹ sórí ẹ̀rọ rẹ. Kò sí àkáǹtì àti sáfà tiwa. A kò lè rí ohun tí o tẹ̀.",
+        "Ohun tí o bá pín tàbí ṣe ẹ̀dà ìpamọ́ rẹ̀ fúnra rẹ nìkan ni áàpù náà ń gbé jáde. Áàpù náà kò ní ìpolówó, kò sì ní ìtúpalẹ̀ ìlò."
+      ]
+    },
+    {
+      "titel": "Olùdarí ìwífún",
+      "absaetze": [
+        "{firma}\nOnílé-iṣẹ́: {inhaber}\n{strasse}\n{ort}\nGermany\nFóònù: {telefon}\nÍmeèlì: {email}",
+        "Àwa ló ń dáhùn fún ìṣiṣẹ́ ìwífún tí a fúnra wa ń ṣe, bí àpẹẹrẹ nígbà tí o bá fi ímeèlì ránṣẹ́ sí wa. Ọwọ́ rẹ nìkan ni ohun tí a tẹ̀ sínú áàpù wà."
+      ]
+    },
+    {
+      "titel": "Ìwífún wo ló wà nínú áàpù",
+      "absaetze": [
+        "Áàpù náà ń tọ́jú ohun tí o tẹ̀, tí o ya fọ́tò rẹ̀ tàbí tí o yàn. Ó tún ń fún ọ̀ràn ní nọ́ńbà, ó sì ń kọ ìgbà tí a ṣẹ̀dá nǹkan, tí a yí i padà tàbí tí a buwọ́ lù ú sílẹ̀.",
+        "Àwọn ọ̀ràn: ibi tàbí ọkọ̀, déètì, kókó àyẹ̀wò, iye mítà, kọ́kọ́rọ́, ohun tí a ṣàkíyèsí, àmì, àti iṣẹ́ ṣíṣe pẹ̀lú ẹni ìkànsí, ọjọ́ gbèdéke àti ìránnilétí. Ohun tó ti wà nínú àwọn ọ̀ràn rẹ nìkan ni ojú ìwé “Àwọn déètì” ń fi hàn.",
+        "Àwọn tó kàn: orúkọ, ipò, gbólóhùn àti ìbuwọ́lù pẹ̀lú àkókò rẹ̀.",
+        "Fọ́tò pẹ̀lú àkọlé àti àkókò tí a yà á, àti ìròyìn tó ti parí. Bákan náà àwòṣe tìrẹ àti ètò, bíi èdè, ìrísí àti ìwọ̀n ìwé. Àkọsílẹ̀ tún wà nípa bóyá a ti lo ọ̀ràn ọ̀fẹ́ rẹ àti bóyá a ti ra ẹ̀yà kíkún. Áàpù náà ń rántí ohun tí o ti bẹ̀rẹ̀ sí í tẹ̀ títí o fi máa fi pamọ́ tàbí jù ú nù."
+      ]
+    },
+    {
+      "titel": "Ìtọ́jú lórí ẹ̀rọ rẹ",
+      "absaetze": [
+        "Inú ibi ìpamọ́ áàpù tó ní ààbò ni ohun gbogbo wà. Áàpù náà kì í fi ìkankan ránṣẹ́ sí wa tàbí sí ẹlòmíràn, ó sì ń ṣiṣẹ́ láìsí íńtánẹ́ẹ̀tì. Wíwọlé sí ibi ìpamọ́ yìí pọn dandan kí áàpù náà lè ṣe ohun tí o fẹ́ kó ṣe (§ 25 (2) no. 2 TDDDG, òfin Jẹ́mánì).",
+        "Lórí iPhone, ẹ̀dà ìpamọ́ iCloud ẹ̀rọ rẹ lè ní ìwífún áàpù náà nínú. Inú ètò ẹ̀rọ ni o ti máa pinnu bóyá ó ń ṣiṣẹ́, àdéhùn Apple ló sì ń ṣiṣẹ́. Lórí Android, a yọ áàpù náà kúrò nínú ẹ̀dà ìpamọ́ inú àkáǹtì Google rẹ.",
+        "Lábẹ́ “Ètò” o lè ṣe ẹ̀dà ìpamọ́ àwọn ọ̀ràn rẹ pẹ̀lú fọ́tò àti ìròyìn, àti àwòṣe tìrẹ, sínú fáìlì kí o sì dá wọn padà láti inú rẹ̀. Ètò rẹ àti ọ̀ràn tó ti bàjẹ́ kò sí nínú rẹ̀. A kì í gba fáìlì yìí. Áàpù tàbí ibi tí o yàn ló ń lọ. Ó tún ní àwọn ojúlówó fọ́tò, pẹ̀lú ibi tí a ti yà wọ́n bí a bá tọ́jú rẹ̀ sínú wọn.",
+        "A fi ọ̀rọ̀ aṣínà rẹ pa fáìlì náà mọ́. Áàpù náà kì í tọ́jú ọ̀rọ̀ aṣínà náà, a kò sì mọ̀ ọ́n. Bí o bá gbàgbé rẹ̀, a kò ní lè ṣí fáìlì náà mọ́, àwa náà kò ní lè ṣí i. Láìsí ẹ̀dà ìpamọ́ tó ṣeé lò, bí ẹ̀rọ bá sọnù, àwọn ọ̀ràn rẹ lè sọnù pẹ̀lú.",
+        "O lè ti áàpù náà pa nínú ètò pẹ̀lú Face ID, Touch ID, ìtẹ̀ka tàbí kóòdù ẹ̀rọ rẹ. Ètò ìṣiṣẹ́ ẹ̀rọ ló ń ṣe àyẹ̀wò náà. Ohun tí áàpù náà ń mọ̀ kò ju bóyá ó yọrí lọ. Títì náà kì í jẹ́ kí àwọn ẹlòmíràn ṣí áàpù náà. Kì í fi kóòdù pa ìwífún rẹ mọ́. Bí ẹ̀rọ rẹ kò bá ní kóòdù mọ́, áàpù náà máa wà ní títì títí o fi máa tún ṣètò ọ̀kan. Àwọn ọ̀ràn rẹ máa wà síbẹ̀."
+      ]
+    },
+    {
+      "titel": "Àwọn ìbuwọ́lù",
+      "absaetze": [
+        "A ń tọ́jú ìbuwọ́lù bí ìlà tí a yà kí wọ́n lè hàn nínú ìròyìn. Áàpù náà kì í kọ agbára ìtẹ̀ tàbí ìyára sílẹ̀ nígbà tí o bá ń buwọ́ lù ú. Kì í fi ìbuwọ́lù wéra, kì í sì í fi wọ́n dá ẹnikẹ́ni mọ̀. Ẹ̀yà ìròyìn kan ṣoṣo ni ọ̀kọ̀ọ̀kan wà fún."
+      ]
+    },
+    {
+      "titel": "Kámẹ́rà àti fọ́tò",
+      "absaetze": [
+        "Fọ́tò máa ń wọ inú áàpù nìkan bí ìwọ fúnra rẹ bá yà á tàbí yàn án. Áàpù náà kì í wá inú fọ́tò rẹ.",
+        "Áàpù náà ń tọ́jú ojúlówó. Ó lè ní ibi àti àlàyé kámẹ́rà nínú bí ẹ̀rọ rẹ bá kọ wọ́n sínú fáìlì náà. Fún ìfihàn, ìròyìn àti pínpín, ẹ̀dà tí a tún yà láìsí àwọn àlàyé yìí ni áàpù náà ń lò. Àkókò tí a yà á nìkan ló ń kà láti inú ojúlówó.",
+        "Bí o bá pa fọ́tò rẹ́, áàpù náà máa pa ojúlówó àti àwọn ẹ̀dà rẹ́ pẹ̀lú. Àwọn fáìlì náà máa pòórá lẹ́yìn ìgbà díẹ̀, kí o ṣì lè yí ìparẹ́ náà padà lójú ẹsẹ̀. Bí fọ́tò náà bá jẹ́ ti ìròyìn tó ti parí, a máa tọ́jú rẹ̀ fún ìròyìn náà títí o fi máa pa ọ̀ràn náà rẹ́. Bí o bá ti ṣẹ̀dá ìdápadà tàbí àyẹ̀wò àtẹ̀lé láti inú ọ̀ràn náà, ìyẹn máa tọ́jú àlàyé àti fọ́tò tó gbà. Kò kan àwọn àwòrán inú àkójọ fọ́tò rẹ."
+      ]
+    },
+    {
+      "titel": "Àlàyé nípa àwọn ènìyàn mìíràn",
+      "absaetze": [
+        "Ọ̀ràn lè ní àlàyé nípa àwọn ènìyàn mìíràn, bíi orúkọ, gbólóhùn, ìbuwọ́lù àti fọ́tò ilé tàbí ọkọ̀ wọn. Tẹ ohun tí ọ̀ràn náà nílò nìkan. Ìwọ ló ń pinnu nípa àwọn àlàyé yìí, kì í ṣe àwa.",
+        "Bí o bá ń lo áàpù náà fún iṣẹ́, ìwọ tàbí ilé-iṣẹ́ rẹ ló ń dáhùn fún àwọn àlàyé yìí lábẹ́ GDPR. Èyí kan sísọ fún àwọn tó kàn àti bíbọ̀wọ̀ fún ẹ̀tọ́ wọn.",
+        "Má ṣe ya fọ́tò ẹnikẹ́ni láìsí ìyọ̀ǹda rẹ̀, tàbí ohun àṣírí tí kò kan ọ̀ràn náà."
+      ]
+    },
+    {
+      "titel": "Nígbà tí o bá pín nǹkan",
+      "absaetze": [
+        "Nígbà tí o bá pín, áàpù náà máa fi ìròyìn, àyọkà tàbí fọ́tò náà fún áàpù tí o yàn, bí àpẹẹrẹ áàpù ímeèlì. Láti ìgbà náà lọ, àdéhùn olùpèsè náà àti ti olùgbà ló ń ṣiṣẹ́.",
+        "Odidi ìròyìn ní orúkọ, gbólóhùn àti ìbuwọ́lù nínú. Ohun tí o bá gbà láyè nìkan ló wà nínú àyọkà fún àtúnṣe àti àṣàyàn fọ́tò. Ìròyìn iṣẹ́ ṣíṣe ní orúkọ láti inú àyè ìkànsí àti àdírẹ́sì nìkan bí o bá tàn wọ́n. Ohun tí o kọ sínú àpèjúwe àti àkíyèsí wà nínú rẹ̀.",
+        "Láti pín, áàpù náà máa fi ẹ̀dà kan sínú ibi ìpamọ́ onígbà díẹ̀ rẹ̀. Òmíràn máa rọ́pò rẹ̀ nígbà tí o bá tún pín. Bí ó bá ti ju ọjọ́ kan lọ, áàpù náà máa pa á rẹ́ nígbà tó bá tún bẹ̀rẹ̀. “Pa gbogbo ìwífún rẹ́” máa yọ ọ́ kúrò pẹ̀lú."
+      ]
+    },
+    {
+      "titel": "Ìyọ̀ǹda àti ìfitónilétí",
+      "absaetze": [
+        "Áàpù náà ń lo kámẹ́rà àti fọ́tò nìkan nígbà tí o bá fi fọ́tò kún un. Kì í wọlé sí ibi tí o wà, makirofóònù tàbí àwọn ẹni ìkànsí.",
+        "Áàpù náà máa béèrè ìyọ̀ǹda láti fi ìfitónilétí ránṣẹ́ nìkan nígbà tí o bá tan ìránnilétí. Ẹ̀rọ rẹ fúnra rẹ̀ ló ń ṣètò rẹ̀, láìsí sáfà. Ohun tí ìfitónilétí náà ń sọ kò ju pé àkókò iṣẹ́ kan ti tó."
+      ]
+    },
+    {
+      "titel": "Kò sí ìpolówó, kò sí ìtọpa",
+      "absaetze": [
+        "Áàpù náà kò ní ìpolówó, ìtúpalẹ̀ ìlò tàbí àmì ìdánimọ̀ tí a lè fi dá ọ mọ̀. A kì í ṣẹ̀dá àkọsílẹ̀ ìwà ẹnikẹ́ni, a kì í sì í ṣe ìpinnu aládàáṣiṣẹ́."
+      ]
+    },
+    {
+      "titel": "App Store àti Google Play",
+      "absaetze": [
+        "Inú App Store ti Apple tàbí Google Play ni o ti ń gba áàpù náà. Nígbà tí o bá gbà á sílẹ̀, sanwó àti ṣe ìmúdójúìwọ̀n, olùṣàkóso ilé ìtajà náà ń lo ìwífún bíi àkáǹtì oníbàárà rẹ, àlàyé ìsanwó àti àkókò. Olùṣàkóso náà ló ń dáhùn fún èyí. Ìlànà ìpamọ́ Apple (apple.com/legal/privacy) àti Google (policies.google.com/privacy) ló ń ṣiṣẹ́.",
+        "Inú áàpù ni o ti máa ra ẹ̀yà kíkún nípasẹ̀ Apple tàbí Google. Nígbà tó bá bẹ̀rẹ̀, nígbà tí o bá rà àti nígbà tí o bá dá ohun tí o rà padà, áàpù náà máa béèrè lọ́wọ́ ilé ìtajà bóyá a ti ra ẹ̀yà kíkún. Bí áàpù náà ṣe ń ṣiṣẹ́, ó tún ń gba ìfiránṣẹ́ láti ilé ìtajà nípa èyí, bí àpẹẹrẹ nígbà tí ìsanwó bá yọrí tàbí a dá owó padà. Lórí ẹ̀rọ, bẹ́ẹ̀ ni tàbí rárá nìkan ló ń rántí, àti bóyá a ti lo ọ̀ràn ọ̀fẹ́. A kì í gba orúkọ rẹ tàbí àlàyé ìsanwó nínú èyí, a kì í sì í fi ohun tí o tẹ̀ ránṣẹ́ sí ilé ìtajà. Láìsí íńtánẹ́ẹ̀tì, ìdáhùn tó kẹ́yìn ló ń ṣiṣẹ́. Àyẹ̀wò yìí pọn dandan kí o lè lo ohun tí o ti rà (§ 25 (2) no. 2 TDDDG, Art. 6 (1) (b) GDPR).",
+        "Apple àti Google ń fún wa ní ìṣirò nípa iye ìgbà tí a gba áàpù náà sílẹ̀, tí a rà á tàbí tí a dá owó rẹ̀ padà, bí àpẹẹrẹ fún orílẹ̀-èdè àti àkókò kọ̀ọ̀kan. Wọn kì í fún wa ní orúkọ rẹ. Bí o bá kọ èrò rẹ, a máa rí i pẹ̀lú orúkọ tí o fi tẹ̀ ẹ́ jáde, a sì lè dáhùn. Ìpìlẹ̀ òfin rẹ̀ ni ìfẹ́ tó bófin mu tí a ní sí ìṣirò owó àti mímú áàpù náà dára sí i (Art. 6 (1) (f) GDPR), àti Art. 6 (1) (c) GDPR níbi tí òfin bá ti ní kí a tọ́jú àkọsílẹ̀.",
+        "Lẹ́yìn ìgbà díẹ̀, áàpù náà lè béèrè èrò rẹ. Ọ̀dọ̀ Apple tàbí Google ni fèrèsé fún èyí ti ń wá. Áàpù náà kì í mọ̀ bóyá o kọ èrò sílẹ̀. Ìgbà tó béèrè nìkan ló ń rántí lórí ẹ̀rọ.",
+        "Bí o bá ti gba ẹ̀rọ rẹ láyè láti pín ìwífún àyẹ̀wò pẹ̀lú àwọn olùṣe áàpù, Apple àti Google máa ń fún wa ní ìròyìn nípa ìgbà tí áàpù bá dẹ́kun iṣẹ́ lójijì. Wọ́n ní àlàyé ìmọ̀ ẹ̀rọ bíi àwòṣe ẹ̀rọ àti ẹ̀yà ètò ìṣiṣẹ́, ṣùgbọ́n kò sí ọ̀ràn kankan. Ìpìlẹ̀ òfin rẹ̀ ni ìfẹ́ tó bófin mu tí a ní sí áàpù tó ń ṣiṣẹ́ dáadáa (Art. 6 (1) (f) GDPR). O lè pa èyí nínú ètò ẹ̀rọ rẹ nígbàkigbà."
+      ]
+    },
+    {
+      "titel": "Nígbà tí o bá kọ̀wé sí wa tàbí pè wá",
+      "absaetze": [
+        "Bí o bá kọ̀wé sí wa tàbí pè wá, a máa lo àlàyé ìkànsí rẹ àti ìbéèrè rẹ láti dáhùn. Ìpìlẹ̀ òfin rẹ̀ ni Art. 6 (1) (b) GDPR bí ó bá kan àdéhùn pẹ̀lú rẹ, bí bẹ́ẹ̀ kọ́ Art. 6 (1) (f) GDPR. Ìfẹ́ tó bófin mu tí a ní ni láti dáhùn ìbéèrè àti láti mú áàpù náà dára sí i. Kò pọn dandan kí o sọ ohunkóhun fún wa, ṣùgbọ́n láìsí àlàyé ìkànsí a kò lè dáhùn.",
+        "Èsì nínú ètò máa ṣí áàpù ímeèlì rẹ pẹ̀lú àdírẹ́sì wa. Ẹ̀yà áàpù, ètò ẹ̀rọ rẹ àti èdè nìkan ni a ti kún ṣáájú. O máa rí èyí ṣáájú ìfiránṣẹ́, o sì lè pa á rẹ́. Ọ̀ràn àti fọ́tò kò sí nínú rẹ̀.",
+        "Google (Gmail) ló ń tọ́jú àpótí ímeèlì wa. Ó ṣeé ṣe kí a gbé ìwífún lọ sí USA. Google ní ìwé ẹ̀rí lábẹ́ EU-US Data Privacy Framework. Àjọ Ìgbìmọ̀ EU ti ṣe ìpinnu pé ààbò náà tó fún èyí (Art. 45 GDPR). Àlàyé rẹ̀ wà nínú ìlànà ìpamọ́ Google (policies.google.com/privacy).",
+        "A máa ń pa ìfiránṣẹ́ rẹ́ ní kété tí a kò bá nílò wọn mọ́, tí kò sì sí àkókò ìtọ́jú tí òfin là kalẹ̀. Jọ̀wọ́ má ṣe fi ìròyìn tàbí fọ́tò láti inú àwọn ọ̀ràn rẹ ránṣẹ́ sí wa."
+      ]
+    },
+    {
+      "titel": "Bí ìwífún ṣe ń pẹ́ tó",
+      "absaetze": [
+        "Ohun tí o tẹ̀ máa wà lórí ẹ̀rọ títí o fi máa pa á rẹ́ tàbí pa odidi ọ̀ràn rẹ́. “Pa gbogbo ìwífún rẹ́” nínú ètò máa yọ ohun gbogbo kúrò lẹ́ẹ̀kan náà. Àkọsílẹ̀ pé a ti lo ọ̀ràn ọ̀fẹ́ rẹ nìkan ló máa ṣẹ́kù. Ìròyìn tó ti parí máa wà títí o fi máa pa ọ̀ràn náà rẹ́. Bí o bá yọ áàpù náà kúrò, ẹ̀rọ rẹ máa pa ìwífún rẹ̀ rẹ́ pẹ̀lú. Lórí iPhone, àkọsílẹ̀ pé a ti lo ọ̀ràn ọ̀fẹ́ rẹ nìkan ló máa ṣẹ́kù. Inú Keychain ẹ̀rọ rẹ ló wà, ó sì lè wà síbẹ̀ lẹ́yìn ìparẹ́ áàpù. Kò ní àlàyé kankan nípa rẹ tàbí àwọn ọ̀ràn rẹ, áàpù náà kì í sì í fi í ránṣẹ́ síbikíbi. Lórí Android, iṣẹ́ Google Play lórí ẹ̀rọ rẹ ló ń tọ́jú àkọsílẹ̀ kan náà. Ó máa wà lẹ́yìn ìparẹ́ áàpù nìkan bí o bá ti tan ẹ̀dà ìpamọ́ Google níbẹ̀. Áàpù náà kì í jẹ́ kí a ṣe ẹ̀dà ìpamọ́ rẹ̀ sí àwọsánmà.",
+        "Kò kan fáìlì tí o ti pín tàbí ṣe ẹ̀dà ìpamọ́ wọn àti ẹ̀dà ìpamọ́ ẹ̀rọ."
+      ]
+    },
+    {
+      "titel": "Àwọn ẹ̀tọ́ rẹ",
+      "absaetze": [
+        "O ní ẹ̀tọ́ láti rí ìwífún rẹ (Art. 15 GDPR), láti tún un ṣe (Art. 16), láti pa á rẹ́ (Art. 17), láti dín ìṣiṣẹ́ rẹ̀ kù (Art. 18) àti láti gbé e lọ (Art. 20).",
+        "Ìwọ fúnra rẹ ló ń wo, yí padà àti pa ohun tí o tẹ̀ rẹ́ nínú áàpù lórí ẹ̀rọ rẹ. A kò ní wọn. Bí o bá hàn nínú ìròyìn ẹlòmíràn, jọ̀wọ́ kàn sí ẹni náà. Fún gbogbo ohun mìíràn, ìfiránṣẹ́ lásán sí {email} ti tó."
+      ]
+    },
+    {
+      "titel": "Ẹ̀tọ́ láti takò",
+      "absaetze": [
+        "Bí a bá ń lo ìwífún lórí ìpìlẹ̀ ìfẹ́ tó bófin mu (Art. 6 (1) (f) GDPR), o lè takò ó nígbàkigbà fún ìdí tó jẹ mọ́ ipò rẹ pàtó (Art. 21 GDPR). Ìfiránṣẹ́ lásán sí {email} ti tó."
+      ]
+    },
+    {
+      "titel": "Ẹ̀tọ́ láti fẹ̀sùn kàn",
+      "absaetze": [
+        "O lè fẹ̀sùn kàn wá lọ́dọ̀ àjọ ààbò ìwífún, bí àpẹẹrẹ níbi tí o ń gbé tàbí ṣiṣẹ́. Àjọ tó ń bójú tó wa ni Kọmíṣọ́nnà Ìpínlẹ̀ fún Ààbò Ìwífún àti Òmìnira Ìsọfúnni ti Rhineland-Palatinate, Jẹ́mánì."
+      ]
+    },
+    {
+      "titel": "Àyípadà",
+      "absaetze": [
+        "A máa ṣe ìmúdójúìwọ̀n ìlànà yìí nígbà tí áàpù tàbí òfin bá yí padà. O máa rí ẹ̀yà lọ́wọ́lọ́wọ́ níbí.",
+        "Ìmúdójúìwọ̀n tó kẹ́yìn: December 2026. Bí ẹ̀yà èdè bá yàtọ̀ síra, ẹ̀yà Jẹ́mánì ló ń ṣiṣẹ́ àyàfi bí òfin ọ̀ranyàn bá sọ ohun mìíràn."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Ohun tí èyí dá lé",
+      "absaetze": [
+        "Àdéhùn yìí ń ṣiṣẹ́ láàárín ìwọ àti àwa fún áàpù {app}, bóyá o ń lò ó fún ara rẹ tàbí fún iṣẹ́.",
+        "{firma}\nOnílé-iṣẹ́: {inhaber}\n{strasse}\n{ort}\nGermany\nFóònù: {telefon}\nÍmeèlì: {email}",
+        "Gẹ́gẹ́ bí oníbàárà, o ní gbogbo ẹ̀tọ́ tí òfin ọ̀ranyàn fún ọ. Kò sí ohun tó wà nínú àdéhùn yìí tó dín wọn kù.",
+        "Bí o kò bá tíì tó ọjọ́ orí àgbà lábẹ́ òfin, o nílò ìyọ̀ǹda àwọn òbí tàbí alágbàtọ́ rẹ láti rà."
+      ]
+    },
+    {
+      "titel": "Ohun tí áàpù náà ń ṣe",
+      "absaetze": [
+        "Pẹ̀lú {app} o lè kọ ìfilélọ́wọ́ àti ìbàjẹ́ sílẹ̀ pẹ̀lú àlàyé, fọ́tò àti ìbuwọ́lù, kí o sì fi wọ́n fúnni bíi PDF. O lè fi ipò ìṣáájú wéra, ṣẹ̀dá iṣẹ́ ṣíṣe kí o sì ṣètò ìránnilétí.",
+        "Orí ẹ̀rọ rẹ ni a ń tọ́jú ohun gbogbo sí. Kò sí àkáǹtì àti sáfà tiwa. O kò nílò íńtánẹ́ẹ̀tì láti fi áàpù náà ṣiṣẹ́, ṣùgbọ́n o nílò rẹ̀ láti gba áàpù náà sílẹ̀, láti ra ẹ̀yà kíkún àti láti fi ìròyìn ránṣẹ́."
+      ]
+    },
+    {
+      "titel": "Ohun tí áàpù náà kì í ṣe",
+      "absaetze": [
+        "Áàpù náà kì í yẹ̀ ẹ́ wò bóyá ohun tí a tẹ̀ tọ̀nà. Kì í ṣe ìdíwọ̀n ìbàjẹ́, ohun tó fà á, ẹ̀bi, iye owó tàbí ojúṣe. Kò lè rọ́pò ìmọ̀ràn òfin tàbí ìròyìn ògbógi.",
+        "Ọwọ́ ilé ẹjọ́, ilé-iṣẹ́ adójútòfò tàbí ẹni kejì ló wà bóyá wọ́n máa gba ìròyìn kan. A kò lè ṣèlérí rẹ̀.",
+        "Ìbuwọ́lù lórí ojú fóònù kì í ṣe ìbuwọ́lù ẹ̀rọ ayélujára tó ní ìjẹ́rìísí pípé. Níbi tí òfin bá ti béèrè fún ìwé kíkọ, kò tó. Áàpù náà kì í sì í yẹ ẹni tó ń buwọ́ lù ú wò.",
+        "Ọ̀dọ̀ ẹ̀rọ rẹ tàbí fáìlì àwòrán ni àkókò ti ń wá. Bí wọn kò bá tọ̀nà níbẹ̀, wọn kò tọ̀nà nínú ìròyìn pẹ̀lú.",
+        "Ìrànlọ́wọ́ ni ìránnilétí jẹ́. Ẹ̀rọ rẹ lè dá wọn dúró tàbí ṣèdíwọ́ fún wọn. Má ṣe gbẹ́kẹ̀ lé wọn nìkan fún ọjọ́ gbèdéke pàtàkì.",
+        "Ìròyìn náà wà ní èdè púpọ̀. Ọ̀rọ̀ tó wà nínú áàpù tẹ́lẹ̀ nìkan ni a túmọ̀, kì í ṣe ohun tí o tẹ̀ fúnra rẹ."
+      ]
+    },
+    {
+      "titel": "Ohun tí ìwọ ń ṣe",
+      "absaetze": [
+        "Ìwọ ló ń pinnu ohun tó wà nínú ọ̀ràn kan. Yẹ ohun tí a tẹ̀ wò kí a tó buwọ́ lu ìròyìn kan, kí o tó parí rẹ̀ tàbí fi í fúnni.",
+        "Fi ìròyìn náà han gbogbo ènìyàn kí wọ́n tó buwọ́ lù ú. Ẹni kọ̀ọ̀kan ló ń buwọ́ lù ú fúnra rẹ̀ àti pẹ̀lú ìfẹ́ ọkàn rẹ̀.",
+        "Tẹ ohun tí ọ̀ràn náà nílò nìkan nípa àwọn ènìyàn mìíràn kí o sì bọ̀wọ̀ fún ẹ̀tọ́ wọn, bí àpẹẹrẹ nígbà tí o bá ń ya fọ́tò tàbí fi í fúnni. Bí o bá ń lo áàpù náà fún iṣẹ́, o gbọ́dọ̀ tún ṣe ojúṣe rẹ lábẹ́ òfin ààbò ìwífún.",
+        "Má ṣe lo áàpù náà láti tan àwọn ẹlòmíràn jẹ, bí àpẹẹrẹ pẹ̀lú ìtẹ̀sínú èké tàbí ìbuwọ́lù ẹlòmíràn."
+      ]
+    },
+    {
+      "titel": "Ṣíṣe ẹ̀dà ìpamọ́ ìwífún rẹ",
+      "absaetze": [
+        "A kò ní ẹ̀dà àwọn ọ̀ràn rẹ, a kò sì lè gbà wọ́n padà. Bí ẹ̀rọ rẹ bá sọnù tàbí bàjẹ́, tàbí bí o bá yọ áàpù náà kúrò, wọ́n lè sọnù.",
+        "Nítorí náà, máa ṣẹ̀dá ẹ̀dà ìpamọ́ déédéé lábẹ́ “Ètò” kí o sì tọ́jú rẹ̀ sí ibòmíràn yàtọ̀ sí ẹ̀rọ rẹ. Yẹ̀ ẹ́ wò pé fáìlì náà ti dé ibẹ̀. Láìsí ọ̀rọ̀ aṣínà a kò lè ṣí i, àwa náà kò lè ṣí i.",
+        "Títì áàpù kì í jẹ́ kí àwọn ẹlòmíràn ṣí áàpù náà. Kì í fi kóòdù pa ìwífún rẹ mọ́. Nítorí náà, fi kóòdù dáàbò bo ẹ̀rọ rẹ."
+      ]
+    },
+    {
+      "titel": "Ohun tí o lè fi áàpù náà ṣe",
+      "absaetze": [
+        "O lè lo áàpù náà káàkiri àgbáyé láìsí ààlà àkókò, fún ara rẹ àti fún iṣẹ́, lórí gbogbo ẹ̀rọ tí ilé ìtajà rẹ bá gbà láyè. Ẹ̀tọ́ yìí kì í ṣe tìrẹ nìkan, ìyẹn ni pé a tún ń fún àwọn ẹlòmíràn.",
+        "O kò gbọ́dọ̀ ta áàpù náà tàbí yá a fúnni fún owó tàbí fi ẹ̀yà tí a yí padà fúnni. Ohunkóhun tí òfin bá gbà ọ́ láyè láti ṣe ṣì wà ní ìyọ̀ǹda. Àwọn apá tó wá láti ọ̀dọ̀ àwọn ẹlòmíràn wà lábẹ́ ìwé àṣẹ tiwọn.",
+        "A kì í gba ẹ̀tọ́ kankan lórí ìròyìn àti fọ́tò rẹ. O lè máa lò wọ́n bí o kò bá tiẹ̀ lo áàpù náà mọ́."
+      ]
+    },
+    {
+      "titel": "Iye owó, rírà àti fífa ọwọ́ sẹ́yìn",
+      "absaetze": [
+        "O lè dán odidi ọ̀ràn kan wò lọ́fẹ̀ẹ́, láti ṣíṣẹ̀dá rẹ̀ títí dé PDF tí a buwọ́ lù. Iṣẹ́ ṣíṣe rẹ̀ àti àtúnṣe bí ẹ̀yà tuntun wà nínú rẹ̀. O lè ju àkọpamọ́ náà nù kí o sì tún bẹ̀rẹ̀. Nígbà tí o bá parí ìròyìn àkọ́kọ́ tí a sì ti fi í pamọ́ nìkan ni a máa ka ọ̀ràn ọ̀fẹ́ náà sí èyí tí a ti lò. Bí o bá pa ọ̀ràn náà rẹ́ lẹ́yìn náà, a ṣì kà á sí èyí tí a ti lò.",
+        "O nílò ẹ̀yà kíkún fún gbogbo ọ̀ràn mìíràn. Èyí tún kan ìdápadà tàbí àyẹ̀wò àtẹ̀lé, nítorí pé ọ̀ràn tuntun tó ní ìròyìn tirẹ̀ ni. Ẹ̀ẹ̀kan ni o máa rà á nínú áàpù. Kì í ṣe owó oṣooṣù. Ilé ìtajà máa fi iye owó hàn ọ́ kí o tó rà á. Apple tàbí Google ló ń bójú tó ìsanwó àti ìwé owó.",
+        "O lè wo, ṣàtúnṣe, pín, ṣe ẹ̀dà ìpamọ́, dá padà àti pa ohun tó ti wà níbẹ̀ rẹ́ nígbàkigbà láìra nǹkan kan. Nígbà tí a bá ti lo ọ̀ràn ọ̀fẹ́, o tún nílò ẹ̀yà kíkún láti parí àkọpamọ́ mìíràn, bí àpẹẹrẹ èyí tó wá láti inú ẹ̀dà ìpamọ́. O lè ṣàtúnṣe ìròyìn tó ti parí nígbàkigbà.",
+        "Lórí ẹ̀rọ tuntun, rírà náà ń ṣiṣẹ́ pẹ̀lú àkáǹtì ilé ìtajà kan náà. A kò lè gbé e láàárín Apple àti Google. Bí o bá gba owó rẹ padà, a lè tún ti ẹ̀yà kíkún pa. Àwọn ọ̀ràn rẹ tó wà máa ṣì ṣeé lò.",
+        "Bí o bá rà gẹ́gẹ́ bí oníbàárà ní EU, ní gbogbogbòò o lè fa ọwọ́ sẹ́yìn nínú rírà láàárín ọjọ́ 14 láìsọ ìdí kankan. Ẹ̀tọ́ yìí lè tètè parí bí o bá gbà ní kedere sí ìgbàsílẹ̀ lójú ẹsẹ̀ tí o sì jẹ́rìí pé o pàdánù ẹ̀tọ́ náà nítorí rẹ̀. Ilé ìtajà máa fi hàn ọ́ bóyá èyí kan ohun tí o rà.",
+        "Ibi tí o ti rà á ni o ti máa fa ọwọ́ sẹ́yìn: fún Apple nínú ìtàn rírà àkáǹtì rẹ, fún Google nípasẹ̀ ìrànlọ́wọ́ Google Play. Ibẹ̀ náà ni o ti máa béèrè ìdápadà owó. Bí o kò bá rí ojútùú, kọ̀wé sí wa."
+      ]
+    },
+    {
+      "titel": "Bí nǹkan kan kò bá ṣiṣẹ́",
+      "absaetze": [
+        "Sọ ohun tó ṣẹlẹ̀ fún wa, lórí ẹ̀rọ wo àti nínú ẹ̀yà wo. A máa yẹ̀ ẹ́ wò.",
+        "Bí ẹ̀yà kíkún tí o rà bá ní àbùkù, o ní àwọn ẹ̀tọ́ òfin rẹ gẹ́gẹ́ bí oníbàárà: lákọ̀ọ́kọ́ a máa tún àbùkù náà ṣe lọ́fẹ̀ẹ́ àti láàárín àkókò tó yẹ. Bí ìyẹn kò bá yọrí, òfin gbà ọ́ láyè láti dín iye owó kù tàbí fòpin sí àdéhùn náà kí o sì gba owó rẹ padà. O tún lè ní ẹ̀tọ́ sí owó ìtanràn, èyí tí apá “Ohun tí a ní ojúṣe fún” kàn.",
+        "Gẹ́gẹ́ bí ìlànà, àwọn ẹ̀tọ́ yìí kì í parí ṣáájú ọdún méjì lẹ́yìn tí o gba ẹ̀yà kíkún. Bí àbùkù náà bá hàn ní ọdún àkọ́kọ́, ní gbogbogbòò a máa ń gbà pé ó ti wà níbẹ̀ láti ìbẹ̀rẹ̀.",
+        "Bí o bá rí àléébù ààbò, jọ̀wọ́ sọ fún wa lójú ẹsẹ̀ ní {email}."
+      ]
+    },
+    {
+      "titel": "Ìmúdójúìwọ̀n àti àyípadà sí áàpù",
+      "absaetze": [
+        "Nípasẹ̀ ilé ìtajà ni o ti ń gba ìmúdójúìwọ̀n, pẹ̀lú ti ààbò. Tètè fi wọ́n sílẹ̀. Lábẹ́ àwọn ipò tí òfin là kalẹ̀, a kò ní ojúṣe fún àbùkù tó wáyé kìkì nítorí pé a kò fi ìmúdójúìwọ̀n tó wà sílẹ̀.",
+        "Ẹ̀yà tuntun lè yí iṣẹ́ áàpù padà, bí àpẹẹrẹ fún ààbò, ètò ìṣiṣẹ́ tuntun, òfin tuntun tàbí ìlò tó rọrùn. Èyí kò ní ná ọ ní nǹkan kan. Bí àyípadà kan bá mú kí áàpù náà burú sí i fún ọ ní kedere, o ní àwọn ẹ̀tọ́ òfin rẹ."
+      ]
+    },
+    {
+      "titel": "Bí ìwọ tàbí àwa bá dáwọ́ dúró",
+      "absaetze": [
+        "O lè yọ áàpù náà kúrò nígbàkigbà. Ṣáájú ìyẹn, pín ìròyìn tí o ṣì nílò tàbí ṣẹ̀dá ẹ̀dà ìpamọ́. O kò ní pàdánù ẹ̀yà kíkún tí o rà nítorí èyí.",
+        "Bí a bá dáwọ́ pípèsè áàpù náà dúró lọ́jọ́ kan, a kì í pa nǹkan kan rẹ́ lórí ẹ̀rọ rẹ. O lè lo áàpù náà níwọ̀n ìgbà tó bá ń ṣiṣẹ́ níbẹ̀. Ètò ìṣiṣẹ́ tuntun lè fòpin sí ìyẹn, nítorí náà tètè pín ìròyìn pàtàkì bíi PDF. Àwọn ẹ̀tọ́ òfin rẹ máa wà síbẹ̀."
+      ]
+    },
+    {
+      "titel": "Ohun tí a ní ojúṣe fún",
+      "absaetze": [
+        "Ojúṣe wa kò ní ààlà fún ìpàdánù tí a mọ̀ọ́mọ̀ fà tàbí tí a fà nípa àìbìkítà ńlá, àti fún ìpalára sí ẹ̀mí, ara tàbí ìlera. Bákan náà ló rí lábẹ́ Òfin Ojúṣe Ọjà ti Jẹ́mánì, bí a bá fi ẹ̀tàn bo àbùkù mọ́lẹ̀, àti dé ìwọ̀n tí a fúnni ní ìdánilójú.",
+        "Fún àìbìkítà kékeré, yàtọ̀ sí ìyẹn ojúṣe wa wà nìkan bí a bá rú ojúṣe pàtàkì kan nínú àdéhùn. Èyí jẹ́ ojúṣe tí o kò lè lo áàpù náà bí a ṣe ṣàdéhùn láìsí i, tí o sì lè gbẹ́kẹ̀ lé nítorí náà. Nígbà náà a máa san ìpàdánù tó wọ́pọ̀ tí a sì lè rí tẹ́lẹ̀ fún irú àdéhùn yìí. Ju ìyẹn lọ, a kò ní ojúṣe fún àìbìkítà kékeré.",
+        "Bí ìwífún bá sọnù nínú ọ̀ràn tí ìpínrọ̀ tó ṣáájú kàn, ìpàdánù tó wọ́pọ̀ ní gbogbogbòò ni iṣẹ́ dídá a padà láti inú ẹ̀dà ìpamọ́ tó bá ìgbà mu.",
+        "Gbogbo èyí tún ń ṣiṣẹ́ nígbà tí ẹlòmíràn bá ń ṣe nǹkan fún wa, àti fún ojúṣe ẹni náà fúnra rẹ̀. Kò yí ẹni tó gbọ́dọ̀ fi ẹ̀rí ohun hàn padà.",
+        "Àwọn ààlà yìí kò kan ẹ̀tọ́ rẹ sí àtúnṣe àbùkù, ìdínkù iye owó, fífòpin sí àdéhùn tàbí fífa ọwọ́ sẹ́yìn."
+      ]
+    },
+    {
+      "titel": "Bí o bá gba áàpù náà sílẹ̀ láti ọ̀dọ̀ Apple",
+      "absaetze": [
+        "Ìwọ àti àwa ni àdéhùn yìí wà láàárín, kì í ṣe pẹ̀lú Apple. Àwa ló ń dáhùn fún áàpù náà, àkóónú rẹ̀, ìtọ́jú rẹ̀ àti ìrànlọ́wọ́. Apple kò ní ọ̀ranyàn láti pèsè ìkankan nínú ìwọ̀nyí.",
+        "O lè lo áàpù náà lórí ẹ̀rọ Apple tí o ní tàbí tí o ń darí, gẹ́gẹ́ bí ìlànà ìlò Apple ṣe gbà láyè, pẹ̀lú nípasẹ̀ pínpín ìdílé (Family Sharing). A kò lè gbé ẹ̀tọ́ yìí fún ẹlòmíràn.",
+        "Bí áàpù náà kò bá mú ìdánilójú kan ṣẹ, o lè kàn sí Apple. Apple máa dá iye owó tí a san padà nígbà náà. Apple kò ní ojúṣe mìíràn nínú èyí, níwọ̀n bí òfin bá ṣe gbà.",
+        "Àwa ni kí o darí ẹ̀sùn nípa áàpù náà sí, bí àpẹẹrẹ nípa ojúṣe ọjà, ààbò oníbàárà, ààbò ìwífún tàbí rírú ẹ̀tọ́ àwọn ẹlòmíràn.",
+        "O jẹ́rìí pé o kò sí ní orílẹ̀-èdè tí USA fi òfin de òwò pẹ̀lú rẹ̀ tàbí tí USA pè ní alátìlẹ́yìn ìpániláyà, àti pé o kò sí lórí àkójọ USA kankan ti àwọn tí a fi òfin dè.",
+        "Nígbà tí o bá ń lo áàpù náà, tẹ̀ lé àdéhùn rẹ pẹ̀lú àwọn ẹlòmíràn pẹ̀lú, bí àpẹẹrẹ pẹ̀lú ilé-iṣẹ́ nẹ́tíwọ́ọ̀kì fóònù rẹ. Apple àti àwọn ilé-iṣẹ́ abẹ́ rẹ̀ lè fúnra wọn mú àdéhùn yìí ṣẹ lórí rẹ."
+      ]
+    },
+    {
+      "titel": "Bí o bá gba áàpù náà sílẹ̀ láti Google Play",
+      "absaetze": [
+        "Àdéhùn iṣẹ́ Google Play tún ń ṣiṣẹ́ fún ìgbàsílẹ̀ àti rírà. Ní EU, Google ni olùtà. Àwa ló ń dáhùn fún áàpù náà, àkóónú rẹ̀ àti ìrànlọ́wọ́ fún un.",
+        "Níbi tí ìlànà Google Play nípa ẹ̀tọ́ ìlò rẹ bá borí àdéhùn yìí, ìlànà náà ló ń ṣiṣẹ́."
+      ]
+    },
+    {
+      "titel": "Òfin àti àríyànjiyàn",
+      "absaetze": [
+        "Òfin Jẹ́mánì ló ń ṣiṣẹ́. Bí o bá ń gbé ní orílẹ̀-èdè mìíràn, o tún ní ààbò tí ìlànà ọ̀ranyàn oníbàárà níbẹ̀ fún ọ.",
+        "Bí ìṣòro bá wà, jọ̀wọ́ kọ́kọ́ kọ̀wé sí wa. A kì í kópa nínú ìlànà níwájú ìgbìmọ̀ ìlàjà oníbàárà, a kò sì ní ọ̀ranyàn láti ṣe bẹ́ẹ̀. O ṣì lè lọ sí ilé ẹjọ́."
+      ]
+    },
+    {
+      "titel": "Àyípadà sí àdéhùn yìí",
+      "absaetze": [
+        "Ẹ̀yà tí o gbà ló ń ṣiṣẹ́ fún ọ. Tuntun máa ń ṣiṣẹ́ nìkan bí o bá gbà á.",
+        "Bí gbólóhùn kan níbí kò bá bófin mu, òfin ló ń ṣiṣẹ́ dípò rẹ̀. Ìyókù ṣì ń ṣiṣẹ́.",
+        "Ìmúdójúìwọ̀n tó kẹ́yìn: December 2026. Bí ẹ̀yà èdè bá yàtọ̀ síra, ẹ̀yà Jẹ́mánì ló ń ṣiṣẹ́ àyàfi bí òfin ọ̀ranyàn bá sọ ohun mìíràn."
+      ]
+    }
+  ]
+}

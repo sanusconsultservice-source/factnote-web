@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Datos segundo o § 5 DDG (lei alemá de servizos dixitais)",
+      "absaetze": [
+        "{firma}\nTitular: {inhaber}\n{strasse}\n{ort}\nAlemaña"
+      ]
+    },
+    {
+      "titel": "Contacto",
+      "absaetze": [
+        "Teléfono: {telefon}\nCorreo electrónico: {email}"
+      ]
+    },
+    {
+      "titel": "Imposto sobre o valor engadido",
+      "absaetze": [
+        "Número de identificación do IVE segundo o § 27 a da lei alemá do IVE (UStG): {ustId}"
+      ]
+    },
+    {
+      "titel": "Responsable do contido segundo o § 18, ap. 2 MStV (tratado estatal alemán de medios)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Resolución de litixios de consumo",
+      "absaetze": [
+        "Non estamos obrigados nin dispostos a participar en procedementos de resolución de litixios ante unha entidade de arbitraxe de consumo."
+      ]
+    },
+    {
+      "titel": "O que a aplicación non fai",
+      "absaetze": [
+        "{app} recolle o que introduces e fotografas. A aplicación non comproba os teus datos e non valora nin danos nin causa nin responsabilidade. Non substitúe o asesoramento xurídico nin unha peritaxe. Non podemos prometer que un informe se acepte como proba.",
+        "De que respondemos está nas condicións de uso."
+      ]
+    },
+    {
+      "titel": "Dereitos de autor",
+      "absaetze": [
+        "Os textos, as imaxes e o código da aplicación están protexidos por dereitos de autor. Quen queira usalos máis alá do que permite a lei necesita o noso consentimento. Os compoñentes de terceiros incluídos réxense polas súas propias licenzas.",
+        "Non adquirimos ningún dereito sobre os teus informes e fotos. Ao entregalos, respecta os dereitos dos demais, por exemplo en fotos e datos persoais."
+      ]
+    },
+    {
+      "titel": "Actualizado",
+      "absaetze": [
+        "Decembro de 2026. Se as versións nos distintos idiomas difiren, vale a versión alemá, salvo que a lei imperativa dispoña outra cousa."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "En resumo",
+      "absaetze": [
+        "{app} garda os teus casos, fotos e informes no teu dispositivo. Non hai conta nin servidor noso. Non podemos ver os teus datos.",
+        "A aplicación só transmite o que ti mesmo compartes ou gardas en copia. Non contén publicidade nin análise de uso."
+      ]
+    },
+    {
+      "titel": "Responsable do tratamento",
+      "absaetze": [
+        "{firma}\nTitular: {inhaber}\n{strasse}\n{ort}\nAlemaña\nTeléfono: {telefon}\nCorreo electrónico: {email}",
+        "Somos responsables do tratamento que facemos nós mesmos, por exemplo cando nos escribes un correo. Os datos da aplicación están só nas túas mans."
+      ]
+    },
+    {
+      "titel": "Que datos hai na aplicación",
+      "absaetze": [
+        "A aplicación garda o que introduces, fotografas ou escolles. Ademais asigna números de caso e anota cando se creou, cambiou ou asinou algo.",
+        "Casos: lugar ou vehículo, data, puntos de comprobación, lecturas dos contadores, chaves, constatacións, etiquetas e tarefas con persoa de contacto, data límite e recordatorio. A páxina «Datas» só mostra o que xa está nos teus casos.",
+        "Participantes: nome, rol, declaracións e sinatura coa súa hora.",
+        "Fotos con descrición e hora da toma, e os informes rematados. Ademais, os teus propios modelos e a configuración, como idioma, aspecto e tamaño do papel. Tamén hai unha nota sobre se se usou o teu caso gratuíto e se se comprou a versión completa. A aplicación lembra un dato que empezaches a introducir ata que o gardas ou o descartas."
+      ]
+    },
+    {
+      "titel": "Almacenamento no dispositivo",
+      "absaetze": [
+        "Todo queda no almacenamento protexido da aplicación. A aplicación non envía nada diso a nós nin a terceiros e funciona sen internet. O acceso a ese almacenamento é necesario para que a aplicación faga o que queres dela (§ 25, ap. 2, n.º 2 TDDDG, lei alemá).",
+        "No iPhone, a copia en iCloud do teu dispositivo pode incluír os datos da aplicación. Se se fai ou non decídelo ti na configuración do dispositivo, e aplícanse as condicións de Apple. En Android, a aplicación está excluída da copia na túa conta de Google.",
+        "En «Configuración» podes gardar nun ficheiro os teus casos con fotos e informes e os teus propios modelos, e restauralos desde el. A túa configuración e os casos danados non van incluídos. Nós non recibimos este ficheiro. Vai á aplicación ou ao lugar que escollas. Contén tamén as fotos orixinais, coa localización se está gardada nelas.",
+        "O ficheiro está cifrado co teu contrasinal. A aplicación non garda o contrasinal e nós non o coñecemos. Se o esqueces, xa ninguén pode abrir o ficheiro, tampouco nós. Sen unha copia utilizable, perder o dispositivo pode significar perder os teus casos.",
+        "Na configuración podes bloquear a aplicación con Face ID, Touch ID, pegada dixital ou o código do dispositivo. A comprobación faina o sistema operativo. A aplicación só sabe se se superou. O bloqueo impide que outras persoas abran a aplicación. Non cifra os teus datos. Se o teu dispositivo xa non ten código, a aplicación queda bloqueada ata que configures un de novo. Os teus casos consérvanse."
+      ]
+    },
+    {
+      "titel": "Sinaturas",
+      "absaetze": [
+        "As sinaturas gárdanse como liñas debuxadas para que aparezan no informe. A aplicación non rexistra nin presión nin velocidade ao asinar. Non compara sinaturas nin identifica a ninguén por elas. Cada unha pertence exactamente a unha versión dun informe."
+      ]
+    },
+    {
+      "titel": "Cámara e fotos",
+      "absaetze": [
+        "Unha foto só chega á aplicación se a tomas ou a escolles ti. A aplicación non busca nas túas fotos.",
+        "A aplicación conserva o orixinal. Pode conter a localización e datos da cámara se o teu dispositivo os escribe no ficheiro. Para mostrar, para informes e para compartir, a aplicación usa copias redebuxadas sen eses datos. Do orixinal só le a hora da toma.",
+        "Se eliminas unha foto, a aplicación elimina tamén o orixinal e as copias. Os ficheiros desaparecen pouco despois, para que poidas desfacer a eliminación de inmediato. Se a foto pertence a un informe rematado, consérvase para el ata que elimines o caso. Se creaches unha devolución ou unha revisión posterior a partir do caso, esta conserva os datos e as fotos que tomou del. As imaxes da túa fototeca non se ven afectadas."
+      ]
+    },
+    {
+      "titel": "Datos doutras persoas",
+      "absaetze": [
+        "Un caso pode conter datos doutras persoas, como nomes, declaracións, sinaturas e fotos da súa vivenda ou do seu vehículo. Introduce só o que o caso necesita. Sobre eses datos decides ti, non nós.",
+        "Se usas a aplicación no traballo, ti ou a túa empresa sodes responsables deses datos segundo o RXPD. Isto inclúe informar os participantes e respectar os seus dereitos.",
+        "Non fotografes a ninguén sen o seu consentimento, nin nada confidencial que non forme parte do caso."
+      ]
+    },
+    {
+      "titel": "Cando compartes algo",
+      "absaetze": [
+        "Ao compartir, a aplicación entrega o informe, o extracto ou as fotos á aplicación que escollas, por exemplo un programa de correo. A partir de aí aplícanse as condicións dese provedor e do destinatario.",
+        "O informe completo contén nomes, declaracións e sinaturas. O extracto para a reparación e a selección de fotos conteñen só o que autorizas para eles. Un informe de tarefas contén nomes dos campos de contacto e o enderezo só se os activas. O que escribiches en descricións e observacións vai incluído.",
+        "Para compartir, a aplicación pon unha copia na súa memoria temporal. Substitúese a próxima vez que compartas. Se ten máis dun día, a aplicación elimínaa no seguinte inicio. «Eliminar todos os datos» tamén a quita."
+      ]
+    },
+    {
+      "titel": "Permisos e notificacións",
+      "absaetze": [
+        "A aplicación usa a cámara e as fotos só cando engades unha foto. Non accede nin á localización nin ao micrófono nin aos contactos.",
+        "A aplicación só pide permiso para as notificacións cando activas un recordatorio. Prográmao o propio dispositivo, sen servidor. A notificación só di que hai unha tarefa pendente."
+      ]
+    },
+    {
+      "titel": "Sen publicidade, sen seguimento",
+      "absaetze": [
+        "A aplicación non contén publicidade, análise nin identificadores cos que se te poida recoñecer. Non creamos perfís nin tomamos decisións automatizadas."
+      ]
+    },
+    {
+      "titel": "App Store e Google Play",
+      "absaetze": [
+        "A aplicación obtela na App Store de Apple ou en Google Play. Ao descargar, pagar e actualizar, o operador da tenda trata datos como a túa conta de cliente, os datos de pagamento e a hora. Diso é responsable o operador. Aplícanse as declaracións de privacidade de Apple (apple.com/legal/privacy) e Google (policies.google.com/privacy).",
+        "A versión completa cómprala na aplicación a través de Apple ou Google. Ao iniciarse, ao comprar e ao restaurar unha compra, a aplicación pregunta á tenda se se comprou a versión completa. Mentres está en marcha, recibe tamén mensaxes da tenda sobre isto, por exemplo cando un pagamento se completa ou se devolve. No dispositivo lembra só si ou non, e se se usou o caso gratuíto. Nós non recibimos nin o teu nome nin os datos de pagamento, e os teus datos non van á tenda. Sen internet vale a última resposta. Esta consulta é necesaria para que poidas usar o que compraches (§ 25, ap. 2, n.º 2 TDDDG, art. 6, ap. 1, letra b) RXPD).",
+        "Apple e Google dannos estatísticas de cantas veces se descargou, comprou ou reembolsou a aplicación, por exemplo por país e período. O teu nome non nolo dan. Se escribes unha valoración, vémola co nome co que a publicas e podemos contestala. A base xurídica é o noso interese lexítimo en levar as contas da aplicación e mellorala (art. 6, ap. 1, letra f) RXPD) e, onde temos que conservar xustificantes por lei, o art. 6, ap. 1, letra c) RXPD.",
+        "Pasado un tempo, a aplicación pode pedirche unha valoración. A xanela para iso vén de Apple ou Google. A aplicación non sabe se a deixaches. Só lembra no dispositivo cando preguntou.",
+        "Se permitiches que o teu dispositivo comparta datos de diagnóstico cos desenvolvedores de aplicacións, Apple e Google póñennos á disposición informes de fallos. Conteñen datos técnicos como o modelo do dispositivo e a versión do sistema operativo, pero ningún caso. A base xurídica é o noso interese lexítimo nunha aplicación que funcione sen erros (art. 6, ap. 1, letra f) RXPD). Podes desactivalo en calquera momento na configuración do dispositivo."
+      ]
+    },
+    {
+      "titel": "Cando nos escribes ou nos chamas",
+      "absaetze": [
+        "Se nos escribes ou nos chamas, tratamos os teus datos de contacto e a túa petición para contestarche. A base xurídica é o art. 6, ap. 1, letra b) RXPD se se trata dun contrato contigo; se non, o art. 6, ap. 1, letra f) RXPD. O noso interese lexítimo é contestar consultas e mellorar a aplicación. Non tes que dicirnos nada, pero sen datos de contacto non podemos contestar.",
+        "Os comentarios na configuración abren a túa aplicación de correo co noso enderezo. Só van xa postos a versión da aplicación, o sistema do teu dispositivo e o idioma. Velo antes de enviar e podes borralo. Os casos e as fotos non van incluídos.",
+        "A nosa caixa de correo está en Google (Gmail). Con iso poden transferirse datos aos EUA. Google está certificado segundo o Marco de Privacidade de Datos UE-EUA. Para iso existe unha decisión de adecuación da Comisión Europea (art. 45 RXPD). Os detalles están na declaración de privacidade de Google (policies.google.com/privacy).",
+        "Eliminamos as mensaxes en canto deixamos de necesitalas e non hai ningunha obriga legal de conservalas. Non nos envíes informes nin fotos dos teus casos."
+      ]
+    },
+    {
+      "titel": "Canto tempo se conservan os datos",
+      "absaetze": [
+        "Os teus datos quedan no dispositivo ata que os eliminas a eles ou casos enteiros. «Eliminar todos os datos» na configuración quítao todo dunha vez. Só se conserva a nota de que o teu caso gratuíto está usado. Os informes rematados quedan ata que elimines o caso. Se quitas a aplicación, o dispositivo elimina tamén os seus datos. No iPhone queda entón só unha nota de que o teu caso gratuíto está usado. Está no chaveiro do teu dispositivo e pode sobrevivir á eliminación da aplicación. Non contén nada sobre ti nin sobre os teus casos, e a aplicación non a envía a ningures. En Android, a mesma nota está nos servizos de Google Play do teu dispositivo. Só sobrevive á eliminación da aplicación se alí tes activada a copia de Google. A aplicación non a fai gardar na nube.",
+        "Os ficheiros que compartiches ou gardaches en copia e as copias do dispositivo non se ven afectados."
+      ]
+    },
+    {
+      "titel": "Os teus dereitos",
+      "absaetze": [
+        "Tes dereito de acceso (art. 15 RXPD), de rectificación (art. 16), de supresión (art. 17), á limitación do tratamento (art. 18) e á portabilidade dos datos (art. 20).",
+        "Os datos da aplicación velos, cámbialos e elimínalos ti mesmo no teu dispositivo. Nós non os temos. Se apareces no informe doutra persoa, diríxete a esa persoa. Para todo o demais abonda unha mensaxe informal a {email}."
+      ]
+    },
+    {
+      "titel": "Dereito de oposición",
+      "absaetze": [
+        "Se tratamos datos sobre a base dun interese lexítimo (art. 6, ap. 1, letra f) RXPD), podes opoñerte en calquera momento por motivos relacionados coa túa situación particular (art. 21 RXPD). Abonda unha mensaxe informal a {email}."
+      ]
+    },
+    {
+      "titel": "Dereito de reclamación",
+      "absaetze": [
+        "Podes reclamar ante unha autoridade de protección de datos, por exemplo a do lugar onde vives ou traballas. A autoridade competente para nós é o comisionado estatal para a protección de datos e a liberdade de información de Renania-Palatinado, Alemaña."
+      ]
+    },
+    {
+      "titel": "Cambios",
+      "absaetze": [
+        "Adaptamos esta declaración cando cambian a aplicación ou a lei. A versión vixente atópala aquí.",
+        "Actualizado: decembro de 2026. Se as versións nos distintos idiomas difiren, vale a versión alemá, salvo que a lei imperativa dispoña outra cousa."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "De que se trata",
+      "absaetze": [
+        "Estas condicións valen entre ti e nós para a aplicación {app}, tanto se a usas en privado como no traballo.",
+        "{firma}\nTitular: {inhaber}\n{strasse}\n{ort}\nAlemaña\nTeléfono: {telefon}\nCorreo electrónico: {email}",
+        "Como consumidor conservas todos os dereitos que che dá a lei imperativa. Nada destas condicións os limita.",
+        "Se aínda non es maior de idade, para comprar necesitas o consentimento de teus pais ou titores."
+      ]
+    },
+    {
+      "titel": "Que fai a aplicación",
+      "absaetze": [
+        "Con {app} documentas entregas e danos con datos, fotos e sinaturas e entrégalos como PDF. Podes comparar estados anteriores, crear tarefas e pedir que che lembren algo.",
+        "Todo se garda no teu dispositivo. Non hai conta nin servidor noso. Para traballar coa aplicación non necesitas internet, pero si para descargala, para comprar a versión completa e para enviar."
+      ]
+    },
+    {
+      "titel": "Que non fai a aplicación",
+      "absaetze": [
+        "A aplicación non comproba se os datos son correctos. Non valora nin danos nin causa, culpa, custos ou responsabilidade. Non substitúe o asesoramento xurídico nin unha peritaxe.",
+        "Se un xulgado, unha aseguradora ou a outra parte acepta un informe é cousa súa. Nós non podemos prometelo.",
+        "A sinatura na pantalla non é unha sinatura electrónica cualificada. Onde a lei esixe a forma escrita, non abonda. A aplicación tampouco comproba quen asina.",
+        "As horas veñen do teu dispositivo ou do ficheiro da imaxe. Se alí están mal, tamén están mal no informe.",
+        "Os recordatorios son unha axuda. O teu dispositivo pode atrasalos ou suprimilos. Non confíes só neles para prazos importantes.",
+        "O informe existe en varios idiomas. Só están traducidos os textos fixos da aplicación, non o que introduces ti."
+      ]
+    },
+    {
+      "titel": "Que fas ti",
+      "absaetze": [
+        "Ti decides que entra nun caso. Comproba os datos antes de facer asinar un informe, rematalo ou entregalo.",
+        "Mostra o informe a todos antes de que asinen. Cada persoa asina en persoa e voluntariamente.",
+        "Introduce doutras persoas só o que o caso necesita e respecta os seus dereitos, por exemplo ao facer e entregar fotos. Se usas a aplicación no traballo, cumpre ademais as túas obrigas de protección de datos.",
+        "Non uses a aplicación para enganar a outros, por exemplo con datos falsos ou coa sinatura doutra persoa."
+      ]
+    },
+    {
+      "titel": "Gardar copias dos teus datos",
+      "absaetze": [
+        "Non temos ningunha copia dos teus casos e non podemos recuperalos. Se perdes o dispositivo, se se avaría ou se quitas a aplicación, poden desaparecer.",
+        "Por iso, fai copias con regularidade en «Configuración» e gárdaas noutro sitio que non sexa o teu dispositivo. Comproba que o ficheiro chegou alí. Sen o contrasinal ninguén pode abrilo, tampouco nós.",
+        "O bloqueo da aplicación impide que outras persoas a abran. Non cifra os teus datos. Protexe por iso o teu dispositivo cun código."
+      ]
+    },
+    {
+      "titel": "Que podes facer coa aplicación",
+      "absaetze": [
+        "Podes usar a aplicación en todo o mundo e sen límite de tempo, en privado e no traballo, en todos os dispositivos nos que a túa tenda o permita. Este dereito non é exclusivo, é dicir, tamén llo concedemos a outros.",
+        "Non podes vender nin alugar a aplicación nin entregar unha versión modificada. O que a lei che permite segue permitido. Os compoñentes de terceiros incluídos réxense polas súas propias licenzas.",
+        "Non adquirimos ningún dereito sobre os teus informes e fotos. Podes seguir usándoos aínda que xa non uses a aplicación."
+      ]
+    },
+    {
+      "titel": "Prezo, compra e desistimento",
+      "absaetze": [
+        "Podes probar gratis un caso completo, desde crealo ata o PDF asinado. As súas tarefas e as correccións como nova versión van incluídas. Podes descartar o borrador e empezar de novo. O caso gratuíto só se gasta cando rematas o primeiro informe e queda gardado. Se despois eliminas o caso, segue gastado.",
+        "Para cada caso máis necesitas a versión completa. Isto vale tamén para unha devolución ou unha revisión posterior, porque é un caso novo co seu propio informe. Cómprala unha vez na aplicación. Non é unha subscrición. A tenda móstrache o prezo antes de comprar. Do pagamento e da factura encárganse Apple ou Google.",
+        "O que xa existe podes velo, editalo, compartilo, gardalo en copia, restauralo e eliminalo sempre sen comprar nada. Cando o caso gratuíto está gastado, necesitas a versión completa tamén para rematar outro borrador, por exemplo un dunha copia. Un informe rematado podes corrixilo sempre.",
+        "Nun dispositivo novo, a compra vale coa mesma conta da tenda. Non se pode pasar entre Apple e Google. Se recuperas o teu diñeiro, a versión completa pode bloquearse de novo. Os teus casos existentes seguen utilizables.",
+        "Se compras como consumidor na UE, en xeral podes desistir dunha compra nun prazo de 14 días sen dar motivos. Este dereito pode extinguirse antes se aceptas expresamente a descarga inmediata e confirmas que con iso perdes o dereito. A tenda móstrache se isto vale para a túa compra.",
+        "Desistes da compra onde a fixeches: en Apple no historial de compras da túa conta, en Google na axuda de Google Play. Alí pides tamén un reembolso. Se non avanzas, escríbenos."
+      ]
+    },
+    {
+      "titel": "Se algo non funciona",
+      "absaetze": [
+        "Dinos que pasou, en que dispositivo e con que versión. Ocuparémonos diso.",
+        "Se a versión completa que compraches ten un defecto, tes como consumidor os dereitos que recoñece a lei: primeiro reparamos o defecto gratis e nun prazo razoable. Se non se consegue, a lei permíteche rebaixar o prezo ou poñer fin ao contrato e recuperar o teu diñeiro. Tamén podes ter dereito a unha indemnización; para iso vale o apartado «De que respondemos».",
+        "Estes dereitos, en xeral, non prescriben antes de dous anos desde que recibiches a versión completa. Se o defecto aparece no primeiro ano, presúmese en xeral que xa estaba desde o principio.",
+        "Se atopaches unha vulnerabilidade de seguridade, comunícanola de inmediato a {email}."
+      ]
+    },
+    {
+      "titel": "Actualizacións e cambios na aplicación",
+      "absaetze": [
+        "As actualizacións, tamén as de seguridade, recíbelas a través da tenda. Instálaas pronto. Nas condicións que fixa a lei, non respondemos dos defectos que só xorden porque falta unha actualización dispoñible.",
+        "As novas versións poden cambiar funcións, por exemplo pola seguridade, por novos sistemas operativos, por novas leis ou para un uso máis sinxelo. Iso non che custa nada. Se un cambio empeora claramente a aplicación para ti, tes os dereitos que recoñece a lei."
+      ]
+    },
+    {
+      "titel": "Se ti ou nós o deixamos",
+      "absaetze": [
+        "Podes quitar a aplicación en calquera momento. Antes, comparte os informes que aínda necesites ou fai unha copia de seguranza. Con iso non perdes a versión completa que compraches.",
+        "Se algún día deixamos de ofrecer a aplicación, non eliminamos nada no teu dispositivo. Podes usar a aplicación mentres funcione nel. Os novos sistemas operativos poden poñerlle fin, así que comparte a tempo os informes importantes como PDF. Os teus dereitos legais consérvanse."
+      ]
+    },
+    {
+      "titel": "De que respondemos",
+      "absaetze": [
+        "Respondemos sen límite dos danos que causamos con dolo ou por neglixencia grave e dos danos á vida, ao corpo ou á saúde. O mesmo vale segundo a lei alemá de responsabilidade por produtos, se calamos dolosamente un defecto e na medida en que damos unha garantía.",
+        "En caso de neglixencia leve, polo demais só respondemos se incumprimos unha obriga esencial do contrato. É unha obriga sen a que non poderías usar a aplicación segundo o acordado e na que, polo tanto, podes confiar. Indemnizamos entón o dano que é típico e previsible nun contrato deste tipo. Máis alá diso non respondemos por neglixencia leve.",
+        "Se nun caso do parágrafo anterior se perden datos, o dano típico é en xeral o traballo de restauralos desde unha copia de seguranza actual.",
+        "Todo isto vale tamén cando alguén actúa no noso nome, e para a responsabilidade propia desa persoa. Non cambia quen ten que probar que cousa.",
+        "Estes límites non afectan ao teu dereito a que se reparen os defectos, a rebaixar o prezo, a poñer fin ao contrato nin ao desistimento."
+      ]
+    },
+    {
+      "titel": "Se descargas a aplicación de Apple",
+      "absaetze": [
+        "Este contrato é entre ti e nós, non con Apple. Da aplicación, do seu contido, do mantemento e da axuda respondemos nós. Apple non ten que ofrecer nada diso.",
+        "Podes usar a aplicación en dispositivos de Apple que che pertencen ou que controlas, segundo o permitan as regras de uso de Apple, tamén con En familia. Este dereito non é transferible.",
+        "Se a aplicación non cumpre unha garantía, podes dirixirte a Apple. Apple devolve entón o prezo de compra que se pagase. Apple non ten máis obrigas ao respecto, na medida en que a lei o permite.",
+        "As reclamacións sobre a aplicación diríxeas a nós, por exemplo por responsabilidade polo produto, protección dos consumidores, protección de datos ou infracción de dereitos alleos.",
+        "Confirmas que non estás nun país sometido a un embargo dos EUA ou que os EUA clasificasen como apoio do terrorismo, e que non figuras en ningunha lista de exclusión dos EUA.",
+        "Ao usar a aplicación, cumpre tamén os teus contratos con outros, por exemplo co teu provedor de telefonía móbil. Apple e as súas filiais poden facer valer elas mesmas estas condicións fronte a ti."
+      ]
+    },
+    {
+      "titel": "Se descargas a aplicación de Google Play",
+      "absaetze": [
+        "Para a descarga e a compra aplícanse ademais as condicións de uso de Google Play. Na UE o vendedor é Google. Da aplicación, do seu contido e da axuda respondemos nós.",
+        "Onde as regras de Google Play sobre o teu dereito de uso teñan prioridade sobre estas condicións, valen aquelas."
+      ]
+    },
+    {
+      "titel": "Dereito aplicable e litixios",
+      "absaetze": [
+        "Aplícase o dereito alemán. Se vives noutro país, conservas ademais a protección que che dan as normas imperativas de protección dos consumidores dese país.",
+        "Se hai un problema, escríbenos primeiro. Non participamos en procedementos ante unha entidade de arbitraxe de consumo nin estamos obrigados a iso. Podes acudir aos tribunais igualmente."
+      ]
+    },
+    {
+      "titel": "Cambios destas condicións",
+      "absaetze": [
+        "Para ti vale a versión que aceptaches. Unha nova só vale se a aceptas.",
+        "Se unha frase de aquí non é válida, aplícase no seu lugar a lei. O resto segue valendo.",
+        "Actualizado: decembro de 2026. Se as versións nos distintos idiomas difiren, vale a versión alemá, salvo que a lei imperativa dispoña outra cousa."
+      ]
+    }
+  ]
+}

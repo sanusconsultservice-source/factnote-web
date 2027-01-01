@@ -1,0 +1,281 @@
+{
+  "name": "Malagasy",
+  "untertitel": "Famindrana sy fahasimbana amin’ny PDF",
+  "start": {
+    "titel": "FactNote: famindrana sy fahasimbana amin’ny sary",
+    "beschreibung": "Raiketo teboka tsirairay miaraka amin’ny sary ny trano, fiara na fahasimbana, asio sonia eo amin’ny finday ary zarao amin’ny PDF. Tsy misy kaonty, mijanona eo amin’ny fitaovanao ny angona.",
+    "h1": "Tano ny porofon’ny toetra tamin’ny famindrana",
+    "lead": "Tetezo miaraka amin’ny finday ny trano na hodidino ny fiara, alaivo sary izay hitanao ary ampanaovy sonia ny rehetra. Amin’ny farany dia manana tatitra PDF vita ianao.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Ny teboka “Gorodona” ao amin’ny app, voamarika fa misy hita, miaraka amin’ny zavatra hita iray sy sary roa",
+      "seite": "Pejin’ny tatitra PDF misy ireo sary ireo ihany",
+      "unterschrift": "Sonia amin’ny rantsantanana ao amin’ny app",
+      "bericht": "Tatitra vita ao amin’ny app",
+      "vergleich": "Famerenana ao amin’ny app: ny triatra taloha, voarakitra androany fa tsy niova",
+      "raum": "Teboka ao an-dakozia ao amin’ny app, voamarika fa misy hita ny gorodona"
+    },
+    "bilderHinweis": "Sary avy amin’ny app. Noforonina ny anarana, toerana ary sary rehetra.",
+    "wegTitel": "Avy amin’ny fitetezana ka hatramin’ny tatitra",
+    "weg": [
+      [
+        "Maka sary",
+        "Efa voaomana ny faritra, teboka, kaontera ary fanalahidy. Tsindrio izay tsara ary makà sary izay hitanao."
+      ],
+      [
+        "Asio sonia",
+        "Mahita ny tatitra ny rehetra alohan’ny hanaovany sonia amin’ny rantsantanany. Aorian’izay dia tsy miova intsony io kinova io."
+      ],
+      [
+        "Alefaso",
+        "Zarao amin’ny mailaka na hafatra ny PDF. Lasa kinova vaovao ny fanitsiana, mijanona ny taloha. Raha lehibe loatra amin’ny programa mailakao ny rakitra dia zarao ny kinova kely misy sary kely kokoa."
+      ]
+    ],
+    "vorlagenTitel": "Modely telo, vonona avy hatrany",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Trano",
+        "Efitra tsirairay, miaraka amin’ny isan’ny kaontera sy fanalahidy. Ho an’ny fidirana, fivoahana ary fitantanana trano."
+      ],
+      [
+        "fahrzeug",
+        "Fiara",
+        "Ivelany, anatiny, kilaometatra, solika na bateria ary kojakoja. Ho an’ny fampanofana, varotra ary fiaran’ny orinasa."
+      ],
+      [
+        "schaden",
+        "Fahasimbana",
+        "Inona no hita, iza no nilaza ny inona, ary inona no natao? Manana ny orany sy ny sariny manokana ny fampidirana tsirairay."
+      ]
+    ],
+    "vergleichTitel": "Amin’ny famerenana dia hitanao ny teo aloha sy ny avy eo",
+    "vergleichText": "Atombohy avy amin’ny famindrana taloha ny famerenana. Isaky ny teboka dia asehon’ny FactNote anao izay voarakitra tamin’izay sy ny sary. Raiketo izay nijanona sy izay niova, ary mampifanila azy roa ny tatitra. Eo anilan’ny sary taloha dia azonao atao ny maka avy hatrany sary vaovao avy amin’ilay toerana ihany.",
+    "kannTitel": "Izay mbola ao",
+    "kann": [
+      [
+        "Santiny ho an’ny fanamboarana",
+        "Ny teboka sy sary ilain’ny mpanamboatra ihany no azony, tsy misy sonia."
+      ],
+      [
+        "Asa hatao sy daty",
+        "Mamoròna asa hatao miaraka amin’ny olona ifandraisana sy fetr’andro, ary hamarino aty aoriana ny vokany. Raha tianao dia mampahatsiahy anao ny findainao. Isaky ny zavatra dia hitanao ny raharaha rehetra sy izay mbola misokatra."
+      ],
+      [
+        "Ny modeliko",
+        "Tehirizo ho modely ho an’ny raharaha manaraka ny faritra sy teboka ampiasainao matetika."
+      ],
+      [
+        "Kopia fiarovana sy hidy",
+        "Ataovy kopia ao anaty rakitra voaaron’ny teny miafinao ny raharaha, ary hidio amin’ny tarehy, dian-tanana na kaodin’ny fitaovana ny app."
+      ],
+      [
+        "Fiteny 98",
+        "Azo atao amin’ny fiteny samihafa ny app sy ny tatitra. Noho izany dia mahazo tatitra azony vakina ny ankilany."
+      ],
+      [
+        "Teny mazava",
+        "Mirakitra izay hita sy izay nolazain’ny tsirairay ny FactNote. Tsy manombana antony, tsiny na andraikitra ny app."
+      ]
+    ],
+    "datenTitel": "Mijanona eo amin’ny fitaovanao ny raharahanao",
+    "datenText": "Tsy misy kaonty, tsy misy serveranay, tsy misy dokam-barotra, tsy misy fanaraha-dia. Tsy hitanay ny nampidirinao. Izay zarainao na ataonao kopia fiarovana ihany no alefan’ny app.",
+    "datenLink": "Vakio ny politikan’ny tsiambaratelo",
+    "gruenderTitel": "Iza no ao ambadika",
+    "mehr": "Fanontaniana matetika sy fifandraisana",
+    "preisZeile": "Maimaim-poana ny raharaha voalohany. Kinova feno 9,99 € indray mandeha, tsy misy famandrihana.",
+    "preis": {
+      "titel": "Andramo aloha, avy eo mividiana indray mandeha",
+      "karten": [
+        [
+          "Raharaha voalohany",
+          "maimaim-poana",
+          [
+            "Avy amin’ny antsipiriany ka hatramin’ny PDF vita sonia",
+            "Miaraka amin’ny sary, asa hatao ary fanitsiana",
+            "Azo sokafana foana ny tatitra vita",
+            "Tsy isaina raha tsy vita ny tatitra voalohany"
+          ]
+        ],
+        [
+          "Kinova feno",
+          "9,99 € indray mandeha",
+          [
+            "Raharaha araka izay tianao",
+            "Famerenana sy fizahana manaraka",
+            "Tsy misy famandrihana"
+          ]
+        ]
+      ],
+      "hinweis": "Mety ho hafa ny vidiny any amin’ny firenena sy vola hafa. Ny vidiny asehon’ny fivarotana anao alohan’ny hividianana no manan-kery."
+    },
+    "preisOrt": "Any amin’ny firenena hafa dia ny vidiny ao amin’ny fivarotanao no manan-kery."
+  },
+  "support": {
+    "titel": "Fanampiana momba ny FactNote",
+    "beschreibung": "Fanampiana momba ny FactNote: fanontaniana matetika sy fifandraisana.",
+    "h1": "Fanampiana",
+    "lead": "Eto no ahitanao valiny amin’ny fanontaniana matetika. Raha tsy eo ny anao dia manorata aminay.",
+    "rolle": "Mpanorina · Sanus Consult",
+    "motivation": "Te hanatsotra ny famindrana aho: miara-mijery ny toetra, mirakitra azy amin’ny sary, manao sonia avy hatrany ary manome azy amin’ny PDF. Amin’izay dia samy afaka mahita ny toetra taloha ny andaniny sy ankilany aty aoriana. Ara-drariny hatramin’ny voalohany.",
+    "email": "Mailaka",
+    "telefon": "Telefaonina",
+    "land": "Alemaina",
+    "hinweis": "Raha misy fahadisoana dia manampy anay ny modelin’ny fitaovana, ny kinovan’ny rafitra ary famaritana fohy ny fotoana isehoany. Aza mandefa tatitra na sary avy amin’ny raharahanao aminay azafady.",
+    "faqTitel": "Fanontaniana matetika",
+    "faq": [
+      [
+        "Tatitra sy sonia",
+        [
+          [
+            "Mbola azoko ovaina ve ny tatitra vita sonia?",
+            "Tsy miova ny kinova vita sonia. Tsindrio ny “Ahitsio” hamoronana kinova vaovao, izay asian’ny rehetra sonia indray. Mbola azonao sokafana ny kinova teo aloha."
+          ],
+          [
+            "Ahoana raha misy tsy te hanao sonia?",
+            "Azonao faranana ihany ny tatitra. Asehon’ny app anao aloha izay tsy ampy sonia."
+          ],
+          [
+            "Azo atao porofo ve ny tatitra?",
+            "Tsy afaka mampanantena izany izahay. Mirakitra antsipiriany sy sary ny FactNote ary tsy misolo torohevitra ara-dalàna na tatitry ny manam-pahaizana. Tsy sonia elektronika nahazo fankatoavana araka ny lalàna ny sonia eo amin’ny efijery."
+          ],
+          [
+            "Lehibe loatra amin’ny programa mailakako ny tatitra. Inona no hataoko?",
+            "Sokafy ny tatitra vita ary safidio ny “Kely”. Ahenan’ny app ny sary, mitovy ihany ny lahatsoratra sy sonia. Tsy miova ny kinova tsara voatahiry. Miseho amin’ny tatitra lehibe io safidy io."
+          ]
+        ]
+      ],
+      [
+        "Angona",
+        [
+          [
+            "Aiza no voatahiry ny raharahako?",
+            "Eo amin’ny fitaovanao. Tsy misy kaonty ary tsy misy serveranay. Amin’ny iPhone dia mety hahitana ny angon’ny app ny kopia iCloud an’ny fitaovanao."
+          ],
+          [
+            "Inona no mitranga raha very ny findaiko?",
+            "Raha misy kopia fiarovana dia azonao afindra amin’ny fitaovana vaovao ny raharahanao. Mamoròna tsy tapaka ao amin’ny “Fikirana” ary tehirizo amin’ny toerana hafa ankoatra ny findainao ny rakitra, ohatra amin’ny ordinatera. Raha tsy misy kopia fiarovana dia mety ho very ny raharahanao."
+          ],
+          [
+            "Ahoana raha hadinoko ny teny miafin’ny kopia fiarovana?",
+            "Dia tsy azo sokafana intsony ny rakitra. Tsy mitahiry ny teny miafina ny app, ary tsy afaka manova azy koa izahay. Raha mbola ao amin’ny finday ny raharahanao dia mamoròna kopia fiarovana vaovao."
+          ],
+          [
+            "Inona no arovan’ny hidin’ny app?",
+            "Misakana ny hafa tsy hanokatra ny FactNote izy, na dia tsy mihidy aza ny findainao. Tsy manova ny angonao ho kaody miafina izy. Koa arovy amin’ny kaody koa ny findainao."
+          ],
+          [
+            "Misy ny toerana nakana azy ve ao amin’ny sary?",
+            "Tsy ao amin’izay zarainao. Ny tatitra, ny santiny ary ny safidy sary dia ahitana kopia nisary indray tsy misy izany. Mety ahitana izany ny tena sary eo amin’ny fitaovanao."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Amin’ny fitaovana iza no andehanan’ny FactNote?",
+            "Amin’ny iPhone sy iPad manana iOS 16 na vaovao kokoa ary amin’ny fitaovana Android manana Android 8 na vaovao kokoa. Tsy ampifanarahana ho azy eo amin’ny fitaovana samihafa ny raharahanao."
+          ],
+          [
+            "Mila ny app koa ve ny olona hafa?",
+            "Tsia. Manao sonia eo amin’ny findainao izy ary mahazo ny tatitra amin’ny PDF, ohatra amin’ny mailaka."
+          ],
+          [
+            "Azoko ampiasaina amin’ny asa ve ny FactNote?",
+            "Eny, ohatra amin’ny fampanofana trano, fitantanana trano na fampanofana fiara. Raha ampiasainao amin’ny asa izy dia tsy maintsy manaja koa ny adidinao araka ny lalàna momba ny fiarovana ny angona ianao."
+          ],
+          [
+            "Mila internet ve aho?",
+            "Tsia. Mandeha tsy misy internet ny fandraketana, ny sonia ary ny famoronana tatitra. Mila fifandraisana ianao raha handefa azy na hividy ny kinova feno."
+          ],
+          [
+            "Amin’ny fiteny inona no misy ny FactNote?",
+            "Amin’ny fiteny 98, toy ity tranonkala ity. Misaraka amin’ny fitenin’ny app no isafidiananao ny fitenin’ny PDF."
+          ]
+        ]
+      ],
+      [
+        "Fanandramana maimaim-poana sy kinova feno",
+        [
+          [
+            "Ohatrinona ny FactNote?",
+            "Maimaim-poana ny raharaha iray feno, hatramin’ny famoronana azy ka hatramin’ny PDF vita sonia. Raha mbola tsy vita ny tatitra voalohany dia azonao ariana ny volavola ary atomboka indray. Ho an’ny raharaha hafa dia mividy ny kinova feno indray mandeha ianao. Tsy famandrihana izany. Asehon’ny fivarotana anao ny vidiny alohan’ny hividiananao. Azonao jerena, ahitsy ary zaraina foana ny tatitra vita na tsy mividy aza. 9,99 € indray mandeha any Alemaina. Mety ho hafa ny vidiny any amin’ny firenena sy vola hafa. Ny vidiny asehon’ny fivarotana anao alohan’ny hividianana no manan-kery."
+          ],
+          [
+            "Mila ny kinova feno ve aho raha famerenana?",
+            "Eny. Raharaha vaovao manana ny tatiny manokana ny famerenana na ny fizahana manaraka. Raha tsy misy ny kinova feno dia mbola azonao jerena, ahitsy ary zaraina ny raharahanao voalohany."
+          ],
+          [
+            "Azoko andramana aloha ve ny famerenana?",
+            "Eny, amin’ny “Ohatra: famerenana” eo amin’ny pejy fandraisana mbola banga na ao amin’ny “Fikirana”. Noforonina ny fiara. Tsy misy tehirizina, ary mbola anao ny raharaha maimaim-poana."
+          ],
+          [
+            "Manan-kery amin’ny finday vaovao koa ve ny fividianana?",
+            "Eny, amin’ny kaonty Apple na Google mitovy. Tsy azo afindra avy amin’ny Apple mankany amin’ny Google na ny mifanohitra amin’izany izy. Afindrao amin’ny finday vaovao amin’ny kopia fiarovana ny raharahanao. Raha tsy ao ny kinova feno dia tsindrio ny “Avereno ny zavatra novidina”."
+          ],
+          [
+            "Azoko averina ve ny volako?",
+            "Mifandraisa azafady amin’ny fivarotana nividiananao. Raha tsy mandroso any ianao dia manorata aminay. Aorian’ny famerenam-bola dia mety hihidy indray ny kinova feno, nefa mbola azo ampiasaina ny raharaha efa misy. Ao amin’ny fepetra fampiasana ny zonao rehefa mividy."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Lohahevitra fanampiana",
+      "kauf": "Fividianana",
+      "sicherung": "Kopia fiarovana",
+      "kontakt": "Fifandraisana"
+    }
+  },
+  "ort": "mg_MG",
+  "zumInhalt": "Mankany amin’ny votoaty",
+  "sprache": "Fiteny",
+  "menue": "Pejy",
+  "nav": {
+    "start": "Fandraisana",
+    "support": "Fanampiana",
+    "datenschutz": "Tsiambaratelo",
+    "impressum": "Filazana ara-dalàna",
+    "nutzung": "Fepetra"
+  },
+  "datenschutz": {
+    "titel": "Politikan’ny tsiambaratelon’ny FactNote",
+    "beschreibung": "Politikan’ny tsiambaratelo ho an’ny app FactNote sy ity tranonkala ity.",
+    "h1": "Politikan’ny tsiambaratelo",
+    "lead": "Manan-kery amin’ny app FactNote sy amin’ity tranonkala ity."
+  },
+  "impressum": {
+    "titel": "Filazana ara-dalàna momba ny FactNote",
+    "beschreibung": "Filazana ara-dalàna momba ny app FactNote sy ity tranonkala ity.",
+    "h1": "Filazana ara-dalàna",
+    "lead": "Manan-kery amin’ny app FactNote sy amin’ity tranonkala ity."
+  },
+  "webDatenschutz": {
+    "titel": "Ity tranonkala ity",
+    "absaetze": [
+      "Ao amin’ny GitHub Pages ity tranonkala ity, tolotry ny GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Rehefa manokatra pejy ianao dia manodina ao amin’ny firaketan’ny serverany ny angona ilaina ara-teknika ny GitHub, toy ny adiresy IP-nao, ny fotoana, ny pejy nosokafana, ny navigatera ary ny rafitra.",
+      "Ilaina izany mba hahafahana manokatra ny tranonkala sy hahatonga azy ho azo antoka. Ny fototra ara-dalàna dia ny tombontsoanay ara-dalàna amin’izany (andininy faha-6 andalana 1 litera f GDPR). Tsy anjaranay ny habetsaky ny firaketana sy ny faharetan’ny fitahirizana azy. Mety halefa any Etazonia ny angona. Ao amin’ny politikan’ny tsiambaratelon’ny GitHub ny fanazavana fanampiny (docs.github.com/site-policy). Voamarina araka ny EU-US Data Privacy Framework ny GitHub, ary misy fanapahan-kevitry ny Vaomiera Eoropeanina momba ny fahampian’ny fiarovana amin’izany (andininy faha-45 GDPR).",
+      "Tsy mametraka cookie ny tranonkala, tsy mandrefy fitsidihana ary tsy maka endri-tsoratra, sary na script avy amin’ny mpamatsy hafa. Rehefa tsindrianao ny rohy mivoaka vao manan-kery ny fitsipiky ny pejy any."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Rohy",
+    "absaetze": [
+      "Ahitana rohy mankany amin’ny pejin’ny mpamatsy hafa ity tranonkala ity. Izy ireo no tompon’andraikitra amin’ny votoatiny. Tsy nisy fandikan-dalàna hita tamin’ny fametrahana ny rohy. Raha mahafantatra misy izahay dia esorinay ny rohy."
+    ]
+  },
+  "fehlt": {
+    "titel": "Tsy hita ny pejy",
+    "text": "Tsy misy na tsy misy intsony io pejy io.",
+    "link": "Mankany amin’ny pejy fandraisana"
+  },
+  "storeApple": "Hisintona ny FactNote ao amin’ny App Store",
+  "storeGoogle": "Hisintona ny FactNote ao amin’ny Google Play",
+  "nutzung": {
+    "titel": "FactNote: Fepetra fampiasana",
+    "beschreibung": "FactNote: Fepetra fampiasana.",
+    "h1": "Fepetra fampiasana",
+    "lead": "Manan-kery amin’ny app FactNote ireo."
+  }
+}

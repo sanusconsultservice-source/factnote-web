@@ -1,0 +1,281 @@
+{
+  "name": "Frysk",
+  "untertitel": "Oerdrachten en skea as PDF",
+  "start": {
+    "titel": "FactNote: oerdrachten en skea mei foto’s",
+    "beschreibung": "Lis in wente, in auto of skea punt foar punt fêst mei foto’s, lit op de tillefoan ûndertekenje en diel it as PDF. Gjin akkount, de gegevens bliuwe op jo apparaat.",
+    "h1": "Lis fêst hoe’t it by de oerdracht wie",
+    "lead": "Gean mei de tillefoan troch de wente of om de auto hinne, meitsje foto’s fan wat opfalt en lit elkenien ûndertekenje. Oan ’e ein hawwe jo in klear rapport as PDF.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "It punt “Flier” yn de app, as opfallend markearre, mei ien fêststelling en twa foto’s",
+      "seite": "Side fan it PDF-rapport mei deselde foto’s",
+      "unterschrift": "Hantekening mei de finger yn de app",
+      "bericht": "Klear rapport yn de app",
+      "vergleich": "Weromjefte yn de app: de barst fan doe, hjoed as net feroare ynfierd",
+      "raum": "Punten fan de keuken yn de app, de flier is as opfallend markearre"
+    },
+    "bilderHinweis": "Ofbyldings út de app. Alle nammen, plakken en foto’s binne betocht.",
+    "wegTitel": "Fan it omrinnen oant it rapport",
+    "weg": [
+      [
+        "Foto meitsje",
+        "Underdielen, punten, meters en kaaien steane al klear. Jo tikke oan wat yn oarder is en meitsje foto’s fan wat opfalt."
+      ],
+      [
+        "Undertekenje litte",
+        "Elkenien sjocht it rapport foardat mei de finger ûndertekene wurdt. Dêrnei feroaret dizze ferzje net mear."
+      ],
+      [
+        "Ferstjoere",
+        "Diel de PDF mei e-mail of berjocht. In korreksje wurdt in nije ferzje, en de âlde bliuwt bewarre. Is it bestân te grut foar jo e-mail, diel dan in kompakte ferzje mei lytsere foto’s."
+      ]
+    ],
+    "vorlagenTitel": "Trije sjabloanen, fan it begjin ôf klear",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Went",
+        "Keamer foar keamer, mei meterstannen en kaaien. Foar yntrek, úttrek en it behear fan wenten."
+      ],
+      [
+        "fahrzeug",
+        "Auto",
+        "Fan bûten, fan binnen, kilometerstân, tank of accu en tabehearren. Foar ferhier, ferkeap en auto’s fan de saak."
+      ],
+      [
+        "schaden",
+        "Skea",
+        "Wat wie der te sjen, wa seit wat, en wat is der dien? Elke ynfier hat in eigen tiid en eigen foto’s."
+      ]
+    ],
+    "vergleichTitel": "By de weromjefte sjogge jo doe en no",
+    "vergleichText": "Start in weromjefte út de eardere oerdracht wei. By elk punt lit FactNote sjen wat doe ynfierd is en de foto’s dêrfan. Jo fiere yn wat gelyk bleaun is en wat feroare is, en it rapport set beide njonkeninoar. Njonken de âlde foto meitsje jo daliks in nije fan itselde plak ôf.",
+    "kannTitel": "Wat jo noch mear krije",
+    "kann": [
+      [
+        "Uttreksel foar de reparaasje",
+        "De wurkpleats krijt allinnich de punten en foto’s dy’t dy nedich hat, sûnder hantekeningen."
+      ],
+      [
+        "Taken en datums",
+        "Meitsje taken mei in kontaktpersoan en termyn, en sjoch letter nei wat der dien is. As jo wolle, tinkt de tillefoan jo deroan. Foar elk objekt sjogge jo alle dossiers en wat der noch iepen is."
+      ],
+      [
+        "Eigen sjabloanen",
+        "Bewarje ûnderdielen en punten dy’t jo faak brûke as sjabloan foar it folgjende dossier."
+      ],
+      [
+        "Reservekopy en slot",
+        "Bewarje jo dossiers yn in bestân dat mei jo wachtwurd fersifere is, en beskoattelje de app mei gesicht, fingerôfdruk of koade."
+      ],
+      [
+        "98 talen",
+        "De app en it rapport kinne ferskillende talen hawwe. Sa krijt de oare partij in rapport dat dy lêze kin."
+      ],
+      [
+        "Neutrale taal",
+        "FactNote leit fêst wat te sjen is en wa’t wat seit. De app beoardielet gjin oarsaak, skuld of oanspraaklikens."
+      ]
+    ],
+    "datenTitel": "Jo dossiers bliuwe op jo apparaat",
+    "datenText": "Gjin akkount, gjin server fan ús, gjin reklame, gjin tracking. Wy kinne jo gegevens net sjen. De app jout allinnich troch wat jo sels diele of as reservekopy bewarje.",
+    "datenLink": "Privacyferklearring lêze",
+    "gruenderTitel": "Wa’t derefter stiet",
+    "mehr": "Faak stelde fragen en kontakt",
+    "preisZeile": "It earste dossier is fergees. Folsleine ferzje 9,99 € ien kear, sûnder abonnemint.",
+    "preis": {
+      "titel": "Earst útprobearje, dan ien kear keapje",
+      "karten": [
+        [
+          "Earste dossier",
+          "fergees",
+          [
+            "Fan de gegevens oant de ûndertekene PDF",
+            "Mei foto’s, taken en korreksjes",
+            "Klearre rapporten bliuwe altyd te besjen",
+            "Telt pas as it earste rapport klear is"
+          ]
+        ],
+        [
+          "Folsleine ferzje",
+          "9,99 € ien kear",
+          [
+            "Safolle dossiers as jo wolle",
+            "Weromjeften en neikontrôles",
+            "Sûnder abonnemint"
+          ]
+        ]
+      ],
+      "hinweis": "Yn oare lannen en faluta’s kin de priis oars wêze. De priis dy’t de winkel jo foar de oankeap toant, jildt."
+    },
+    "preisOrt": "Yn oare lannen jildt de priis dy’t jo winkel toant."
+  },
+  "support": {
+    "titel": "Help foar FactNote",
+    "beschreibung": "Help foar FactNote: faak stelde fragen en kontakt.",
+    "h1": "Help",
+    "lead": "Hjir fine jo antwurden op faak stelde fragen. Stiet jo fraach der net by, skriuw ús dan.",
+    "rolle": "Oprjochter · Sanus Consult",
+    "motivation": "Ik wol oerdrachten makliker meitsje: tegearre nei de tastân sjen, dy mei foto’s fêstlizze, daliks ûndertekenje en as PDF trochjaan. Sa kinne beide kanten letter neisjen hoe’t it wie. Earlik fan it begjin ôf.",
+    "email": "E-mail",
+    "telefon": "Tillefoan",
+    "land": "Dútslân",
+    "hinweis": "By in flater helpe ús it apparaatmodel, de ferzje fan it bestjoeringssysteem en in koarte beskriuwing fan wannear’t de flater foarkomt. Stjoer ús gjin rapporten of foto’s út jo dossiers.",
+    "faqTitel": "Faak stelde fragen",
+    "faq": [
+      [
+        "Rapport en hantekening",
+        [
+          [
+            "Kin ik in ûndertekene rapport noch feroarje?",
+            "De ûndertekene ferzje bliuwt lykas dy is. Tik op “Korrizjearje” om in nije ferzje te meitsjen, dy’t elkenien op ’e nij ûndertekenet. De eardere ferzje kinne jo noch altyd iepenje."
+          ],
+          [
+            "Wat as ien net ûndertekenje wol?",
+            "Jo kinne it rapport dochs ôfslute. De app lit jo earst sjen hokker hantekening ûntbrekt."
+          ],
+          [
+            "Jildt it rapport as bewiis?",
+            "Dat kinne wy net tasizze. FactNote leit gegevens en foto’s fêst en ferfangt gjin juridysk advys of saakkundich rapport. De hantekening op it skerm is gjin kwalifisearre elektroanyske hantekening."
+          ],
+          [
+            "It rapport is te grut foar myn e-mail. Wat kin ik dwaan?",
+            "Iepenje it klearre rapport en kies “Kompakt”. De app makket de foto’s lytser, tekst en hantekeningen bliuwe lykas se binne. De bewarre ferzje yn folsleine kwaliteit feroaret net. De kar stiet der by grutte rapporten."
+          ]
+        ]
+      ],
+      [
+        "Gegevens",
+        [
+          [
+            "Wêr steane myn dossiers?",
+            "Op jo apparaat. Der is gjin akkount en gjin server fan ús. Op in iPhone kin de iCloud-reservekopy fan jo apparaat ek gegevens fan de app befetsje."
+          ],
+          [
+            "Wat bart der as ik myn tillefoan ferlies?",
+            "Mei in reservekopy kinne jo jo dossiers oersette nei in nij apparaat. Meitsje dy geregeld ûnder “Ynstellingen” en bewarje it bestân earne oars as op jo tillefoan, bygelyks op in kompjûter. Sûnder reservekopy kinne jo dossiers ferlern gean."
+          ],
+          [
+            "Wat as ik it wachtwurd fan de reservekopy ferjit?",
+            "Dan kin it bestân net mear iepene wurde. De app bewarret it wachtwurd net, en wy kinne it ek net weromsette. Steane jo dossiers noch op de tillefoan, meitsje dan in nije reservekopy."
+          ],
+          [
+            "Wat beskermet it app-slot?",
+            "It hâldt tsjin dat oaren FactNote iepenje, ek as jo tillefoan net beskoattele is. It fersiferet jo gegevens net. Beskermje jo tillefoan dêrom ek mei in koade."
+          ],
+          [
+            "Stiet it plak yn de foto’s?",
+            "Net yn wat jo diele. Yn it rapport, it úttreksel en de fotokar sitte op ’e nij tekene kopyen sûnder plak. Yn it orizjineel op jo apparaat kin it wol stean."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Op hokker apparaten wurket FactNote?",
+            "Op iPhone en iPad mei iOS 16 of nijer en op Android-apparaten mei Android 8 of nijer. Jo dossiers wurde net automatysk tusken apparaten syngronisearre."
+          ],
+          [
+            "Hat de oare persoan de app ek nedich?",
+            "Nee. Dy ûndertekenet op jo tillefoan en krijt it rapport as PDF, bygelyks mei e-mail."
+          ],
+          [
+            "Kin ik FactNote foar it wurk brûke?",
+            "Ja, bygelyks foar ferhier, fêstguodbehear of autoferhier. Brûke jo it foar it wurk, dan moatte jo ek foldwaan oan jo plichten út de privacywetjouwing."
+          ],
+          [
+            "Haw ik ynternet nedich?",
+            "Nee. Fêstlizze, ûndertekenje en it rapport meitsje wurket sûnder ynternet. In ferbining hawwe jo nedich om it te ferstjoeren en om de folsleine ferzje te keapjen."
+          ],
+          [
+            "Yn hokker talen is FactNote der?",
+            "Yn 98 talen, deselde as op dizze webside. De taal fan de PDF kieze jo los fan de taal fan de app."
+          ]
+        ]
+      ],
+      [
+        "Fergees útprobearje en folsleine ferzje",
+        [
+          [
+            "Wat kostet FactNote?",
+            "Ien folslein dossier is fergees, fan it oanmeitsjen oant de ûndertekene PDF. Salang’t it earste rapport net klear is, kinne jo it konsept fuortsmite en op ’e nij begjinne. Foar mear dossiers keapje jo de folsleine ferzje ien kear. It is gjin abonnemint. De winkel lit jo de priis sjen foardat jo keapje. Klearre rapporten kinne jo altyd besjen, ferbetterje en diele sûnder wat te keapjen. Yn Dútslân kostet it 9,99 € ien kear. Yn oare lannen en faluta’s kin de priis oars wêze. De priis dy’t de winkel jo foar de oankeap toant, jildt."
+          ],
+          [
+            "Haw ik de folsleine ferzje nedich foar in weromjefte?",
+            "Ja. In weromjefte of neikontrôle is in nij dossier mei in eigen rapport. Sûnder de folsleine ferzje kinne jo jo earste dossier noch altyd besjen, ferbetterje en diele."
+          ],
+          [
+            "Kin ik in weromjefte earst útprobearje?",
+            "Ja, mei “Foarbyld: weromjefte” op de lege startside of yn de “Ynstellingen”. De auto is betocht. Der wurdt neat bewarre, en jo fergeze dossier bliuwt bestean."
+          ],
+          [
+            "Jildt de oankeap ek op in nije tillefoan?",
+            "Ja, mei itselde Apple- of Google-akkount. Oersette fan Apple nei Google of oarsom kin net. Jo dossiers nimme jo mei in reservekopy mei nei de nije tillefoan. Untbrekt de folsleine ferzje dêr, tik dan op “Oankeap weromsette”."
+          ],
+          [
+            "Kin ik myn jild weromkrije?",
+            "Nim kontakt op mei de winkel dêr’t jo keapje hawwe. Komme jo dêr net fierder, skriuw ús dan. Nei in werombetelling kin de folsleine ferzje wer beskoattele wurde, mar jo besteande dossiers bliuwe brûkber. Jo rjochten by in oankeap steane yn de gebrûksbetingsten."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Underwerpen fan de help",
+      "kauf": "Oankeap",
+      "sicherung": "Reservekopy",
+      "kontakt": "Kontakt"
+    }
+  },
+  "ort": "fy_NL",
+  "zumInhalt": "Nei de ynhâld",
+  "sprache": "Taal",
+  "menue": "Siden",
+  "nav": {
+    "start": "Start",
+    "support": "Help",
+    "datenschutz": "Privacy",
+    "impressum": "Kolofon",
+    "nutzung": "Betingsten"
+  },
+  "datenschutz": {
+    "titel": "Privacyferklearring fan FactNote",
+    "beschreibung": "Privacyferklearring foar de app FactNote en dizze webside.",
+    "h1": "Privacyferklearring",
+    "lead": "Jildt foar de app FactNote en foar dizze webside."
+  },
+  "impressum": {
+    "titel": "Kolofon fan FactNote",
+    "beschreibung": "Kolofon fan de app FactNote en dizze webside.",
+    "h1": "Kolofon",
+    "lead": "Jildt foar de app FactNote en foar dizze webside."
+  },
+  "webDatenschutz": {
+    "titel": "Dizze webside",
+    "absaetze": [
+      "De webside stiet by GitHub Pages, in tsjinst fan GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, FS. As jo in side iepenje, ferwurket GitHub yn syn serverlochboeken gegevens dy’t technysk nedich binne, lykas jo IP-adres, de tiid, de side dy’t jo iepene hawwe, de browser en it bestjoeringssysteem.",
+      "Dat is nedich, sadat de webside beskikber en feilich is. De rjochtsgrûn is ús gerjochtfeardige belang dêrby (artikel 6, lid 1, ûnder f) AVG). Wy hawwe gjin ynfloed op de omfang en de bewartiid fan dizze lochboeken. Gegevens kinne nei de FS oerbrocht wurde. Mear hjiroer stiet yn de privacyferklearring fan GitHub (docs.github.com/site-policy). GitHub is sertifisearre ûnder it EU-US Data Privacy Framework. De Europeeske Kommisje hat dêrfoar in adekwaatheidsbeslút nommen (artikel 45 AVG).",
+      "De webside set gjin cookies, mjit gjin besites en laadt gjin lettertypen, ôfbyldings of skripts fan oare oanbieders. Pas as jo op in keppeling nei in eksterne side tikke, jilde de regels fan dy side."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Keppelings",
+    "absaetze": [
+      "Op dizze webside steane keppelings nei siden fan oare oanbieders. Dy binne sels ferantwurdlik foar harren ynhâld. Doe’t de keppelings pleatst waarden, wie der gjin skeining fan de wet te sjen. As wy dêr fan hearre, helje wy de keppeling fuort."
+    ]
+  },
+  "fehlt": {
+    "titel": "Side net fûn",
+    "text": "Dizze side is der net, of net mear.",
+    "link": "Nei de startside"
+  },
+  "storeApple": "FactNote downloade yn de App Store",
+  "storeGoogle": "FactNote downloade yn Google Play",
+  "nutzung": {
+    "titel": "FactNote: Gebrûksbetingsten",
+    "beschreibung": "FactNote: Gebrûksbetingsten.",
+    "h1": "Gebrûksbetingsten",
+    "lead": "Jildt foar de app FactNote."
+  }
+}

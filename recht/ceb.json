@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Impormasyon sumala sa § 5 DDG (balaod sa Alemanya sa mga digital nga serbisyo)",
+      "absaetze": [
+        "{firma}\nTag-iya: {inhaber}\n{strasse}\n{ort}\nAlemanya"
+      ]
+    },
+    {
+      "titel": "Kontak",
+      "absaetze": [
+        "Telepono: {telefon}\nEmail: {email}"
+      ]
+    },
+    {
+      "titel": "VAT",
+      "absaetze": [
+        "VAT identification number sumala sa § 27 a sa balaod sa VAT sa Alemanya (UStG): {ustId}"
+      ]
+    },
+    {
+      "titel": "Responsable sa sulod sumala sa § 18 (2) MStV (kasabotan sa media sa Alemanya)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Pagsulbad sa panagbangi sa mga konsumidor",
+      "absaetze": [
+        "Dili kami obligado ug dili usab andam nga moapil sa pagsulbad sa panagbangi atubangan sa arbitration board para sa mga konsumidor."
+      ]
+    },
+    {
+      "titel": "Unsay dili mahimo sa app",
+      "absaetze": [
+        "Itala sa {app} ang imong gisulod ug gilitratohan. Dili susihon sa app ang imong mga gisulod ug dili kini mohukom sa kadaot, hinungdan o tulubagon. Dili kini mopuli sa tambag sa abogado o report sa eksperto. Dili namo masaad nga dawaton ang report isip pamatuod.",
+        "Kung unsay among tulubagon, naa kini sa mga kondisyon sa paggamit."
+      ]
+    },
+    {
+      "titel": "Copyright",
+      "absaetze": [
+        "Gipanalipdan sa copyright ang mga teksto, hulagway ug code sa programa sa app. Ang bisan kinsa nga gustong mogamit niini nga lapas sa gitugot sa balaod nagkinahanglan sa among pagtugot. Ang mga bahin gikan sa uban nga naa sa app naay kaugalingong mga lisensya.",
+        "Wala kami makakuha og katungod sa imong mga report ug litrato. Kung ihatag nimo sila, tahora ang mga katungod sa uban, pananglitan sa mga litrato ug personal nga detalye."
+      ]
+    },
+    {
+      "titel": "Katapusang pag-update",
+      "absaetze": [
+        "Disyembre 2026. Kung magkalahi ang mga bersyon sa pinulongan, ang Aleman nga bersyon ang sundon gawas kung lahi ang giingon sa mandatory nga balaod."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Sa mubo",
+      "absaetze": [
+        "Gitago sa {app} ang imong mga kaso, litrato ug report sa imong device. Walay account ug wala kamiy server. Dili namo makita ang imong mga gisulod.",
+        "Ang imo rang i-share o i-backup ang ihatag sa app. Walay advertising ug walay analytics ang app."
+      ]
+    },
+    {
+      "titel": "Ang responsable sa data",
+      "absaetze": [
+        "{firma}\nTag-iya: {inhaber}\n{strasse}\n{ort}\nAlemanya\nTelepono: {telefon}\nEmail: {email}",
+        "Responsable kami sa pagproseso nga kami mismo ang naghimo, pananglitan kung padad-an mi nimo og email. Ang mga gisulod sa app naa ra sa imong mga kamot."
+      ]
+    },
+    {
+      "titel": "Unsang data ang naa sa app",
+      "absaetze": [
+        "Gitago sa app ang imong gisulod, gilitratohan o gipili. Mohatag usab kini og mga numero sa kaso ug itala kung kanus-a naay gihimo, giusab o gipirmahan.",
+        "Mga kaso: lugar o sakyanan, petsa, mga susihonon, reading sa metro, mga yawe, obserbasyon, tag, ug mga buluhaton uban ang kontak nga tawo, dedlayn ug pahinumdom. Ang pahina nga “Mga petsa” mopakita lang sa naa na sa imong mga kaso.",
+        "Mga tawo nga nalambigit: ngalan, papel, mga pahayag ug pirma uban ang oras niini.",
+        "Mga litrato uban ang caption ug oras sa pagkuha, ug ang mga nahuman nga report. Apil usab ang imong kaugalingong mga template ug setting, sama sa pinulongan, hitsura ug gidak-on sa papel. Naa usab nota kung nagamit na ba ang imong libre nga kaso ug kung napalit na ba ang kompletong bersyon. Hinumdoman sa app ang gisugdan nimo nga sulod hangtod i-save o ilabay nimo kini."
+      ]
+    },
+    {
+      "titel": "Pagtago sa device",
+      "absaetze": [
+        "Gitago ang tanan sa gipanalipdan nga storage sa app. Walay ipadala ang app kanamo o sa uban ug mogana kini nga walay internet. Gikinahanglan ang access niining storage aron mahimo sa app ang imong gusto nga buhaton niini (§ 25 (2) no. 2 TDDDG, balaod sa Alemanya).",
+        "Sa iPhone, mahimong apil ang data sa app sa iCloud backup sa imong device. Ikaw ang modesisyon sa mga setting sa device kung modagan ba kini, ug ang mga kondisyon sa Apple ang sundon. Sa Android, wala iapil ang app sa backup sa imong Google account.",
+        "Sa “Mga setting” ma-backup nimo sa usa ka file ang imong mga kaso uban ang mga litrato ug report, ug ang imong kaugalingong mga template, ug mabalik sila gikan niini. Wala iapil ang imong mga setting ug ang mga guba nga kaso. Dili namo madawat kining file. Moadto kini sa app o lugar nga imong gipili. Naa usab niini ang orihinal nga mga litrato, apil ang lokasyon kung gitago kini diha nila.",
+        "Naka-encrypt ang file gamit ang imong password. Dili itago sa app ang password, ug wala kami masayod niini. Kung makalimtan nimo, dili na maablihan ang file, bisan pa namo. Kung walay magamit nga backup, ang pagkawala sa device mahimong magpasabot sa pagkawala sa imong mga kaso.",
+        "Ma-lock nimo ang app sa mga setting gamit ang Face ID, Touch ID, fingerprint o ang passcode sa imong device. Ang operating system ang mohimo sa pagsusi. Mahibaloan ra sa app kung nakalusot ba. Pugngan sa lock ang uban sa pag-abli sa app. Dili kini mo-encrypt sa imong data. Kung wala nay passcode ang imong device, magpabiling naka-lock ang app hangtod magbutang ka pag-usab. Magpabilin ang imong mga kaso."
+      ]
+    },
+    {
+      "titel": "Mga pirma",
+      "absaetze": [
+        "Gitago ang mga pirma isip gidrowing nga mga linya aron makita sila sa report. Dili itala sa app ang pagduot o katulin samtang nagpirma ka. Dili kini motandi og mga pirma ug dili moila og tawo pinaagi niini. Ang matag usa para lang gyud sa usa ka bersyon sa report."
+      ]
+    },
+    {
+      "titel": "Camera ug mga litrato",
+      "absaetze": [
+        "Mosulod lang ang litrato sa app kung ikaw mismo ang mokuha o mopili niini. Dili mangita ang app sa imong mga litrato.",
+        "Itago sa app ang orihinal. Mahimong naa niini ang lokasyon ug mga detalye sa camera kung isulat kini sa imong device sa file. Para sa pagpakita, mga report ug pag-share, mogamit ang app og bag-ong gihimo nga mga kopya nga wala niini nga mga detalye. Gikan sa orihinal, ang oras ra sa pagkuha ang basahon niini.",
+        "Kung papason nimo ang litrato, papason usab sa app ang orihinal ug ang mga kopya. Mawala ang mga file taudtaod, aron mabawi pa nimo dayon ang pagpapas. Kung kabahin ang litrato sa nahuman nga report, magpabilin kini para niana nga report hangtod papason nimo ang kaso. Kung naghimo ka og pagbalik o follow-up nga pagsusi gikan sa kaso, magpabilin didto ang mga detalye ug litrato nga gikuha niini. Dili maapektohan ang mga hulagway sa imong photo library."
+      ]
+    },
+    {
+      "titel": "Mga detalye sa ubang tawo",
+      "absaetze": [
+        "Ang kaso mahimong naay detalye sa ubang tawo, sama sa mga ngalan, pahayag, pirma ug mga litrato sa ilang balay o sakyanan. Isulod lang ang gikinahanglan sa kaso. Ikaw ang modesisyon niini nga mga detalye, dili kami.",
+        "Kung gamiton nimo ang app sa trabaho, ikaw o ang imong kompanya ang responsable niini nga mga detalye sumala sa GDPR. Apil niini ang pagpahibalo sa mga tawo nga nalambigit ug pagtahod sa ilang mga katungod.",
+        "Ayaw pagkuha og litrato ni bisan kinsa nga wala silay pagtugot, o sa bisan unsang kompidensyal nga dili kabahin sa kaso."
+      ]
+    },
+    {
+      "titel": "Kung naa kay i-share",
+      "absaetze": [
+        "Kung mag-share ka, ihatag sa app ang report, ang kinutlo o ang mga litrato sa app nga imong gipili, pananglitan sa email program. Sukad niana, ang mga kondisyon sa maong naghatag sa serbisyo ug sa nakadawat ang sundon.",
+        "Ang tibuok report naay mga ngalan, pahayag ug pirma. Ang kinutlo para sa pag-ayo ug ang pinili nga mga litrato naay sulod lang sa imong gitugotan para niini. Ang report sa mga buluhaton naay mga ngalan gikan sa mga field sa kontak ug ang adres kung i-on lang nimo sila. Apil ang imong gisulat sa mga deskripsyon ug komento.",
+        "Aron maka-share, magbutang ang app og kopya sa cache niini. Pulihan kini sa sunod nimo nga pag-share. Kung sobra na kini sa usa ka adlaw, papason kini sa app sa sunod nga pagsugod. Ang “Papason ang tanang data” mokuha usab niini."
+      ]
+    },
+    {
+      "titel": "Mga permiso ug notification",
+      "absaetze": [
+        "Gamiton lang sa app ang camera ug mga litrato kung magdugang ka og litrato. Dili kini mo-access sa lokasyon, mikropono o mga kontak.",
+        "Mangayo lang ang app og permiso nga magpadala og mga notification kung i-on nimo ang usa ka pahinumdom. Ang imong device mismo ang mo-iskedyul niini, walay server. Ang notification mag-ingon lang nga naay buluhaton nga angay nang buhaton."
+      ]
+    },
+    {
+      "titel": "Walay advertising, walay tracking",
+      "absaetze": [
+        "Ang app walay advertising, walay analytics ug walay mga identifier nga magamit aron mailhan ka. Wala kami maghimo og mga profile ug walay awtomatikong mga desisyon."
+      ]
+    },
+    {
+      "titel": "App Store ug Google Play",
+      "absaetze": [
+        "Makuha nimo ang app sa App Store sa Apple o sa Google Play. Kung mag-download, mobayad ug mag-update ka, ang nagdumala sa store moproseso og data sama sa imong customer account, mga detalye sa bayad ug oras. Sila ang responsable niini. Ang mga patakaran sa pribasiya sa Apple (apple.com/legal/privacy) ug Google (policies.google.com/privacy) ang sundon.",
+        "Paliton nimo ang kompletong bersyon sa app pinaagi sa Apple o Google. Kung magsugod kini, kung mopalit ka ug kung ibalik nimo ang gipalit, mangutana ang app sa store kung napalit na ba ang kompletong bersyon. Samtang nagdagan ang app, makadawat usab kini og mga mensahe gikan sa store bahin niini, pananglitan kung nahuman ang bayad o gi-refund. Sa device, oo o dili ra ang hinumdoman niini, ug kung nagamit na ba ang libre nga kaso. Dili namo madawat ang imong ngalan o mga detalye sa bayad niini, ug dili ipadala sa store ang imong mga gisulod. Kung walay internet, ang katapusang tubag ang sundon. Gikinahanglan kini nga pagsusi aron magamit nimo ang imong gipalit (§ 25 (2) no. 2 TDDDG, Art. 6 (1) (b) GDPR).",
+        "Hatagan kami sa Apple ug Google og statistics kung kapila gi-download, gipalit o gi-refund ang app, pananglitan kada nasod ug panahon. Dili nila ihatag kanamo ang imong ngalan. Kung mosulat ka og review, makita namo kini uban ang ngalan nga imong gigamit sa pagpatik, ug makatubag kami. Ang legal nga basehan mao ang among lehitimong interes sa pag-accounting ug pagpaayo sa app (Art. 6 (1) (f) GDPR), ug ang Art. 6 (1) (c) GDPR kung gimando kami sa balaod nga magtago og mga rekord.",
+        "Human sa pipila ka panahon, mahimong mangayo ang app og review. Ang bintana niini gikan sa Apple o Google. Wala mahibaloi sa app kung nagbilin ka ba og review. Sa device ra niini hinumdoman kung kanus-a kini nangutana.",
+        "Kung gitugotan nimo ang imong device nga mo-share og diagnostic data sa mga developer sa app, hatagan kami sa Apple ug Google og mga crash report. Naa niini ang teknikal nga detalye sama sa modelo sa device ug bersyon sa operating system, apan walay mga kaso. Ang legal nga basehan mao ang among lehitimong interes sa app nga mogana og maayo (Art. 6 (1) (f) GDPR). Ma-off nimo kini sa mga setting sa imong device bisan kanus-a."
+      ]
+    },
+    {
+      "titel": "Kung mosulat o motawag ka kanamo",
+      "absaetze": [
+        "Kung mosulat o motawag ka kanamo, iproseso namo ang imong mga detalye sa kontak ug ang imong hangyo aron makatubag. Ang legal nga basehan mao ang Art. 6 (1) (b) GDPR kung bahin kini sa kontrata uban kanimo, kung dili, ang Art. 6 (1) (f) GDPR. Ang among lehitimong interes mao ang pagtubag sa mga pangutana ug pagpaayo sa app. Dili ka obligado nga mosulti og bisan unsa kanamo, apan kung walay detalye sa kontak dili kami makatubag.",
+        "Ang feedback sa mga setting mo-abli sa imong email app uban ang among address. Ang bersyon ra sa app, ang system sa imong device ug ang pinulongan ang nasulat na daan. Makita nimo kini sa dili pa ipadala ug mapapas nimo. Wala iapil ang mga kaso ug litrato.",
+        "Ang among mailbox naa sa Google (Gmail). Mahimong ibalhin ang data sa USA. Sertipikado ang Google ubos sa EU-US Data Privacy Framework. Nagpagula ang EU Commission og adequacy decision para niini (Art. 45 GDPR). Ang mga detalye naa sa patakaran sa pribasiya sa Google (policies.google.com/privacy).",
+        "Papason namo ang mga mensahe kung dili na namo sila kinahanglan ug walay panahon sa pagtago nga gimando sa balaod. Palihog ayaw kami padad-i og mga report o litrato gikan sa imong mga kaso."
+      ]
+    },
+    {
+      "titel": "Unsa kadugay itago ang data",
+      "absaetze": [
+        "Magpabilin sa device ang imong mga gisulod hangtod papason nimo sila o ang tibuok nga mga kaso. Ang “Papason ang tanang data” sa mga setting mokuha sa tanan sa usa ka higayon. Ang nota ra nga nagamit na ang imong libre nga kaso ang magpabilin. Magpabilin ang mga nahuman nga report hangtod papason nimo ang kaso. Kung tangtangon nimo ang app, papason usab sa imong device ang data niini. Sa iPhone, ang nota ra nga nagamit na ang imong libre nga kaso ang mabilin. Gitago kini sa Keychain sa imong device ug mahimong magpabilin bisan napapas na ang app. Walay impormasyon niini bahin kanimo o sa imong mga kaso, ug dili kini ipadala sa app bisan asa. Sa Android, ang samang nota gihuptan sa Google Play services sa imong device. Magpabilin lang kini human mapapas ang app kung gi-on nimo didto ang Google backup. Dili kini ipa-backup sa app sa cloud.",
+        "Dili maapektohan ang mga file nga imong gi-share o gi-backup ug ang mga device backup."
+      ]
+    },
+    {
+      "titel": "Imong mga katungod",
+      "absaetze": [
+        "Naa kay katungod sa access (Art. 15 GDPR), pagkorihir (Art. 16), pagpapas (Art. 17), paglimite sa pagproseso (Art. 18) ug pagbalhin sa data (Art. 20).",
+        "Ikaw mismo ang motan-aw, mousab ug mopapas sa imong mga gisulod sa app sa imong device. Wala sila kanamo. Kung naa ka sa report sa laing tawo, palihog kontaka kana nga tawo. Para sa tanang uban pa, igo na ang yano nga mensahe sa {email}."
+      ]
+    },
+    {
+      "titel": "Katungod sa pagsupak",
+      "absaetze": [
+        "Kung moproseso kami og data base sa lehitimong interes (Art. 6 (1) (f) GDPR), makasupak ka bisan kanus-a tungod sa mga hinungdan nga may kalabotan sa imong partikular nga kahimtang (Art. 21 GDPR). Igo na ang yano nga mensahe sa {email}."
+      ]
+    },
+    {
+      "titel": "Katungod sa pagreklamo",
+      "absaetze": [
+        "Makareklamo ka sa awtoridad sa pagpanalipod sa data, pananglitan sa lugar nga imong gipuy-an o gitrabahoan. Ang awtoridad nga responsable kanamo mao ang State Commissioner for Data Protection and Freedom of Information sa Rhineland-Palatinate, Alemanya."
+      ]
+    },
+    {
+      "titel": "Mga kausaban",
+      "absaetze": [
+        "Usbon namo kining patakaran kung mausab ang app o ang balaod. Makita nimo dinhi ang labing bag-ong bersyon.",
+        "Katapusang pag-update: Disyembre 2026. Kung magkalahi ang mga bersyon sa pinulongan, ang Aleman nga bersyon ang sundon gawas kung lahi ang giingon sa mandatory nga balaod."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Bahin sa unsa kini",
+      "absaetze": [
+        "Kini nga mga kondisyon tali nimo ug kanamo para sa app nga {app}, gamiton man nimo kini sa pribado o sa trabaho.",
+        "{firma}\nTag-iya: {inhaber}\n{strasse}\n{ort}\nAlemanya\nTelepono: {telefon}\nEmail: {email}",
+        "Isip konsumidor, magpabilin ang tanang katungod nga gihatag kanimo sa mandatory nga balaod. Walay bisan unsa niini nga mga kondisyon ang molimite niana.",
+        "Kung wala ka pa sa hustong edad, kinahanglan nimo ang pagtugot sa imong mga ginikanan o guardian aron makapalit."
+      ]
+    },
+    {
+      "titel": "Unsay mahimo sa app",
+      "absaetze": [
+        "Gamit ang {app} itala nimo ang mga pagtunol ug kadaot uban ang mga detalye, litrato ug pirma, ug ihatag sila isip PDF. Matandi nimo ang kahimtang kaniadto, makahimo og mga buluhaton ug makabutang og mga pahinumdom.",
+        "Gitago ang tanan sa imong device. Walay account ug wala kamiy server. Dili nimo kinahanglan ang internet aron magtrabaho sa app, apan kinahanglan nimo kini aron i-download ang app, paliton ang kompletong bersyon ug ipadala ang mga report."
+      ]
+    },
+    {
+      "titel": "Unsay dili mahimo sa app",
+      "absaetze": [
+        "Dili susihon sa app kung husto ba ang mga gisulod. Dili kini mohukom sa kadaot, hinungdan, sala, gasto o tulubagon. Dili kini mopuli sa tambag sa abogado o report sa eksperto.",
+        "Naa na sa korte, sa kompanya sa insurance o sa pikas nga partido kung dawaton ba nila ang report. Dili namo kana masaad.",
+        "Ang pirma sa screen dili qualified electronic signature. Kung ang balaod nagkinahanglan og sinulat nga porma, dili kini igo. Dili usab susihon sa app kung kinsa ang nagpirma.",
+        "Ang mga oras gikan sa imong device o sa file sa hulagway. Kung sayop sila didto, sayop usab sila sa report.",
+        "Tabang ra ang mga pahinumdom. Mahimong langanon o pugngan sila sa imong device. Ayaw pagsalig sa ila lang para sa importante nga mga dedlayn.",
+        "Magamit ang report sa daghang pinulongan. Ang pirmi ra nga mga teksto sa app ang gihubad, dili ang imong kaugalingong gisulod."
+      ]
+    },
+    {
+      "titel": "Unsay imong buhaton",
+      "absaetze": [
+        "Ikaw ang modesisyon kung unsay sulod sa kaso. Susiha ang mga gisulod sa dili pa nimo ipapirma, tapuson o ihatag ang report.",
+        "Ipakita ang report sa tanan sa dili pa sila mopirma. Ang matag tawo mismo ang mopirma ug boluntaryo.",
+        "Isulod lang ang gikinahanglan sa kaso bahin sa ubang tawo ug tahora ang ilang mga katungod, pananglitan sa pagkuha ug paghatag og mga litrato. Kung gamiton nimo ang app sa trabaho, kinahanglan usab nimong tumanon ang imong mga obligasyon sa balaod sa pagpanalipod sa data.",
+        "Ayaw gamita ang app aron manglimbong sa uban, pananglitan gamit ang bakak nga mga gisulod o pirma sa laing tawo."
+      ]
+    },
+    {
+      "titel": "Pag-backup sa imong data",
+      "absaetze": [
+        "Wala kamiy kopya sa imong mga kaso ug dili namo sila mabalik. Kung mawala o maguba ang imong device, o kung tangtangon nimo ang app, mahimong mawala sila.",
+        "Busa paghimo kanunay og backup sa “Mga setting” ug itago kini sa laing lugar gawas sa imong device. Susiha kung miabot ba didto ang file. Kung walay password dili kini maablihan, bisan pa namo.",
+        "Pugngan sa lock sa app ang uban sa pag-abli sa app. Dili kini mo-encrypt sa imong data. Busa panalipdi ang imong device og passcode."
+      ]
+    },
+    {
+      "titel": "Unsay pwede nimong buhaton sa app",
+      "absaetze": [
+        "Magamit nimo ang app sa tibuok kalibotan ug walay limit sa panahon, sa pribado ug sa trabaho, sa tanang device nga gitugotan sa imong store. Dili eksklusibo kini nga katungod, buot ipasabot ihatag usab namo kini sa uban.",
+        "Dili nimo pwede ibaligya o paabangan ang app o ihatag ang giusab nga bersyon. Ang tanan nga gitugot sa balaod nga imong buhaton magpabiling gitugotan. Ang mga bahin gikan sa uban nga naa sa app naay kaugalingong mga lisensya.",
+        "Wala kami makakuha og katungod sa imong mga report ug litrato. Magamit gihapon nimo sila bisan dili ka na mogamit sa app."
+      ]
+    },
+    {
+      "titel": "Presyo, pagpalit ug pagbawi",
+      "absaetze": [
+        "Masulayan nimo nga libre ang usa ka kompletong kaso, gikan sa paghimo niini hangtod sa napirmahan nga PDF. Apil ang mga buluhaton ug mga pagkorihir niini isip bag-ong bersyon. Mahimo nimong ilabay ang draft ug magsugod pag-usab. Magamit lang ang libre nga kaso kung mahuman na nimo ang unang report ug na-save na kini. Kung papason nimo ang kaso pagkahuman niana, magpabilin kining nagamit na.",
+        "Kinahanglan nimo ang kompletong bersyon para sa matag dugang nga kaso. Apil usab niini ang pagbalik o follow-up nga pagsusi, kay bag-ong kaso kana nga naay kaugalingong report. Kausa ra nimo kini paliton sa app. Dili kini subscription. Ipakita sa store ang presyo sa dili pa ka mopalit. Ang Apple o Google ang mag-atiman sa bayad ug invoice.",
+        "Makita, mausab, ma-share, ma-backup, mabalik ug mapapas nimo kanunay ang naa na nga walay paliton. Kung nagamit na ang libre nga kaso, kinahanglan usab nimo ang kompletong bersyon aron tapuson ang laing draft, pananglitan gikan sa backup. Makorihian nimo kanunay ang nahuman nga report.",
+        "Sa bag-ong device, magamit ang gipalit gamit ang samang account sa store. Dili kini mabalhin tali sa Apple ug Google. Kung mabawi nimo ang imong kwarta, mahimong ma-lock pag-usab ang kompletong bersyon. Magamit gihapon ang imong naa nang mga kaso.",
+        "Kung mopalit ka isip konsumidor sa EU, kasagaran mabawi nimo ang pagpalit sulod sa 14 ka adlaw nga dili mohatag og hinungdan. Mahimong matapos og sayo kini nga katungod kung tin-aw kang mosugot sa dayon nga pag-download ug kumpirmahon nimo nga mawala ang katungod tungod niini. Ipakita sa store kung magamit ba kini sa imong gipalit.",
+        "Bawion nimo ang pagpalit kung asa nimo kini gihimo: sa Apple sa kasaysayan sa pagpalit sa imong account, sa Google pinaagi sa tabang sa Google Play. Didto usab ka mangayo og refund. Kung dili ka matabangan, sulati kami."
+      ]
+    },
+    {
+      "titel": "Kung naay dili mogana",
+      "absaetze": [
+        "Sultihi kami kung unsay nahitabo, sa unsang device ug unsang bersyon. Tan-awon namo kini.",
+        "Kung naay depekto ang kompletong bersyon nga imong gipalit, naa kay mga katungod sa balaod isip konsumidor: una ayohon namo ang depekto nga libre ug sulod sa makatarunganong panahon. Kung mapakyas kana, gitugotan ka sa balaod nga pakunhoran ang presyo o tapuson ang kontrata ug bawion ang imong kwarta. Mahimong naa usab kay katungod sa danyos, diin ang seksyon nga “Unsay among tulubagon” ang sundon.",
+        "Kasagaran, dili matapos kini nga mga katungod sa dili pa molabay ang duha ka tuig human nimo madawat ang kompletong bersyon. Kung mogawas ang depekto sa unang tuig, kasagaran giisip nga naa na kini sukad pa sa sugod.",
+        "Kung nakakita ka og kahuyang sa seguridad, palihog ireport dayon kini kanamo sa {email}."
+      ]
+    },
+    {
+      "titel": "Mga update ug kausaban sa app",
+      "absaetze": [
+        "Madawat nimo ang mga update, apil ang mga update sa seguridad, pinaagi sa store. I-install dayon sila. Ubos sa mga kondisyon nga gitakda sa balaod, dili kami manubag sa mga depekto nga mogawas lang kay wala ma-install ang naa nang update.",
+        "Ang mga bag-ong bersyon mahimong mousab sa mga feature, pananglitan para sa seguridad, bag-ong operating system, bag-ong balaod o mas sayon nga paggamit. Wala kay bayran niini. Kung ang kausaban makapadaot sa app nga imong mamatikdan, naa kay mga katungod sa balaod."
+      ]
+    },
+    {
+      "titel": "Kung ikaw o kami ang mohunong",
+      "absaetze": [
+        "Matangtang nimo ang app bisan kanus-a. Sa dili pa, i-share ang mga report nga imo pang gikinahanglan o paghimo og backup. Dili mawala niini ang kompletong bersyon nga imong gipalit.",
+        "Kung mohunong man gani kami sa pagtanyag sa app, wala kamiy papason sa imong device. Magamit nimo ang app samtang modagan pa kini didto. Ang mga bag-ong operating system mahimong motapos niana, busa i-share og sayo ang importante nga mga report isip PDF. Magpabilin ang imong mga katungod sa balaod."
+      ]
+    },
+    {
+      "titel": "Unsay among tulubagon",
+      "absaetze": [
+        "Walay limit ang among tulubagon sa kadaot nga among gihimo nga tinuyo o tungod sa grabe nga pagpasagad, ug sa kadaot sa kinabuhi, lawas o panglawas. Mao usab sumala sa Product Liability Act sa Alemanya, kung malimbungon namong gitago ang depekto, ug sa gidak-on sa garantiya nga among gihatag.",
+        "Sa yano nga pagpasagad, manubag lang kami kung among gilapas ang usa ka importante nga obligasyon sa kontrata. Mao kini ang obligasyon nga kung wala dili nimo magamit ang app sumala sa gikasabotan ug busa makasalig ka niini. Bayran namo ang kadaot nga kasagaran ug madahom sa ingon niini nga kontrata. Gawas niana, dili kami manubag sa yano nga pagpasagad.",
+        "Kung mawala ang data sa kahimtang nga gihisgotan sa miaging parapo, ang kasagarang kadaot mao ang paningkamot sa pagbalik niini gikan sa bag-o nga backup.",
+        "Ang tanan niini magamit usab kung naay molihok para kanamo, ug sa kaugalingong tulubagon nianang tawhana. Dili kini mousab kung kinsa ang kinahanglang mopamatuod og unsa.",
+        "Dili makaapekto kini nga mga limit sa imong katungod nga ipaayo ang depekto, pakunhoran ang presyo, tapuson ang kontrata o bawion kini."
+      ]
+    },
+    {
+      "titel": "Kung i-download nimo ang app gikan sa Apple",
+      "absaetze": [
+        "Kini nga kontrata tali nimo ug kanamo, dili sa Apple. Kami ang responsable sa app, sa sulod, pagmentinar ug suporta niini. Dili obligado ang Apple nga mohatag og bisan asa niini.",
+        "Magamit nimo ang app sa mga Apple device nga imong gipanag-iya o gikontrol, sumala sa gitugot sa mga lagda sa paggamit sa Apple, apil ang Family Sharing. Dili mabalhin ang katungod.",
+        "Kung dili matuman sa app ang garantiya, makakontak ka sa Apple. I-refund sa Apple ang gibayad nga presyo kung naa man. Wala nay laing obligasyon ang Apple niini, kutob sa gitugot sa balaod.",
+        "Ipadala kanamo ang mga reklamo bahin sa app, pananglitan bahin sa product liability, panalipod sa konsumidor, pagpanalipod sa data o paglapas sa mga katungod sa uban.",
+        "Gikumpirma nimo nga wala ka sa nasod nga ubos sa embargo sa US o gitawag sa USA nga nagsuporta sa terorismo, ug nga wala ka sa bisan unsang lista sa US sa mga tawo nga gidid-an.",
+        "Sa paggamit sa app, tumana usab ang imong mga kontrata sa uban, pananglitan sa imong mobile network provider. Ang Apple ug ang mga subsidiary niini mahimong mopatuman mismo niini nga mga kondisyon batok kanimo."
+      ]
+    },
+    {
+      "titel": "Kung i-download nimo ang app gikan sa Google Play",
+      "absaetze": [
+        "Ang terms of service sa Google Play magamit usab sa pag-download ug pagpalit. Sa EU, ang Google ang namaligya. Kami ang responsable sa app, sa sulod ug sa suporta niini.",
+        "Kung ang mga lagda sa Google Play bahin sa imong katungod sa paggamit mas labaw kay niini nga mga kondisyon, kadtong mga lagda ang sundon."
+      ]
+    },
+    {
+      "titel": "Balaod ug mga panagbangi",
+      "absaetze": [
+        "Ang balaod sa Alemanya ang sundon. Kung nagpuyo ka sa laing nasod, magpabilin usab ang panalipod nga gihatag kanimo sa mandatory nga mga lagda sa konsumidor didto.",
+        "Kung naay problema, palihog sulati una kami. Dili kami moapil sa mga proseso atubangan sa arbitration board para sa mga konsumidor ug dili kami obligado. Makaadto ka gihapon sa korte."
+      ]
+    },
+    {
+      "titel": "Mga kausaban niini nga mga kondisyon",
+      "absaetze": [
+        "Ang bersyon nga imong gisugtan ang para nimo. Ang bag-o magamit lang kung mosugot ka niini.",
+        "Kung dili balido ang usa ka hugpong sa pulong dinhi, ang balaod ang mopuli niini. Magpabiling balido ang uban.",
+        "Katapusang pag-update: Disyembre 2026. Kung magkalahi ang mga bersyon sa pinulongan, ang Aleman nga bersyon ang sundon gawas kung lahi ang giingon sa mandatory nga balaod."
+      ]
+    }
+  ]
+}

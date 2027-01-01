@@ -1,0 +1,281 @@
+{
+  "name": "Cebuano",
+  "untertitel": "Mga pagtunol ug kadaot sa PDF",
+  "start": {
+    "titel": "FactNote: mga pagtunol ug kadaot uban ang litrato",
+    "beschreibung": "Itala ang balay, sakyanan o kadaot matag item uban ang mga litrato, pirmahi sa telepono ug i-share kini isip PDF. Walay account, magpabilin sa imong device ang data.",
+    "h1": "Tipigi kung unsay kahimtang sa pagtunol",
+    "lead": "Lakwa ang balay o libota ang sakyanan dala ang imong telepono, litrati ang imong namatikdan ug papirmahi ang tanan. Sa katapusan naa kay nahuman nga PDF report.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Ang item nga “Salog” sa app, gimarkahan nga naay namatikdan, uban ang usa ka nakita ug duha ka litrato",
+      "seite": "Pahina sa PDF report uban ang samang mga litrato",
+      "unterschrift": "Pirma gamit ang tudlo sa app",
+      "bericht": "Nahuman nga report sa app",
+      "vergleich": "Pagbalik sa app: ang liki kaniadto, gitala karon nga walay kausaban",
+      "raum": "Mga item sa kusina sa app, gimarkahan ang salog nga naay namatikdan"
+    },
+    "bilderHinweis": "Mga hulagway gikan sa app. Tinumotumo ang tanang ngalan, lugar ug litrato.",
+    "wegTitel": "Gikan sa pagsuroy hangtod sa report",
+    "weg": [
+      [
+        "Pagkuha og litrato",
+        "Andam na daan ang mga bahin, item, metro ug yawe. I-tap nimo ang maayo ug litratohi ang namatikdan."
+      ],
+      [
+        "Pirmahi",
+        "Makita sa tanan ang report sa dili pa sila mopirma gamit ang tudlo. Pagkahuman dili na mausab kadto nga bersyon."
+      ],
+      [
+        "Ipadala",
+        "I-share ang PDF pinaagi sa email o mensahe. Ang pagkorihir mahimong bag-ong bersyon, magpabilin ang daan. Kung dako ra ang file para sa imong email program, i-share ang compact nga bersyon nga mas gagmay ang mga litrato."
+      ]
+    ],
+    "vorlagenTitel": "Tulo ka template, andam sukad sa sugod",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Balay",
+        "Matag kwarto, uban ang mga reading sa metro ug mga yawe. Para sa pagbalhin, pagbiya ug pagdumala og balay."
+      ],
+      [
+        "fahrzeug",
+        "Sakyanan",
+        "Sa gawas, sa sulod, kilometro, gasolina o baterya ug mga accessory. Para sa abang, baligya ug mga sakyanan sa kompanya."
+      ],
+      [
+        "schaden",
+        "Kadaot",
+        "Unsay nakita, kinsay nag-ingon og unsa, ug unsay nahimo? Ang matag sulod naay kaugalingong oras ug kaugalingong mga litrato."
+      ]
+    ],
+    "vergleichTitel": "Sa pagbalik makita nimo ang kaniadto ug karon",
+    "vergleichText": "Sugdi ang pagbalik gikan sa naunang pagtunol. Sa matag item, ipakita sa FactNote ang natala niadtong panahona ug ang mga litrato. Itala nimo kung unsay parehas ug unsay nausab, ug ipakita sa report ang duha nga magtapad. Tapad sa daang litrato, makakuha ka dayon og bag-o gikan sa samang lugar.",
+    "kannTitel": "Unsa pay imong makuha",
+    "kann": [
+      [
+        "Kinutlo para sa pag-ayo",
+        "Ang talyer makadawat lang sa mga item ug litrato nga gikinahanglan niini, walay mga pirma."
+      ],
+      [
+        "Mga buluhaton ug petsa",
+        "Paghimo og mga buluhaton uban ang kontak nga tawo ug dedlayn ug susiha sa ulahi kung unsay nahimo. Kung gusto nimo, pahinumdoman ka sa telepono. Sa matag butang makita nimo ang tanang kaso ug kung unsay bukas pa."
+      ],
+      [
+        "Akong mga template",
+        "I-save isip template ang kanunay nimong gamiton nga mga bahin ug item para sa sunod nga kaso."
+      ],
+      [
+        "Backup ug lock",
+        "I-backup ang imong mga kaso sa file nga naka-encrypt gamit ang imong password, ug i-lock ang app gamit ang nawong, fingerprint o passcode sa device."
+      ],
+      [
+        "98 ka pinulongan",
+        "Ang app ug ang report mahimong lahi ang pinulongan. Sa ingon, ang pikas nga partido makadawat og report nga ilang mabasa."
+      ],
+      [
+        "Neyutral nga pinulongan",
+        "Itala sa FactNote kung unsay makita ug kinsay nag-ingon og unsa. Dili mohukom ang app sa hinungdan, sala o tulubagon."
+      ]
+    ],
+    "datenTitel": "Magpabilin sa imong device ang imong mga kaso",
+    "datenText": "Walay account, wala kamiy server, walay advertising, walay tracking. Dili namo makita ang imong mga gisulod. Ang imo rang i-share o i-backup ang ihatag sa app.",
+    "datenLink": "Basaha ang patakaran sa pribasiya",
+    "gruenderTitel": "Kinsa ang naa sa luyo niini",
+    "mehr": "Kasagarang mga pangutana ug kontak",
+    "preisZeile": "Libre ang unang kaso. Kompletong bersyon 9,99 € kausa ra, walay subscription.",
+    "preis": {
+      "titel": "Sulayi una, unya palita kausa ra",
+      "karten": [
+        [
+          "Unang kaso",
+          "libre",
+          [
+            "Gikan sa mga detalye hangtod sa napirmahan nga PDF",
+            "Uban ang mga litrato, buluhaton ug pagkorihir",
+            "Maablihan kanunay ang mga nahuman nga report",
+            "Maihap lang kung nahuman na ang unang report"
+          ]
+        ],
+        [
+          "Kompletong bersyon",
+          "9,99 € kausa ra",
+          [
+            "Bisan pila ka kaso",
+            "Mga pagbalik ug follow-up nga pagsusi",
+            "Walay subscription"
+          ]
+        ]
+      ],
+      "hinweis": "Sa ubang nasod ug kwarta mahimong lahi ang presyo. Ang presyo nga ipakita sa store sa dili pa ka mopalit ang sundon."
+    },
+    "preisOrt": "Sa ubang nasod, ang presyo nga gipakita sa imong store ang sundon."
+  },
+  "support": {
+    "titel": "Tabang para sa FactNote",
+    "beschreibung": "Tabang para sa FactNote: kasagarang mga pangutana ug kontak.",
+    "h1": "Tabang",
+    "lead": "Dinhi makita nimo ang mga tubag sa kasagarang mga pangutana. Kung wala ang imo, sulati kami.",
+    "rolle": "Founder · Sanus Consult",
+    "motivation": "Gusto nakong pasayonon ang mga pagtunol: tan-awon ang kahimtang nga magkuyog, itala kini uban ang mga litrato, pirmahan dayon ug ihatag isip PDF. Sa ingon, masusi sa duha ka partido sa ulahi kung unsa ang kahimtang. Patas sukad sa sugod.",
+    "email": "Email",
+    "telefon": "Telepono",
+    "land": "Alemanya",
+    "hinweis": "Kung naay sayop, makatabang kanamo ang modelo sa device, ang bersyon sa operating system ug ang mubo nga paghulagway kung kanus-a kini mogawas. Palihog ayaw kami padad-i og mga report o litrato gikan sa imong mga kaso.",
+    "faqTitel": "Kasagarang mga pangutana",
+    "faq": [
+      [
+        "Report ug pirma",
+        [
+          [
+            "Mausab pa ba nako ang napirmahan nga report?",
+            "Magpabilin ang napirmahan nga bersyon. I-tap ang “Korihiron” aron maghimo og bag-ong bersyon, nga pirmahan pag-usab sa tanan. Maablihan pa gihapon nimo ang naunang bersyon."
+          ],
+          [
+            "Unsa man kung naay dili gustong mopirma?",
+            "Matapos nimo ang report bisan pa niana. Ipakita una sa app kung kang kinsa nga pirma ang kulang."
+          ],
+          [
+            "Maisip ba nga pamatuod ang report?",
+            "Dili namo kana masaad. Ang FactNote motala sa mga detalye ug litrato ug dili kini mopuli sa tambag sa abogado o report sa eksperto. Ang pirma sa screen dili qualified electronic signature."
+          ],
+          [
+            "Dako ra ang report para sa akong email program. Unsay akong buhaton?",
+            "Ablihi ang nahuman nga report ug pilia ang “Compact”. Pagamyan sa app ang mga litrato, magpabilin ang teksto ug mga pirma. Dili mausab ang na-save nga bersyon sa tibuok kalidad. Mogawas kini nga pilianan sa dagko nga mga report."
+          ]
+        ]
+      ],
+      [
+        "Data",
+        [
+          [
+            "Asa gitago ang akong mga kaso?",
+            "Sa imong device. Walay account ug wala kamiy server. Sa iPhone, mahimong apil ang data sa app sa iCloud backup sa imong device."
+          ],
+          [
+            "Unsay mahitabo kung mawala ang akong telepono?",
+            "Kung naa kay backup, mabalhin nimo ang imong mga kaso sa bag-ong device. Paghimo niini kanunay sa “Mga setting” ug itago ang file sa laing lugar gawas sa imong telepono, pananglitan sa kompyuter. Kung walay backup, mahimong mawala ang imong mga kaso."
+          ],
+          [
+            "Unsa man kung makalimtan nako ang password sa backup?",
+            "Dili na maablihan ang file. Dili itago sa app ang password, ug dili usab namo kini ma-reset. Kung naa pa sa telepono ang imong mga kaso, paghimo og bag-ong backup."
+          ],
+          [
+            "Unsay gipanalipdan sa lock sa app?",
+            "Pugngan niini ang uban sa pag-abli sa FactNote, bisan kung naka-unlock ang imong telepono. Dili kini mo-encrypt sa imong data. Busa panalipdi usab ang imong telepono og passcode."
+          ],
+          [
+            "Naa ba sa mga litrato ang lokasyon?",
+            "Wala sa imong i-share. Ang report, ang kinutlo ug ang pinili nga mga litrato naay bag-ong gihimo nga kopya nga wala niini. Mahimong naa kini sa orihinal sa imong device."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Unsang mga device ang pwede sa FactNote?",
+            "Sa iPhone ug iPad nga naay iOS 16 o mas bag-o ug sa mga Android device nga naay Android 8 o mas bag-o. Dili awtomatikong i-sync ang imong mga kaso tali sa mga device."
+          ],
+          [
+            "Kinahanglan ba usab sa laing tawo ang app?",
+            "Dili. Mopirma sila sa imong telepono ug makadawat sa report isip PDF, pananglitan pinaagi sa email."
+          ],
+          [
+            "Magamit ba nako ang FactNote sa trabaho?",
+            "Oo, pananglitan sa pagpaabang, pagdumala og propyedad o pagpaabang og sakyanan. Kung gamiton nimo kini sa trabaho, kinahanglan usab nimong tumanon ang imong mga obligasyon sa balaod sa pagpanalipod sa data."
+          ],
+          [
+            "Kinahanglan ba nako ang internet?",
+            "Dili. Ang pagtala, pagpirma ug paghimo sa report mogana nga offline. Kinahanglan nimo ang koneksyon aron ipadala kini ug aron paliton ang kompletong bersyon."
+          ],
+          [
+            "Sa unsang mga pinulongan magamit ang FactNote?",
+            "Sa 98 ka pinulongan, sama sa kining website. Pilion nimo ang pinulongan sa PDF nga bulag sa pinulongan sa app."
+          ]
+        ]
+      ],
+      [
+        "Libre nga pagsulay ug kompletong bersyon",
+        [
+          [
+            "Pila ang FactNote?",
+            "Libre ang usa ka kompletong kaso, gikan sa paghimo niini hangtod sa napirmahan nga PDF. Samtang wala pa mahuman ang unang report, mahimo nimong ilabay ang draft ug magsugod pag-usab. Para sa dugang nga mga kaso, paliton nimo ang kompletong bersyon sa kausa ra. Dili kini subscription. Ipakita sa store ang presyo sa dili pa ka mopalit. Makita, makorihian ug ma-share nimo kanunay ang mga nahuman nga report nga walay paliton. Sa Alemanya 9,99 € kini kausa ra. Sa ubang nasod ug kwarta mahimong lahi ang presyo. Ang presyo nga ipakita sa store sa dili pa ka mopalit ang sundon."
+          ],
+          [
+            "Kinahanglan ba nako ang kompletong bersyon para sa pagbalik?",
+            "Oo. Ang pagbalik o follow-up nga pagsusi usa ka bag-ong kaso nga naay kaugalingong report. Kung walay kompletong bersyon, makita, makorihian ug ma-share gihapon nimo ang imong unang kaso."
+          ],
+          [
+            "Masulayan ba nako una ang pagbalik?",
+            "Oo, gamit ang “Pananglitan: pagbalik” sa walay sulod nga start page o sa “Mga setting”. Tinumotumo ang sakyanan. Walay ma-save, ug magpabilin nga magamit ang imong libre nga kaso."
+          ],
+          [
+            "Magamit ba usab ang gipalit sa bag-ong telepono?",
+            "Oo, gamit ang samang account sa Apple o Google. Dili kini mabalhin gikan sa Apple ngadto sa Google o balibaliktad. Ibalhin nimo ang imong mga kaso sa bag-ong telepono gamit ang backup. Kung wala didto ang kompletong bersyon, i-tap ang “Ibalik ang gipalit”."
+          ],
+          [
+            "Mabawi ba nako ang akong kwarta?",
+            "Palihog kontaka ang store diin nimo kini gipalit. Kung dili ka matabangan didto, sulati kami. Human sa refund, mahimong ma-lock pag-usab ang kompletong bersyon, apan magamit gihapon ang imong naa nang mga kaso. Ang imong mga katungod sa pagpalit naa sa mga kondisyon sa paggamit."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Mga hilisgutan sa tabang",
+      "kauf": "Pagpalit",
+      "sicherung": "Backup",
+      "kontakt": "Kontak"
+    }
+  },
+  "ort": "ceb_PH",
+  "zumInhalt": "Adto sa sulod",
+  "sprache": "Pinulongan",
+  "menue": "Mga pahina",
+  "nav": {
+    "start": "Home",
+    "support": "Tabang",
+    "datenschutz": "Pribasiya",
+    "impressum": "Legal nga pahibalo",
+    "nutzung": "Mga kondisyon"
+  },
+  "datenschutz": {
+    "titel": "Patakaran sa pribasiya sa FactNote",
+    "beschreibung": "Patakaran sa pribasiya para sa FactNote app ug kining website.",
+    "h1": "Patakaran sa pribasiya",
+    "lead": "Para sa FactNote app ug kining website."
+  },
+  "impressum": {
+    "titel": "Legal nga pahibalo sa FactNote",
+    "beschreibung": "Legal nga pahibalo sa FactNote app ug kining website.",
+    "h1": "Legal nga pahibalo",
+    "lead": "Para sa FactNote app ug kining website."
+  },
+  "webDatenschutz": {
+    "titel": "Kining website",
+    "absaetze": [
+      "Ang website naa sa GitHub Pages, serbisyo sa GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Kung moabli ka og pahina, iproseso sa GitHub sa mga log niini ang teknikal nga gikinahanglan nga data, apil ang imong IP address, oras, giablihan nga pahina, browser ug operating system.",
+      "Gikinahanglan kini aron magamit ug luwas ang website. Ang legal nga basehan mao ang among lehitimong interes niini (Art. 6 (1) (f) GDPR). Wala kamiy impluwensya sa gidaghanon ug gidugayon niini nga mga log. Mahimong ibalhin ang data sa USA. Ang dugang naa sa patakaran sa pribasiya sa GitHub (docs.github.com/site-policy). Sertipikado ang GitHub ubos sa EU-US Data Privacy Framework, diin naay adequacy decision ang European Commission (Art. 45 GDPR).",
+      "Walay cookies nga ibutang ang website, dili kini mosukod sa mga bisita ug dili mo-load og mga font, hulagway o script gikan sa uban. Kung mo-tap ka lang og link padulong sa gawas nga pahina, ang mga lagda niadto nga pahina ang sundon."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Mga link",
+    "absaetze": [
+      "Naay mga link kining website padulong sa mga pahina sa uban. Sila ang responsable sa sulod niini. Sa pagbutang sa mga link, walay nakita nga paglapas sa balaod. Kung mahibaloan namo nga naa, tangtangon namo ang link."
+    ]
+  },
+  "fehlt": {
+    "titel": "Wala makit-i ang pahina",
+    "text": "Wala o wala na kining pahina.",
+    "link": "Adto sa start page"
+  },
+  "storeApple": "I-download ang FactNote sa App Store",
+  "storeGoogle": "I-download ang FactNote sa Google Play",
+  "nutzung": {
+    "titel": "FactNote: Mga kondisyon sa paggamit",
+    "beschreibung": "FactNote: Mga kondisyon sa paggamit.",
+    "h1": "Mga kondisyon sa paggamit",
+    "lead": "Para kini sa FactNote app."
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "name": "Afrikaans",
+  "untertitel": "Oorhandigings en skade as PDF",
+  "start": {
+    "titel": "FactNote: oorhandigings en skade met foto’s",
+    "beschreibung": "Leg ’n woning, voertuig of skade punt vir punt met foto’s vas, teken op die foon en deel dit as PDF. Geen rekening nie, die data bly op jou toestel.",
+    "h1": "Leg vas hoe dit by die oorhandiging gelyk het",
+    "lead": "Loop met jou foon deur die woning of om die voertuig, fotografeer wat opval en laat almal teken. Aan die einde het jy ’n voltooide PDF-verslag.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Punt “Vloer” in die app, as opvallend gemerk, met ’n bevinding en twee foto’s",
+      "seite": "Bladsy uit die PDF-verslag met dieselfde foto’s",
+      "unterschrift": "Handtekening met die vinger in die app",
+      "bericht": "Voltooide verslag in die app",
+      "vergleich": "Teruggawe in die app: die vroeëre kraak, vandag as onveranderd aangeteken",
+      "raum": "Punte vir die kombuis in die app, die vloer is as opvallend gemerk"
+    },
+    "bilderHinweis": "Prente uit die app. Alle name, plekke en foto’s is versin.",
+    "wegTitel": "Van die rondgang tot die verslag",
+    "weg": [
+      [
+        "Neem foto",
+        "Areas, punte, meters en sleutels staan reeds daar. Jy tik op wat in orde is en fotografeer wat opval."
+      ],
+      [
+        "Teken",
+        "Almal sien die verslag voordat hulle met die vinger teken. Daarna verander daardie weergawe nie meer nie."
+      ],
+      [
+        "Stuur",
+        "Deel die PDF per e-pos of boodskap. ’n Regstelling word ’n nuwe weergawe en die ou een bly behoue. As die lêer te groot vir jou posbus is, deel die kompakte weergawe met kleiner foto’s."
+      ]
+    ],
+    "vorlagenTitel": "Drie sjablone, dadelik gereed",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Woning",
+        "Kamer vir kamer, met meterlesings en sleutels. Vir intrek, uittrek en eiendomsbestuur."
+      ],
+      [
+        "fahrzeug",
+        "Voertuig",
+        "Buite, binne, kilometerlesing, tenk of battery en toebehore. Vir verhuring, verkoop en maatskappyvoertuie."
+      ],
+      [
+        "schaden",
+        "Skade",
+        "Wat is gesien, wie sê wat en wat is gedoen? Elke inskrywing het sy eie tyd en sy eie foto’s."
+      ]
+    ],
+    "vergleichTitel": "By die teruggawe sien jy toe en nou",
+    "vergleichText": "Begin ’n teruggawe uit die vroeëre oorhandiging. FactNote wys jou by elke punt wat destyds aangeteken is, en die foto’s. Teken aan wat dieselfde gebly het en wat verander het, en die verslag sit dit langs mekaar. Langs die ou foto kan jy dadelik ’n nuwe een van dieselfde plek af neem.",
+    "kannTitel": "Wat jy nog kry",
+    "kann": [
+      [
+        "Uittreksel vir herstelwerk",
+        "Gee die werkswinkel net die plekke en foto’s wat dit nodig het, sonder handtekeninge."
+      ],
+      [
+        "Take en datums",
+        "Skep take met kontakpersoon en sperdatum en gaan later na wat gedoen is. As jy wil, herinner jou foon jou. Vir elke objek sien jy alle sake en wat nog oop is."
+      ],
+      [
+        "Eie sjablone",
+        "Bewaar areas en punte wat jy dikwels gebruik as ’n sjabloon vir die volgende saak."
+      ],
+      [
+        "Rugsteun en slot",
+        "Rugsteun jou sake na ’n lêer wat met jou wagwoord geënkripteer is, en sluit die app met jou gesig, vingerafdruk of toestel se toegangskode."
+      ],
+      [
+        "98 tale",
+        "Die app en die verslag kan in verskillende tale wees. So kry die ander party ’n verslag wat hulle kan lees."
+      ],
+      [
+        "Neutrale bewoording",
+        "FactNote teken aan wat gesien word en wie wat sê. Die app beoordeel nie oorsaak, skuld of aanspreeklikheid nie."
+      ]
+    ],
+    "datenTitel": "Jou sake bly op jou toestel",
+    "datenText": "Geen rekening, geen bediener van ons, geen advertensies, geen nasporing nie. Ons kan nie jou inskrywings sien nie. Die app gee net aan wat jy self deel of rugsteun.",
+    "datenLink": "Lees die privaatheidsverklaring",
+    "gruenderTitel": "Wie daaragter staan",
+    "mehr": "Gereelde vrae en kontak",
+    "preisZeile": "Die eerste saak is gratis. Volledige weergawe 9,99 € eenmalig, geen intekening nie.",
+    "preis": {
+      "titel": "Probeer eers, koop dan een keer",
+      "karten": [
+        [
+          "Eerste saak",
+          "gratis",
+          [
+            "Van die inskrywings tot die getekende PDF",
+            "Met foto’s, take en regstellings",
+            "Voltooide verslae bly altyd beskikbaar",
+            "Tel eers wanneer die eerste verslag voltooi is"
+          ]
+        ],
+        [
+          "Volledige weergawe",
+          "9,99 € eenmalig",
+          [
+            "Soveel verdere sake as wat jy wil",
+            "Teruggawes en opvolgkontroles",
+            "Geen intekening nie"
+          ]
+        ]
+      ],
+      "hinweis": "In ander lande en geldeenhede kan die prys verskil. Die prys wat die winkel jou voor die aankoop wys, geld."
+    },
+    "preisOrt": "In ander lande geld die prys wat jou winkel wys."
+  },
+  "support": {
+    "titel": "Hulp vir FactNote",
+    "beschreibung": "Hulp vir FactNote: gereelde vrae en kontak.",
+    "h1": "Hulp",
+    "lead": "Hier is die antwoorde op gereelde vrae. As joune ontbreek, skryf vir ons.",
+    "rolle": "Stigter · Sanus Consult",
+    "motivation": "Ek wil oorhandigings eenvoudiger maak: kyk saam na die toestand, leg dit met foto’s vas, teken dadelik en gee dit as PDF aan. So kan albei kante later nagaan hoe dit was. Regverdig van die begin af.",
+    "email": "E-pos",
+    "telefon": "Telefoon",
+    "land": "Duitsland",
+    "hinweis": "By ’n fout help die toestelmodel, die weergawe van die bedryfstelsel en ’n kort beskrywing van wanneer dit voorkom ons. Moet asseblief nie verslae of foto’s uit jou sake vir ons stuur nie.",
+    "faqTitel": "Gereelde vrae",
+    "faq": [
+      [
+        "Verslag en handtekening",
+        [
+          [
+            "Kan ek ’n ondertekende verslag nog verander?",
+            "Die ondertekende weergawe bly soos dit is. Met “Stel reg” skep jy ’n nuwe weergawe wat almal weer teken. Jy kan die vroeëre een steeds oopmaak."
+          ],
+          [
+            "Wat as iemand nie wil teken nie?",
+            "Jy kan die verslag steeds afsluit. Die app wys jou eers wie se handtekening ontbreek."
+          ],
+          [
+            "Geld die verslag as bewys?",
+            "Ons kan dit nie belowe nie. FactNote teken besonderhede en foto’s aan en vervang nie regsadvies of ’n deskundige verslag nie. Die handtekening op die skerm is nie ’n gekwalifiseerde elektroniese handtekening nie."
+          ],
+          [
+            "Die verslag is te groot vir my e-pos. Wat kan ek doen?",
+            "Maak die voltooide verslag oop en kies “Kompak”. Die app verklein die foto’s, en die teks en handtekeninge bly dieselfde. Die gestoorde weergawe in volle gehalte verander nie. Die keuse verskyn by groot verslae."
+          ]
+        ]
+      ],
+      [
+        "Data",
+        [
+          [
+            "Waar is my sake?",
+            "Op jou toestel. Daar is geen rekening en geen bediener van ons nie. Op ’n iPhone kan jou toestel se iCloud-rugsteun die app se data bevat."
+          ],
+          [
+            "Wat gebeur as ek my foon verloor?",
+            "Met ’n rugsteun bring jy jou sake na ’n nuwe toestel. Skep gereeld een onder “Instellings” en bewaar die lêer êrens anders as op jou foon, byvoorbeeld op ’n rekenaar. Sonder ’n rugsteun kan jou sake verlore gaan."
+          ],
+          [
+            "Wat as ek die wagwoord van die rugsteun vergeet?",
+            "Dan kan die lêer nie meer oopgemaak word nie. Die app stoor nie die wagwoord nie, en ons kan dit ook nie terugstel nie. As jou sake nog op die foon is, skep ’n nuwe rugsteun."
+          ],
+          [
+            "Wat beskerm die app-slot?",
+            "Dit keer dat ander FactNote oopmaak, selfs wanneer jou foon ontsluit is. Dit enkripteer nie jou data nie. Beskerm daarom ook jou foon met ’n kode."
+          ],
+          [
+            "Bevat die foto’s die plek?",
+            "Nie in wat jy aangee nie. Die verslag, die uittreksel en die fotokeuse bevat nuutgemaakte kopieë daarsonder. Die oorspronklike op jou toestel kan dit bevat."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Op watter toestelle werk FactNote?",
+            "Op iPhone en iPad met iOS 16 of later en op toestelle met Android 8 of later. Jou sake word nie outomaties tussen toestelle gesinkroniseer nie."
+          ],
+          [
+            "Het die ander kant ook die app nodig?",
+            "Nee. Hulle teken op jou foon en kry die verslag as PDF, byvoorbeeld per e-pos."
+          ],
+          [
+            "Kan ek FactNote vir my werk gebruik?",
+            "Ja, byvoorbeeld vir verhuring, eiendomsbestuur of voertuigverhuring. As jy dit vir jou werk gebruik, moet jy ook jou verpligtinge ingevolge databeskermingsreg nakom."
+          ],
+          [
+            "Het ek internet nodig?",
+            "Nee. Opneem, teken en die verslag skep werk sonder ’n verbinding. Jy het een nodig om te stuur en om die volledige weergawe te koop."
+          ],
+          [
+            "In watter tale is FactNote beskikbaar?",
+            "In 98 tale, dieselfde as op hierdie webwerf. Jy kies die PDF se taal apart van die app se taal."
+          ]
+        ]
+      ],
+      [
+        "Probeer gratis en volledige weergawe",
+        [
+          [
+            "Wat kos FactNote?",
+            "Een volledige saak is gratis, van die skepping tot die ondertekende PDF. Totdat die eerste verslag afgesluit is, kan jy die konsep weggooi en oor begin. Vir meer sake koop jy die volledige weergawe een keer. Dit is nie ’n intekening nie. Die winkel wys jou die prys voordat jy koop. Afgeslote verslae kan jy altyd bekyk, regstel en deel, ook sonder ’n aankoop. In Duitsland kos dit 9,99 € eenmalig. In ander lande en geldeenhede kan die prys verskil. Die prys wat die winkel jou voor die aankoop wys, geld."
+          ],
+          [
+            "Het ek die volledige weergawe vir ’n teruggawe nodig?",
+            "Ja. ’n Teruggawe of opvolgkontrole is ’n nuwe saak met sy eie verslag. Jou eerste saak kan jy ook sonder die volledige weergawe bekyk, regstel en deel."
+          ],
+          [
+            "Kan ek eers ’n teruggawe probeer?",
+            "Ja, met “Voorbeeld: teruggawe” op die leë tuisblad of onder “Instellings”. Die motor is versin. Niks word bewaar nie en jou gratis saak bly beskikbaar."
+          ],
+          [
+            "Geld die aankoop ook op ’n nuwe foon?",
+            "Ja, met dieselfde Apple- of Google-rekening. Dit kan nie van Apple na Google of andersom oorgedra word nie. Jou sake bring jy met ’n rugsteun na die nuwe foon. As die volledige weergawe daar ontbreek, tik op “Herstel aankoop”."
+          ],
+          [
+            "Kan ek my geld terugkry?",
+            "Wend jou asseblief tot die winkel waar jy gekoop het. As jy daar nie verder kom nie, skryf vir ons. Na ’n terugbetaling kan die volledige weergawe weer gesluit wees, maar jou bestaande sake bly bruikbaar. Jou regte by die aankoop staan in die gebruiksvoorwaardes."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Hulponderwerpe",
+      "kauf": "Aankoop",
+      "sicherung": "Rugsteun",
+      "kontakt": "Kontak"
+    }
+  },
+  "ort": "af_ZA",
+  "zumInhalt": "Gaan na inhoud",
+  "sprache": "Taal",
+  "menue": "Bladsye",
+  "nav": {
+    "start": "Tuis",
+    "support": "Hulp",
+    "datenschutz": "Privaatheid",
+    "impressum": "Regskennisgewing",
+    "nutzung": "Bepalings"
+  },
+  "datenschutz": {
+    "titel": "Privaatheidsverklaring vir FactNote",
+    "beschreibung": "Privaatheidsverklaring vir die app FactNote en hierdie webwerf.",
+    "h1": "Privaatheidsbeleid",
+    "lead": "Geld vir die app FactNote en vir hierdie webwerf."
+  },
+  "impressum": {
+    "titel": "Regskennisgewing vir FactNote",
+    "beschreibung": "Regskennisgewing vir die app FactNote en hierdie webwerf.",
+    "h1": "Regskennisgewing",
+    "lead": "Geld vir die app FactNote en vir hierdie webwerf."
+  },
+  "webDatenschutz": {
+    "titel": "Hierdie webwerf",
+    "absaetze": [
+      "Die webwerf word deur GitHub Pages aangebied, ’n diens van GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, VSA. Wanneer jy ’n bladsy oopmaak, verwerk GitHub tegnies noodsaaklike data in loglêers, onder meer jou IP-adres, die tyd, die bladsy, die blaaier en die bedryfstelsel.",
+      "Dit is nodig sodat die webwerf beskikbaar en veilig is. Die regsgrondslag is ons regmatige belang daarby (art. 6 (1) (f) GDPR). Ons het geen invloed op die omvang en duur van hierdie loglêers nie. Data kan daarby na die VSA oorgedra word. Meer hieroor staan in GitHub se privaatheidsverklaring (docs.github.com/site-policy). GitHub is onder die EU-VSA-dataprivaatheidsraamwerk gesertifiseer, waarvoor ’n toereikendheidsbesluit van die Europese Kommissie bestaan (art. 45 GDPR).",
+      "Die webwerf stel geen koekies nie, meet geen besoeke nie en laai geen lettertipes, prente of skripte van ander aanbieders nie. Eers wanneer jy op ’n skakel na ’n eksterne bladsy tik, geld daardie bladsy se reëls."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Skakels",
+    "absaetze": [
+      "Hierdie webwerf bevat skakels na bladsye van ander aanbieders. Daardie aanbieders is vir hul inhoud verantwoordelik. Toe die skakels geplaas is, was geen regskendings sigbaar nie. As ons van een te hore kom, verwyder ons die skakel."
+    ]
+  },
+  "fehlt": {
+    "titel": "Bladsy nie gevind nie",
+    "text": "Hierdie bladsy bestaan nie of bestaan nie meer nie.",
+    "link": "Na die tuisblad"
+  },
+  "storeApple": "Laai FactNote in die App Store af",
+  "storeGoogle": "Laai FactNote op Google Play af",
+  "nutzung": {
+    "titel": "FactNote: Gebruiksvoorwaardes",
+    "beschreibung": "FactNote: Gebruiksvoorwaardes.",
+    "h1": "Gebruiksvoorwaardes",
+    "lead": "Geld vir die app FactNote."
+  }
+}

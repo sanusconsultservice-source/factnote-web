@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Impormasyon ayon sa § 5 DDG (batas ng Germany sa mga digital na serbisyo)",
+      "absaetze": [
+        "{firma}\nMay-ari: {inhaber}\n{strasse}\n{ort}\nGermany"
+      ]
+    },
+    {
+      "titel": "Contact",
+      "absaetze": [
+        "Telepono: {telefon}\nEmail: {email}"
+      ]
+    },
+    {
+      "titel": "VAT",
+      "absaetze": [
+        "Numero ng pagkakakilanlan sa VAT ayon sa § 27 a ng batas ng Germany sa VAT (UStG): {ustId}"
+      ]
+    },
+    {
+      "titel": "Responsable sa nilalaman ayon sa § 18 (2) MStV (kasunduang pangmidya ng Germany)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Paglutas ng alitan sa mga mamimili",
+      "absaetze": [
+        "Hindi kami obligado at hindi rin handang lumahok sa paglutas ng alitan sa harap ng lupon ng arbitrasyon para sa mga mamimili."
+      ]
+    },
+    {
+      "titel": "Ano ang hindi ginagawa ng app",
+      "absaetze": [
+        "Itinatala ng {app} ang inilalagay at kinukunan mo ng litrato. Hindi sinusuri ng app ang mga inilagay mo at hindi nito tinatasa ang pinsala, sanhi o pananagutan. Hindi nito pinapalitan ang payong legal o ulat ng eksperto. Hindi namin maipapangako na tatanggapin ang ulat bilang patunay.",
+        "Nasa mga tuntunin ng paggamit kung saan kami mananagot."
+      ]
+    },
+    {
+      "titel": "Karapatang-ari",
+      "absaetze": [
+        "Protektado ng karapatang-ari ang mga teksto, larawan at program code ng app. Kailangan ang pahintulot namin ng sinumang gustong gumamit ng mga ito nang higit sa pinapayagan ng batas. May sariling mga lisensya ang mga kasamang bahagi mula sa iba.",
+        "Wala kaming nakukuhang karapatan sa mga ulat at litrato mo. Kapag ipinasa mo ang mga ito, igalang ang mga karapatan ng iba, halimbawa sa mga litrato at personal na detalye."
+      ]
+    },
+    {
+      "titel": "Huling na-update",
+      "absaetze": [
+        "Disyembre 2026. Kung magkaiba ang mga bersyon sa iba’t ibang wika, ang bersyong German ang masusunod maliban kung iba ang itinatakda ng batas na hindi maaaring isantabi."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Sa madaling salita",
+      "absaetze": [
+        "Ini-store ng {app} ang mga kaso, litrato at ulat mo sa device mo. Walang account at wala kaming server. Hindi namin makikita ang mga inilagay mo.",
+        "Ang ikaw mismo ang nagbahagi o nag-backup lang ang ipinapasa ng app. Walang ad at walang analytics ang app."
+      ]
+    },
+    {
+      "titel": "Controller ng data",
+      "absaetze": [
+        "{firma}\nMay-ari: {inhaber}\n{strasse}\n{ort}\nGermany\nTelepono: {telefon}\nEmail: {email}",
+        "Responsable kami sa pagpoproseso na kami mismo ang gumagawa, halimbawa kapag nag-email ka sa amin. Ikaw lang ang may hawak ng mga nasa app."
+      ]
+    },
+    {
+      "titel": "Anong data ang nasa app",
+      "absaetze": [
+        "Ini-store ng app ang inilalagay, kinukunan o pinipili mo. Nagbibigay rin ito ng mga numero ng kaso at itinatala kung kailan may ginawa, binago o pinirmahan.",
+        "Mga kaso: lugar o sasakyan, petsa, mga sinusuring item, reading ng metro, mga susi, obserbasyon, tag, at mga gawain na may contact person, takdang petsa at paalala. Ang nasa mga kaso mo na lang ang ipinapakita ng pahinang “Mga petsa”.",
+        "Mga kasangkot: pangalan, tungkulin, mga pahayag at pirma kasama ang oras nito.",
+        "Mga litrato na may caption at oras ng pagkuha, at ang mga tapos na ulat. Pati ang sarili mong mga template at setting, gaya ng wika, itsura at laki ng papel. May tala rin kung nagamit na ang libreng kaso mo at kung nabili na ang buong bersyon. Tinatandaan ng app ang sinimulan mong tala hanggang i-save o itapon mo."
+      ]
+    },
+    {
+      "titel": "Pag-store sa device mo",
+      "absaetze": [
+        "Nasa protektadong storage ng app ang lahat. Walang ipinapadala rito ang app sa amin o sa ikatlong partido, at gumagana ito nang walang internet. Kailangan ang access sa storage na ito para magawa ng app ang hinihingi mo (§ 25 (2) no. 2 TDDDG, batas ng Germany).",
+        "Sa iPhone, maaaring kasama sa iCloud backup ng device ang data ng app. Ikaw ang nagpapasya sa mga setting ng device kung tatakbo ito, at nalalapat ang mga tuntunin ng Apple. Sa Android, hindi kasama ang app sa backup sa Google account mo.",
+        "Sa “Mga Setting”, maba-backup mo sa isang file ang mga kaso mo kasama ang mga litrato at ulat, at ang sarili mong mga template, at maire-restore mula rito. Hindi kasama ang mga setting mo at mga sirang kaso. Hindi namin natatanggap ang file na ito. Mapupunta ito sa app o lugar na pinili mo. Laman din nito ang mga orihinal na litrato, kasama ang lokasyon kung naka-store sa mga ito.",
+        "Naka-encrypt ang file gamit ang password mo. Hindi itinatago ng app ang password, at hindi namin ito alam. Kung makalimutan mo ito, hindi na mabubuksan ang file, kahit namin. Kung walang magagamit na backup, maaaring mawala ang mga kaso mo kapag nawala ang device.",
+        "Mala-lock mo ang app sa mga setting gamit ang Face ID, Touch ID, fingerprint o passcode ng device. Ang operating system ang nagsusuri. Resulta lang ang nalalaman ng app. Pinipigilan ng lock ang iba na buksan ang app. Hindi nito ini-encrypt ang data mo. Kung wala nang passcode ang device mo, mananatiling naka-lock ang app hanggang magtakda ka ulit. Nananatili ang mga kaso mo."
+      ]
+    },
+    {
+      "titel": "Mga pirma",
+      "absaetze": [
+        "Ini-store ang mga pirma bilang iginuhit na linya para lumabas sa ulat. Hindi itinatala ng app ang diin o bilis habang pumipirma. Hindi nito inihahambing ang mga pirma at hindi nito kinikilala ang sinuman sa pamamagitan ng mga ito. Para sa iisang bersyon lang ng ulat ang bawat isa."
+      ]
+    },
+    {
+      "titel": "Camera at mga litrato",
+      "absaetze": [
+        "Papasok lang sa app ang litrato kung ikaw mismo ang kumuha o pumili nito. Hindi hinahalughog ng app ang mga litrato mo.",
+        "Itinatago ng app ang orihinal. Maaaring may lokasyon at detalye ng camera ito kung isinusulat ng device mo ang mga iyon sa file. Sa pagpapakita, mga ulat at pagbabahagi, mga muling iginuhit na kopyang walang ganoong detalye ang ginagamit ng app. Oras ng pagkuha lang ang binabasa nito mula sa orihinal.",
+        "Kapag nagbura ka ng litrato, buburahin din ng app ang orihinal at ang mga kopya. Mawawala ang mga file pagkalipas ng sandali, para ma-undo mo pa agad ang pagbura. Kung kabilang sa natapos na ulat ang litrato, itatago ito para sa ulat na iyon hanggang burahin mo ang kaso. Kung gumawa ka mula sa kaso ng pagsasauli o kasunod na inspeksyon, mananatili roon ang mga detalye at litratong dinala. Hindi naaapektuhan ang mga larawan sa photo library mo."
+      ]
+    },
+    {
+      "titel": "Mga detalye tungkol sa ibang tao",
+      "absaetze": [
+        "Maaaring may detalye tungkol sa ibang tao ang isang kaso, gaya ng mga pangalan, pahayag, pirma at litrato ng bahay o sasakyan nila. Ang kailangan lang sa kaso ang ilagay. Ikaw ang nagpapasya sa mga detalyeng ito, hindi kami.",
+        "Kung gagamitin mo ang app sa trabaho, ikaw o ang kompanya mo ang responsable sa mga detalyeng ito ayon sa GDPR. Kasama rito ang pagpapaalam sa mga taong sangkot at paggalang sa mga karapatan nila.",
+        "Huwag kunan ng litrato ang sinuman nang walang pahintulot, o ang anumang kumpidensyal na hindi kabilang sa kaso."
+      ]
+    },
+    {
+      "titel": "Kapag may ibinahagi ka",
+      "absaetze": [
+        "Kapag nagbahagi ka, ibinibigay ng app ang ulat, sipi o mga litrato sa app na pinili mo, halimbawa isang email program. Mula roon, nalalapat ang mga tuntunin ng provider na iyon at ng tatanggap.",
+        "May mga pangalan, pahayag at pirma ang buong ulat. Ang pinapayagan mo lang ang laman ng sipi para sa pagkukumpuni at ng mga piniling litrato. May mga pangalan mula sa mga contact field at address lang ang ulat ng mga gawain kung io-on mo ang mga iyon. Kasama ang isinulat mo sa mga paglalarawan at puna.",
+        "Para makapagbahagi, naglalagay ang app ng kopya sa cache nito. Pinapalitan ito sa susunod na pagbabahagi mo. Kung mahigit isang araw na ito, buburahin ito ng app sa susunod na pagbukas. Inaalis din ito ng “Burahin ang lahat ng data”."
+      ]
+    },
+    {
+      "titel": "Mga pahintulot at notification",
+      "absaetze": [
+        "Ginagamit lang ng app ang camera at mga litrato kapag nagdagdag ka ng litrato. Hindi nito ina-access ang lokasyon, mikropono o mga contact.",
+        "Humihingi lang ng pahintulot ang app na magpadala ng notification kapag nag-on ka ng paalala. Ang device mo mismo ang nag-iiskedyul nito, walang server. Nakasaad lang sa notification na may gawaing dapat nang gawin."
+      ]
+    },
+    {
+      "titel": "Walang ad, walang tracking",
+      "absaetze": [
+        "Walang ad, analytics o identifier sa app na magagamit para makilala ka. Hindi kami gumagawa ng profile at hindi kami gumagawa ng mga awtomatikong desisyon."
+      ]
+    },
+    {
+      "titel": "App Store at Google Play",
+      "absaetze": [
+        "Nakukuha mo ang app sa App Store ng Apple o sa Google Play. Kapag nag-download, nagbayad at nag-update ka, pinoproseso ng operator ng store ang data gaya ng customer account, mga detalye ng bayad at oras. Ang operator ang responsable rito. Nalalapat ang mga patakaran sa privacy ng Apple (apple.com/legal/privacy) at Google (policies.google.com/privacy).",
+        "Binibili mo ang buong bersyon sa app sa pamamagitan ng Apple o Google. Sa pagbukas, pagbili at pag-restore ng binili, itinatanong ng app sa store kung nabili na ang buong bersyon. Habang tumatakbo ang app, nakakatanggap din ito ng mga mensahe mula sa store tungkol dito, halimbawa kapag natuloy o na-refund ang bayad. Oo o hindi lang ang tinatandaan nito sa device, at kung nagamit na ang libreng kaso. Hindi namin natatanggap ang pangalan o detalye ng bayad mo rito, at hindi ipinapadala sa store ang mga inilagay mo. Kung walang internet, ang huling sagot ang susundin. Kailangan ang pagsusuring ito para magamit mo ang binili mo (§ 25 (2) no. 2 TDDDG, batas ng Germany, Art. 6 (1) (b) GDPR).",
+        "Binibigyan kami ng Apple at Google ng estadistika kung gaano kadalas na-download, nabili o na-refund ang app, halimbawa ayon sa bansa at panahon. Hindi nila ibinibigay sa amin ang pangalan mo. Kung magsusulat ka ng review, makikita namin ito kasama ang pangalang ginamit mo sa paglalathala, at makakasagot kami. Ang legal na batayan ay ang lehitimong interes namin sa accounting at pagpapahusay ng app (Art. 6 (1) (f) GDPR), at Art. 6 (1) (c) GDPR kung hinihingi ng batas na magtago kami ng mga rekord.",
+        "Pagkalipas ng ilang panahon, maaaring humingi ng review ang app. Galing sa Apple o Google ang window para rito. Hindi nalalaman ng app kung nag-iwan ka ng review. Kung kailan lang ito nagtanong ang tinatandaan nito sa device.",
+        "Kung pinayagan mo ang device mo na magbahagi ng diagnostic data sa mga app developer, binibigyan kami ng Apple at Google ng mga ulat ng pag-crash. May mga teknikal na detalye ito gaya ng modelo ng device at bersyon ng operating system, pero walang kaso. Ang legal na batayan ay ang lehitimong interes namin sa app na gumagana nang maayos (Art. 6 (1) (f) GDPR). Mao-off mo ito anumang oras sa mga setting ng device."
+      ]
+    },
+    {
+      "titel": "Kapag sumulat o tumawag ka sa amin",
+      "absaetze": [
+        "Kung susulat o tatawag ka sa amin, pinoproseso namin ang mga detalye ng contact mo at ang hiling mo para makasagot. Ang legal na batayan ay Art. 6 (1) (b) GDPR kung tungkol ito sa kontrata sa iyo, kung hindi, Art. 6 (1) (f) GDPR. Ang lehitimong interes namin ay sagutin ang mga tanong at pahusayin ang app. Hindi mo kailangang magsabi ng anuman, pero hindi kami makakasagot kung walang detalye ng contact.",
+        "Binubuksan ng feedback sa mga setting ang email app mo na may address namin. Bersyon ng app, system ng device at wika lang ang nakalagay na. Makikita mo ito bago ipadala at mabubura mo. Hindi kasama ang mga kaso at litrato.",
+        "Nasa Google (Gmail) ang mailbox namin. Maaaring mailipat ang data sa USA. Sertipikado ang Google sa ilalim ng EU-US Data Privacy Framework. May desisyon ng kasapatan ang European Commission para rito (Art. 45 GDPR). Nasa patakaran sa privacy ng Google ang mga detalye (policies.google.com/privacy).",
+        "Binubura namin ang mga mensahe kapag hindi na namin kailangan at walang panahon ng pagtatago na itinatakda ng batas. Huwag magpadala sa amin ng mga ulat o litrato mula sa mga kaso mo."
+      ]
+    },
+    {
+      "titel": "Gaano katagal itinatago ang data",
+      "absaetze": [
+        "Mananatili sa device ang mga inilagay mo hanggang burahin mo ang mga ito o ang buong kaso. Inaalis ng “Burahin ang lahat ng data” sa mga setting ang lahat nang sabay. Ang tala lang na nagamit na ang libreng kaso mo ang itinatago. Mananatili ang mga tapos na ulat hanggang burahin mo ang kaso. Kung aalisin mo ang app, buburahin din ng device ang data nito. Sa iPhone, ang tala lang na nagamit na ang libreng kaso mo ang mananatili. Nasa keychain ito ng device mo at maaaring manatili kahit mabura ang app. Wala itong impormasyon tungkol sa iyo o sa mga kaso mo, at hindi ito ipinapadala ng app kahit saan. Sa Android, ang mga serbisyo ng Google Play sa device mo ang may hawak ng parehong tala. Mananatili lang ito pagkatapos burahin ang app kung naka-on doon ang Google backup mo. Hindi ito pinaba-backup ng app sa cloud.",
+        "Hindi naaapektuhan ang mga file na naibahagi o na-backup mo at ang mga backup ng device."
+      ]
+    },
+    {
+      "titel": "Ang mga karapatan mo",
+      "absaetze": [
+        "May karapatan ka sa access (Art. 15 GDPR), pagwawasto (Art. 16), pagbura (Art. 17), paglilimita ng pagpoproseso (Art. 18) at paglilipat ng data (Art. 20).",
+        "Ikaw mismo ang tumitingin, nagbabago at nagbubura ng mga nasa app sa device mo. Wala sa amin ang mga ito. Kung lumabas ka sa ulat ng ibang tao, makipag-ugnayan sa taong iyon. Para sa lahat ng iba pa, sapat na ang simpleng mensahe sa {email}."
+      ]
+    },
+    {
+      "titel": "Karapatang tumutol",
+      "absaetze": [
+        "Kung nagpoproseso kami ng data batay sa lehitimong interes (Art. 6 (1) (f) GDPR), maaari kang tumutol anumang oras dahil sa mga kadahilanang kaugnay ng partikular mong sitwasyon (Art. 21 GDPR). Sapat na ang simpleng mensahe sa {email}."
+      ]
+    },
+    {
+      "titel": "Karapatang magreklamo",
+      "absaetze": [
+        "Maaari kang magreklamo sa awtoridad sa proteksyon ng data, halimbawa kung saan ka nakatira o nagtatrabaho. Ang awtoridad na may saklaw sa amin ay ang State Commissioner for Data Protection and Freedom of Information ng Rhineland-Palatinate, Germany."
+      ]
+    },
+    {
+      "titel": "Mga pagbabago",
+      "absaetze": [
+        "Ina-update namin ang patakarang ito kapag nagbago ang app o ang batas. Makikita mo rito ang kasalukuyang bersyon.",
+        "Huling na-update: Disyembre 2026. Kung magkaiba ang mga bersyon sa iba’t ibang wika, ang bersyong German ang masusunod maliban kung iba ang itinatakda ng batas na hindi maaaring isantabi."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Tungkol saan ito",
+      "absaetze": [
+        "Nalalapat ang mga tuntuning ito sa pagitan mo at namin para sa app na {app}, pribado man o sa trabaho mo ito ginagamit.",
+        "{firma}\nMay-ari: {inhaber}\n{strasse}\n{ort}\nGermany\nTelepono: {telefon}\nEmail: {email}",
+        "Bilang mamimili, nananatili sa iyo ang lahat ng karapatang ibinibigay ng batas na hindi maaaring isantabi. Walang naglilimita sa mga iyon sa mga tuntuning ito.",
+        "Kung wala ka pa sa legal na edad, kailangan mo ang pahintulot ng mga magulang o tagapag-alaga mo para bumili."
+      ]
+    },
+    {
+      "titel": "Ano ang ginagawa ng app",
+      "absaetze": [
+        "Gamit ang {app}, itinatala mo ang mga turnover at pinsala na may mga detalye, litrato at pirma, at ipinapasa ang mga ito bilang PDF. Maihahambing mo ang mga dating kondisyon, makakagawa ka ng mga gawain at makakapagtakda ng mga paalala.",
+        "Nasa device mo ang lahat. Walang account at wala kaming server. Hindi mo kailangan ng internet para gamitin ang app, pero kailangan ito para i-download ang app, bilhin ang buong bersyon at magpadala ng mga ulat."
+      ]
+    },
+    {
+      "titel": "Ano ang hindi ginagawa ng app",
+      "absaetze": [
+        "Hindi sinusuri ng app kung tama ang mga inilagay. Hindi nito tinatasa ang pinsala, sanhi, kasalanan, gastos o pananagutan. Hindi nito pinapalitan ang payong legal o ulat ng eksperto.",
+        "Nasa hukuman, kompanya ng insurance o kabilang panig kung tatanggapin nila ang ulat. Hindi namin ito maipapangako.",
+        "Hindi kwalipikadong electronic signature ang pirma sa screen. Kung nakasulat na anyo ang hinihingi ng batas, hindi ito sapat. Hindi rin sinusuri ng app kung sino ang pumipirma.",
+        "Galing ang mga oras sa device mo o sa file ng larawan. Kung mali ang mga ito roon, mali rin sa ulat.",
+        "Tulong lang ang mga paalala. Maaaring maantala o mapigilan ng device mo ang mga ito. Huwag umasa lang sa mga ito para sa mahahalagang deadline.",
+        "Available ang ulat sa ilang wika. Ang mga nakapirming teksto lang ng app ang isinasalin, hindi ang ikaw mismo ang naglagay."
+      ]
+    },
+    {
+      "titel": "Ano ang ginagawa mo",
+      "absaetze": [
+        "Ikaw ang nagpapasya kung ano ang laman ng isang kaso. Suriin ang mga detalye bago papirmahan, tapusin o ipasa ang ulat.",
+        "Ipakita sa lahat ang ulat bago sila pumirma. Personal at kusang-loob na pumipirma ang bawat isa.",
+        "Ang kailangan lang sa kaso ang ilagay tungkol sa ibang tao at igalang ang mga karapatan nila, halimbawa kapag kumukuha at nagpapasa ng mga litrato. Kung gagamitin mo ang app sa trabaho, kailangan mo ring tuparin ang mga obligasyon mo ayon sa batas sa proteksyon ng data.",
+        "Huwag gamitin ang app para manlinlang ng iba, halimbawa gamit ang mga maling detalye o pirma ng iba."
+      ]
+    },
+    {
+      "titel": "Pag-backup ng data mo",
+      "absaetze": [
+        "Wala kaming kopya ng mga kaso mo at hindi namin maibabalik ang mga ito. Kung mawala o masira ang device mo, o kung aalisin mo ang app, maaaring mawala ang mga ito.",
+        "Kaya regular na gumawa ng backup sa “Mga Setting” at itago ito sa labas ng device mo. Tiyaking nakarating doon ang file. Hindi ito mabubuksan nang walang password, kahit namin.",
+        "Pinipigilan ng lock ng app ang iba na buksan ang app. Hindi nito ini-encrypt ang data mo. Kaya protektahan ang device mo gamit ang passcode."
+      ]
+    },
+    {
+      "titel": "Ano ang puwede mong gawin sa app",
+      "absaetze": [
+        "Magagamit mo ang app saanman sa mundo at nang walang takdang panahon, pribado at sa trabaho, sa lahat ng device na pinapayagan ng store mo. Hindi eksklusibo ang karapatang ito, ibig sabihin, ibinibigay rin namin ito sa iba.",
+        "Hindi mo puwedeng ibenta o paupahan ang app o magpasa ng binagong bersyon. Pinapayagan pa rin ang anumang pinapayagan ng batas na gawin mo. May sariling mga lisensya ang mga kasamang bahagi mula sa iba.",
+        "Wala kaming nakukuhang karapatan sa mga ulat at litrato mo. Magagamit mo pa rin ang mga ito kahit hindi mo na ginagamit ang app."
+      ]
+    },
+    {
+      "titel": "Presyo, pagbili at pag-atras",
+      "absaetze": [
+        "Masusubukan mo nang libre ang isang kumpletong kaso, mula sa paggawa hanggang sa napirmahang PDF. Kasama ang mga gawain nito at ang mga pagwawasto bilang bagong bersyon. Puwede mong itapon ang draft at magsimula ulit. Nagagamit lang ang libreng kaso kapag natapos mo ang unang ulat at na-save ito. Kung buburahin mo ang kaso pagkatapos, mananatili itong nagamit na.",
+        "Kailangan mo ang buong bersyon para sa bawat kasunod na kaso. Kasama rito ang pagsasauli o kasunod na inspeksyon, dahil bagong kaso iyon na may sariling ulat. Isang beses mo itong bibilhin sa app. Hindi ito subscription. Ipinapakita ng store ang presyo bago ka bumili. Apple o Google ang humahawak sa pagbabayad at resibo.",
+        "Palagi mong matitingnan, mae-edit, maibabahagi, maba-backup, maire-restore at mabubura ang mga narito na nang walang binibili. Kapag nagamit na ang libreng kaso, kailangan mo rin ang buong bersyon para tapusin ang isa pang draft, halimbawa mula sa backup. Palagi mong maiwawasto ang natapos na ulat.",
+        "Sa bagong device, may bisa ang pagbili sa parehong account sa store. Hindi ito maililipat sa pagitan ng Apple at Google. Kung maibabalik ang pera mo, maaaring ma-lock ulit ang buong bersyon. Magagamit pa rin ang mga umiiral mong kaso.",
+        "Kung bibili ka bilang mamimili sa EU, karaniwang makakaatras ka sa pagbili sa loob ng 14 na araw nang hindi nagbibigay ng dahilan. Maaaring matapos nang mas maaga ang karapatang ito kung hayagan kang sumang-ayon sa agarang pag-download at kinumpirma mong mawawala ang karapatan dahil dito. Ipinapakita ng store kung para ito sa pagbili mo.",
+        "Umatras ka sa pagbili kung saan mo ito ginawa: sa Apple, sa kasaysayan ng pagbili sa account mo; sa Google, sa tulong ng Google Play. Doon ka rin hihiling ng refund. Kung hindi ka makausad, sumulat sa amin."
+      ]
+    },
+    {
+      "titel": "Kung may hindi gumagana",
+      "absaetze": [
+        "Sabihin sa amin kung ano ang nangyari, sa aling device at aling bersyon. Titingnan namin ito.",
+        "Kung may depekto ang binili mong buong bersyon, nasa iyo ang mga karapatan mo ayon sa batas bilang mamimili: una, aayusin namin ang depekto nang libre at sa makatwirang panahon. Kung mabigo iyon, pinapayagan ka ng batas na bawasan ang presyo o tapusin ang kontrata at mabawi ang pera mo. Maaari ka ring may karapatan sa bayad-pinsala, at para rito nalalapat ang seksyong “Kung saan kami mananagot”.",
+        "Karaniwang hindi mag-e-expire ang mga karapatang ito nang mas maaga sa dalawang taon mula nang matanggap mo ang buong bersyon. Kung lumabas ang depekto sa unang taon, karaniwang ipinapalagay na naroon na ito sa simula pa lang.",
+        "Kung may nakita kang kahinaan sa seguridad, iulat agad sa amin sa {email}."
+      ]
+    },
+    {
+      "titel": "Mga update at pagbabago sa app",
+      "absaetze": [
+        "Natatanggap mo ang mga update, pati ang mga update sa seguridad, sa pamamagitan ng store. I-install agad ang mga ito. Sa ilalim ng mga kondisyong itinakda ng batas, wala kaming pananagutan sa mga depektong lumabas lang dahil kulang ang isang available na update.",
+        "Maaaring magbago ng mga feature ang mga bagong bersyon, halimbawa para sa seguridad, bagong operating system, bagong batas o mas madaling paggamit. Wala kang babayaran dito. Kung kapansin-pansing mas masama para sa iyo ang app dahil sa pagbabago, nasa iyo ang mga karapatan mo ayon sa batas."
+      ]
+    },
+    {
+      "titel": "Kung ikaw o kami ang tumigil",
+      "absaetze": [
+        "Maaalis mo ang app anumang oras. Bago iyon, ibahagi ang mga ulat na kailangan mo pa o gumawa ng backup. Hindi mawawala ang binili mong buong bersyon dahil dito.",
+        "Kung balang-araw ay hindi na namin ialok ang app, wala kaming buburahin sa device mo. Magagamit mo ang app hangga’t gumagana ito roon. Maaaring wakasan iyon ng mga bagong operating system, kaya ibahagi bilang PDF ang mahahalagang ulat habang may panahon pa. Nananatili ang mga karapatan mo ayon sa batas."
+      ]
+    },
+    {
+      "titel": "Kung saan kami mananagot",
+      "absaetze": [
+        "Walang limitasyon ang pananagutan namin sa pinsalang sinadya namin o dulot ng malubhang kapabayaan, at sa pinsala sa buhay, katawan o kalusugan. Ganoon din ayon sa batas ng Germany sa pananagutan sa produkto, kung mapanlinlang naming itinago ang isang depekto, at sa saklaw ng garantiyang ibinibigay namin.",
+        "Sa simpleng kapabayaan, sa iba pang kaso ay mananagot lang kami kung lalabagin namin ang isang mahalagang tungkulin sa kontrata. Ito ay tungkuling kung wala ay hindi mo magagamit ang app ayon sa napagkasunduan, kaya maaasahan mo ito. Babayaran namin noon ang pinsalang karaniwan at mahuhulaan sa ganitong uri ng kontrata. Higit pa roon, wala kaming pananagutan sa simpleng kapabayaan.",
+        "Kung may nawalang data sa kasong saklaw ng naunang talata, karaniwang ang hirap ng pag-restore nito mula sa napapanahong backup ang tipikal na pinsala.",
+        "Nalalapat din ang lahat ng ito kapag may kumikilos para sa amin, at sa sariling pananagutan ng taong iyon. Hindi nito binabago kung sino ang dapat magpatunay ng ano.",
+        "Hindi naaapektuhan ng mga limitasyong ito ang karapatan mong maipaayos ang mga depekto, mapababa ang presyo, tapusin ang kontrata o umatras."
+      ]
+    },
+    {
+      "titel": "Kung sa Apple mo dina-download ang app",
+      "absaetze": [
+        "Sa pagitan mo at namin ang kontratang ito, hindi sa Apple. Kami ang responsable sa app, sa nilalaman, pagpapanatili at suporta nito. Hindi kailangang magbigay ng alinman dito ang Apple.",
+        "Magagamit mo ang app sa mga Apple device na pag-aari o kontrolado mo, ayon sa pinapayagan ng mga panuntunan ng Apple sa paggamit, pati sa Family Sharing. Hindi maililipat ang karapatang ito.",
+        "Kung hindi matupad ng app ang isang warranty, maaari kang makipag-ugnayan sa Apple. Ibabalik noon ng Apple ang presyong binayaran, kung mayroon. Wala nang iba pang obligasyon ang Apple tungkol dito, hangga’t pinapayagan ng batas.",
+        "Sa amin iharap ang mga paghahabol tungkol sa app, halimbawa sa pananagutan sa produkto, proteksyon ng mamimili, proteksyon ng data o paglabag sa karapatan ng iba.",
+        "Kinukumpirma mong wala ka sa bansang nasa ilalim ng embargo ng US o itinuring ng USA na sumusuporta sa terorismo, at wala ka sa anumang listahan ng US ng mga pinagbabawalan.",
+        "Kapag ginagamit ang app, sundin din ang mga kontrata mo sa iba, halimbawa sa mobile provider mo. Maaaring ang Apple at mga subsidiary nito mismo ang magpatupad ng mga tuntuning ito laban sa iyo."
+      ]
+    },
+    {
+      "titel": "Kung sa Google Play mo dina-download ang app",
+      "absaetze": [
+        "Nalalapat din sa pag-download at pagbili ang mga tuntunin ng serbisyo ng Google Play. Sa EU, Google ang nagbebenta. Kami ang responsable sa app, sa nilalaman nito at sa suporta.",
+        "Kung mas nangingibabaw sa mga tuntuning ito ang mga panuntunan ng Google Play sa karapatan mong gumamit, ang mga iyon ang masusunod."
+      ]
+    },
+    {
+      "titel": "Batas at mga alitan",
+      "absaetze": [
+        "Batas ng Germany ang nalalapat. Kung nakatira ka sa ibang bansa, nasa iyo rin ang proteksyong ibinibigay roon ng mga panuntunan para sa mamimili na hindi maaaring isantabi.",
+        "Kung may problema, sumulat muna sa amin. Hindi kami lumalahok sa mga proseso sa harap ng lupon ng arbitrasyon para sa mga mamimili at hindi kami obligadong gawin iyon. Puwede ka pa ring dumulog sa hukuman."
+      ]
+    },
+    {
+      "titel": "Mga pagbabago sa mga tuntuning ito",
+      "absaetze": [
+        "Para sa iyo, ang bersyong sinang-ayunan mo ang may bisa. Magkakabisa lang ang bago kung sumang-ayon ka rito.",
+        "Kung walang bisa ang isang pangungusap dito, ang batas ang papalit. Mananatiling may bisa ang iba pa.",
+        "Huling na-update: Disyembre 2026. Kung magkaiba ang mga bersyon sa iba’t ibang wika, ang bersyong German ang masusunod maliban kung iba ang itinatakda ng batas na hindi maaaring isantabi."
+      ]
+    }
+  ]
+}

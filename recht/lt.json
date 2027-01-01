@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Duomenys pagal § 5 DDG (Vokietijos skaitmeninių paslaugų įstatymas)",
+      "absaetze": [
+        "{firma}\nSavininkas: {inhaber}\n{strasse}\n{ort}\nVokietija"
+      ]
+    },
+    {
+      "titel": "Kontaktai",
+      "absaetze": [
+        "Telefonas: {telefon}\nEl. paštas: {email}"
+      ]
+    },
+    {
+      "titel": "Pridėtinės vertės mokestis",
+      "absaetze": [
+        "PVM mokėtojo kodas pagal Vokietijos apyvartos mokesčio įstatymo § 27 a: {ustId}"
+      ]
+    },
+    {
+      "titel": "Atsakingas už turinį pagal § 18 2 d. MStV (Vokietijos valstybinė žiniasklaidos sutartis)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Vartotojų ginčų sprendimas",
+      "absaetze": [
+        "Nesame nei įpareigoti, nei pasirengę dalyvauti ginčų sprendimo procedūrose vartotojų ginčų sprendimo institucijoje."
+      ]
+    },
+    {
+      "titel": "Ko programėlė nedaro",
+      "absaetze": [
+        "{app} užfiksuoja tai, ką įvedate ir fotografuojate. Programėlė jūsų duomenų netikrina ir nevertina nei žalos, nei priežasties, nei atsakomybės. Ji nepakeičia teisinės konsultacijos ar ekspertizės. Negalime pažadėti, kad ataskaita bus pripažinta įrodymu.",
+        "Už ką atsakome, nurodyta naudojimo sąlygose."
+      ]
+    },
+    {
+      "titel": "Autorių teisės",
+      "absaetze": [
+        "Programėlės tekstus, vaizdus ir programos kodą saugo autorių teisės. Norint juos naudoti plačiau, nei leidžia įstatymas, reikia mūsų sutikimo. Įtrauktiems kitų komponentams taikomos jų pačių licencijos.",
+        "Jokių teisių į jūsų ataskaitas ir nuotraukas neįgyjame. Perduodami jas gerbkite kitų teises, pvz., dėl nuotraukų ir asmens duomenų."
+      ]
+    },
+    {
+      "titel": "Būklė",
+      "absaetze": [
+        "2026 m. gruodis. Jei kalbų versijos skiriasi, galioja versija vokiečių kalba, nebent privalomosios teisės normos nustato kitaip."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Trumpai",
+      "absaetze": [
+        "{app} jūsų atvejus, nuotraukas ir ataskaitas išsaugo jūsų įrenginyje. Nėra nei paskyros, nei mūsų serverio. Jūsų įrašų matyti negalime.",
+        "Programėlė perduoda tik tai, ką patys bendrinate ar įrašote į atsarginę kopiją. Programėlėje nėra nei reklamos, nei analitikos."
+      ]
+    },
+    {
+      "titel": "Duomenų valdytojas",
+      "absaetze": [
+        "{firma}\nSavininkas: {inhaber}\n{strasse}\n{ort}\nVokietija\nTelefonas: {telefon}\nEl. paštas: {email}",
+        "Esame atsakingi už tvarkymą, kurį atliekame patys, pvz., kai atsiunčiate mums el. laišką. Įrašai programėlėje yra tik jūsų rankose."
+      ]
+    },
+    {
+      "titel": "Kokie duomenys yra programėlėje",
+      "absaetze": [
+        "Programėlė išsaugo tai, ką įvedate, fotografuojate ar pasirenkate. Be to, ji suteikia atvejų numerius ir užfiksuoja, kada kas nors sukurta, pakeista ar pasirašyta.",
+        "Atvejai: vieta ar transporto priemonė, data, tikrinimo punktai, skaitiklių rodmenys, raktai, radiniai, žymos, taip pat užduotys su kontaktiniu asmeniu, terminu ir priminimu. Puslapis „Terminai“ rodo tik tai, kas jau yra jūsų atvejuose.",
+        "Dalyviai: vardas, vaidmuo, pareiškimai ir parašas su laiku.",
+        "Nuotraukos su užrašu ir fotografavimo laiku bei paruoštos ataskaitos. Be to, jūsų pačių šablonai ir nustatymai, pvz., kalba, išvaizda ir popieriaus formatas. Taip pat pažymima, ar panaudotas nemokamas atvejis ir ar nupirkta pilnoji versija. Pradėtą įrašą programėlė prisimena, kol jį išsaugote arba atmetate."
+      ]
+    },
+    {
+      "titel": "Saugojimas įrenginyje",
+      "absaetze": [
+        "Viskas yra apsaugotoje programėlės saugykloje. Programėlė nieko iš to nesiunčia nei mums, nei tretiesiems asmenims ir veikia be interneto. Prieiga prie šios saugyklos būtina, kad programėlė darytų tai, ko iš jos prašote (§ 25 2 d. 2 p. TDDDG, Vokietijos įstatymas).",
+        "„iPhone“ įrenginio „iCloud“ atsarginėje kopijoje gali būti programėlės duomenų. Ar ji įjungta, nustatote įrenginio nustatymuose, jai taikomos „Apple“ sąlygos. „Android“ įrenginiuose programėlė neįtraukiama į atsarginę kopiją jūsų „Google“ paskyroje.",
+        "Skiltyje „Nustatymai“ savo atvejus su nuotraukomis ir ataskaitomis bei savo šablonus galite įrašyti į failą ir iš jo atkurti. Jūsų nustatymų ir sugadintų atvejų jame nėra. Šio failo mes negauname. Jis patenka į jūsų pasirinktą programėlę ar vietą. Jame yra ir originalios nuotraukos, taip pat vieta, jei ji jose įrašyta.",
+        "Failas užšifruotas jūsų slaptažodžiu. Programėlė slaptažodžio neišsaugo, o mes jo nežinome. Jei jį pamiršite, failo atidaryti nebegalėsite, negalėsime ir mes. Be tinkamos atsarginės kopijos praradus įrenginį gali būti prarasti ir jūsų atvejai.",
+        "Nustatymuose programėlę galite užrakinti su „Face ID“, „Touch ID“, piršto atspaudu arba įrenginio kodu. Tikrina operacinė sistema. Programėlė sužino tik tai, ar patikra pavyko. Užraktas neleidžia kitiems atidaryti programėlės. Jūsų duomenų jis nešifruoja. Jei įrenginyje kodo nebėra, programėlė lieka užrakinta, kol vėl jį nustatysite. Jūsų atvejai išsaugomi."
+      ]
+    },
+    {
+      "titel": "Parašai",
+      "absaetze": [
+        "Parašai išsaugomi kaip nubrėžtos linijos, kad būtų matomi ataskaitoje. Pasirašant programėlė neužrašo spaudimo ar greičio. Ji parašų nelygina ir pagal juos nieko neatpažįsta. Kiekvienas priklauso tik vienai ataskaitos versijai."
+      ]
+    },
+    {
+      "titel": "Kamera ir nuotraukos",
+      "absaetze": [
+        "Nuotrauka patenka į programėlę tik tada, kai patys ją padarote arba pasirenkate. Programėlė nenaršo jūsų nuotraukų.",
+        "Programėlė saugo originalą. Jame gali būti vieta ir kameros duomenys, jei įrenginys juos įrašo į failą. Rodymui, ataskaitoms ir bendrinimui programėlė naudoja iš naujo sukurtas kopijas be šių duomenų. Iš originalo ji skaito tik fotografavimo laiką.",
+        "Ištrynus nuotrauką, programėlė ištrina ir originalą bei kopijas. Failai dingsta šiek tiek vėliau, kad iškart dar galėtumėte atšaukti ištrynimą. Jei nuotrauka priklauso užbaigtai ataskaitai, ji lieka jai išsaugota, kol ištrinate atvejį. Jei iš atvejo sukūrėte grąžinimą ar pakartotinę patikrą, ji išlaiko perimtus duomenis ir nuotraukas. Vaizdai jūsų nuotraukų bibliotekoje neliečiami."
+      ]
+    },
+    {
+      "titel": "Duomenys apie kitus asmenis",
+      "absaetze": [
+        "Atvejyje gali būti duomenų apie kitus asmenis, pvz., vardų, pareiškimų, parašų ir jų būsto ar transporto priemonės nuotraukų. Įveskite tik tai, ko reikia atvejui. Dėl šių duomenų sprendžiate jūs, o ne mes.",
+        "Jei programėlę naudojate darbui, už šiuos duomenis pagal BDAR atsakote jūs arba jūsų įmonė. Tai reiškia ir informuoti dalyvius bei gerbti jų teises.",
+        "Nefotografuokite žmonių be jų sutikimo ir nieko konfidencialaus, kas nesusiję su atveju."
+      ]
+    },
+    {
+      "titel": "Kai ką nors bendrinate",
+      "absaetze": [
+        "Bendrinant programėlė perduoda ataskaitą, išrašą ar nuotraukas jūsų pasirinktai programėlei, pvz., el. pašto programai. Nuo to momento taikomos to teikėjo ir gavėjo sąlygos.",
+        "Visoje ataskaitoje yra vardai, pareiškimai ir parašai. Išraše remontui ir nuotraukų atrankoje yra tik tai, ką jiems leidžiate. Užduočių ataskaitoje vardai iš kontaktų laukų ir adresas yra tik tada, kai juos įjungiate. Ką parašėte aprašymuose ir pastabose, joje yra.",
+        "Bendrinimui programėlė kopiją įdeda į laikinąją saugyklą. Kitą kartą bendrinant ji pakeičiama. Jei ji senesnė nei viena diena, programėlė ją ištrina kitą kartą paleidus. Ją pašalina ir „Ištrinti visus duomenis“."
+      ]
+    },
+    {
+      "titel": "Leidimai ir pranešimai",
+      "absaetze": [
+        "Programėlė naudoja kamerą ir nuotraukas tik tada, kai pridedate nuotrauką. Ji nesinaudoja vieta, mikrofonu ar kontaktais.",
+        "Leidimo siųsti pranešimus programėlė prašo tik tada, kai įjungiate priminimą. Jį planuoja pats įrenginys, be serverio. Pranešime nurodoma tik tai, kad atėjo užduoties terminas."
+      ]
+    },
+    {
+      "titel": "Jokios reklamos, jokio sekimo",
+      "absaetze": [
+        "Programėlėje nėra reklamos, analitikos ir identifikatorių, pagal kuriuos jus būtų galima atpažinti. Nekuriame profilių ir nepriimame automatizuotų sprendimų."
+      ]
+    },
+    {
+      "titel": "„App Store“ ir „Google Play“",
+      "absaetze": [
+        "Programėlę gaunate iš „Apple App Store“ arba „Google Play“. Atsisiunčiant, mokant ir atnaujinant parduotuvės valdytojas tvarko tokius duomenis kaip jūsų kliento paskyra, mokėjimo duomenys ir laikas. Už tai atsako jis. Taikoma „Apple“ (apple.com/legal/privacy) ir „Google“ (policies.google.com/privacy) privatumo politika.",
+        "Pilnąją versiją perkate programėlėje per „Apple“ arba „Google“. Paleidžiama, perkant ir atkuriant pirkinį programėlė klausia parduotuvės, ar pilnoji versija nupirkta. Veikdama ji taip pat priima parduotuvės pranešimus apie tai, pvz., kai mokėjimas įvykdomas arba grąžinamas. Įrenginyje ji įsimena tik taip arba ne ir ar panaudotas nemokamas atvejis. Jūsų vardo ir mokėjimo duomenų negauname, o jūsų įrašai parduotuvei nesiunčiami. Be interneto galioja paskutinis atsakymas. Ši užklausa būtina, kad galėtumėte naudotis tuo, ką nusipirkote (§ 25 2 d. 2 p. TDDDG, BDAR 6 str. 1 d. b p.).",
+        "Iš „Apple“ ir „Google“ gauname statistiką, kiek kartų programėlė atsisiųsta, nupirkta ar grąžinta, pvz., pagal šalis ir laikotarpius. Jūsų vardo jie mums nenurodo. Jei parašote atsiliepimą, matome jį su vardu, kuriuo jį skelbiate, ir galime atsakyti. Teisinis pagrindas yra mūsų teisėtas interesas vesti apskaitą ir tobulinti programėlę (BDAR 6 str. 1 d. f p.), o kai įstatymas įpareigoja saugoti dokumentus, BDAR 6 str. 1 d. c p.",
+        "Po kurio laiko programėlė gali paprašyti jūsų įvertinimo. Tam skirtą langą pateikia „Apple“ arba „Google“. Programėlė nesužino, ar palikote įvertinimą. Įrenginyje ji įsimena tik tai, kada klausė.",
+        "Jei įrenginiui leidote dalytis diagnostikos duomenimis su programėlių kūrėjais, „Apple“ ir „Google“ teikia mums strigčių ataskaitas. Jose yra techninių duomenų, pvz., įrenginio modelis ir operacinės sistemos versija, bet ne atvejų. Teisinis pagrindas yra mūsų teisėtas interesas, kad programėlė veiktų tinkamai (BDAR 6 str. 1 d. f p.). Tai bet kada galite išjungti įrenginio nustatymuose."
+      ]
+    },
+    {
+      "titel": "Kai mums rašote ar skambinate",
+      "absaetze": [
+        "Jei mums rašote ar skambinate, tvarkome jūsų kontaktinius duomenis ir prašymą, kad galėtume atsakyti. Teisinis pagrindas yra BDAR 6 str. 1 d. b p., jei kalbama apie sutartį su jumis, kitais atvejais BDAR 6 str. 1 d. f p. Mūsų teisėtas interesas yra atsakyti į užklausas ir tobulinti programėlę. Neprivalote nieko mums sakyti, bet be kontaktinių duomenų atsakyti negalime.",
+        "Atsiliepimų funkcija nustatymuose atidaro jūsų el. pašto programėlę su mūsų adresu. Įrašyta tik programėlės versija, jūsų įrenginio sistema ir kalba. Tai matote prieš siųsdami ir galite ištrinti. Atvejai ir nuotraukos neįtraukiami.",
+        "Mūsų pašto dėžutė yra „Google“ („Gmail“). Duomenys gali būti perduoti į JAV. „Google“ sertifikuota pagal ES ir JAV duomenų privatumo sistemą (EU-US Data Privacy Framework). Europos Komisija dėl to priėmė sprendimą dėl tinkamumo (BDAR 45 str.). Daugiau apie tai rasite „Google“ privatumo politikoje (policies.google.com/privacy).",
+        "Žinutes ištriname, kai tik jų nebereikia ir nėra įstatymo nustatyto saugojimo termino. Nesiųskite mums savo atvejų ataskaitų ar nuotraukų."
+      ]
+    },
+    {
+      "titel": "Kiek laiko saugomi duomenys",
+      "absaetze": [
+        "Jūsų įrašai lieka įrenginyje, kol ištrinate juos arba visus atvejus. „Ištrinti visus duomenis“ nustatymuose viską pašalina iš karto. Lieka tik įrašas, kad jūsų nemokamas atvejis panaudotas. Užbaigtos ataskaitos lieka, kol ištrinate atvejį. Pašalinus programėlę, įrenginys ištrina ir jos duomenis. „iPhone“ įrenginyje lieka tik įrašas, kad jūsų nemokamas atvejis panaudotas. Jis yra įrenginio „Keychain“ saugykloje ir gali likti ištrynus programėlę. Jame nėra duomenų apie jus ar jūsų atvejus, ir programėlė jo niekur nesiunčia. „Android“ įrenginyje tas pats įrašas yra „Google Play“ paslaugose jūsų įrenginyje. Ištrynus programėlę jis lieka tik tada, jei ten įjungėte „Google“ atsarginę kopiją. Programėlė jo debesyje nesaugo.",
+        "Failai, kuriuos bendrinote ar įrašėte į kopiją, ir įrenginio atsarginės kopijos neliečiami."
+      ]
+    },
+    {
+      "titel": "Jūsų teisės",
+      "absaetze": [
+        "Turite teisę susipažinti su duomenimis (BDAR 15 str.), juos ištaisyti (16 str.), ištrinti (17 str.), apriboti jų tvarkymą (18 str.) ir teisę į duomenų perkeliamumą (20 str.).",
+        "Savo įrašus programėlėje peržiūrite, keičiate ir ištrinate patys savo įrenginyje. Mes jų neturime. Jei esate kito asmens ataskaitoje, kreipkitės į jį. Visais kitais atvejais pakanka laisvos formos žinutės adresu {email}."
+      ]
+    },
+    {
+      "titel": "Teisė nesutikti",
+      "absaetze": [
+        "Jei duomenis tvarkome remdamiesi teisėtu interesu (BDAR 6 str. 1 d. f p.), bet kada galite nesutikti dėl priežasčių, susijusių su jūsų konkrečiu atveju (BDAR 21 str.). Pakanka laisvos formos žinutės adresu {email}."
+      ]
+    },
+    {
+      "titel": "Teisė pateikti skundą",
+      "absaetze": [
+        "Galite pateikti skundą duomenų apsaugos institucijai, pvz., ten, kur gyvenate ar dirbate. Mūsų atveju atsakingas Reino krašto-Pfalco žemės duomenų apsaugos ir informacijos laisvės įgaliotinis Vokietijoje."
+      ]
+    },
+    {
+      "titel": "Pakeitimai",
+      "absaetze": [
+        "Šią politiką pritaikome, kai pasikeičia programėlė arba teisės aktai. Dabartinę versiją rasite čia.",
+        "Būklė: 2026 m. gruodis. Jei kalbų versijos skiriasi, galioja versija vokiečių kalba, nebent privalomosios teisės normos nustato kitaip."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Apie ką kalbama",
+      "absaetze": [
+        "Šios sąlygos galioja tarp jūsų ir mūsų dėl programėlės {app}, nesvarbu, ar naudojate ją asmeniškai, ar darbui.",
+        "{firma}\nSavininkas: {inhaber}\n{strasse}\n{ort}\nVokietija\nTelefonas: {telefon}\nEl. paštas: {email}",
+        "Kaip vartotojas išlaikote visas teises, kurias suteikia privalomosios teisės normos. Niekas šiose sąlygose jų neriboja.",
+        "Jei dar nesate pilnamečiai, pirkimui reikia tėvų ar globėjų sutikimo."
+      ]
+    },
+    {
+      "titel": "Ką daro programėlė",
+      "absaetze": [
+        "Su {app} užfiksuojate perdavimus ir žalą su duomenimis, nuotraukomis ir parašais ir perduodate tai kaip PDF. Galite palyginti ankstesnes būkles, kurti užduotis ir nustatyti priminimus.",
+        "Viskas išsaugoma jūsų įrenginyje. Nėra nei paskyros, nei mūsų serverio. Dirbant su programėle interneto nereikia, bet jo reikia programėlei atsisiųsti, pilnajai versijai pirkti ir ataskaitoms siųsti."
+      ]
+    },
+    {
+      "titel": "Ko programėlė nedaro",
+      "absaetze": [
+        "Programėlė netikrina, ar duomenys teisingi. Ji nevertina nei žalos, nei priežasties, kaltės, išlaidų ar atsakomybės. Ji nepakeičia teisinės konsultacijos ar ekspertizės.",
+        "Ar teismas, draudikas ar kita šalis pripažins ataskaitą, sprendžia jie. To pažadėti negalime.",
+        "Parašas ekrane nėra kvalifikuotas elektroninis parašas. Kai įstatymas reikalauja rašytinės formos, jo nepakanka. Programėlė taip pat netikrina, kas pasirašo.",
+        "Laikai gaunami iš jūsų įrenginio arba vaizdo failo. Jei ten jie klaidingi, klaidingi ir ataskaitoje.",
+        "Priminimai yra pagalba. Jūsų įrenginys gali juos vėlinti arba neparodyti. Dėl svarbių terminų nepasikliaukite vien jais.",
+        "Ataskaita prieinama keliomis kalbomis. Išversti tik pastovūs programėlės tekstai, o ne tai, ką įvedate patys."
+      ]
+    },
+    {
+      "titel": "Ką darote jūs",
+      "absaetze": [
+        "Jūs nustatote, kas yra atvejyje. Patikrinkite duomenis prieš duodami ataskaitą pasirašyti, ją užbaigdami ar perduodami.",
+        "Parodykite ataskaitą visiems prieš jiems pasirašant. Kiekvienas pasirašo asmeniškai ir savanoriškai.",
+        "Apie kitus įveskite tik tai, ko reikia atvejui, ir gerbkite jų teises, pvz., fotografuodami ir perduodami nuotraukas. Jei programėlę naudojate darbui, turite vykdyti ir savo pareigas pagal duomenų apsaugos teisę.",
+        "Nenaudokite programėlės kitiems apgauti, pvz., klaidingais duomenimis ar svetimu parašu."
+      ]
+    },
+    {
+      "titel": "Jūsų duomenų saugojimas",
+      "absaetze": [
+        "Jūsų atvejų kopijos neturime ir jų atkurti negalime. Pametus ar sugedus įrenginiui arba pašalinus programėlę jie gali dingti.",
+        "Todėl skiltyje „Nustatymai“ reguliariai kurkite atsarginę kopiją ir laikykite ją ne įrenginyje. Patikrinkite, ar failas ten pasiekė. Be slaptažodžio jo atidaryti negalima, negalime ir mes.",
+        "Programėlės užraktas neleidžia kitiems jos atidaryti. Jūsų duomenų jis nešifruoja. Todėl apsaugokite įrenginį kodu."
+      ]
+    },
+    {
+      "titel": "Ką galite daryti su programėle",
+      "absaetze": [
+        "Programėlę galite naudoti visame pasaulyje ir neribotą laiką, asmeniškai ir darbui, visuose įrenginiuose, kuriuose leidžia jūsų parduotuvė. Ši teisė nėra išimtinė, t. y. ją suteikiame ir kitiems.",
+        "Programėlės parduoti ar nuomoti negalite, taip pat negalite perduoti pakeistos versijos. Kas jums leidžiama pagal įstatymą, lieka leidžiama. Įtrauktiems kitų komponentams taikomos jų pačių licencijos.",
+        "Jokių teisių į jūsų ataskaitas ir nuotraukas neįgyjame. Galite jas naudoti ir tada, kai programėle nebesinaudojate."
+      ]
+    },
+    {
+      "titel": "Kaina, pirkimas ir atsisakymas",
+      "absaetze": [
+        "Vieną visą atvejį galite išbandyti nemokamai, nuo sukūrimo iki pasirašyto PDF. Įskaičiuotos ir jo užduotys bei pataisymai kaip nauja versija. Juodraštį galite atmesti ir pradėti iš naujo. Nemokamas atvejis panaudojamas tik tada, kai užbaigiate pirmąją ataskaitą ir ji išsaugoma. Jei po to atvejį ištrinate, jis lieka panaudotas.",
+        "Kiekvienam kitam atvejui reikia pilnosios versijos. Tai galioja ir grąžinimui ar pakartotinei patikrai, nes tai naujas atvejis su atskira ataskaita. Ją perkate vieną kartą programėlėje. Tai ne prenumerata. Kainą parduotuvė parodo prieš perkant. Mokėjimą ir sąskaitą tvarko „Apple“ arba „Google“.",
+        "Kas jau yra, visada galite peržiūrėti, redaguoti, bendrinti, įrašyti į kopiją, atkurti ir ištrinti nepirkę. Kai nemokamas atvejis panaudotas, pilnosios versijos reikia ir kitam juodraščiui užbaigti, pvz., iš atsarginės kopijos. Užbaigtą ataskaitą visada galite pataisyti.",
+        "Naujame įrenginyje pirkinys galioja su ta pačia parduotuvės paskyra. Perkelti jo tarp „Apple“ ir „Google“ negalima. Jei atgaunate pinigus, pilnoji versija gali būti vėl užrakinta. Esami atvejai lieka naudojami.",
+        "Jei kaip vartotojas perkate ES, paprastai per 14 dienų galite atsisakyti pirkinio nenurodydami priežasties. Ši teisė gali baigtis anksčiau, jei aiškiai sutinkate su tiesioginiu atsisiuntimu ir patvirtinate, kad taip šios teisės netenkate. Ar taip yra jūsų pirkinio atveju, parodo parduotuvė.",
+        "Pirkinio atsisakote ten, kur pirkote: „Apple“ savo paskyros pirkimų istorijoje, „Google“ per „Google Play“ pagalbą. Ten prašote ir grąžinti pinigus. Jei nepavyksta, parašykite mums."
+      ]
+    },
+    {
+      "titel": "Jei kas nors neveikia",
+      "absaetze": [
+        "Parašykite mums, kas nutiko, kuriame įrenginyje ir kurioje versijoje. Mes tai patikrinsime.",
+        "Jei nupirkta pilnoji versija turi trūkumą, kaip vartotojas turite įstatymines teises: pirmiausia trūkumą pašaliname nemokamai ir per protingą laiką. Jei nepavyksta, pagal įstatymą galite sumažinti kainą arba nutraukti sutartį ir atgauti pinigus. Taip pat galite turėti teisę į žalos atlyginimą, tam taikoma dalis „Už ką atsakome“.",
+        "Paprastai šios teisės nepasibaigia anksčiau nei po dvejų metų nuo tada, kai gavote pilnąją versiją. Jei trūkumas pasirodo pirmaisiais metais, paprastai laikoma, kad jis buvo nuo pat pradžių.",
+        "Jei radote saugumo spragą, nedelsdami praneškite mums adresu {email}."
+      ]
+    },
+    {
+      "titel": "Programėlės naujiniai ir pakeitimai",
+      "absaetze": [
+        "Naujinius, taip pat ir saugumo, gaunate per parduotuvę. Įdiekite juos netrukus. Įstatymo numatytomis sąlygomis neatsakome už trūkumus, kurie atsiranda tik dėl to, kad neįdiegtas prieinamas naujinys.",
+        "Naujos versijos gali keisti funkcijas, pvz., dėl saugumo, naujų operacinių sistemų, naujų įstatymų ar paprastesnio naudojimo. Tai jums nieko nekainuoja. Jei dėl pakeitimo programėlė jums pastebimai pablogėja, turite įstatymines teises."
+      ]
+    },
+    {
+      "titel": "Jei jūs arba mes liaujamės",
+      "absaetze": [
+        "Programėlę galite pašalinti bet kada. Prieš tai bendrinkite ataskaitas, kurių dar reikia, arba sukurkite atsarginę kopiją. Nupirktos pilnosios versijos taip neprarandate.",
+        "Jei kada nors nustosime siūlyti programėlę, jūsų įrenginyje nieko neištrinsime. Galite ja naudotis tol, kol ji ten veikia. Naujos operacinės sistemos gali tai nutraukti, todėl svarbias ataskaitas laiku bendrinkite kaip PDF. Jūsų įstatyminės teisės išlieka."
+      ]
+    },
+    {
+      "titel": "Už ką atsakome",
+      "absaetze": [
+        "Neribotai atsakome už žalą, kurią padarome tyčia ar dėl didelio neatsargumo, taip pat už žalą gyvybei, kūnui ar sveikatai. Tas pats galioja pagal Vokietijos atsakomybės už gaminius įstatymą, jei apgaule nutylime trūkumą, ir tiek, kiek suteikiame garantiją.",
+        "Dėl paprasto neatsargumo kitais atvejais atsakome tik tada, kai pažeidžiame esminę sutarties pareigą. Tai pareiga, be kurios negalėtumėte naudotis programėle, kaip sutarta, ir kuria todėl galite pasikliauti. Tada atlyginame žalą, kuri tokiai sutarčiai būdinga ir numatoma. Daugiau už paprastą neatsargumą neatsakome.",
+        "Jei ankstesnėje pastraipoje nurodytu atveju prarandama duomenų, įprasta žala paprastai yra jų atkūrimo iš naujausios atsarginės kopijos sąnaudos.",
+        "Visa tai galioja ir tada, kai kas nors veikia mūsų vardu, taip pat to asmens asmeninei atsakomybei. Tai nekeičia, kas ką turi įrodyti.",
+        "Šie apribojimai neliečia jūsų teisės į trūkumų pašalinimą, kainos sumažinimą, sutarties nutraukimą ar atsisakymą."
+      ]
+    },
+    {
+      "titel": "Jei programėlę atsisiunčiate iš „Apple“",
+      "absaetze": [
+        "Ši sutartis galioja tarp jūsų ir mūsų, o ne su „Apple“. Už programėlę, jos turinį, priežiūrą ir pagalbą atsakome mes. „Apple“ neprivalo nieko iš to teikti.",
+        "Programėlę galite naudoti „Apple“ įrenginiuose, kurie jums priklauso arba kuriuos valdote, kaip leidžia „Apple“ naudojimo taisyklės, taip pat per bendrinimą su šeima. Ši teisė neperleidžiama.",
+        "Jei programėlė neatitinka garantijos, galite kreiptis į „Apple“. Tada „Apple“ grąžina sumokėtą kainą, jei ji buvo mokėta. Daugiau pareigų „Apple“ dėl to neturi, kiek tai leidžia įstatymas.",
+        "Reikalavimus dėl programėlės pateikite mums, pvz., dėl atsakomybės už gaminius, vartotojų apsaugos, duomenų apsaugos ar kitų asmenų teisių pažeidimo.",
+        "Patvirtinate, kad nesate šalyje, kuriai taikomas JAV embargas arba kurią JAV pripažino remiančia terorizmą, ir kad nesate jokiame JAV draudžiamų gavėjų sąraše.",
+        "Naudodami programėlę laikykitės ir savo sutarčių su kitais, pvz., su mobiliojo ryšio teikėju. „Apple“ ir jos patronuojamosios bendrovės gali pačios reikalauti iš jūsų laikytis šių sąlygų."
+      ]
+    },
+    {
+      "titel": "Jei programėlę atsisiunčiate iš „Google Play“",
+      "absaetze": [
+        "Atsisiuntimui ir pirkimui papildomai taikomos „Google Play“ naudojimo sąlygos. ES pardavėja yra „Google“. Už programėlę, jos turinį ir pagalbą atsakome mes.",
+        "Jei „Google Play“ taisyklės dėl jūsų naudojimo teisės turi pirmenybę prieš šias sąlygas, galioja jos."
+      ]
+    },
+    {
+      "titel": "Teisė ir ginčai",
+      "absaetze": [
+        "Taikoma Vokietijos teisė. Jei gyvenate kitoje šalyje, išlaikote ir apsaugą, kurią jums suteikia tos šalies privalomosios vartotojų apsaugos normos.",
+        "Jei kyla problema, pirmiausia parašykite mums. Procedūrose vartotojų ginčų sprendimo institucijoje nedalyvaujame ir nesame tam įpareigoti. Į teismą vis tiek galite kreiptis."
+      ]
+    },
+    {
+      "titel": "Šių sąlygų pakeitimai",
+      "absaetze": [
+        "Jums galioja versija, su kuria sutikote. Nauja galioja tik tada, kai su ja sutinkate.",
+        "Jei kuri nors nuostata čia negalioja, vietoj jos taikomas įstatymas. Visa kita lieka galioti.",
+        "Būklė: 2026 m. gruodis. Jei kalbų versijos skiriasi, galioja versija vokiečių kalba, nebent privalomosios teisės normos nustato kitaip."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "name": "Latviešu",
+  "untertitel": "Nodošanas un bojājumi PDF formātā",
+  "start": {
+    "titel": "FactNote: nodošanas un bojājumi ar fotoattēliem",
+    "beschreibung": "Fiksējiet mājokli, transportlīdzekli vai bojājumu punktu pa punktam ar fotoattēliem, parakstiet tālrunī un kopīgojiet kā PDF. Bez konta, dati paliek jūsu ierīcē.",
+    "h1": "Fiksējiet, kā viss izskatījās nodošanas brīdī",
+    "lead": "Izstaigājiet ar tālruni mājokli vai apejiet transportlīdzekli, nofotografējiet to, kas krīt acīs, un saņemiet visu parakstus. Beigās jums ir gatavs PDF ziņojums.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Punkts „Grīda” lietotnē, atzīmēts ar piezīmi, ar novērojumu un diviem fotoattēliem",
+      "seite": "PDF ziņojuma lapa ar tiem pašiem fotoattēliem",
+      "unterschrift": "Paraksts ar pirkstu lietotnē",
+      "bericht": "Gatavs ziņojums lietotnē",
+      "vergleich": "Atdošana lietotnē: agrākā plaisa, šodien ierakstīta kā nemainīga",
+      "raum": "Virtuves punkti lietotnē, grīda atzīmēta ar piezīmi"
+    },
+    "bilderHinweis": "Attēli no lietotnes. Visi vārdi, vietas un fotoattēli ir izdomāti.",
+    "wegTitel": "No apskates līdz ziņojumam",
+    "weg": [
+      [
+        "Fotografēt",
+        "Telpas, punkti, skaitītāji un atslēgas jau ir izveidoti. Pieskaraties tam, kas ir kārtībā, un nofotografējat to, kas krīt acīs."
+      ],
+      [
+        "Parakstiet",
+        "Visi redz ziņojumu, pirms parakstās ar pirkstu. Pēc tam šī versija vairs nemainās."
+      ],
+      [
+        "Nosūtiet",
+        "Kopīgojiet PDF pa e-pastu vai ziņā. Labojums kļūst par jaunu versiju, un vecā saglabājas. Ja fails ir par lielu jūsu pastkastei, kopīgojiet kompaktu versiju ar mazākiem fotoattēliem."
+      ]
+    ],
+    "vorlagenTitel": "Trīs veidnes, uzreiz gatavas",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Mājoklis",
+        "Telpu pa telpai, ar skaitītāju rādījumiem un atslēgām. Ievākšanās, izvākšanās un īpašumu pārvaldīšanas vajadzībām."
+      ],
+      [
+        "fahrzeug",
+        "Transportlīdzeklis",
+        "Ārpuse, iekšpuse, nobraukums, degviela vai akumulators un aprīkojums. Nomai, pārdošanai un dienesta auto."
+      ],
+      [
+        "schaden",
+        "Bojājums",
+        "Kas bija redzams, kurš ko saka un kas tika darīts? Katram ierakstam ir savs laiks un savi fotoattēli."
+      ]
+    ],
+    "vergleichTitel": "Atdodot redzat toreiz un tagad",
+    "vergleichText": "Sāciet atdošanu no agrākās nodošanas. FactNote pie katra punkta parāda, kas toreiz bija ierakstīts, arī fotoattēlus. Jūs atzīmējat, kas palicis tāpat un kas mainījies, un ziņojums to saliek blakus. Pie agrākā fotoattēla uzreiz uzņemat jauno no tās pašas vietas.",
+    "kannTitel": "Kas vēl ir iekļauts",
+    "kann": [
+      [
+        "Izraksts remontam",
+        "Remonta uzņēmumam dodat tikai tās vietas un fotoattēlus, kas tam vajadzīgi, bez parakstiem."
+      ],
+      [
+        "Uzdevumi un termiņi",
+        "Izveidojiet uzdevumus ar kontaktpersonu un termiņu un vēlāk pārbaudiet. Ja vēlaties, tālrunis atgādina. Katram objektam redzat visus gadījumus un to, kas vēl nav izdarīts."
+      ],
+      [
+        "Manas veidnes",
+        "Saglabājiet bieži vajadzīgās telpas un punktus kā veidni nākamajam gadījumam."
+      ],
+      [
+        "Rezerves kopija un bloķēšana",
+        "Saglabājiet gadījumus failā, kas šifrēts ar jūsu paroli, un bloķējiet lietotni ar seju, pirksta nospiedumu vai ierīces kodu."
+      ],
+      [
+        "Valodas: 98",
+        "Lietotne un ziņojums var būt dažādās valodās. Tā otra puse saņem ziņojumu, ko var izlasīt."
+      ],
+      [
+        "Neitrāls formulējums",
+        "FactNote pieraksta, kas ir redzams un kurš ko saka. Lietotne nevērtē cēloni, vainu vai atbildību."
+      ]
+    ],
+    "datenTitel": "Jūsu gadījumi paliek jūsu ierīcē",
+    "datenText": "Bez konta, bez mūsu servera, bez reklāmām, bez izsekošanas. Mēs nevaram redzēt jūsu ierakstus. Lietotne nodod tālāk tikai to, ko paši kopīgojat vai saglabājat kā rezerves kopiju.",
+    "datenLink": "Lasīt privātuma paziņojumu",
+    "gruenderTitel": "Kas ir aiz tā",
+    "mehr": "Bieži jautājumi un saziņa",
+    "preisZeile": "Pirmais gadījums ir bez maksas. Pilnā versija vienreiz 9,99 €, bez abonementa.",
+    "preis": {
+      "titel": "Vispirms izmēģiniet, tad pērciet vienreiz",
+      "karten": [
+        [
+          "Pirmais gadījums",
+          "bez maksas",
+          [
+            "No izveides līdz parakstītam PDF",
+            "Ar fotoattēliem, uzdevumiem un labojumiem",
+            "Gatavie ziņojumi vienmēr paliek pieejami",
+            "Tiek skaitīts tikai tad, kad pirmais ziņojums ir pabeigts"
+          ]
+        ],
+        [
+          "Pilnā versija",
+          "9,99 € vienreiz",
+          [
+            "Tik turpmāku gadījumu, cik vēlaties",
+            "Atdošanas un atkārtotas pārbaudes",
+            "Bez abonementa"
+          ]
+        ]
+      ],
+      "hinweis": "Citās valstīs un valūtās cena var atšķirties. Spēkā ir cena, ko veikals parāda pirms pirkuma."
+    },
+    "preisOrt": "Citās valstīs spēkā ir jūsu veikala rādītā cena."
+  },
+  "support": {
+    "titel": "FactNote palīdzība",
+    "beschreibung": "FactNote palīdzība: bieži jautājumi un saziņa.",
+    "h1": "Palīdzība",
+    "lead": "Šeit ir atbildes uz biežiem jautājumiem. Ja jūsējā nav, rakstiet mums.",
+    "rolle": "Dibinātājs · Sanus Consult",
+    "motivation": "Vēlos atvieglot nodošanu: kopā apskatīt stāvokli, fiksēt to ar fotoattēliem, parakstīt uz vietas un nodot tālāk kā PDF. Tā abas puses vēlāk var pārbaudīt, kā bija. Godīgi no paša sākuma.",
+    "email": "E-pasts",
+    "telefon": "Tālrunis",
+    "land": "Vācija",
+    "hinweis": "Ja rodas kļūda, mums palīdz ierīces modelis, operētājsistēmas versija un īss apraksts, kad tā parādās. Lūdzu, nesūtiet mums savu gadījumu ziņojumus vai fotoattēlus.",
+    "faqTitel": "Bieži jautājumi",
+    "faq": [
+      [
+        "Pārskats un paraksts",
+        [
+          [
+            "Vai vēl varu mainīt parakstītu pārskatu?",
+            "Parakstītā versija paliek, kā ir. Pieskarieties „Labot”, lai izveidotu jaunu versiju, ko visi paraksta no jauna. Agrāko versiju joprojām varat atvērt."
+          ],
+          [
+            "Un ja kāds nevēlas parakstīt?",
+            "Pārskatu tik un tā varat pabeigt. Lietotne pirms tam parāda, kura paraksta trūkst."
+          ],
+          [
+            "Vai pārskats ir pierādījums?",
+            "To apsolīt nevaram. FactNote fiksē datus un fotoattēlus un neaizstāj juridisku konsultāciju vai ekspertīzi. Paraksts uz ekrāna nav kvalificēts elektroniskais paraksts."
+          ],
+          [
+            "Ziņojums ir par lielu manam e-pastam. Ko varu darīt?",
+            "Atveriet gatavo ziņojumu un izvēlieties „Kompakta”. Lietotne samazina fotoattēlus, bet teksts un paraksti paliek tādi paši. Saglabātā pilnas kvalitātes versija nemainās. Izvēle parādās lieliem ziņojumiem."
+          ]
+        ]
+      ],
+      [
+        "Dati",
+        [
+          [
+            "Kur atrodas mani gadījumi?",
+            "Jūsu ierīcē. Nav ne konta, ne mūsu servera. iPhone ierīces iCloud rezerves kopijā var būt iekļauti lietotnes dati."
+          ],
+          [
+            "Kas notiek, ja pazaudēju tālruni?",
+            "Ar rezerves kopiju gadījumus varat pārnest uz jaunu ierīci. Regulāri veidojiet to sadaļā „Iestatījumi” un glabājiet failu ārpus tālruņa, piemēram, datorā. Bez rezerves kopijas gadījumi var tikt zaudēti."
+          ],
+          [
+            "Un ja aizmirstu rezerves kopijas paroli?",
+            "Tad failu vairs nevar atvērt. Lietotne paroli nesaglabā, un arī mēs to nevaram atiestatīt. Ja gadījumi vēl ir tālrunī, izveidojiet jaunu rezerves kopiju."
+          ],
+          [
+            "Ko aizsargā lietotnes bloķēšana?",
+            "Tā neļauj citiem atvērt FactNote, pat ja tālrunis ir atbloķēts. Jūsu datus tā nešifrē. Tāpēc ar kodu aizsargājiet arī tālruni."
+          ],
+          [
+            "Vai fotoattēlos ir atrašanās vieta?",
+            "Ne tajā, ko kopīgojat. Pārskatā, izrakstā un fotoattēlu izlasē ir no jauna izveidotas kopijas bez tās. Oriģinālā jūsu ierīcē tā var būt."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Kurās ierīcēs darbojas FactNote?",
+            "iPhone un iPad ierīcēs ar iOS 16 vai jaunāku versiju un Android ierīcēs ar Android 8 vai jaunāku versiju. Jūsu gadījumi starp ierīcēm netiek automātiski sinhronizēti."
+          ],
+          [
+            "Vai lietotne vajadzīga arī otrai pusei?",
+            "Nē. Tā paraksta jūsu tālrunī un saņem pārskatu kā PDF, piemēram, pa e-pastu."
+          ],
+          [
+            "Vai varu izmantot FactNote darbam?",
+            "Jā, piemēram, izīrēšanai, īpašumu pārvaldīšanai vai transportlīdzekļu nomai. Ja to izmantojat darbam, jums jāpilda arī savi pienākumi saskaņā ar datu aizsardzības tiesībām."
+          ],
+          [
+            "Vai man vajadzīgs internets?",
+            "Nē. Fiksēt, parakstīt un izveidot pārskatu var bez tīkla. Savienojums vajadzīgs sūtīšanai un pilnās versijas pirkšanai."
+          ],
+          [
+            "Kādās valodās pieejama FactNote?",
+            "Valodu skaits: 98, tās pašas, kas šajā vietnē. PDF valodu izvēlaties atsevišķi no lietotnes valodas."
+          ]
+        ]
+      ],
+      [
+        "Bezmaksas izmēģinājums un pilnā versija",
+        [
+          [
+            "Cik maksā FactNote?",
+            "Viens pilns gadījums ir bez maksas, no izveides līdz parakstītam PDF. Kamēr pirmais pārskats nav pabeigts, varat atmest melnrakstu un sākt no jauna. Turpmākiem gadījumiem pilno versiju pērkat vienreiz. Tas nav abonements. Cenu veikals parāda pirms pirkuma. Pabeigtos pārskatus vienmēr varat skatīt, labot un kopīgot, arī bez pirkuma. Vācijā tas maksā 9,99 € vienreiz. Citās valstīs un valūtās cena var atšķirties. Spēkā ir cena, ko veikals parāda pirms pirkuma."
+          ],
+          [
+            "Vai atdošanai vajadzīga pilnā versija?",
+            "Jā. Atdošana vai atkārtota pārbaude ir jauns gadījums ar savu pārskatu. Bez pilnās versijas savu pirmo gadījumu joprojām varat skatīt, labot un kopīgot."
+          ],
+          [
+            "Vai varu vispirms izmēģināt atdošanu?",
+            "Jā, ar „Piemērs: atdošana” tukšajā sākumlapā vai sadaļā „Iestatījumi”. Automašīna ir izdomāta. Nekas netiek saglabāts, un jūsu bezmaksas gadījums paliek neizmantots."
+          ],
+          [
+            "Vai pirkums ir spēkā arī jaunā tālrunī?",
+            "Jā, ar to pašu Apple vai Google kontu. No Apple uz Google vai otrādi to nevar pārnest. Gadījumus uz jauno tālruni pārnesat ar rezerves kopiju. Ja tur trūkst pilnās versijas, pieskarieties „Atjaunot pirkumu”."
+          ],
+          [
+            "Vai varu atgūt naudu?",
+            "Lūdzu, vērsieties veikalā, kurā pirkāt. Ja tur neizdodas, rakstiet mums. Pēc naudas atmaksas pilnā versija var tikt atkal bloķēta, bet esošie gadījumi paliek izmantojami. Jūsu tiesības pirkuma sakarā ir norādītas lietošanas noteikumos."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Palīdzība par",
+      "kauf": "Pirkums",
+      "sicherung": "Rezerves kopija",
+      "kontakt": "Saziņa"
+    }
+  },
+  "ort": "lv_LV",
+  "zumInhalt": "Pāriet uz saturu",
+  "sprache": "Valoda",
+  "menue": "Lapas",
+  "nav": {
+    "start": "Sākums",
+    "support": "Palīdzība",
+    "datenschutz": "Privātums",
+    "impressum": "Izdevēja informācija",
+    "nutzung": "Noteikumi"
+  },
+  "datenschutz": {
+    "titel": "FactNote privātuma paziņojums",
+    "beschreibung": "Lietotnes FactNote un šīs vietnes privātuma paziņojums.",
+    "h1": "Privātuma politika",
+    "lead": "Tas attiecas uz lietotni FactNote un šo vietni."
+  },
+  "impressum": {
+    "titel": "FactNote juridiskā informācija",
+    "beschreibung": "Lietotnes FactNote un šīs vietnes juridiskā informācija.",
+    "h1": "Izdevēja informācija",
+    "lead": "Tā attiecas uz lietotni FactNote un šo vietni."
+  },
+  "webDatenschutz": {
+    "titel": "Šī vietne",
+    "absaetze": [
+      "Vietne atrodas GitHub Pages, kas ir uzņēmuma GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, ASV, pakalpojums. Kad atverat lapu, GitHub žurnālos apstrādā tehniski nepieciešamos datus, tostarp jūsu IP adresi, laiku, atvērto lapu, pārlūkprogrammu un operētājsistēmu.",
+      "Tas ir nepieciešams, lai vietne būtu pieejama un darbotos droši. Juridiskais pamats ir mūsu leģitīmās intereses to nodrošināt (VDAR 6. panta 1. punkta f) apakšpunkts). Žurnālu apjomu un glabāšanas ilgumu mēs nevaram ietekmēt. Dati var tikt nosūtīti uz ASV. Vairāk par to rakstīts GitHub privātuma paziņojumā (docs.github.com/site-policy). GitHub ir sertificēts saskaņā ar EU-US Data Privacy Framework, par ko ir Eiropas Komisijas lēmums par aizsardzības līmeņa pietiekamību (VDAR 45. pants).",
+      "Vietne neizmanto sīkfailus, nemēra apmeklējumus un neielādē citu piegādātāju fontus, attēlus vai skriptus. Tikai tad, kad pieskaraties saitei uz ārēju lapu, ir spēkā tās lapas noteikumi."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Saites",
+    "absaetze": [
+      "Šajā vietnē ir saites uz citu piegādātāju lapām. Par to saturu atbild šie piegādātāji. Ievietojot saites, tiesību pārkāpumi nebija redzami. Ja par tādu uzzināsim, saiti noņemsim."
+    ]
+  },
+  "fehlt": {
+    "titel": "Lapa nav atrasta",
+    "text": "Šīs lapas nav vai vairs nav.",
+    "link": "Uz sākumlapu"
+  },
+  "storeApple": "Lejupielādējiet FactNote no App Store",
+  "storeGoogle": "Lejupielādējiet FactNote no Google Play",
+  "nutzung": {
+    "titel": "FactNote: Lietošanas noteikumi",
+    "beschreibung": "FactNote: Lietošanas noteikumi.",
+    "h1": "Lietošanas noteikumi",
+    "lead": "Tie attiecas uz lietotni FactNote."
+  }
+}

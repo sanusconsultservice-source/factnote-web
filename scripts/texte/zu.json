@@ -1,0 +1,281 @@
+{
+  "name": "isiZulu",
+  "untertitel": "Ukunikezelwa nomonakalo ku-PDF",
+  "start": {
+    "titel": "FactNote: ukunikezelwa nomonakalo ngezithombe",
+    "beschreibung": "Rekhoda ifulethi, imoto noma umonakalo iphuzu ngephuzu ngezithombe, usayine efonini bese wabelana njenge-PDF. Ayikho i-akhawunti, idatha ihlala kudivayisi yakho.",
+    "h1": "Rekhoda ukuthi bekunjani lapho kunikezelwa",
+    "lead": "Hamba efulethini noma uzungeze imoto nefoni yakho, uthwebule okugqamayo futhi wonke umuntu asayine. Ekugcineni unombiko we-PDF oqediwe.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Iphuzu elithi “Phansi” ohlelweni lokusebenza, liphawulwe njengelinenkinga, linokutholakele okukodwa nezithombe ezimbili",
+      "seite": "Ikhasi lombiko we-PDF nezithombe ezifanayo",
+      "unterschrift": "Isiginesha ngomunwe ohlelweni lokusebenza",
+      "bericht": "Umbiko oqediwe ohlelweni lokusebenza",
+      "vergleich": "Ukubuyiswa ohlelweni lokusebenza: umfantu wangaphambili, namuhla urekhodwe njengongashintshile",
+      "raum": "Amaphuzu asekhishini ohlelweni lokusebenza, iphansi liphawulwe njengelinenkinga"
+    },
+    "bilderHinweis": "Izithombe ezivela ohlelweni lokusebenza. Wonke amagama, izindawo nezithombe kuqanjiwe.",
+    "wegTitel": "Kusukela ekuhlolweni kuya embikweni",
+    "weg": [
+      [
+        "Thatha isithombe",
+        "Izingxenye, amaphuzu okuhlola, amamitha nokhiye sekulungisiwe. Uthepha okulungile futhi uthwebula okugqamayo."
+      ],
+      [
+        "Sayina",
+        "Wonke umuntu ubona umbiko ngaphambi kokusayina ngomunwe. Ngemva kwalokho leyo nguqulo ayisashintshi."
+      ],
+      [
+        "Thumela",
+        "Yabelana nge-PDF nge-imeyili noma ngomyalezo. Ukulungisa kuba inguqulo entsha, endala iyagcinwa. Uma ifayela likhulu kakhulu ohlelweni lwakho lwe-imeyili, yabelana ngenguqulo encane enezithombe ezincane."
+      ]
+    ],
+    "vorlagenTitel": "Izifanekiso ezintathu, zilungele ukusetshenziswa kusukela ekuqaleni",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Indlu",
+        "Igumbi negumbi, nokufundeka kwamamitha nokhiye. Kwabangenayo, abaphumayo nabaphatha amafulethi."
+      ],
+      [
+        "fahrzeug",
+        "Imoto",
+        "Ngaphandle, ngaphakathi, amakhilomitha, uphethiloli noma ibhethri nezesekeli. Kokuqashisa, ukuthengisa nezimoto zenkampani."
+      ],
+      [
+        "schaden",
+        "Umonakalo",
+        "Kubonakale ini, ubani oshoyo futhi kwenziweni? Konke okufakiwe kunesikhathi sakho nezithombe zakho."
+      ]
+    ],
+    "vergleichTitel": "Lapho kubuyiswa ubona phambilini namanje",
+    "vergleichText": "Qala ukubuyiswa ngokunikezelwa kwangaphambili. Ephuzwini ngalinye i-FactNote ikubonisa okwarekhodwa ngaleso sikhathi nezithombe. Ubhala okusafana nokushintshile, umbiko bese ukubeka eceleni kwakho. Eceleni kwesithombe esidala ungathatha esisha khona lapho usendaweni efanayo.",
+    "kannTitel": "Okunye okutholayo",
+    "kann": [
+      [
+        "Isicaphuno sokulungisa",
+        "Igaraji lithola kuphela amaphuzu nezithombe ezizidingayo, ngaphandle kwamasiginesha."
+      ],
+      [
+        "Imisebenzi nezinsuku",
+        "Dala imisebenzi enomuntu wokuxhumana nosuku olunqunyiwe bese uhlola kamuva okwenziwe. Uma uthanda, ifoni yakho iyakukhumbuza. Entweni ngayinye ubona wonke amarekhodi nokusasele."
+      ],
+      [
+        "Izifanekiso zami",
+        "Londoloza izingxenye namaphuzu okuhlola owasebenzisa kaningi njengesifanekiso serekhodi elilandelayo."
+      ],
+      [
+        "Isipele nokhiye",
+        "Gcina amarekhodi akho efayeleni elibethelwe ngephasiwedi yakho bese ukhiya uhlelo lokusebenza ngobuso, izigxivizo zeminwe noma ikhodi yedivayisi."
+      ],
+      [
+        "Izilimi ezingu-98",
+        "Uhlelo lokusebenza nombiko kungaba ngezilimi ezihlukene. Ngaleyo ndlela olunye uhlangothi luthola umbiko olukwazi ukuwufunda."
+      ],
+      [
+        "Ulimi olungathathi hlangothi",
+        "I-FactNote irekhoda okubonakalayo nokuthi ubani oshoyo. Uhlelo lokusebenza aluhlaziyi imbangela, icala noma umthwalo wemfanelo."
+      ]
+    ],
+    "datenTitel": "Amarekhodi akho ahlala kudivayisi yakho",
+    "datenText": "Ayikho i-akhawunti, ayikho iseva yethu, azikho izikhangiso, akukho ukulandelelwa. Asikwazi ukubona okufakile. Uhlelo lokusebenza ludlulisela kuphela lokho owabelana ngakho noma owenza isipele sakho wena.",
+    "datenLink": "Funda inqubomgomo yobumfihlo",
+    "gruenderTitel": "Ubani osemva kwalokhu",
+    "mehr": "Imibuzo evame ukubuzwa nokuxhumana",
+    "preisZeile": "Irekhodi lokuqala limahhala. Inguqulo egcwele ingu-9,99 € kanye, akukho kubhalisa.",
+    "preis": {
+      "titel": "Qala uzame, bese uthenga kanye",
+      "karten": [
+        [
+          "Irekhodi lokuqala",
+          "mahhala",
+          [
+            "Kusukela emininingwaneni kuya ku-PDF esayiniwe",
+            "Nezithombe, imisebenzi nokulungiswa",
+            "Imibiko eqediwe ihlala ivuleka kuwe",
+            "Libalwa kuphela uma umbiko wokuqala usuqediwe"
+          ]
+        ],
+        [
+          "Inguqulo egcwele",
+          "9,99 € kanye",
+          [
+            "Noma yimaphi amarekhodi",
+            "Ukubuyiselwa nokuhlola okulandelayo",
+            "Akukho kubhalisa"
+          ]
+        ]
+      ],
+      "hinweis": "Kwamanye amazwe nezimali, intengo ingahluka. Kusebenza intengo isitolo esikubonisa yona ngaphambi kokuthenga."
+    },
+    "preisOrt": "Kwamanye amazwe kusebenza intengo eboniswa yisitolo sakho."
+  },
+  "support": {
+    "titel": "Usizo lwe-FactNote",
+    "beschreibung": "Usizo lwe-FactNote: imibuzo evame ukubuzwa nokuxhumana.",
+    "h1": "Usizo",
+    "lead": "Lapha uthola izimpendulo zemibuzo evame ukubuzwa. Uma owakho ushoda, sibhalele.",
+    "rolle": "Umsunguli · Sanus Consult",
+    "motivation": "Ngifuna ukwenza ukunikezelwa kube lula: ukubheka isimo ndawonye, ukusirekhoda ngezithombe, ukusayina khona lapho nokusidlulisela njenge-PDF. Ngaleyo ndlela izinhlangothi zombili zingabheka kamuva ukuthi bekunjani. Ubulungiswa kusukela ekuqaleni.",
+    "email": "I-imeyili",
+    "telefon": "Ucingo",
+    "land": "IJalimane",
+    "hinweis": "Uma kunephutha, kuyasisiza ukwazi imodeli yedivayisi, inguqulo yesistimu yokusebenza nencazelo emfushane yokuthi livela nini. Sicela ungasithumeleli imibiko noma izithombe zamarekhodi akho.",
+    "faqTitel": "Imibuzo evame ukubuzwa",
+    "faq": [
+      [
+        "Umbiko nesiginesha",
+        [
+          [
+            "Ingabe ngisengawushintsha umbiko osayiniwe?",
+            "Inguqulo esayiniwe ihlala njengoba injalo. Thepha “Lungisa” ukudala inguqulo entsha, wonke umuntu ayisayina futhi. Usengayivula inguqulo yangaphambili."
+          ],
+          [
+            "Kuthiwani uma othile engafuni ukusayina?",
+            "Ungawuphothula umbiko noma kunjalo. Uhlelo lokusebenza luqala lukubonise ukuthi isiginesha kabani eshodayo."
+          ],
+          [
+            "Ingabe umbiko ubalwa njengobufakazi?",
+            "Ngeke sikuthembise lokho. I-FactNote irekhoda imininingwane nezithombe futhi ayithathi indawo yezeluleko zomthetho noma yombiko wochwepheshe. Isiginesha esikrinini akuyona isiginesha ye-elekthronikhi efanelekile."
+          ],
+          [
+            "Umbiko mkhulu kakhulu ohlelweni lwami lwe-imeyili. Ngingenzani?",
+            "Vula umbiko oqediwe bese ukhetha “Encane”. Uhlelo lokusebenza lwenza izithombe zibe zincane, umbhalo namasiginesha kuhlala kunjalo. Inguqulo elondoloziwe yekhwalithi ephelele ayishintshi. Le nketho ivela emibikweni emikhulu."
+          ]
+        ]
+      ],
+      [
+        "Idatha",
+        [
+          [
+            "Agcinwa kuphi amarekhodi ami?",
+            "Kudivayisi yakho. Ayikho i-akhawunti neseva yethu. Ku-iPhone, isipele se-iCloud sedivayisi yakho singase sifake idatha yohlelo lokusebenza."
+          ],
+          [
+            "Kwenzekani uma ngilahlekelwa yifoni?",
+            "Ngesipele ungahambisela amarekhodi akho kudivayisi entsha. Senze njalo ngaphansi kokuthi “Izilungiselelo” bese ugcina ifayela kwenye indawo ngaphandle kwefoni yakho, isibonelo kukhompyutha. Ngaphandle kwesipele, amarekhodi akho angalahleka."
+          ],
+          [
+            "Kuthiwani uma ngikhohlwa iphasiwedi yesipele?",
+            "Lapho ifayela alisakwazi ukuvulwa. Uhlelo lokusebenza aluyigcini iphasiwedi, futhi nathi asikwazi ukuyisetha kabusha. Uma amarekhodi akho asesefonini, dala isipele esisha."
+          ],
+          [
+            "Ukhiye wohlelo lokusebenza uvikela ini?",
+            "Uvimbela abanye ukuvula i-FactNote, ngisho noma ifoni yakho ivuliwe. Awuyibetheli idatha yakho. Ngakho vikela nefoni yakho ngekhodi."
+          ],
+          [
+            "Ingabe izithombe ziqukethe indawo?",
+            "Hhayi kulokho owabelana ngakho. Umbiko, isicaphuno nokukhethwa kwezithombe kuqukethe amakhophi adwetshwe kabusha ngaphandle kwayo. Isithombe sokuqala esikudivayisi yakho singase siyiqukathe."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "I-FactNote isebenza kumaphi amadivayisi?",
+            "Ku-iPhone naku-iPad ane-iOS 16 noma ngaphezulu nakumadivayisi e-Android ane-Android 8 noma ngaphezulu. Amarekhodi akho awavumelanisi ngokuzenzakalela phakathi kwamadivayisi."
+          ],
+          [
+            "Ingabe omunye umuntu naye uyaludinga uhlelo lokusebenza?",
+            "Cha. Usayina efonini yakho futhi uthola umbiko njenge-PDF, isibonelo nge-imeyili."
+          ],
+          [
+            "Ingabe ngingayisebenzisa i-FactNote emsebenzini?",
+            "Yebo, isibonelo ekuqashiseni, ekuphathweni kwezakhiwo noma ekuqashisweni kwezimoto. Uma uyisebenzisela umsebenzi, kufanele ufeze nezibopho zakho ngaphansi komthetho wokuvikelwa kwedatha."
+          ],
+          [
+            "Ingabe ngiyayidinga i-inthanethi?",
+            "Cha. Ukurekhoda, ukusayina nokudala umbiko kusebenza ngaphandle kwe-inthanethi. Udinga uxhumo ukuze uwuthumele nokuthenga inguqulo egcwele."
+          ],
+          [
+            "I-FactNote itholakala ngaziphi izilimi?",
+            "Ngezilimi ezingu-98, zona lezo ezikule webhusayithi. Ulimi lwe-PDF ulukhetha ngokuhlukile kolimi lohlelo lokusebenza."
+          ]
+        ]
+      ],
+      [
+        "Ukuzama mahhala nenguqulo egcwele",
+        [
+          [
+            "Ibiza malini i-FactNote?",
+            "Irekhodi elilodwa eliphelele limahhala, kusukela ekulidaleni kuze kube yi-PDF esayiniwe. Kuze kuphothulwe umbiko wokuqala, ungalahla uhlaka bese uqala kabusha. Ukuze uthole amanye amarekhodi, uthenga inguqulo egcwele kanye. Akukho kubhalisa. Isitolo sikubonisa intengo ngaphambi kokuthenga. Ungabuka, ulungise futhi wabelane ngemibiko ephothuliwe noma nini ngaphandle kokuthenga lutho. EJalimane ibiza 9,99 € kanye. Kwamanye amazwe nezimali, intengo ingahluka. Kusebenza intengo isitolo esikubonisa yona ngaphambi kokuthenga."
+          ],
+          [
+            "Ingabe ngiyayidinga inguqulo egcwele ukuze kubuyiswe?",
+            "Yebo. Ukubuyiswa noma ukuhlolwa okulandelayo kuyirekhodi elisha elinombiko walo. Ngaphandle kwenguqulo egcwele, usengalibuka, ulilungise futhi wabelane ngerekhodi lakho lokuqala."
+          ],
+          [
+            "Ingabe ngingaqala ngizame ukubuyiswa?",
+            "Yebo, nge-“Isibonelo: ukubuyiselwa” ekhasini lokuqala elingenalutho noma ngaphansi kokuthi “Izilungiselelo”. Imoto iqanjiwe. Akukho okulondolozwayo, futhi irekhodi lakho lamahhala lihlala likhona."
+          ],
+          [
+            "Ingabe ukuthenga kuyasebenza nasefonini entsha?",
+            "Yebo, nge-akhawunti efanayo ye-Apple noma ye-Google. Akukwazi ukudluliselwa kusuka ku-Apple kuya ku-Google noma okuphambene. Uhambisela amarekhodi akho efonini entsha ngesipele. Uma inguqulo egcwele ishoda lapho, thepha “Buyisela okuthengiwe”."
+          ],
+          [
+            "Ingabe ngingayithola imali yami futhi?",
+            "Sicela uxhumane nesitolo othenge kuso. Uma ubhajwa lapho, sibhalele. Ngemva kokubuyiselwa kwemali, inguqulo egcwele ingase ikhiywe futhi, kodwa amarekhodi akho akhona ahlala esebenziseka. Amalungelo akho lapho uthenga achazwe emigomweni yokusebenzisa."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Izihloko zosizo",
+      "kauf": "Ukuthenga",
+      "sicherung": "Isipele",
+      "kontakt": "Ukuxhumana"
+    }
+  },
+  "ort": "zu_ZA",
+  "zumInhalt": "Yeqela kokuqukethwe",
+  "sprache": "Ulimi",
+  "menue": "Amakhasi",
+  "nav": {
+    "start": "Ekhaya",
+    "support": "Usizo",
+    "datenschutz": "Ubumfihlo",
+    "impressum": "Imininingwane yomshicileli",
+    "nutzung": "Imigomo"
+  },
+  "datenschutz": {
+    "titel": "Inqubomgomo yobumfihlo ye-FactNote",
+    "beschreibung": "Inqubomgomo yobumfihlo yohlelo lokusebenza i-FactNote nale webhusayithi.",
+    "h1": "Inqubomgomo yobumfihlo",
+    "lead": "Isebenza ohlelweni lokusebenza i-FactNote nakule webhusayithi."
+  },
+  "impressum": {
+    "titel": "Ulwazi olusemthethweni lwe-FactNote",
+    "beschreibung": "Ulwazi olusemthethweni lohlelo lokusebenza i-FactNote nale webhusayithi.",
+    "h1": "Imininingwane yomshicileli",
+    "lead": "Lusebenza ohlelweni lokusebenza i-FactNote nakule webhusayithi."
+  },
+  "webDatenschutz": {
+    "titel": "Le webhusayithi",
+    "absaetze": [
+      "Le webhusayithi isingathwa ku-GitHub Pages, isevisi ye-GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Uma uvula ikhasi, i-GitHub icubungula emalogini ayo idatha edingekayo ngokobuchwepheshe, kuhlanganise nekheli lakho le-IP, isikhathi, ikhasi elivuliwe, isiphequluli nesistimu yokusebenza.",
+      "Lokhu kuyadingeka ukuze iwebhusayithi itholakale futhi iphephe. Isisekelo somthetho yintshisekelo yethu esemthethweni kulokho (Art. 6 (1) (f) GDPR). Asinawo umthelela ebubanzini noma esikhathini salawa malogi. Idatha ingase idluliselwe e-USA. Olunye ulwazi lusenqubomgomweni yobumfihlo ye-GitHub (docs.github.com/site-policy). I-GitHub iqinisekiswe ngaphansi kohlaka lwe-EU-US Data Privacy Framework, olunesinqumo sokwanela seKhomishana YaseYurophu (Art. 45 GDPR).",
+      "Le webhusayithi ayifaki ma-cookie, ayikali kuvakasha futhi ayilayishi mafonti, zithombe noma zikripthi zabanye abahlinzeki. Imithetho yelinye ikhasi isebenza kuphela uma uthepha isixhumanisi esiya ekhasini langaphandle."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Izixhumanisi",
+    "absaetze": [
+      "Le webhusayithi iqukethe izixhumanisi eziya emakhasini abanye abahlinzeki. Labo bahlinzeki banomthwalo wemfanelo ngokuqukethwe yiwo. Ngesikhathi kufakwa izixhumanisi, kwakungabonakali ukwephulwa komthetho. Uma sizwa ngakho, siyasisusa isixhumanisi."
+    ]
+  },
+  "fehlt": {
+    "titel": "Ikhasi alitholakalanga",
+    "text": "Leli khasi alikho noma alisekho.",
+    "link": "Iya ekhasini lokuqala"
+  },
+  "storeApple": "Landa i-FactNote ku-App Store",
+  "storeGoogle": "Landa i-FactNote ku-Google Play",
+  "nutzung": {
+    "titel": "FactNote: Imigomo yokusebenzisa",
+    "beschreibung": "FactNote: Imigomo yokusebenzisa.",
+    "h1": "Imigomo yokusebenzisa",
+    "lead": "Isebenza ohlelweni lokusebenza i-FactNote."
+  }
+}

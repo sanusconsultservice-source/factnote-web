@@ -1,0 +1,281 @@
+{
+  "name": "Oʻzbekcha",
+  "untertitel": "Topshirish va shikastlar PDF’da",
+  "start": {
+    "titel": "FactNote: topshirish va shikastlarni suratlar bilan qayd eting",
+    "beschreibung": "Kvartira, avtomobil yoki shikastni bandma-band suratlar bilan hujjatlashtiring, telefonda imzolang va PDF sifatida ulashing. Hisob yoʻq, maʼlumotlar qurilmangizda qoladi.",
+    "h1": "Topshirishdagi holatni qayd eting",
+    "lead": "Telefon bilan kvartira yoki avtomobilni koʻrib chiqing, kamchiliklarni suratga oling va hammaga imzolating. Oxirida qoʻlingizda tayyor PDF hisobot boʻladi.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Ilovadagi “Pol” bandi, kamchilik bor deb belgilangan, bitta kuzatuv va ikki surat bilan",
+      "seite": "Oʻsha suratlar bilan PDF hisobot sahifasi",
+      "unterschrift": "Ilovada barmoq bilan imzo",
+      "bericht": "Ilovada tayyor hisobot",
+      "vergleich": "Ilovada qaytarish: oldingi tirnalish endi oʻzgarmagan deb qayd etilgan",
+      "raum": "Ilovada oshxona bandlari, polda kamchilik bor"
+    },
+    "bilderHinweis": "Rasmlar ilovadan. Barcha ism, joy va suratlar oʻylab topilgan.",
+    "wegTitel": "Koʻrikdan hisobotgacha",
+    "weg": [
+      [
+        "Suratga olish",
+        "Boʻlimlar, bandlar, hisoblagichlar va kalitlar tayyor. Joyida boʻlganini bosing, kamchiligi borini suratga oling."
+      ],
+      [
+        "Imzolang",
+        "Hamma barmoq bilan imzolashdan oldin hisobotni koʻradi. Keyin oʻsha versiya oʻzgarmaydi."
+      ],
+      [
+        "Yuboring",
+        "PDF faylni elektron pochta yoki xabar orqali ulashing. Tuzatish yangi versiya boʻladi, eskisi qoladi. Fayl pochtangiz uchun juda katta boʻlsa, kichikroq suratli ixcham versiyani ulashing."
+      ]
+    ],
+    "vorlagenTitel": "Uchta andoza, boshidan tayyor",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Uy-joy",
+        "Xonama-xona, hisoblagich koʻrsatkichlari va kalitlar bilan. Koʻchib kirish, koʻchib chiqish va kvartiralarni boshqarish uchun."
+      ],
+      [
+        "fahrzeug",
+        "Avtomobil",
+        "Tashqarisi, salon, bosib oʻtilgan masofa, bak yoki batareya va jihozlar. Ijara, sotish va xizmat avtomobillari uchun."
+      ],
+      [
+        "schaden",
+        "Shikast",
+        "Nima koʻrindi, kim nima dedi va nima qilindi? Har bir yozuvning oʻz vaqti va oʻz suratlari bor."
+      ]
+    ],
+    "vergleichTitel": "Qaytarishda avvalgisi va hozirgisini koʻrasiz",
+    "vergleichText": "Qaytarishni oldingi topshirishdan boshlang. FactNote har bandda oʻshanda nima qayd etilganini va suratlarni koʻrsatadi. Nima oʻsha-oʻsha va nima oʻzgarganini yozing, hisobot ikkalasini yonma-yon qoʻyadi. Eski surat yonida darhol oʻsha joydan yangisini olishingiz mumkin.",
+    "kannTitel": "Yana nimalar bor",
+    "kann": [
+      [
+        "Taʼmirlash uchun koʻchirma",
+        "Ustaxonaga faqat kerakli band va suratlarni, imzolarsiz berasiz."
+      ],
+      [
+        "Vazifalar va sanalar",
+        "Aloqa shaxsi va muddati bilan vazifalar yarating va keyin nima bajarilganini koʻring. Xohlasangiz, telefon eslatadi. Har obyekt uchun barcha holatlarni va hali ochiqlarini koʻrasiz."
+      ],
+      [
+        "Oʻz andozalaringiz",
+        "Koʻp ishlatadigan boʻlim va bandlaringizni keyingi holat uchun andoza sifatida saqlang."
+      ],
+      [
+        "Zaxira nusxa va qulf",
+        "Holatlaringizni parolingiz bilan shifrlangan faylga zaxiralang va ilovani yuzingiz, barmoq izingiz yoki qurilma kodi bilan qulflang."
+      ],
+      [
+        "98 til",
+        "Ilova va hisobot tili har xil boʻlishi mumkin. Shunda boshqa tomon oʻqiy oladigan hisobotni oladi."
+      ],
+      [
+        "Xolis iboralar",
+        "FactNote nima koʻringanini va kim nima deganini qayd etadi. Ilova sabab, ayb yoki javobgarlikni baholamaydi."
+      ]
+    ],
+    "datenTitel": "Holatlaringiz qurilmangizda qoladi",
+    "datenText": "Hisob yoʻq, bizning serverimiz yoʻq, reklama va kuzatuv yoʻq. Kiritganlaringizni koʻra olmaymiz. Ilova faqat oʻzingiz ulashgan yoki zaxiralaganingizni uzatadi.",
+    "datenLink": "Maxfiylik siyosatini oʻqing",
+    "gruenderTitel": "Buning ortida kim turibdi",
+    "mehr": "Koʻp beriladigan savollar va aloqa",
+    "preisZeile": "Birinchi holat bepul. Toʻliq versiya bir marta 9,99 €, obuna yoʻq.",
+    "preis": {
+      "titel": "Avval sinang, keyin bir marta sotib oling",
+      "karten": [
+        [
+          "Birinchi holat",
+          "bepul",
+          [
+            "Maʼlumotlardan imzolangan PDF faylgacha",
+            "Suratlar, vazifalar va tuzatishlar bilan",
+            "Tayyor hisobotlar doim ochiladi",
+            "Faqat birinchi hisobot yakunlanganda hisoblanadi"
+          ]
+        ],
+        [
+          "Toʻliq versiya",
+          "bir marta 9,99 €",
+          [
+            "Istalgancha holat",
+            "Qaytarishlar va qayta koʻriklar",
+            "Obuna yoʻq"
+          ]
+        ]
+      ],
+      "hinweis": "Boshqa mamlakat va valyutalarda narx farq qilishi mumkin. Doʻkon xariddan oldin koʻrsatgan narx amal qiladi."
+    },
+    "preisOrt": "Boshqa mamlakatlarda doʻkoningiz koʻrsatgan narx amal qiladi."
+  },
+  "support": {
+    "titel": "FactNote uchun yordam",
+    "beschreibung": "FactNote uchun yordam: koʻp beriladigan savollar va aloqa.",
+    "h1": "Yordam",
+    "lead": "Bu yerda koʻp beriladigan savollarga javoblar bor. Sizniki boʻlmasa, bizga yozing.",
+    "rolle": "Asoschi · Sanus Consult",
+    "motivation": "Topshirishlarni soddalashtirmoqchi edim: holatni birga koʻrish, suratlar bilan qayd etish, darhol imzolash va PDF sifatida berish. Shunda ikkala tomon ham keyin holat qanday boʻlganini koʻra oladi. Boshidan adolatli.",
+    "email": "Elektron pochta",
+    "telefon": "Telefon",
+    "land": "Germaniya",
+    "hinweis": "Biror narsa notoʻgʻri ishlasa, qurilma modeli, operatsion tizim versiyasi va bu qachon yuz berishining qisqa tavsifi bizga yordam beradi. Iltimos, bizga holatlaringizdan hisobot yoki suratlar yubormang.",
+    "faqTitel": "Koʻp beriladigan savollar",
+    "faq": [
+      [
+        "Hisobot va imzo",
+        [
+          [
+            "Imzolangan hisobotni hali oʻzgartira olamanmi?",
+            "Imzolangan versiya shundayligicha qoladi. Yangi versiya yaratish uchun “Tuzatish”ni bosing, uni hamma qaytadan imzolaydi. Oldingi versiyani ham ochishingiz mumkin."
+          ],
+          [
+            "Kimdir imzolashni istamasa-chi?",
+            "Hisobotni baribir yakunlashingiz mumkin. Ilova avval kimning imzosi yetishmasligini koʻrsatadi."
+          ],
+          [
+            "Hisobot dalil hisoblanadimi?",
+            "Bunga vaʼda bera olmaymiz. FactNote maʼlumot va suratlarni qayd etadi, yuridik maslahat va ekspert xulosasining oʻrnini bosmaydi. Ekrandagi imzo malakali elektron imzo emas."
+          ],
+          [
+            "Hisobot pochtam uchun juda katta. Nima qilsam boʻladi?",
+            "Tayyor hisobotni ochib, “Ixcham”ni tanlang. Ilova suratlarni kichraytiradi, matn va imzolar oʻzgarmaydi. Toʻliq sifatli saqlangan versiya oʻzgarmay qoladi. Bu tanlov katta hisobotlarda chiqadi."
+          ]
+        ]
+      ],
+      [
+        "Maʼlumotlar",
+        [
+          [
+            "Holatlarim qayerda turadi?",
+            "Qurilmangizda. Hisob ham, bizning serverimiz ham yoʻq. iPhone’da qurilmangizning iCloud zaxirasi ilova maʼlumotlarini ham olishi mumkin."
+          ],
+          [
+            "Telefonimni yoʻqotsam, nima boʻladi?",
+            "Zaxira nusxa bilan holatlaringizni yangi qurilmaga oʻtkazishingiz mumkin. Uni “Sozlamalar” ostida muntazam yarating va faylni telefondan boshqa joyda, masalan, kompyuterda saqlang. Zaxira nusxasiz holatlaringiz yoʻqolishi mumkin."
+          ],
+          [
+            "Zaxira nusxa parolini unutsam-chi?",
+            "Unda faylni ochib boʻlmaydi. Ilova parolni saqlamaydi, biz ham uni tiklay olmaymiz. Holatlaringiz hali telefonda boʻlsa, yangi zaxira nusxa yarating."
+          ],
+          [
+            "Ilova qulfi nimani himoya qiladi?",
+            "U telefoningiz ochiq boʻlganda ham boshqalar FactNoteni ochishiga yoʻl qoʻymaydi. Maʼlumotlaringizni shifrlamaydi. Shuning uchun telefoningizni ham kod bilan himoyalang."
+          ],
+          [
+            "Suratlarda joylashuv bormi?",
+            "Ulashganingizda yoʻq. Hisobot, koʻchirma va suratlar tanlovida usiz qayta chizilgan nusxalar boʻladi. Qurilmangizdagi asl nusxada boʻlishi mumkin."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "FactNote qaysi qurilmalarda ishlaydi?",
+            "iOS 16 yoki undan yangi iPhone va iPad’da hamda Android 8 yoki undan yangi Android qurilmalarida. Holatlaringiz qurilmalar oʻrtasida avtomatik sinxronlanmaydi."
+          ],
+          [
+            "Boshqa tomonga ham ilova kerakmi?",
+            "Yoʻq. U sizning telefoningizda imzolaydi va hisobotni PDF sifatida oladi, masalan, elektron pochta orqali."
+          ],
+          [
+            "FactNotedan ishda foydalana olamanmi?",
+            "Ha, masalan, ijaraga berish, mulkni boshqarish yoki avtomobil ijarasi uchun. Ishda foydalansangiz, maʼlumotlarni himoya qilish qonunchiligi boʻyicha majburiyatlaringizni ham bajarishingiz kerak."
+          ],
+          [
+            "Internet kerakmi?",
+            "Yoʻq. Qayd etish, imzolash va hisobot yaratish internetsiz ishlaydi. Aloqa yuborish va toʻliq versiyani sotib olish uchun kerak."
+          ],
+          [
+            "FactNote qaysi tillarda bor?",
+            "98 tilda, bu veb-saytdagi tillar bilan bir xil. PDF tilini ilova tilidan alohida tanlaysiz."
+          ]
+        ]
+      ],
+      [
+        "Bepul sinash va toʻliq versiya",
+        [
+          [
+            "FactNote qancha turadi?",
+            "Bitta toʻliq holat bepul, yaratishdan imzolangan PDF faylgacha. Birinchi hisobot tayyor boʻlguncha qoralamadan voz kechib, qaytadan boshlashingiz mumkin. Keyingi holatlar uchun toʻliq versiyani bir marta sotib olasiz. Bu obuna emas. Narxni doʻkon xariddan oldin koʻrsatadi. Yakunlangan hisobotlarni doim hech narsa sotib olmasdan koʻrishingiz, tuzatishingiz va ulashishingiz mumkin. Germaniyada bu bir marta 9,99 €. Boshqa mamlakat va valyutalarda narx farq qilishi mumkin. Doʻkon xariddan oldin koʻrsatgan narx amal qiladi."
+          ],
+          [
+            "Qaytarish uchun toʻliq versiya kerakmi?",
+            "Ha. Qaytarish yoki qayta koʻrik oʻz hisobotiga ega yangi holatdir. Toʻliq versiyasiz ham birinchi holatingizni koʻrishingiz, tuzatishingiz va ulashishingiz mumkin."
+          ],
+          [
+            "Qaytarishni oldindan sinab koʻrsam boʻladimi?",
+            "Ha, boʻsh boshlangʻich sahifada yoki “Sozlamalar” ichida “Misol: qaytarish” bilan. Avtomobil oʻylab topilgan. Hech narsa saqlanmaydi va bepul holatingiz ishlatilmay qoladi."
+          ],
+          [
+            "Xarid yangi telefonda ham amal qiladimi?",
+            "Ha, oʻsha Apple yoki Google hisobi bilan. Uni Appledan Googlega yoki aksincha oʻtkazib boʻlmaydi. Holatlaringizni yangi telefonga zaxira nusxa bilan oʻtkazasiz. Toʻliq versiya u yerda boʻlmasa, “Xaridni tiklash”ni bosing."
+          ],
+          [
+            "Pulimni qaytarib olsam boʻladimi?",
+            "Iltimos, xarid qilgan doʻkoningizga murojaat qiling. U yerda hal boʻlmasa, bizga yozing. Pul qaytarilgach, toʻliq versiya yana qulflanishi mumkin, mavjud holatlaringiz esa foydalanishga yaroqli qoladi. Xarid boʻyicha huquqlaringiz foydalanish shartlarida yozilgan."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Yordam mavzulari",
+      "kauf": "Xarid",
+      "sicherung": "Zaxira nusxa",
+      "kontakt": "Aloqa"
+    }
+  },
+  "ort": "uz_UZ",
+  "zumInhalt": "Mazmunga oʻtish",
+  "sprache": "Til",
+  "menue": "Sahifalar",
+  "nav": {
+    "start": "Boshlanish",
+    "support": "Yordam",
+    "datenschutz": "Maxfiylik",
+    "impressum": "Nashr maʼlumotlari",
+    "nutzung": "Shartlar"
+  },
+  "datenschutz": {
+    "titel": "FactNote maxfiylik siyosati",
+    "beschreibung": "FactNote ilovasi va bu veb-sayt uchun maxfiylik siyosati.",
+    "h1": "Maxfiylik siyosati",
+    "lead": "FactNote ilovasi va bu veb-sayt uchun."
+  },
+  "impressum": {
+    "titel": "FactNote nashr maʼlumotlari",
+    "beschreibung": "FactNote ilovasi va bu veb-saytning nashr maʼlumotlari.",
+    "h1": "Nashr maʼlumotlari",
+    "lead": "FactNote ilovasi va bu veb-sayt uchun."
+  },
+  "webDatenschutz": {
+    "titel": "Bu veb-sayt",
+    "absaetze": [
+      "Veb-sayt GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA kompaniyasining GitHub Pages xizmatida joylashgan. Sahifani ochganingizda GitHub oʻz jurnallarida texnik jihatdan zarur maʼlumotlarni, jumladan, IP manzilingiz, vaqt, ochilgan sahifa, brauzer va operatsion tizimni qayta ishlaydi.",
+      "Bu veb-sayt ochiq va xavfsiz boʻlishi uchun zarur. Huquqiy asos: bundagi qonuniy manfaatimiz (GDPR 6-modda 1-qism (f) bandi). Bu jurnallarning hajmi va muddatiga taʼsir qila olmaymiz. Bunda maʼlumotlar AQShga uzatilishi mumkin. Batafsil GitHub maxfiylik siyosatida (docs.github.com/site-policy). GitHub Yevropa Komissiyasining yetarlilik qarori mavjud boʻlgan YeI-AQSh maʼlumotlar maxfiyligi asosi (EU-US Data Privacy Framework) boʻyicha sertifikatlangan (GDPR 45-modda).",
+      "Veb-sayt cookie-fayllar qoʻymaydi, tashrif buyuruvchilarni sanamaydi va boshqa provayderlardan shrift, rasm yoki skript yuklamaydi. Tashqi sahifaning qoidalari faqat unga olib boradigan havolani bosganingizda amal qiladi."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Havolalar",
+    "absaetze": [
+      "Bu veb-saytda boshqa provayderlarning sahifalariga havolalar bor. Ularning mazmuniga oʻsha provayderlar javobgar. Havolalar qoʻyilganda hech qanday qonunbuzarlik aniqlanmagan. Bunday holat bizga maʼlum boʻlsa, havolani olib tashlaymiz."
+    ]
+  },
+  "fehlt": {
+    "titel": "Sahifa topilmadi",
+    "text": "Bu sahifa yoʻq yoki endi mavjud emas.",
+    "link": "Boshlangʻich sahifaga"
+  },
+  "storeApple": "FactNote ilovasini App Store’dan yuklab oling",
+  "storeGoogle": "FactNote ilovasini Google Play’dan yuklab oling",
+  "nutzung": {
+    "titel": "FactNote: Foydalanish shartlari",
+    "beschreibung": "FactNote: Foydalanish shartlari.",
+    "h1": "Foydalanish shartlari",
+    "lead": "FactNote ilovasi uchun."
+  }
+}

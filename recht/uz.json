@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Germaniyaning raqamli xizmatlar toʻgʻrisidagi qonuni (DDG) 5-moddasiga koʻra maʼlumot",
+      "absaetze": [
+        "{firma}\nEgasi: {inhaber}\n{strasse}\n{ort}\nGermaniya"
+      ]
+    },
+    {
+      "titel": "Aloqa",
+      "absaetze": [
+        "Telefon: {telefon}\nElektron pochta: {email}"
+      ]
+    },
+    {
+      "titel": "Qoʻshilgan qiymat soligʻi",
+      "absaetze": [
+        "Germaniyaning qoʻshilgan qiymat soligʻi toʻgʻrisidagi qonuni 27a-moddasiga koʻra QQS identifikatsiya raqami: {ustId}"
+      ]
+    },
+    {
+      "titel": "Germaniyaning media toʻgʻrisidagi davlat shartnomasi (MStV) 18-moddasi 2-qismiga koʻra mazmun uchun masʼul shaxs",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Isteʼmolchilar nizolarini hal qilish",
+      "absaetze": [
+        "Biz isteʼmolchilar nizolari boʻyicha yarashtirish organi oldidagi nizolarni hal qilish tartibida ishtirok etishga majbur ham, tayyor ham emasmiz."
+      ]
+    },
+    {
+      "titel": "Ilova nima qilmaydi",
+      "absaetze": [
+        "{app} siz kiritgan va suratga olganlaringizni qayd etadi. Ilova yozuvlaringizni tekshirmaydi, shikastni ham, sababni ham, javobgarlikni ham baholamaydi. U yuridik maslahat va ekspert xulosasining oʻrnini bosmaydi. Hisobot dalil sifatida qabul qilinishiga vaʼda bera olmaymiz.",
+        "Nima uchun javob berishimiz foydalanish shartlarida yozilgan."
+      ]
+    },
+    {
+      "titel": "Mualliflik huquqi",
+      "absaetze": [
+        "Ilovaning matnlari, rasmlari va dastur kodi mualliflik huquqi bilan himoyalangan. Ulardan qonun ruxsat berganidan ortiq foydalanmoqchi boʻlganga bizning roziligimiz kerak. Tarkibdagi boshqalarga tegishli qismlarning oʻz litsenziyalari bor.",
+        "Hisobot va suratlaringizga hech qanday huquq olmaymiz. Ularni berayotganda boshqalarning huquqlariga, masalan, suratlar va shaxsiy maʼlumotlarda, rioya qiling."
+      ]
+    },
+    {
+      "titel": "Oxirgi yangilanish",
+      "absaetze": [
+        "2026-yil dekabr. Til versiyalari farq qilsa, majburiy qonun boshqacha talab qilmasa, nemis tilidagi versiya amal qiladi."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Qisqacha",
+      "absaetze": [
+        "{app} holatlaringiz, suratlaringiz va hisobotlaringizni qurilmangizda saqlaydi. Hisob ham, bizning serverimiz ham yoʻq. Yozuvlaringizni koʻra olmaymiz.",
+        "Ilova faqat oʻzingiz ulashgan yoki zaxiralaganingizni uzatadi. Ilovada reklama ham, foydalanish tahlili ham yoʻq."
+      ]
+    },
+    {
+      "titel": "Nazoratchi (maʼlumotlar qayta ishlanishiga masʼul)",
+      "absaetze": [
+        "{firma}\nEgasi: {inhaber}\n{strasse}\n{ort}\nGermaniya\nTelefon: {telefon}\nElektron pochta: {email}",
+        "Biz oʻzimiz bajaradigan qayta ishlashga masʼulmiz, masalan, bizga xat yozganingizda. Ilovadagi yozuvlar faqat sizning qoʻlingizda."
+      ]
+    },
+    {
+      "titel": "Ilovada qanday maʼlumotlar bor",
+      "absaetze": [
+        "Ilova siz kiritgan, suratga olgan yoki tanlaganlarni saqlaydi. Bundan tashqari, holatlarga raqam beradi va nima qachon yaratilgan, oʻzgartirilgan yoki imzolanganini qayd etadi.",
+        "Holatlar: joy yoki avtomobil, sana, tekshiruv bandlari, hisoblagich koʻrsatkichlari, kalitlar, kuzatuvlar, teglar, shuningdek, aloqa shaxsi, muddati va eslatmasi bor vazifalar. “Sanalar” sahifasi faqat holatlaringizda allaqachon bor narsani koʻrsatadi.",
+        "Ishtirokchilar: ism, rol, bayonotlar va vaqti bilan imzo.",
+        "Sarlavhasi va olingan vaqti bilan suratlar hamda tayyor hisobotlar. Shuningdek, oʻz andozalaringiz va til, koʻrinish, qogʻoz oʻlchami kabi sozlamalar. Bepul holatingiz ishlatilgan-ishlatilmagani va toʻliq versiya sotib olingan-olinmagani haqida qayd ham bor. Boshlagan yozuvingizni ilova siz saqlaguningizcha yoki voz kechguningizcha eslab turadi."
+      ]
+    },
+    {
+      "titel": "Qurilmada saqlash",
+      "absaetze": [
+        "Hammasi ilovaning himoyalangan xotirasida turadi. Ilova bularning hech birini bizga ham, uchinchi shaxslarga ham yubormaydi va internetsiz ishlaydi. Ilova siz soʻragan ishni bajarishi uchun bu xotiraga kirish zarur (Germaniyaning TDDDG qonuni, 25-modda, 2-qism, 2-band).",
+        "iPhone’da qurilmangizning iCloud zaxirasi ilova maʼlumotlarini ham olishi mumkin. U ishlashini qurilma sozlamalarida oʻzingiz belgilaysiz, Apple shartlari amal qiladi. Android’da ilova Google hisobingizdagi zaxiradan chiqarib tashlangan.",
+        "“Sozlamalar” ostida holatlaringizni surat va hisobotlari bilan hamda oʻz andozalaringizni faylga koʻchirishingiz va undan tiklashingiz mumkin. Sozlamalaringiz va shikastlangan holatlar kirmaydi. Bu faylni biz olmaymiz. U siz tanlagan ilova yoki joyga boradi. Unda suratlarning asl nusxalari ham bor, ichida yozilgan boʻlsa, joylashuvi bilan birga.",
+        "Fayl parolingiz bilan shifrlanadi. Ilova parolni saqlamaydi va biz uni bilmaymiz. Uni unutsangiz, faylni hech kim, biz ham ocha olmaymiz. Yaroqli zaxira nusxasiz qurilmani yoʻqotish holatlaringizni yoʻqotishni bildirishi mumkin.",
+        "Ilovani sozlamalarda Face ID, Touch ID, barmoq izi yoki qurilma kodi bilan qulflashingiz mumkin. Tekshiruvni operatsion tizim bajaradi. Ilova faqat u muvaffaqiyatli oʻtganini biladi. Qulf boshqalar ilovani ochishiga yoʻl qoʻymaydi. U maʼlumotlaringizni shifrlamaydi. Qurilmangizda kod boʻlmay qolsa, yangisini oʻrnatguningizcha ilova qulflangan boʻladi. Holatlaringiz saqlanadi."
+      ]
+    },
+    {
+      "titel": "Imzolar",
+      "absaetze": [
+        "Imzolar hisobotda koʻrinishi uchun chizilgan chiziqlar sifatida saqlanadi. Ilova imzolash paytida bosim va tezlikni yozmaydi. Imzolarni taqqoslamaydi va ular orqali hech kimni tanimaydi. Har biri hisobotning aynan bitta versiyasiga tegishli."
+      ]
+    },
+    {
+      "titel": "Kamera va suratlar",
+      "absaetze": [
+        "Surat ilovaga faqat uni oʻzingiz olsangiz yoki tanlasangiz tushadi. Ilova suratlaringizni titmaydi.",
+        "Ilova asl nusxani saqlaydi. Qurilmangiz faylga yozsa, unda joylashuv va kamera haqidagi maʼlumotlar boʻlishi mumkin. Koʻrsatish, hisobotlar va ulashish uchun ilova bu maʼlumotlarsiz qayta chizilgan nusxalardan foydalanadi. Asl nusxadan faqat olingan vaqtni oʻqiydi.",
+        "Suratni oʻchirsangiz, ilova asl nusxani va nusxalarni ham oʻchiradi. Oʻchirishni darhol bekor qila olishingiz uchun fayllar biroz keyin yoʻqoladi. Surat yakunlangan hisobotga tegishli boʻlsa, holatni oʻchirguningizcha oʻsha hisobot uchun saqlanadi. Holatdan qaytarish yoki qayta koʻrik yaratgan boʻlsangiz, u olgan maʼlumot va suratlarini saqlaydi. Suratlar kutubxonangizdagi rasmlarga tegilmaydi."
+      ]
+    },
+    {
+      "titel": "Boshqa odamlar haqidagi maʼlumotlar",
+      "absaetze": [
+        "Holatda boshqa odamlar haqida maʼlumot boʻlishi mumkin, masalan, ismlar, bayonotlar, imzolar va ularning uyi yoki avtomobili suratlari. Faqat holatga keragini kiriting. Bu maʼlumotlar haqida biz emas, siz qaror qilasiz.",
+        "Ilovadan ishda foydalansangiz, bu maʼlumotlar uchun GDPR boʻyicha siz yoki kompaniyangiz javobgar. Bunga ishtirokchilarni xabardor qilish va ularning huquqlariga rioya qilish ham kiradi.",
+        "Hech kimni roziligisiz va holatga tegishli boʻlmagan maxfiy narsalarni suratga olmang."
+      ]
+    },
+    {
+      "titel": "Biror narsani ulashganda",
+      "absaetze": [
+        "Ulashganda ilova hisobot, koʻchirma yoki suratlarni siz tanlagan ilovaga, masalan, pochta dasturiga beradi. Shundan keyin oʻsha provayder va qabul qiluvchining shartlari amal qiladi.",
+        "Toʻliq hisobotda ismlar, bayonotlar va imzolar bor. Taʼmirlash uchun koʻchirma va suratlar tanlovida faqat oʻsha uchun ruxsat berganingiz boʻladi. Vazifalar hisobotida aloqa maydonlaridagi ismlar va manzil faqat siz yoqsangiz boʻladi. Tavsif va izohlarda yozganlaringiz kiradi.",
+        "Ulashish uchun ilova nusxani vaqtinchalik xotirasiga qoʻyadi. Keyingi ulashishda u almashtiriladi. Bir kundan eski boʻlsa, ilova uni keyingi ochilishda oʻchiradi. “Barcha maʼlumotlarni oʻchirish” uni ham oʻchiradi."
+      ]
+    },
+    {
+      "titel": "Ruxsatlar va bildirishnomalar",
+      "absaetze": [
+        "Ilova kamera va suratlardan faqat surat qoʻshganingizda foydalanadi. U joylashuv, mikrofon va kontaktlarga murojaat qilmaydi.",
+        "Ilova bildirishnoma yuborish ruxsatini faqat eslatmani yoqqaningizda soʻraydi. Uni qurilmangizning oʻzi, serversiz rejalaydi. Bildirishnomada faqat vazifa muddati kelgani yoziladi."
+      ]
+    },
+    {
+      "titel": "Reklama yoʻq, kuzatuv yoʻq",
+      "absaetze": [
+        "Ilovada reklama, foydalanish tahlili va sizni tanib olishga imkon beradigan identifikatorlar yoʻq. Profil yaratmaymiz va avtomatlashtirilgan qarorlar qabul qilmaymiz."
+      ]
+    },
+    {
+      "titel": "App Store va Google Play",
+      "absaetze": [
+        "Ilovani Apple’ning App Store doʻkonidan yoki Google Play’dan olasiz. Yuklab olish, toʻlash va yangilashda doʻkon operatori mijoz hisobingiz, toʻlov maʼlumotlari va vaqt kabi maʼlumotlarni qayta ishlaydi. Bunga operator masʼul. Apple (apple.com/legal/privacy) va Google (policies.google.com/privacy) maxfiylik siyosatlari amal qiladi.",
+        "Toʻliq versiyani ilovada Apple yoki Google orqali sotib olasiz. Ilova ochilganda, xaridda va tiklashda doʻkondan toʻliq versiya sotib olingan-olinmaganini soʻraydi. Ishlayotganda ham doʻkondan bu haqda xabar oladi, masalan, toʻlov oʻtganda yoki qaytarilganda. Qurilmada faqat ha yoki yoʻqni va bepul holat ishlatilgan-ishlatilmaganini eslab qoladi. Bunda ismingiz va toʻlov maʼlumotlaringizni olmaymiz, yozuvlaringiz ham doʻkonga bormaydi. Internet boʻlmasa, oxirgi javob amal qiladi. Sotib olganingizdan foydalana olishingiz uchun bu tekshiruv zarur (TDDDG 25-modda 2-qism 2-band, GDPR 6-modda 1-qism (b) bandi).",
+        "Apple va Google bizga ilova necha marta yuklab olingani, sotib olingani yoki puli qaytarilgani haqida statistika beradi, masalan, mamlakat va davr boʻyicha. Ismingizni bizga bermaydi. Sharh yozsangiz, uni eʼlon qilgan ismingiz bilan koʻramiz va javob bera olamiz. Huquqiy asos ilova hisobini yuritish va uni yaxshilashdagi qonuniy manfaatimiz (GDPR 6-modda 1-qism (f) bandi), qonun bizdan hujjatlarni saqlashni talab qilgan hollarda esa GDPR 6-modda 1-qism (c) bandi.",
+        "Bir muncha vaqtdan keyin ilova sizdan baho soʻrashi mumkin. Buning oynasi Apple yoki Googledan keladi. Ilova baho bergan-bermaganingizni bilmaydi. Qurilmada faqat qachon soʻraganini eslab qoladi.",
+        "Qurilmangizda diagnostika maʼlumotlarini ilova ishlab chiquvchilar bilan ulashishga ruxsat bergan boʻlsangiz, Apple va Google bizga nosozlik hisobotlarini beradi. Ularda qurilma modeli va operatsion tizim versiyasi kabi texnik maʼlumotlar bor, holatlar yoʻq. Huquqiy asos: toʻgʻri ishlaydigan ilovaga boʻlgan qonuniy manfaatimiz (GDPR 6-modda 1-qism (f) bandi). Buni istalgan payt qurilma sozlamalarida oʻchirib qoʻyishingiz mumkin."
+      ]
+    },
+    {
+      "titel": "Bizga yozganingizda yoki qoʻngʻiroq qilganingizda",
+      "absaetze": [
+        "Bizga yozsangiz yoki qoʻngʻiroq qilsangiz, javob berish uchun aloqa maʼlumotlaringiz va murojaatingizni qayta ishlaymiz. Huquqiy asos, gap siz bilan shartnoma haqida boʻlsa, GDPR 6-modda 1-qism (b) bandi, aks holda (f) bandi. Qonuniy manfaatimiz soʻrovlarga javob berish va ilovani yaxshilashdan iborat. Bizga hech narsa aytishga majbur emassiz, lekin aloqa maʼlumotlarisiz javob bera olmaymiz.",
+        "Sozlamalardagi fikr-mulohaza pochta ilovangizni manzilimiz bilan ochadi. Faqat ilova versiyasi, qurilmangiz tizimi va til allaqachon yozilgan. Buni yuborishdan oldin koʻrasiz va oʻchirishingiz mumkin. Holatlar va suratlar kirmaydi.",
+        "Pochta qutimiz Googleda (Gmail). Bunda maʼlumotlar AQShga uzatilishi mumkin. Google YeI-AQSh maʼlumotlar maxfiyligi asosi (EU-US Data Privacy Framework) boʻyicha sertifikatlangan. Yevropa Komissiyasi buning uchun yetarlilik qarorini qabul qilgan (GDPR 45-modda). Tafsilotlar Google maxfiylik siyosatida (policies.google.com/privacy).",
+        "Xabarlarni kerak boʻlmay qolganda va qonuniy saqlash muddati boʻlmaganda oʻchiramiz. Iltimos, bizga holatlaringizdan hisobot yoki suratlar yubormang."
+      ]
+    },
+    {
+      "titel": "Maʼlumotlar qancha saqlanadi",
+      "absaetze": [
+        "Yozuvlaringiz ularni yoki butun holatlarni oʻchirguningizcha qurilmada qoladi. Sozlamalardagi “Barcha maʼlumotlarni oʻchirish” hammasini birdan oʻchiradi. Faqat bepul holatingiz ishlatilgani haqidagi qayd saqlanadi. Yakunlangan hisobotlar holatni oʻchirguningizcha qoladi. Ilovani oʻchirsangiz, qurilmangiz uning maʼlumotlarini ham oʻchiradi. iPhone’da faqat bepul holatingiz ishlatilgani haqidagi qayd qoladi. U qurilmangizning Keychain’ida saqlanadi va ilova oʻchirilgandan keyin ham qolishi mumkin. Unda siz yoki holatlaringiz haqida maʼlumot yoʻq va ilova uni hech qayerga yubormaydi. Android’da shu qaydni qurilmangizdagi Google Play xizmatlari saqlaydi. U ilova oʻchirilgandan keyin faqat u yerda Google zaxirasini yoqqan boʻlsangiz qoladi. Ilova uning bulutdagi zaxirasini talab qilmaydi.",
+        "Ulashgan yoki zaxiralagan fayllaringiz va qurilma zaxiralariga bu taalluqli emas."
+      ]
+    },
+    {
+      "titel": "Huquqlaringiz",
+      "absaetze": [
+        "Sizda maʼlumotlarga kirish (GDPR 15-modda), tuzatish (16-modda), oʻchirish (17-modda), qayta ishlashni cheklash (18-modda) va maʼlumotlarni koʻchirish (20-modda) huquqi bor.",
+        "Ilovadagi yozuvlaringizni qurilmangizda oʻzingiz koʻrasiz, oʻzgartirasiz va oʻchirasiz. Ular bizda yoʻq. Boshqa odamning hisobotida boʻlsangiz, oʻsha odamga murojaat qiling. Qolgan hammasi uchun {email} manziliga erkin shakldagi xabar kifoya."
+      ]
+    },
+    {
+      "titel": "Eʼtiroz bildirish huquqi",
+      "absaetze": [
+        "Maʼlumotlarni qonuniy manfaat asosida qayta ishlasak (GDPR 6-modda 1-qism (f) bandi), alohida vaziyatingizdan kelib chiqadigan sabablar bilan istalgan payt eʼtiroz bildirishingiz mumkin (GDPR 21-modda). {email} manziliga erkin shakldagi xabar kifoya."
+      ]
+    },
+    {
+      "titel": "Shikoyat qilish huquqi",
+      "absaetze": [
+        "Siz maʼlumotlarni himoya qilish boʻyicha nazorat organiga, masalan, yashash yoki ish joyingizda shikoyat qilishingiz mumkin. Bizga masʼul organ – Germaniyaning Reynland-Pfals yerining Maʼlumotlarni himoya qilish va axborot erkinligi boʻyicha vakili."
+      ]
+    },
+    {
+      "titel": "Oʻzgarishlar",
+      "absaetze": [
+        "Ilova yoki qonunlar oʻzgarganda bu siyosatni yangilaymiz. Joriy versiyani shu yerda topasiz.",
+        "Oxirgi yangilanish: 2026-yil dekabr. Til versiyalari farq qilsa, majburiy qonun boshqacha talab qilmasa, nemis tilidagi versiya amal qiladi."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Gap nima haqida",
+      "absaetze": [
+        "Bu shartlar {app} ilovasi uchun siz bilan bizning oʻrtamizda amal qiladi, undan shaxsiy yoki ish maqsadida foydalanishingizdan qatʼi nazar.",
+        "{firma}\nEgasi: {inhaber}\n{strasse}\n{ort}\nGermaniya\nTelefon: {telefon}\nElektron pochta: {email}",
+        "Isteʼmolchi sifatida majburiy qonun beradigan barcha huquqlaringiz saqlanadi. Bu shartlardagi hech narsa ularni cheklamaydi.",
+        "Hali balogʻatga yetmagan boʻlsangiz, xarid uchun ota-onangiz yoki vasiylaringizning roziligi kerak."
+      ]
+    },
+    {
+      "titel": "Ilova nima qiladi",
+      "absaetze": [
+        "{app} bilan topshirishlar va shikastlarni maʼlumotlar, suratlar va imzolar bilan qayd etasiz va PDF sifatida berasiz. Oldingi holatlarni taqqoslash, vazifa yaratish va eslatma oʻrnatish mumkin.",
+        "Hammasi qurilmangizda saqlanadi. Hisob ham, bizning serverimiz ham yoʻq. Ilova bilan ishlash uchun internet kerak emas, lekin ilovani yuklab olish, toʻliq versiyani sotib olish va hisobotlarni yuborish uchun kerak."
+      ]
+    },
+    {
+      "titel": "Ilova nima qilmaydi",
+      "absaetze": [
+        "Ilova maʼlumotlar toʻgʻriligini tekshirmaydi. U shikastni ham, sabab, ayb, xarajat yoki javobgarlikni ham baholamaydi. Yuridik maslahat va ekspert xulosasining oʻrnini bosmaydi.",
+        "Hisobotni qabul qilishni sud, sugʻurta yoki boshqa tomon oʻzi hal qiladi. Biz bunga vaʼda bera olmaymiz.",
+        "Ekrandagi imzo malakali elektron imzo emas. Qonun yozma shaklni talab qilgan joyda u yetarli emas. Ilova kim imzolayotganini ham tekshirmaydi.",
+        "Vaqtlar qurilmangizdan yoki rasm faylidan olinadi. U yerda notoʻgʻri boʻlsa, hisobotda ham notoʻgʻri boʻladi.",
+        "Eslatmalar yordamchi vosita. Qurilmangiz ularni kechiktirishi yoki koʻrsatmasligi mumkin. Muhim muddatlarda faqat ularga tayanmang.",
+        "Hisobot bir necha tilda mavjud. Faqat ilovaning doimiy matnlari tarjima qilingan, oʻzingiz kiritganlaringiz emas."
+      ]
+    },
+    {
+      "titel": "Siz nima qilasiz",
+      "absaetze": [
+        "Holatda nima boʻlishini siz hal qilasiz. Hisobotni imzolatish, yakunlash yoki berishdan oldin maʼlumotlarni tekshiring.",
+        "Hammaga hisobotni imzolashdan oldin koʻrsating. Har kim shaxsan va ixtiyoriy imzolaydi.",
+        "Boshqa odamlar haqida faqat holatga keragini kiriting va ularning huquqlariga, masalan, suratga olish va berishda, rioya qiling. Ilovadan ishda foydalansangiz, maʼlumotlarni himoya qilish qonunchiligi boʻyicha majburiyatlaringizni ham bajarishingiz kerak.",
+        "Ilovadan boshqalarni aldash uchun, masalan, yolgʻon maʼlumot yoki birovning imzosi bilan foydalanmang."
+      ]
+    },
+    {
+      "titel": "Maʼlumotlaringizni zaxiralash",
+      "absaetze": [
+        "Holatlaringizning bizda nusxasi yoʻq va ularni tiklay olmaymiz. Qurilmangiz yoʻqolsa, buzilsa yoki ilovani oʻchirsangiz, ular yoʻq boʻlishi mumkin.",
+        "Shuning uchun “Sozlamalar” ostida muntazam zaxira nusxa yarating va uni qurilmangizdan boshqa joyda saqlang. Fayl u yerga yetganini tekshiring. Parolsiz uni hech kim, biz ham ocha olmaymiz.",
+        "Ilova qulfi boshqalar ilovani ochishiga yoʻl qoʻymaydi. U maʼlumotlaringizni shifrlamaydi. Shuning uchun qurilmangizni kod bilan himoyalang."
+      ]
+    },
+    {
+      "titel": "Ilova bilan nima qila olasiz",
+      "absaetze": [
+        "Ilovadan butun dunyoda va muddatsiz, shaxsiy va ish maqsadida, doʻkoningiz ruxsat bergan barcha qurilmalarda foydalanishingiz mumkin. Bu huquq mutlaq emas, yaʼni uni boshqalarga ham beramiz.",
+        "Ilovani sotish, ijaraga berish yoki oʻzgartirilgan holda tarqatish mumkin emas. Qonun ruxsat bergan hamma narsaga ruxsat saqlanadi. Tarkibdagi boshqalarga tegishli qismlarning oʻz litsenziyalari bor.",
+        "Hisobot va suratlaringizga hech qanday huquq olmaymiz. Ilovadan boshqa foydalanmasangiz ham, ulardan foydalanaverasiz."
+      ]
+    },
+    {
+      "titel": "Narx, xarid va voz kechish",
+      "absaetze": [
+        "Bitta toʻliq holatni yaratishdan imzolangan PDF faylgacha bepul sinab koʻrishingiz mumkin. Uning vazifalari va yangi versiya sifatidagi tuzatishlari ham kiradi. Qoralamadan voz kechib, qaytadan boshlashingiz mumkin. Bepul holat faqat birinchi hisobotni yakunlaganingizda va u saqlanganda ishlatilgan hisoblanadi. Undan keyin holatni oʻchirsangiz ham, ishlatilgan boʻlib qoladi.",
+        "Har bir keyingi holat uchun toʻliq versiya kerak. Bu qaytarish va qayta koʻrikka ham tegishli, chunki bu oʻz hisobotiga ega yangi holat. Uni ilovada bir marta sotib olasiz. Bu obuna emas. Narxni doʻkon xariddan oldin koʻrsatadi. Toʻlov va hisob-faktura Apple yoki Google orqali.",
+        "Allaqachon bor narsani doim hech narsa sotib olmasdan koʻrishingiz, oʻzgartirishingiz, ulashishingiz, zaxiralashingiz, tiklashingiz va oʻchirishingiz mumkin. Bepul holat ishlatilgan boʻlsa, boshqa qoralamani, masalan, zaxira nusxadagini yakunlash uchun ham toʻliq versiya kerak. Yakunlangan hisobotni doim tuzatishingiz mumkin.",
+        "Yangi qurilmada xarid oʻsha doʻkon hisobi bilan amal qiladi. Uni Apple va Google oʻrtasida oʻtkazib boʻlmaydi. Pulingizni qaytarib olsangiz, toʻliq versiya yana qulflanishi mumkin. Mavjud holatlaringiz foydalanishga yaroqli qoladi.",
+        "YeIda isteʼmolchi sifatida sotib olsangiz, odatda 14 kun ichida sabab koʻrsatmasdan xariddan voz kechishingiz mumkin. Darhol yuklab olishga ochiq rozilik bersangiz va shu bilan huquqni yoʻqotishingizni tasdiqlasangiz, bu huquq muddatidan oldin tugashi mumkin. Bu xaridingizga tegishli-tegishli emasligini doʻkon koʻrsatadi.",
+        "Xariddan uni qilgan joyingizda voz kechasiz: Appleda hisobingizning xaridlar tarixida, Googleda Google Play yordami orqali. Pulni qaytarishni ham oʻsha yerda soʻraysiz. Hal boʻlmasa, bizga yozing."
+      ]
+    },
+    {
+      "titel": "Biror narsa ishlamasa",
+      "absaetze": [
+        "Nima boʻlgani, qaysi qurilma va qaysi versiyada ekanini bizga yozing. Biz bu bilan shugʻullanamiz.",
+        "Sotib olgan toʻliq versiyangizda nuqson boʻlsa, isteʼmolchi sifatida qonuniy huquqlaringiz bor: avval nuqsonni bepul va oqilona muddatda bartaraf etamiz. Boʻlmasa, qonun narxni kamaytirishga yoki shartnomani tugatib, pulingizni qaytarib olishga ruxsat beradi. Zararni qoplash huquqingiz ham boʻlishi mumkin, bunga “Nima uchun javob beramiz” boʻlimi amal qiladi.",
+        "Bu huquqlar odatda toʻliq versiyani olganingizdan keyin ikki yil oʻtmasdan tugamaydi. Nuqson birinchi yilda chiqsa, odatda u boshidan boʻlgan deb hisoblanadi.",
+        "Xavfsizlik zaifligini topsangiz, buni darhol {email} manziliga xabar qiling."
+      ]
+    },
+    {
+      "titel": "Ilovaning yangilanishi va oʻzgarishi",
+      "absaetze": [
+        "Yangilanishlarni, jumladan, xavfsizlik yangilanishlarini doʻkon orqali olasiz. Ularni tez orada oʻrnating. Faqat mavjud yangilanish oʻrnatilmagani uchun yuzaga kelgan nuqsonlar uchun qonun belgilagan shartlarda javob bermaymiz.",
+        "Yangi versiyalar funksiyalarni oʻzgartirishi mumkin, masalan, xavfsizlik, yangi operatsion tizimlar, yangi qonunlar yoki qulayroq foydalanish uchun. Bu sizga hech narsaga tushmaydi. Oʻzgarish ilovani siz uchun sezilarli yomonlashtirsa, qonuniy huquqlaringiz bor."
+      ]
+    },
+    {
+      "titel": "Siz yoki biz toʻxtatsak",
+      "absaetze": [
+        "Ilovani istalgan payt oʻchirishingiz mumkin. Undan oldin hali kerak boʻlgan hisobotlarni ulashing yoki zaxira nusxa yarating. Sotib olgan toʻliq versiyangizni bu bilan yoʻqotmaysiz.",
+        "Biror kun ilovani taklif qilishni toʻxtatsak, qurilmangizda hech narsani oʻchirmaymiz. Ilovadan u yerda ishlaguncha foydalanishingiz mumkin. Yangi operatsion tizimlar bunga chek qoʻyishi mumkin, shuning uchun muhim hisobotlarni vaqtida PDF sifatida ulashing. Qonuniy huquqlaringiz saqlanadi."
+      ]
+    },
+    {
+      "titel": "Nima uchun javob beramiz",
+      "absaetze": [
+        "Qasddan yoki qoʻpol ehtiyotsizlik bilan yetkazgan zararimiz uchun hamda hayot, tana yoki sogʻliqqa yetkazilgan zarar uchun cheklovsiz javob beramiz. Germaniyaning mahsulot uchun javobgarlik toʻgʻrisidagi qonuniga koʻra, nuqsonni gʻarazli yashirganimizda va kafolat bergan doiramizda ham shunday.",
+        "Oddiy ehtiyotsizlikda qolgan hollarda faqat muhim shartnoma majburiyatini buzsak javob beramiz. Bu usiz ilovadan kelishilganidek foydalana olmaydigan va shuning uchun siz ishonishingiz mumkin boʻlgan majburiyat. Bunda shu turdagi shartnoma uchun odatiy va oldindan koʻrsa boʻladigan zararni qoplaymiz. Bundan ortiq oddiy ehtiyotsizlik uchun javob bermaymiz.",
+        "Oldingi banddagi holatda maʼlumotlar yoʻqolsa, odatiy zarar odatda ularni yangi zaxira nusxadan tiklash mehnatidir.",
+        "Bularning hammasi kimdir bizning nomimizdan harakat qilganda va oʻsha odamning oʻz javobgarligiga ham tegishli. Kim nimani isbotlashi kerakligi bu bilan oʻzgarmaydi.",
+        "Bu cheklovlar nuqsonlarni bartaraf etish, narxni kamaytirish, shartnomani tugatish yoki undan voz kechish huquqingizga taʼsir qilmaydi."
+      ]
+    },
+    {
+      "titel": "Ilovani Appledan yuklab olsangiz",
+      "absaetze": [
+        "Bu shartnoma Apple bilan emas, siz bilan bizning oʻrtamizda. Ilova, uning mazmuni, texnik xizmati va qoʻllab-quvvatlashiga biz javobgarmiz. Apple bularning hech birini taʼminlashga majbur emas.",
+        "Ilovadan sizga tegishli yoki siz boshqaradigan Apple qurilmalarida Apple foydalanish qoidalari ruxsat berganidek, jumladan, Oilaviy ulashish orqali foydalanishingiz mumkin. Bu huquq boshqaga oʻtkazilmaydi.",
+        "Ilova kafolatga mos kelmasa, Applega murojaat qilishingiz mumkin. Shunda Apple toʻlangan xarid narxini qaytaradi. Qonun ruxsat bergan doirada Apple’ning bu boradagi boshqa majburiyati yoʻq.",
+        "Ilovaga oid talablarni bizga yuboring, masalan, mahsulot uchun javobgarlik, isteʼmolchilarni himoya qilish, maʼlumotlarni himoya qilish yoki boshqalarning huquqlari buzilishi boʻyicha.",
+        "Siz AQSh embargosi ostidagi yoki AQSh terrorizmni qoʻllab-quvvatlovchi deb topgan mamlakatda emasligingizni va AQShning cheklov roʻyxatlaridan hech birida yoʻqligingizni tasdiqlaysiz.",
+        "Ilovadan foydalanishda boshqalar bilan shartnomalaringizga, masalan, mobil operatoringiz bilan shartnomaga ham rioya qiling. Apple va uning shoʻba kompaniyalari bu shartlar bajarilishini sizdan oʻzi talab qilishi mumkin."
+      ]
+    },
+    {
+      "titel": "Ilovani Google Play’dan yuklab olsangiz",
+      "absaetze": [
+        "Yuklab olish va xaridga Google Play foydalanish shartlari ham tegishli. YeIda sotuvchi Google. Ilova, uning mazmuni va qoʻllab-quvvatlashiga biz javobgarmiz.",
+        "Foydalanish huquqingizga oid Google Play qoidalari bu shartlardan ustun boʻlsa, oʻsha qoidalar amal qiladi."
+      ]
+    },
+    {
+      "titel": "Huquq va nizolar",
+      "absaetze": [
+        "Germaniya huquqi amal qiladi. Boshqa mamlakatda yashasangiz, u yerdagi majburiy isteʼmolchi qoidalari beradigan himoya ham saqlanadi.",
+        "Muammo boʻlsa, avval bizga yozing. Biz isteʼmolchilar nizolari boʻyicha yarashtirish organi oldidagi tartibda ishtirok etmaymiz va bunga majbur emasmiz. Sudga murojaat qilish huquqingiz saqlanadi."
+      ]
+    },
+    {
+      "titel": "Bu shartlarning oʻzgarishi",
+      "absaetze": [
+        "Siz uchun rozi boʻlgan versiyangiz amal qiladi. Yangisi faqat unga rozi boʻlsangiz amal qiladi.",
+        "Bu yerdagi biror gap haqiqiy boʻlmasa, oʻrniga qonun amal qiladi. Qolgani kuchda qoladi.",
+        "Oxirgi yangilanish: 2026-yil dekabr. Til versiyalari farq qilsa, majburiy qonun boshqacha talab qilmasa, nemis tilidagi versiya amal qiladi."
+      ]
+    }
+  ]
+}

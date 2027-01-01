@@ -1,0 +1,281 @@
+{
+  "name": "Kiswahili",
+  "untertitel": "Makabidhiano na uharibifu kwa PDF",
+  "start": {
+    "titel": "FactNote: makabidhiano na uharibifu kwa picha",
+    "beschreibung": "Rekodi nyumba, gari au uharibifu kipengele kwa kipengele kwa picha, saini kwenye simu na ushiriki kama PDF. Bila akaunti, data inabaki kwenye kifaa chako.",
+    "h1": "Rekodi jinsi hali ilivyokuwa wakati wa makabidhiano",
+    "lead": "Pita na simu ndani ya nyumba au kuzunguka gari, piga picha za kinachoonekana na upate saini za wote. Mwishoni una ripoti kamili ya PDF.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Kipengele “Sakafu” kwenye programu, kimewekwa alama kuwa na tatizo, pamoja na maelezo na picha mbili",
+      "seite": "Ukurasa wa ripoti ya PDF wenye picha zilezile",
+      "unterschrift": "Saini kwa kidole kwenye programu",
+      "bericht": "Ripoti iliyokamilika kwenye programu",
+      "vergleich": "Urejeshaji kwenye programu: ufa wa awali, leo umewekwa kuwa haujabadilika",
+      "raum": "Vipengele vya jikoni kwenye programu, sakafu imewekwa alama kuwa na tatizo"
+    },
+    "bilderHinweis": "Picha kutoka kwenye programu. Majina, maeneo na picha zote ni za kubuni.",
+    "wegTitel": "Kutoka ukaguzi hadi ripoti",
+    "weg": [
+      [
+        "Piga picha",
+        "Vyumba, vipengele, mita na funguo tayari vimewekwa. Unagusa kilicho sawa na kupiga picha kinachoonekana kuwa na tatizo."
+      ],
+      [
+        "Saini",
+        "Wote wanaona ripoti kabla ya kusaini kwa kidole. Baada ya hapo toleo hili halibadiliki tena."
+      ],
+      [
+        "Tuma",
+        "Shiriki PDF kwa barua pepe au ujumbe. Sahihisho huwa toleo jipya na la zamani hubaki. Faili ikiwa kubwa mno kwa kisanduku chako cha barua, shiriki toleo dogo lenye picha ndogo zaidi."
+      ]
+    ],
+    "vorlagenTitel": "Violezo vitatu, tayari kutumika",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Nyumba",
+        "Chumba kwa chumba, pamoja na usomaji wa mita na funguo. Kwa kuhamia, kuhama na usimamizi wa mali."
+      ],
+      [
+        "fahrzeug",
+        "Gari",
+        "Nje, ndani, kilomita, tangi au betri na vifaa. Kwa ukodishaji, uuzaji na magari ya kampuni."
+      ],
+      [
+        "schaden",
+        "Uharibifu",
+        "Nini kilionekana, nani anasema nini na nini kilifanyika? Kila ingizo lina wakati wake na picha zake."
+      ]
+    ],
+    "vergleichTitel": "Wakati wa urejeshaji unaona wakati ule na sasa",
+    "vergleichText": "Anzisha urejeshaji kutoka kwenye makabidhiano ya awali. Kwa kila kipengele, FactNote hukuonyesha kilichoandikwa wakati ule, pamoja na picha. Unaandika kilichobaki vilevile na kilichobadilika, na ripoti huweka vyote viwili kando kwa kando. Kando ya picha ya awali unapiga mara moja mpya ya sehemu ileile.",
+    "kannTitel": "Nini kingine kimejumuishwa",
+    "kann": [
+      [
+        "Dondoo kwa ajili ya ukarabati",
+        "Fundi unampa tu sehemu na picha anazohitaji, bila saini."
+      ],
+      [
+        "Kazi na tarehe",
+        "Unda kazi zenye mtu wa mawasiliano na tarehe ya mwisho na uzikague baadaye. Ukitaka, simu hukukumbusha. Kwa kila mali unaona kesi zote na kile ambacho bado hakijakamilika."
+      ],
+      [
+        "Violezo vyangu",
+        "Hifadhi vyumba na vipengele unavyohitaji mara nyingi kama kiolezo cha kesi inayofuata."
+      ],
+      [
+        "Hifadhi rudufu na kufunga programu",
+        "Hifadhi kesi zako kwenye faili iliyosimbwa kwa nenosiri lako na ufunge programu kwa uso, alama ya kidole au msimbo wa kifaa."
+      ],
+      [
+        "Lugha 98",
+        "Programu na ripoti zinaweza kuwa kwa lugha tofauti. Hivyo upande mwingine hupata ripoti unayoweza kuisoma."
+      ],
+      [
+        "Maneno yasiyoegemea upande",
+        "FactNote huandika kinachoonekana na nani anasema nini. Programu haitathmini chanzo, kosa wala wajibu."
+      ]
+    ],
+    "datenTitel": "Kesi zako zinabaki kwenye kifaa chako",
+    "datenText": "Bila akaunti, bila seva yetu, bila matangazo, bila ufuatiliaji. Hatuwezi kuona maingizo yako. Programu hupitisha tu kile unachoshiriki au kuhifadhi nakala wewe mwenyewe.",
+    "datenLink": "Soma sera ya faragha",
+    "gruenderTitel": "Nani yuko nyuma yake",
+    "mehr": "Maswali ya mara kwa mara na mawasiliano",
+    "preisZeile": "Kesi ya kwanza ni bure. Toleo kamili 9,99 € mara moja, bila usajili wa malipo.",
+    "preis": {
+      "titel": "Jaribu kwanza, kisha nunua mara moja",
+      "karten": [
+        [
+          "Kesi ya kwanza",
+          "bure",
+          [
+            "Kuanzia kuunda hadi PDF iliyosainiwa",
+            "Pamoja na picha, kazi na masahihisho",
+            "Ripoti zilizokamilika hubaki kutumika daima",
+            "Huhesabiwa tu ripoti ya kwanza inapokamilika"
+          ]
+        ],
+        [
+          "Toleo kamili",
+          "9,99 € mara moja",
+          [
+            "Kesi nyingine nyingi kadiri unavyotaka",
+            "Kurudisha na ukaguzi wa ufuatiliaji",
+            "Bila usajili wa malipo"
+          ]
+        ]
+      ],
+      "hinweis": "Bei inaweza kuwa tofauti katika nchi na sarafu nyingine. Bei inayotumika ni ile ambayo duka hukuonyesha kabla ya kununua."
+    },
+    "preisOrt": "Katika nchi nyingine inatumika bei inayoonyeshwa na duka lako."
+  },
+  "support": {
+    "titel": "Msaada wa FactNote",
+    "beschreibung": "Msaada wa FactNote: maswali ya mara kwa mara na mawasiliano.",
+    "h1": "Msaada",
+    "lead": "Hapa kuna majibu ya maswali ya mara kwa mara. Kama lako halipo, tuandikie.",
+    "rolle": "Mwanzilishi · Sanus Consult",
+    "motivation": "Nataka kurahisisha makabidhiano: kuangalia hali kwa pamoja, kuirekodi kwa picha, kusaini papo hapo na kuishiriki kama PDF. Hivyo pande zote mbili zinaweza kuangalia baadaye hali ilivyokuwa. Haki tangu mwanzo.",
+    "email": "Barua pepe",
+    "telefon": "Simu",
+    "land": "Ujerumani",
+    "hinweis": "Hitilafu ikitokea, hutusaidia kujua aina ya kifaa, toleo la mfumo wa uendeshaji na maelezo mafupi ya lini inatokea. Tafadhali usitutumie ripoti au picha za kesi zako.",
+    "faqTitel": "Maswali ya mara kwa mara",
+    "faq": [
+      [
+        "Ripoti na saini",
+        [
+          [
+            "Je, bado ninaweza kubadilisha ripoti iliyosainiwa?",
+            "Toleo lililosainiwa linabaki kama lilivyo. Gusa “Rekebisha” kuunda toleo jipya, ambalo kila mtu analisaini tena. Bado unaweza kufungua toleo la awali."
+          ],
+          [
+            "Itakuwaje kama mtu hataki kusaini?",
+            "Unaweza kukamilisha ripoti hata hivyo. Programu kwanza inakuonyesha saini ya nani inakosekana."
+          ],
+          [
+            "Je, ripoti inahesabika kama ushahidi?",
+            "Hatuwezi kuahidi hilo. FactNote inarekodi maelezo na picha na haichukui nafasi ya ushauri wa kisheria au ripoti ya mtaalamu. Saini kwenye skrini si saini ya kielektroniki iliyoidhinishwa."
+          ],
+          [
+            "Ripoti ni kubwa mno kwa barua pepe yangu. Nifanye nini?",
+            "Fungua ripoti iliyokamilika na uchague “Ndogo”. Programu hupunguza ukubwa wa picha, huku maandishi na saini vikibaki vilevile. Toleo lililohifadhiwa la ubora kamili halibadiliki. Chaguo hili huonekana kwa ripoti kubwa."
+          ]
+        ]
+      ],
+      [
+        "Data",
+        [
+          [
+            "Kesi zangu zinahifadhiwa wapi?",
+            "Kwenye kifaa chako. Hakuna akaunti wala seva yetu. Kwenye iPhone, nakala rudufu ya iCloud ya kifaa inaweza kujumuisha data ya programu."
+          ],
+          [
+            "Nini kinatokea nikipoteza simu yangu?",
+            "Kwa nakala rudufu unaweza kuhamishia kesi kwenye kifaa kipya. Itengeneze mara kwa mara chini ya “Mipangilio” na uhifadhi faili nje ya simu, kwa mfano kwenye kompyuta. Bila nakala rudufu kesi zinaweza kupotea."
+          ],
+          [
+            "Itakuwaje nikisahau nenosiri la nakala rudufu?",
+            "Basi faili haiwezi kufunguliwa tena. Programu haihifadhi nenosiri, na sisi pia hatuwezi kuliweka upya. Kama kesi bado ziko kwenye simu, tengeneza nakala rudufu mpya."
+          ],
+          [
+            "Kufuli ya programu inalinda nini?",
+            "Inazuia wengine kufungua FactNote, hata simu yako ikiwa imefunguliwa. Haisimbi data yako. Kwa hiyo linda simu yako pia kwa nambari ya siri."
+          ],
+          [
+            "Je, picha zina mahali zilipopigwa?",
+            "Si katika unachoshiriki. Ripoti, dondoo na uteuzi wa picha vina nakala zilizochorwa upya bila hilo. Picha halisi kwenye kifaa chako inaweza kuwa nalo."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "FactNote inafanya kazi kwenye vifaa gani?",
+            "Kwenye iPhone na iPad zenye iOS 16 au mpya zaidi na vifaa vya Android vyenye Android 8 au mpya zaidi. Kesi zako hazisawazishwi kiotomatiki kati ya vifaa."
+          ],
+          [
+            "Je, upande mwingine pia unahitaji programu?",
+            "Hapana. Unasaini kwenye simu yako na kupokea ripoti kama PDF, kwa mfano kwa barua pepe."
+          ],
+          [
+            "Je, ninaweza kutumia FactNote kikazi?",
+            "Ndiyo, kwa mfano kwa upangishaji, usimamizi wa mali au ukodishaji wa magari. Ukiitumia kikazi, lazima pia utimize wajibu wako chini ya sheria ya ulinzi wa data."
+          ],
+          [
+            "Je, ninahitaji intaneti?",
+            "Hapana. Kurekodi, kusaini na kuunda ripoti vinafanya kazi bila mtandao. Unahitaji muunganisho ili kuituma na kununua toleo kamili."
+          ],
+          [
+            "FactNote inapatikana kwa lugha zipi?",
+            "Kwa lugha 98, zilezile za tovuti hii. Lugha ya PDF unaichagua tofauti na lugha ya programu."
+          ]
+        ]
+      ],
+      [
+        "Jaribio la bure na toleo kamili",
+        [
+          [
+            "FactNote inagharimu kiasi gani?",
+            "Kesi moja nzima ni bure, kuanzia kuiunda hadi PDF iliyosainiwa. Hadi ripoti ya kwanza ikamilike, unaweza kutupa rasimu na kuanza upya. Kwa kesi zaidi unanunua toleo kamili mara moja. Si usajili. Duka linakuonyesha bei kabla ya kununua. Ripoti zilizokamilika unaweza daima kuzitazama, kuzisahihisha na kuzishiriki, hata bila kununua. Nchini Ujerumani inagharimu 9,99 € mara moja. Bei inaweza kuwa tofauti katika nchi na sarafu nyingine. Bei inayotumika ni ile ambayo duka hukuonyesha kabla ya kununua."
+          ],
+          [
+            "Je, ninahitaji toleo kamili kwa kurudisha?",
+            "Ndiyo. Kurudisha au ukaguzi wa baadaye ni kesi mpya yenye ripoti yake. Bila toleo kamili bado unaweza kutazama, kusahihisha na kushiriki kesi yako ya kwanza."
+          ],
+          [
+            "Je, naweza kujaribu urejeshaji kwanza?",
+            "Ndiyo, kupitia “Mfano: kurudisha” kwenye ukurasa wa mwanzo ulio tupu au kwenye “Mipangilio”. Gari ni la kubuni. Hakuna kinachohifadhiwa na kesi yako ya bure inabaki."
+          ],
+          [
+            "Je, ununuzi unatumika pia kwenye simu mpya?",
+            "Ndiyo, kwa akaunti ileile ya Apple au Google. Hauwezi kuhamishwa kutoka Apple kwenda Google wala kinyume chake. Kesi zako unazihamishia kwenye simu mpya kwa nakala rudufu. Kama toleo kamili halipo huko, gusa “Rejesha ununuzi”."
+          ],
+          [
+            "Je, ninaweza kurudishiwa pesa zangu?",
+            "Tafadhali wasiliana na duka uliponunulia. Ukikwama huko, tuandikie. Baada ya kurudishiwa pesa, toleo kamili linaweza kufungwa tena, lakini kesi zilizopo zinabaki kutumika. Haki zako wakati wa kununua zimeelezwa kwenye masharti ya matumizi."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Msaada kuhusu",
+      "kauf": "Ununuzi",
+      "sicherung": "Nakala rudufu",
+      "kontakt": "Mawasiliano"
+    }
+  },
+  "ort": "sw_KE",
+  "zumInhalt": "Nenda kwenye maudhui",
+  "sprache": "Lugha",
+  "menue": "Kurasa",
+  "nav": {
+    "start": "Mwanzo",
+    "support": "Msaada",
+    "datenschutz": "Faragha",
+    "impressum": "Taarifa za mchapishaji",
+    "nutzung": "Masharti"
+  },
+  "datenschutz": {
+    "titel": "Sera ya faragha ya FactNote",
+    "beschreibung": "Sera ya faragha ya programu ya FactNote na ya tovuti hii.",
+    "h1": "Sera ya faragha",
+    "lead": "Inahusu programu ya FactNote na tovuti hii."
+  },
+  "impressum": {
+    "titel": "Taarifa za kisheria za FactNote",
+    "beschreibung": "Taarifa za kisheria za programu ya FactNote na za tovuti hii.",
+    "h1": "Taarifa za mchapishaji",
+    "lead": "Zinahusu programu ya FactNote na tovuti hii."
+  },
+  "webDatenschutz": {
+    "titel": "Tovuti hii",
+    "absaetze": [
+      "Tovuti imehifadhiwa kwenye GitHub Pages, huduma ya GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Marekani. Unapofungua ukurasa, GitHub huchakata kwenye kumbukumbu za seva data zinazohitajika kiufundi, zikiwemo anwani yako ya IP, wakati, ukurasa uliofunguliwa, kivinjari na mfumo wa uendeshaji.",
+      "Hilo linahitajika ili tovuti ipatikane na ifanye kazi kwa usalama. Msingi wa kisheria ni maslahi yetu halali katika hilo (Kifungu cha 6 (1) (f) GDPR). Hatuna uwezo juu ya kiasi na muda wa kuhifadhi kumbukumbu hizo. Katika mchakato huo data inaweza kuhamishiwa Marekani. Maelezo zaidi yako kwenye sera ya faragha ya GitHub (docs.github.com/site-policy). GitHub imethibitishwa chini ya EU-US Data Privacy Framework, ambayo ina uamuzi wa utoshelevu wa Tume ya Ulaya (Kifungu cha 45 GDPR).",
+      "Tovuti haiweki vidakuzi, haipimi ziara na haipakii fonti, picha au hati za watoa huduma wengine. Ni pale tu unapogusa kiungo cha ukurasa wa nje ndipo masharti ya ukurasa huo hutumika."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Viungo",
+    "absaetze": [
+      "Tovuti hii ina viungo vya kurasa za watoa huduma wengine. Watoa huduma hao ndio wanaowajibika kwa maudhui yake. Viungo vilipowekwa, hakukuwa na ukiukaji wa sheria ulioonekana. Tukifahamu ukiukaji wowote, tutaondoa kiungo hicho."
+    ]
+  },
+  "fehlt": {
+    "titel": "Ukurasa haujapatikana",
+    "text": "Ukurasa huu haupo au haupo tena.",
+    "link": "Nenda mwanzo"
+  },
+  "storeApple": "Pakua FactNote kwenye App Store",
+  "storeGoogle": "Pakua FactNote kwenye Google Play",
+  "nutzung": {
+    "titel": "FactNote: Masharti ya matumizi",
+    "beschreibung": "FactNote: Masharti ya matumizi.",
+    "h1": "Masharti ya matumizi",
+    "lead": "Yanahusu programu ya FactNote."
+  }
+}

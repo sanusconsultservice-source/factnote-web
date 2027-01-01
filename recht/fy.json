@@ -1,0 +1,315 @@
+{
+  "impressum": [
+    {
+      "titel": "Gegevens neffens § 5 DDG (Dútske wet oer digitale tsjinsten)",
+      "absaetze": [
+        "{firma}\nEigner: {inhaber}\n{strasse}\n{ort}\nDútslân"
+      ]
+    },
+    {
+      "titel": "Kontakt",
+      "absaetze": [
+        "Tillefoan: {telefon}\nE-mail: {email}"
+      ]
+    },
+    {
+      "titel": "Omsetbelesting",
+      "absaetze": [
+        "Btw-identifikaasjenûmer neffens § 27 a fan de Dútske wet op de omsetbelesting (Umsatzsteuergesetz): {ustId}"
+      ]
+    },
+    {
+      "titel": "Ferantwurdlik foar de ynhâld neffens § 18 (2) MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Skeel mei konsuminten",
+      "absaetze": [
+        "Wy binne net ferplichte en net ree om mei te dwaan oan in skeelproseduere by in skeelkommisje foar konsuminten."
+      ]
+    },
+    {
+      "titel": "Wat de app net docht",
+      "absaetze": [
+        "{app} leit fêst wat jo ynfiere en fotografearje. De app sjocht jo ynfieringen net nei en beoardielet gjin skea, oarsaak of oanspraaklikens. Er ferfangt gjin juridysk advys of saakkundich rapport. Wy kinne net tasizze dat in rapport as bewiis akseptearre wurdt.",
+        "Wêr’t wy foar oansprekber binne, stiet yn de gebrûksbetingsten."
+      ]
+    },
+    {
+      "titel": "Auteursrjocht",
+      "absaetze": [
+        "De teksten, ôfbyldings en programmakoade fan de app binne beskerme troch it auteursrjocht. Wa’t se fierder brûke wol as de wet talit, hat ús tastimming nedich. Foar dielen fan oaren jilde harren eigen lisinsjes.",
+        "Wy krije gjin rjochten op jo rapporten en foto’s. As jo se trochjouwe, hâld dan rekken mei de rjochten fan oaren, bygelyks by foto’s en persoanlike gegevens."
+      ]
+    },
+    {
+      "titel": "Lêst bywurke",
+      "absaetze": [
+        "Desimber 2026. As de taalferzjes ferskille, jildt de Dútske ferzje, útsein twingend rjocht bepaalt oars."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Yn ’t koart",
+      "absaetze": [
+        "{app} bewarret jo dossiers, foto’s en rapporten op jo apparaat. Der is gjin akkount en gjin server fan ús. Wy kinne jo ynfieringen net sjen.",
+        "De app jout allinnich troch wat jo sels diele of as reservekopy bewarje. Yn de app sit gjin reklame en gjin analyze fan jo gebrûk."
+      ]
+    },
+    {
+      "titel": "Ferwurkingsferantwurdlike",
+      "absaetze": [
+        "{firma}\nEigner: {inhaber}\n{strasse}\n{ort}\nDútslân\nTillefoan: {telefon}\nE-mail: {email}",
+        "Wy binne ferantwurdlik foar de ferwurking dy’t wy sels dogge, bygelyks as jo ús in e-mail stjoere. De ynfieringen yn de app hawwe allinnich jo yn hannen."
+      ]
+    },
+    {
+      "titel": "Hokker gegevens yn de app steane",
+      "absaetze": [
+        "De app bewarret wat jo ynfiere, fotografearje of kieze. Er jout ek dossiernûmers en ûnthâldt wannear’t der wat makke, feroare of ûndertekene is.",
+        "Dossiers: plak of auto, datum, kontrôlepunten, meterstannen, kaaien, waarnimmings, labels en taken mei kontaktpersoan, termyn en oantinken. De side “Datums” lit allinnich sjen wat al yn jo dossiers stiet.",
+        "Belutsenen: namme, rol, ferklearrings en hantekening mei tiid.",
+        "Foto’s mei byskrift en tiid fan opname, en de klearre rapporten. Ek jo eigen sjabloanen en ynstellingen, lykas taal, uterlik en papierformaat. Dêrby komt in oantekening oft jo fergeze dossier brûkt is en oft de folsleine ferzje kocht is. In ynfier dêr’t jo oan begûn binne, ûnthâldt de app oant jo dy bewarje of fuortsmite."
+      ]
+    },
+    {
+      "titel": "Opslach op it apparaat",
+      "absaetze": [
+        "Alles stiet yn de beskerme opslach fan de app. De app stjoert dêr neat fan nei ús of nei tredden en wurket sûnder ynternet. Tagong ta dizze opslach is nedich, sadat de app dwaan kin wat jo derfan wolle (§ 25 (2) nr. 2 TDDDG, Dútsk rjocht).",
+        "Op de iPhone kinne yn de iCloud-reservekopy fan jo apparaat gegevens fan de app sitte. Jo beslute yn de ynstellingen fan it apparaat oft dy makke wurdt, en de betingsten fan Apple jilde. Op Android sit de app net yn de reservekopy yn jo Google-akkount.",
+        "Under “Ynstellingen” kinne jo jo dossiers mei foto’s en rapporten, en jo eigen sjabloanen, as reservekopy yn in bestân bewarje en dêr wer út weromsette. Jo ynstellingen en skansearre dossiers sitte dêr net yn. Wy krije dit bestân net. It giet nei de app of it plak dat jo kieze. De orizjinele foto’s sitte dêr ek yn, mei it plak derby as dat dêryn bewarre is.",
+        "It bestân is fersifere mei jo wachtwurd. De app bewarret it wachtwurd net, en wy kenne it net. As jo it ferjitte, kin it bestân net mear iepene wurde, ek net troch ús. Sûnder in brûkbere reservekopy kin it ferlies fan it apparaat betsjutte dat jo jo dossiers kwyt binne.",
+        "Jo kinne de app yn de ynstellingen beskoattelje mei Face ID, Touch ID, fingerôfdruk of jo apparaatkoade. It bestjoeringssysteem docht de kontrôle. De app heart allinnich oft dy slagge is. It slot hâldt tsjin dat oaren de app iepenje. It fersiferet jo gegevens net. Hat jo apparaat gjin koade mear, dan bliuwt de app beskoattele oant jo wer ien ynstelle. Jo dossiers bliuwe bewarre."
+      ]
+    },
+    {
+      "titel": "Hantekeningen",
+      "absaetze": [
+        "Hantekeningen wurde as tekene linen bewarre, sadat se yn it rapport te sjen binne. De app leit by it ûndertekenjen gjin druk of snelheid fêst. Er ferliket gjin hantekeningen en werkent dêr nimmen oan. Elke hantekening heart by krekt ien ferzje fan in rapport."
+      ]
+    },
+    {
+      "titel": "Kamera en foto’s",
+      "absaetze": [
+        "In foto komt allinnich yn de app as jo dy sels meitsje of kieze. De app trochsiket jo foto’s net.",
+        "De app bewarret it orizjineel. Dêr kinne it plak en gegevens fan de kamera yn stean, as jo apparaat dy yn it bestân skriuwt. Om te toanen, foar rapporten en om te dielen brûkt de app op ’e nij tekene kopyen sûnder dizze gegevens. Ut it orizjineel lêst er allinnich de tiid fan opname.",
+        "As jo in foto wiskje, wisket de app ek it orizjineel en de kopyen. De bestannen ferdwine koart dêrnei, sadat jo it wiskjen daliks noch ûngedien meitsje kinne. Heart de foto by in ôfsletten rapport, dan bliuwt dy foar dat rapport bewarre oant jo it dossier wiskje. Hawwe jo út it dossier in weromjefte of neikontrôle makke, dan hâldt dy de gegevens en foto’s dy’t dêrby oernommen binne. Foto’s yn jo fotobiblioteek bliuwe dêr bûten."
+      ]
+    },
+    {
+      "titel": "Gegevens oer oare minsken",
+      "absaetze": [
+        "Yn in dossier kinne gegevens oer oare minsken stean, lykas nammen, ferklearrings, hantekeningen en foto’s fan harren wente of auto. Folje allinnich yn wat foar it dossier nedich is. Jo beslute oer dizze gegevens, wy net.",
+        "As jo de app foar it wurk brûke, binne jo of jo bedriuw neffens de AVG ferantwurdlik foar dizze gegevens. Dêr heart ek by dat jo de belutsenen ynformearje en harren rjochten respektearje.",
+        "Meitsje gjin foto’s fan minsken sûnder harren tastimming, en ek net fan fertroulike saken dy’t net by it dossier hearre."
+      ]
+    },
+    {
+      "titel": "As jo wat diele",
+      "absaetze": [
+        "By it dielen jout de app it rapport, it úttreksel of de foto’s oan de app dy’t jo kieze, bygelyks in e-mailprogramma. Fan dan ôf jilde de betingsten fan dy oanbieder en fan de ûntfanger.",
+        "Yn it folsleine rapport steane nammen, ferklearrings en hantekeningen. Yn it úttreksel foar reparaasjes en de fotokar stiet allinnich wat jo dêrfoar frijjouwe. Yn in rapport fan taken steane nammen út de kontaktfjilden en it adres allinnich as jo dat oansette. Wat jo yn beskriuwingen en opmerkings skreaun hawwe, stiet der wol yn.",
+        "Om te dielen set de app in kopy yn syn tydlike opslach. Dy wurdt de folgjende kear dat jo diele ferfongen. Is dy âlder as in dei, dan wisket de app him by de folgjende start. “Alle gegevens wiskje” hellet dy ek fuort."
+      ]
+    },
+    {
+      "titel": "Tastimmingen en meldingen",
+      "absaetze": [
+        "De app brûkt kamera en foto’s allinnich as jo in foto tafoegje. Er hat gjin tagong ta lokaasje, mikrofoan of kontakten.",
+        "De app freget pas tastimming om meldingen te stjoeren as jo in oantinken oansette. Jo apparaat plant dy sels yn, sûnder server. Yn de melding stiet allinnich dat der in taak oan bar is."
+      ]
+    },
+    {
+      "titel": "Gjin reklame, gjin tracking",
+      "absaetze": [
+        "Yn de app sit gjin reklame, gjin analyze fan jo gebrûk en gjin kenmerk dêr’t jo oan te werkennen binne. Wy meitsje gjin profilen en nimme gjin automatisearre besluten."
+      ]
+    },
+    {
+      "titel": "App Store en Google Play",
+      "absaetze": [
+        "Jo krije de app yn de App Store fan Apple of yn Google Play. As jo downloade, betelje en bywurkje, ferwurket de winkeleksploitant gegevens lykas jo klantakkount, betelgegevens en tiid. De eksploitant is dêr ferantwurdlik foar. De privacyferklearrings fan Apple (apple.com/legal/privacy) en Google (policies.google.com/privacy) jilde.",
+        "De folsleine ferzje keapje jo yn de app fia Apple of Google. By de start, by de oankeap en by it weromsetten fan in oankeap freget de app de winkel oft de folsleine ferzje kocht is. Wylst de app rint, krijt er dêr ek berjochten oer fan de winkel, bygelyks as in betelling slagget of werombetelle wurdt. Op it apparaat ûnthâldt er allinnich ja of nee, en oft it fergeze dossier brûkt is. Wy krije dêrby jo namme en jo betelgegevens net, en jo ynfieringen geane net nei de winkel. Sûnder ynternet jildt it lêste antwurd. Dizze kontrôle is nedich, sadat jo brûke kinne wat jo kocht hawwe (§ 25 (2) nr. 2 TDDDG, artikel 6, lid 1, ûnder b) AVG).",
+        "Apple en Google jouwe ús statistiken oer hoe faak’t de app downloade, kocht of werombetelle is, bygelyks neffens lân en perioade. Jo namme jouwe se ús net. As jo in beoardieling skriuwe, sjogge wy dy mei de namme dêr’t jo dy ûnder publisearje, en kinne wy antwurdzje. De rjochtsgrûn is ús gerjochtfeardige belang om de app ôf te rekkenjen en better te meitsjen (artikel 6, lid 1, ûnder f) AVG), en artikel 6, lid 1, ûnder c) AVG dêr’t de wet ús ferplichtet om bewizen te bewarjen.",
+        "Nei in skoft kin de app jo om in beoardieling freegje. It finster dêrfoar komt fan Apple of Google. De app heart net oft jo in beoardieling jûn hawwe. Er ûnthâldt allinnich op it apparaat wannear’t er frege hat.",
+        "Hawwe jo jo apparaat tastien om diagnostyske gegevens mei app-ûntwikkelers te dielen, dan jouwe Apple en Google ús crashrapporten. Dêr steane technyske gegevens yn lykas it model fan it apparaat en de ferzje fan it bestjoeringssysteem, mar gjin dossiers. De rjochtsgrûn is ús gerjochtfeardige belang by in app dy’t goed wurket (artikel 6, lid 1, ûnder f) AVG). Jo kinne dit altyd útsette yn de ynstellingen fan jo apparaat."
+      ]
+    },
+    {
+      "titel": "As jo ús skriuwe of belje",
+      "absaetze": [
+        "As jo ús skriuwe of belje, ferwurkje wy jo kontaktgegevens en jo fraach om antwurdzje te kinnen. De rjochtsgrûn is artikel 6, lid 1, ûnder b) AVG as it om in oerienkomst mei jo giet, oars artikel 6, lid 1, ûnder f) AVG. Us gerjochtfeardige belang is om fragen te beantwurdzjen en de app better te meitsjen. Jo hoege ús neat te fertellen, mar sûnder kontaktgegevens kinne wy net antwurdzje.",
+        "Reaksje yn de ynstellingen iepenet jo e-mailapp mei ús adres. Allinnich de appferzje, it systeem fan jo apparaat en de taal binne al ynfolle. Jo sjogge dat foar it ferstjoeren en kinne it wiskje. Dossiers en foto’s sitte der net by.",
+        "Us postbus stiet by Google (Gmail). Gegevens kinne dêrby nei de FS oerbrocht wurde. Google is sertifisearre ûnder it EU-US Data Privacy Framework. De Europeeske Kommisje hat dêrfoar in adekwaatheidsbeslút nommen (artikel 45 AVG). Mear hjiroer stiet yn de privacyferklearring fan Google (policies.google.com/privacy).",
+        "Wy wiskje berjochten sadree’t wy se net mear nedich hawwe en der gjin wetlike bewartermyn jildt. Stjoer ús gjin rapporten of foto’s út jo dossiers."
+      ]
+    },
+    {
+      "titel": "Hoe lang’t de gegevens bliuwe",
+      "absaetze": [
+        "Jo ynfieringen bliuwe op it apparaat oant jo se of hiele dossiers wiskje. “Alle gegevens wiskje” yn de ynstellingen hellet alles yn ien kear fuort. Allinnich de oantekening dat jo fergeze dossier brûkt is, bliuwt bewarre. Ofsletten rapporten bliuwe oant jo it dossier wiskje. Helje jo de app fuort, dan wisket jo apparaat de gegevens dêrfan ek. Op in iPhone bliuwt allinnich in oantekening dat jo fergeze dossier brûkt is. Dy stiet yn de Sleutelhanger fan jo apparaat en kin it wiskjen fan de app oerlibje. Dêr stiet neat yn oer jo of jo dossiers, en de app stjoert dy nearne hinne. Op Android stiet deselde oantekening by de Google Play-tsjinsten op jo apparaat. Dêr oerlibbet dy it wiskjen fan de app allinnich as jo de reservekopy fan Google oanset hawwe. De app lit dy net yn de cloud bewarje.",
+        "Bestannen dy’t jo dield of as reservekopy bewarre hawwe en reservekopyen fan it apparaat bliuwe dêr bûten."
+      ]
+    },
+    {
+      "titel": "Jo rjochten",
+      "absaetze": [
+        "Jo hawwe rjocht op ynsjen (artikel 15 AVG), ferbettering (artikel 16), wiskjen (artikel 17), beheining fan de ferwurking (artikel 18) en oerdraachberens fan gegevens (artikel 20).",
+        "Jo ynfieringen yn de app besjogge, feroarje en wiskje jo sels op jo apparaat. Wy hawwe se net. Steane jo yn it rapport fan in oar, nim dan kontakt op mei dy persoan. Foar al it oare is in foarmfrij berjocht oan {email} genôch."
+      ]
+    },
+    {
+      "titel": "Rjocht fan beswier",
+      "absaetze": [
+        "As wy gegevens ferwurkje op grûn fan in gerjochtfeardich belang (artikel 6, lid 1, ûnder f) AVG), kinne jo dêr altyd beswier tsjin meitsje om redenen dy’t mei jo bysûndere situaasje te krijen hawwe (artikel 21 AVG). In foarmfrij berjocht oan {email} is genôch."
+      ]
+    },
+    {
+      "titel": "Rjocht om in klacht yn te tsjinjen",
+      "absaetze": [
+        "Jo kinne in klacht yntsjinje by in tafersjochhâlder foar gegevensbeskerming, bygelyks dêr’t jo wenje of wurkje. Foar ús is dat de Steatskommissaris foar gegevensbeskerming en ynformaasjefrijheid fan Rynlân-Palts, Dútslân."
+      ]
+    },
+    {
+      "titel": "Feroarings",
+      "absaetze": [
+        "Wy wurkje dizze ferklearring by as de app of de wet feroaret. De hjoeddeiske ferzje fine jo hjir.",
+        "Lêst bywurke: desimber 2026. As de taalferzjes ferskille, jildt de Dútske ferzje, útsein twingend rjocht bepaalt oars."
+      ]
+    }
+  ],
+  "nutzung": [
+    {
+      "titel": "Wêr’t it oer giet",
+      "absaetze": [
+        "Dizze betingsten jilde tusken jo en ús foar de app {app}, likefolle oft jo dy privee of foar it wurk brûke.",
+        "{firma}\nEigner: {inhaber}\n{strasse}\n{ort}\nDútslân\nTillefoan: {telefon}\nE-mail: {email}",
+        "As konsumint hâlde jo alle rjochten dy’t twingend rjocht jo jout. Neat yn dizze betingsten beheint se.",
+        "Binne jo noch net mearderjierrich, dan hawwe jo foar in oankeap tastimming fan jo âlden of fâden nedich."
+      ]
+    },
+    {
+      "titel": "Wat de app docht",
+      "absaetze": [
+        "Mei {app} lizze jo oerdrachten en skea fêst mei gegevens, foto’s en hantekeningen en jouwe jo se as PDF troch. Jo kinne eardere steaten fergelykje, taken oanmeitsje en oantinkens ynstelle.",
+        "Alles wurdt op jo apparaat bewarre. Der is gjin akkount en gjin server fan ús. Om mei de app te wurkjen hawwe jo gjin ynternet nedich, mar wol om de app te downloaden, de folsleine ferzje te keapjen en rapporten te ferstjoeren."
+      ]
+    },
+    {
+      "titel": "Wat de app net docht",
+      "absaetze": [
+        "De app sjocht net nei oft ynfieringen kloppe. Er beoardielet gjin skea, oarsaak, skuld, kosten of oanspraaklikens. Er ferfangt gjin juridysk advys of saakkundich rapport.",
+        "Oft in rjochtbank, in fersekerder of de tsjinpartij in rapport akseptearret, beslute se sels. Wy kinne it net tasizze.",
+        "De hantekening op it skerm is gjin kwalifisearre elektroanyske hantekening. Dêr’t de wet in skriftlike foarm easket, is dy net genôch. De app sjocht ek net nei wa’t ûndertekenet.",
+        "Tiden komme fan jo apparaat of út it ôfbyldingsbestân. Binne se dêr ferkeard, dan binne se yn it rapport ek ferkeard.",
+        "Oantinkens binne in helpmiddel. Jo apparaat kin se fertrage of ûnderdrukke. Fertrou by wichtige terminen net allinnich dêrop.",
+        "It rapport is der yn mear talen. Allinnich de fêste teksten fan de app binne oerset, net wat jo sels ynfiere."
+      ]
+    },
+    {
+      "titel": "Wat jo dogge",
+      "absaetze": [
+        "Jo bepale wat yn in dossier stiet. Sjoch de ynfieringen nei foardat jo in rapport ûndertekenje litte, ôfslute of trochjouwe.",
+        "Lit elkenien it rapport sjen foardat se ûndertekenje. Elke persoan ûndertekenet sels en frijwillich.",
+        "Folje oer oare minsken allinnich yn wat foar it dossier nedich is en respektearje harren rjochten, bygelyks by it meitsjen en trochjaan fan foto’s. Brûke jo de app foar it wurk, dan moatte jo ek foldwaan oan jo plichten út de privacywetjouwing.",
+        "Brûk de app net om oaren te mislieden, bygelyks mei ferkearde ynfieringen of de hantekening fan in oar."
+      ]
+    },
+    {
+      "titel": "In reservekopy fan jo gegevens",
+      "absaetze": [
+        "Wy hawwe gjin kopy fan jo dossiers en kinne se net weromhelje. As jo apparaat fuort of stikken is, of as jo de app fuorthelje, kinne se ferlern wêze.",
+        "Meitsje dêrom geregeld ûnder “Ynstellingen” in reservekopy en bewarje dy earne oars as op jo apparaat. Sjoch nei oft it bestân dêr oankommen is. Sûnder it wachtwurd kin it net iepene wurde, ek net troch ús.",
+        "It app-slot hâldt tsjin dat oaren de app iepenje. It fersiferet jo gegevens net. Beskermje jo apparaat dêrom mei in koade."
+      ]
+    },
+    {
+      "titel": "Wat jo mei de app dwaan meie",
+      "absaetze": [
+        "Jo meie de app oer de hiele wrâld en sûnder tiidsbeheining brûke, privee en foar it wurk, op alle apparaten dêr’t jo winkel dat op talit. Dit rjocht is net eksklusyf, dat betsjut dat wy it ek oan oaren jouwe.",
+        "Jo meie de app net ferkeapje of ferhiere en gjin feroare ferzje trochjaan. Wat de wet jo talit, bliuwt tastien. Foar dielen fan oaren jilde harren eigen lisinsjes.",
+        "Wy krije gjin rjochten op jo rapporten en foto’s. Jo kinne se brûken bliuwe, ek as jo de app net mear brûke."
+      ]
+    },
+    {
+      "titel": "Priis, oankeap en werropping",
+      "absaetze": [
+        "Jo kinne ien folslein dossier fergees útprobearje, fan it oanmeitsjen oant de ûndertekene PDF. De taken dêrfan en ferbetteringen as nije ferzje hearre derby. Jo meie it konsept fuortsmite en op ’e nij begjinne. It fergeze dossier is pas brûkt as jo it earste rapport ôfslute en it bewarre is. Wiskje jo it dossier dêrnei, dan bliuwt it brûkt.",
+        "De folsleine ferzje hawwe jo nedich foar elk folgjend dossier. Dat jildt ek foar in weromjefte of in neikontrôle, om’t dat in nij dossier is mei in eigen rapport. Jo keapje dy ien kear yn de app. It is gjin abonnemint. De winkel lit jo de priis sjen foardat jo keapje. De betelling en de faktuer regelet Apple of Google.",
+        "Wat der al is, kinne jo altyd besjen, bewurkje, diele, as reservekopy bewarje, weromsette en wiskje sûnder wat te keapjen. As it fergeze dossier brûkt is, hawwe jo de folsleine ferzje ek nedich om in oar konsept ôf te sluten, bygelyks ien út in reservekopy. In ôfsletten rapport kinne jo altyd ferbetterje.",
+        "Op in nij apparaat jildt de oankeap mei itselde winkelakkount. Oersette tusken Apple en Google kin net. As jo jo jild weromkrije, kin de folsleine ferzje wer beskoattele wurde. Jo besteande dossiers bliuwe brûkber.",
+        "As jo as konsumint yn de EU keapje, kinne jo in oankeap yn ’t algemien binnen 14 dagen werroppe sûnder redenen op te jaan. Dit rjocht kin earder ferfalle as jo útdruklik ynstimme mei de daliks begjinnende download en befêstigje dat jo it rjocht dêrtroch ferlieze. De winkel lit jo sjen oft dat foar jo oankeap jildt.",
+        "Jo werroppe in oankeap dêr’t jo dy dien hawwe: by Apple yn de oankeapskiednis fan jo akkount, by Google fia de help fan Google Play. De werombetelling freegje jo dêr ek oan. Komme jo net fierder, skriuw ús dan."
+      ]
+    },
+    {
+      "titel": "As der wat net wurket",
+      "absaetze": [
+        "Fertel ús wat der bard is, op hokker apparaat en yn hokker ferzje. Wy sjogge dernei.",
+        "As de folsleine ferzje dy’t jo kocht hawwe in mankemint hat, hawwe jo jo wetlike rjochten as konsumint: earst ferhelpe wy it mankemint fergees en binnen in ridlike termyn. Slagget dat net, dan meie jo neffens de wet de priis ferleegje of de oerienkomst ûntbine en jo jild weromkrije. Jo kinne ek rjocht hawwe op skeafergoeding, dêrfoar jildt it ûnderdiel “Wêr’t wy foar oansprekber binne”.",
+        "Yn ’e regel ferrinne dizze rjochten net earder as twa jier neidat jo de folsleine ferzje krigen hawwe. As it mankemint yn it earste jier opfalt, wurdt yn ’e regel oannommen dat it der fan it begjin ôf wie.",
+        "Hawwe jo in feilichheidslek fûn, meld it ús dan daliks op {email}."
+      ]
+    },
+    {
+      "titel": "Updates en feroarings fan de app",
+      "absaetze": [
+        "Jo krije updates, ek feilichheidsupdates, fia de winkel. Ynstallearje se gau. Under de betingsten fan de wet binne wy net oansprekber foar mankeminten dy’t allinnich ûntsteane om’t in beskikbere update ûntbrekt.",
+        "Nije ferzjes kinne funksjes feroarje, bygelyks foar de feilichheid, nije bestjoeringssystemen, nije wetten of makliker gebrûk. Dat kostet jo neat. As in feroaring de app foar jo dúdlik minder makket, hawwe jo jo wetlike rjochten."
+      ]
+    },
+    {
+      "titel": "As jo of wy ophâlde",
+      "absaetze": [
+        "Jo kinne de app altyd fuorthelje. Diel foarôf rapporten dy’t jo noch nedich hawwe, of meitsje in reservekopy. De folsleine ferzje dy’t jo kocht hawwe, ferlieze jo dêrtroch net.",
+        "As wy de app oait net mear oanbiede, wiskje wy neat op jo apparaat. Jo kinne de app brûke salang’t dy dêr wurket. Nije bestjoeringssystemen kinne dêr in ein oan meitsje, diel wichtige rapporten dêrom op ’e tiid as PDF. Jo wetlike rjochten bliuwe bestean."
+      ]
+    },
+    {
+      "titel": "Wêr’t wy foar oansprekber binne",
+      "absaetze": [
+        "Wy binne sûnder beheining oansprekber foar skea dy’t wy mei opset of troch grouwe skuld feroarsaakje, en foar skea oan libben, lichem of sûnens. Itselde jildt neffens de Dútske wet oer produktoanspraaklikens (Produkthaftungsgesetz), as wy in mankemint mei bedroch ferswije en foar safier’t wy in garânsje jouwe.",
+        "By lichte skuld binne wy fierder allinnich oansprekber as wy in essinsjele plicht út de oerienkomst skeine. Dat is in plicht dêr’t jo de app net sûnder brûke kinne lykas ôfpraat en dêr’t jo dêrom op fertrouwe meie. Wy fergoedzje dan de skea dy’t foar sa’n oerienkomst typysk en te ferwachtsjen is. Fierder binne wy by lichte skuld net oansprekber.",
+        "Geane yn in gefal fan de foarige alinea gegevens ferlern, dan is de typyske skea yn ’e regel it wurk om se út in aktuele reservekopy werom te setten.",
+        "Dit jildt allegear ek as ien út namme fan ús hannelet, en foar de eigen oanspraaklikens fan dy persoan. Wa’t wat bewize moat, feroaret dêrtroch net.",
+        "Jo rjocht op it ferhelpen fan mankeminten, op in legere priis, op ûntbining fan de oerienkomst of op werropping wurdt troch dizze beheiningen net rekke."
+      ]
+    },
+    {
+      "titel": "As jo de app by Apple downloade",
+      "absaetze": [
+        "Dizze oerienkomst jildt tusken jo en ús, net mei Apple. Wy binne ferantwurdlik foar de app, de ynhâld, it ûnderhâld en de stipe. Apple hoecht dêr neat fan te leverjen.",
+        "Jo meie de app brûke op Apple-apparaten dy’t fan jo binne of dêr’t jo oer beskikke, lykas de gebrûksregels fan Apple it talitte, ek mei Delen met gezin. It rjocht kin net oerdroegen wurde.",
+        "Foldocht de app net oan in garânsje, dan kinne jo jo ta Apple wende. Apple betellet dan in betelle keappriis werom. Fierder hat Apple hjirfoar gjin plichten, foar safier’t de wet dat talit.",
+        "Rjochtsje oanspraken oer de app oan ús, bygelyks oer produktoanspraaklikens, konsumintebeskerming, gegevensbeskerming of it skeinen fan rjochten fan oaren.",
+        "Jo befêstigje dat jo net yn in lân binne dêr’t in embargo fan de FS foar jildt of dat de FS oanwiisd hat as stiper fan terrorisme, en dat jo net op in list fan de FS mei útsletten partijen steane.",
+        "Hâld jo by it brûken fan de app ek oan jo ôfspraken mei oaren, bygelyks mei jo mobile provider. Apple en syn dochterûndernimmingen meie dizze betingsten sels tsjinoer jo jilde litte."
+      ]
+    },
+    {
+      "titel": "As jo de app by Google Play downloade",
+      "absaetze": [
+        "Foar it downloaden en keapjen jilde ek de gebrûksbetingsten fan Google Play. Yn de EU is Google de ferkeaper. Foar de app, de ynhâld en de stipe binne wy ferantwurdlik.",
+        "Geane regels fan Google Play oer jo gebrûksrjocht boppe dizze betingsten, dan jilde dy regels."
+      ]
+    },
+    {
+      "titel": "Rjocht en skelen",
+      "absaetze": [
+        "It Dútske rjocht jildt. Wenje jo yn in oar lân, dan hâlde jo ek de beskerming dy’t de twingende konsuminteregels dêr jo jouwe.",
+        "Is der in probleem, skriuw ús dan leafst earst. Wy dogge net mei oan prosedueres by in skeelkommisje foar konsuminten en binne dêr net ta ferplichte. Jo kinne noch altyd nei de rjochter."
+      ]
+    },
+    {
+      "titel": "Feroarings fan dizze betingsten",
+      "absaetze": [
+        "Foar jo jildt de ferzje dêr’t jo mei ynstimd hawwe. In nije jildt allinnich as jo dêrmei ynstimme.",
+        "Is hjir in sin net jildich, dan komt de wet dêrfoar yn it plak. De rest bliuwt jildich.",
+        "Lêst bywurke: desimber 2026. As de taalferzjes ferskille, jildt de Dútske ferzje, útsein twingend rjocht bepaalt oars."
+      ]
+    }
+  ]
+}

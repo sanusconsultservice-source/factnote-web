@@ -1,0 +1,281 @@
+{
+  "name": "Eesti",
+  "untertitel": "Üleandmised ja kahjud PDF-ina",
+  "start": {
+    "titel": "FactNote: üleandmised ja kahjud fotodega kirja",
+    "beschreibung": "Pane eluruum, sõiduk või kahju punkt-punktilt koos fotodega kirja, allkirjasta telefonis ja jaga PDF-ina. Ilma kontota, andmed jäävad sinu seadmesse.",
+    "h1": "Pane kirja, kuidas kõik üleandmisel välja nägi",
+    "lead": "Käi telefoniga läbi eluruum või ümber sõiduki, pildista seda, mis silma jääb, ja võta kõigilt allkiri. Lõpuks on sul valmis PDF-aruanne.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Kontrollpunkt „Põrand“ rakenduses, märgitud silmatorkavaks, koos tähelepaneku ja kahe fotoga",
+      "seite": "PDF-aruande leht samade fotodega",
+      "unterschrift": "Allkiri sõrmega rakenduses",
+      "bericht": "Valmis aruanne rakenduses",
+      "vergleich": "Tagastamine rakenduses: varasem pragu, täna märgitud muutumatuks",
+      "raum": "Köögi kontrollpunktid rakenduses, põrand on märgitud silmatorkavaks"
+    },
+    "bilderHinweis": "Pildid rakendusest. Kõik nimed, kohad ja fotod on välja mõeldud.",
+    "wegTitel": "Ülevaatusest aruandeni",
+    "weg": [
+      [
+        "Pildista",
+        "Ruumid, kontrollpunktid, arvestid ja võtmed on juba olemas. Puudutad seda, mis on korras, ja pildistad seda, mis silma jääb."
+      ],
+      [
+        "Allkirjasta",
+        "Kõik näevad aruannet enne, kui sõrmega allkirjastavad. Pärast seda see versioon enam ei muutu."
+      ],
+      [
+        "Saada edasi",
+        "Jaga PDF-i e-posti või sõnumiga. Parandusest saab uus versioon ja vana säilib. Kui fail on sinu postkasti jaoks liiga suur, jaga kompaktset versiooni väiksemate fotodega."
+      ]
+    ],
+    "vorlagenTitel": "Kolm malli, kohe valmis",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Eluruum",
+        "Ruum ruumi haaval, koos arvestinäitude ja võtmetega. Sissekolimiseks, väljakolimiseks ja kinnisvara haldamiseks."
+      ],
+      [
+        "fahrzeug",
+        "Sõiduk",
+        "Väljast, seest, läbisõit, paak või aku ja varustus. Rentimiseks, müügiks ja ametiautodele."
+      ],
+      [
+        "schaden",
+        "Kahju",
+        "Mida oli näha, kes mida ütleb ja mida tehti? Igal kandel on oma aeg ja oma fotod."
+      ]
+    ],
+    "vergleichTitel": "Tagastamisel näed toona ja praegu",
+    "vergleichText": "Alusta tagastamist varasemast üleandmisest. FactNote näitab iga punkti juures, mis toona kirja pandi, ka fotosid. Sina märgid, mis on jäänud samaks ja mis on muutunud, ning aruanne paneb mõlemad kõrvuti. Varasema foto juures teed kohe uue samast kohast.",
+    "kannTitel": "Mis veel kaasas on",
+    "kann": [
+      [
+        "Väljavõte remondiks",
+        "Remondifirmale annad ainult need kohad ja fotod, mida ta vajab, ilma allkirjadeta."
+      ],
+      [
+        "Ülesanded ja tähtajad",
+        "Loo ülesandeid kontaktisiku ja tähtajaga ning kontrolli hiljem üle. Soovi korral tuletab telefon meelde. Iga objekti juures näed kõiki juhtumeid ja seda, mis on veel lahtine."
+      ],
+      [
+        "Minu mallid",
+        "Salvesta sageli vajalikud ruumid ja kontrollpunktid mallina järgmise juhtumi jaoks."
+      ],
+      [
+        "Varukoopia ja rakenduse lukk",
+        "Varunda juhtumid sinu parooliga krüpteeritud faili ja lukusta rakendus näo, sõrmejälje või seadme koodiga."
+      ],
+      [
+        "98 keelt",
+        "Rakendus ja aruanne võivad olla eri keeltes. Nii saab teine pool aruande, mida ta oskab lugeda."
+      ],
+      [
+        "Neutraalne sõnastus",
+        "FactNote paneb kirja, mida on näha ja kes mida ütleb. Rakendus ei hinda põhjust, süüd ega vastutust."
+      ]
+    ],
+    "datenTitel": "Sinu juhtumid jäävad sinu seadmesse",
+    "datenText": "Ilma kontota, ilma meie serverita, ilma reklaamita, ilma jälgimiseta. Meie sinu kandeid näha ei saa. Rakendus annab edasi ainult seda, mida sa ise jagad või varundad.",
+    "datenLink": "Loe privaatsusteadet",
+    "gruenderTitel": "Kes selle taga on",
+    "mehr": "Korduvad küsimused ja kontakt",
+    "preisZeile": "Esimene juhtum on tasuta. Täisversioon ühekordselt 9,99 €, ilma tellimuseta.",
+    "preis": {
+      "titel": "Kõigepealt proovi, siis osta üks kord",
+      "karten": [
+        [
+          "Esimene juhtum",
+          "tasuta",
+          [
+            "Loomisest allkirjastatud PDF-ini",
+            "Koos fotode, ülesannete ja parandustega",
+            "Valmis aruanded jäävad alati kasutatavaks",
+            "Läheb arvesse alles siis, kui esimene aruanne on valmis"
+          ]
+        ],
+        [
+          "Täisversioon",
+          "9,99 € ühekordselt",
+          [
+            "Nii palju juhtumeid, kui soovid",
+            "Tagastused ja järelkontrollid",
+            "Ilma tellimuseta"
+          ]
+        ]
+      ],
+      "hinweis": "Teistes riikides ja valuutades võib hind erineda. Kehtib hind, mida pood enne ostu näitab."
+    },
+    "preisOrt": "Teistes riikides kehtib sinu poe näidatud hind."
+  },
+  "support": {
+    "titel": "FactNote’i abi",
+    "beschreibung": "FactNote’i abi: korduvad küsimused ja kontakt.",
+    "h1": "Abi",
+    "lead": "Siin on vastused korduvatele küsimustele. Kui sinu küsimust pole, kirjuta meile.",
+    "rolle": "Asutaja · Sanus Consult",
+    "motivation": "Tahan üleandmisi lihtsamaks teha: vaadata seisukord koos üle, panna see fotodega kirja, allkirjastada kohapeal ja anda PDF-ina edasi. Nii saavad mõlemad pooled hiljem kontrollida, kuidas oli. Aus algusest peale.",
+    "email": "E-post",
+    "telefon": "Telefon",
+    "land": "Saksamaa",
+    "hinweis": "Vea korral aitavad meid seadme mudel, operatsioonisüsteemi versioon ja lühike kirjeldus, millal viga tekib. Palun ära saada meile oma juhtumite aruandeid ega fotosid.",
+    "faqTitel": "Korduvad küsimused",
+    "faq": [
+      [
+        "Aruanne ja allkiri",
+        [
+          [
+            "Kas saan allkirjastatud aruannet veel muuta?",
+            "Allkirjastatud versioon jääb nii, nagu on. Puuduta „Paranda“, et luua uus versioon, millele kõik uuesti alla kirjutavad. Varasemat versiooni saad endiselt avada."
+          ],
+          [
+            "Mis siis, kui keegi ei soovi alla kirjutada?",
+            "Saad aruande ikkagi lõpetada. Rakendus näitab enne, kelle allkiri on puudu."
+          ],
+          [
+            "Kas aruanne kehtib tõendina?",
+            "Seda me lubada ei saa. FactNote jäädvustab andmeid ja fotosid ega asenda õigusnõu või ekspertiisi. Ekraanile antud allkiri ei ole kvalifitseeritud e-allkiri."
+          ],
+          [
+            "Aruanne on minu e-posti jaoks liiga suur. Mida teha?",
+            "Ava valmis aruanne ja vali „Kompaktne“. Rakendus teeb fotod väiksemaks, tekst ja allkirjad jäävad samaks. Salvestatud täiskvaliteediga versioon ei muutu. Valik ilmub suurte aruannete juures."
+          ]
+        ]
+      ],
+      [
+        "Andmed",
+        [
+          [
+            "Kus minu juhtumid asuvad?",
+            "Sinu seadmes. Pole kontot ega meie serverit. iPhone’is võib seadme iCloudi varukoopia sisaldada rakenduse andmeid."
+          ],
+          [
+            "Mis juhtub, kui kaotan telefoni?",
+            "Varukoopiaga saad juhtumid uude seadmesse viia. Tee see regulaarselt jaotises „Seaded“ ja hoia faili väljaspool telefoni, näiteks arvutis. Ilma varukoopiata võivad juhtumid kaduma minna."
+          ],
+          [
+            "Mis siis, kui unustan varukoopia parooli?",
+            "Siis ei saa faili enam avada. Rakendus parooli ei salvesta ja ka meie ei saa seda lähtestada. Kui juhtumid on veel telefonis, tee uus varukoopia."
+          ],
+          [
+            "Mida rakenduse lukk kaitseb?",
+            "See takistab teistel avamast rakendust FactNote ka siis, kui telefon on lukust lahti. Sinu andmeid see ei krüpteeri. Seepärast kaitse ka telefoni koodiga."
+          ],
+          [
+            "Kas fotod sisaldavad asukohta?",
+            "Mitte selles, mida jagad. Aruanne, väljavõte ja fotovalik sisaldavad uuesti loodud koopiaid ilma selleta. Originaal sinu seadmes võib seda sisaldada."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Millistes seadmetes FactNote töötab?",
+            "iPhone’ides ja iPadides, millel on iOS 16 või uuem, ning Androidi seadmetes, millel on Android 8 või uuem. Sinu juhtumeid seadmete vahel automaatselt ei sünkroonita."
+          ],
+          [
+            "Kas ka teine pool vajab rakendust?",
+            "Ei. Ta kirjutab alla sinu telefonis ja saab aruande PDF-ina, näiteks meiliga."
+          ],
+          [
+            "Kas saan rakendust FactNote tööks kasutada?",
+            "Jah, näiteks üürimisel, kinnisvara haldamisel või sõidukite rentimisel. Kui kasutad seda tööks, pead täitma ka oma andmekaitsekohustusi."
+          ],
+          [
+            "Kas vajan internetti?",
+            "Ei. Jäädvustamine, allkirjastamine ja aruande loomine töötavad võrguta. Ühendust vajad saatmiseks ja täisversiooni ostmiseks."
+          ],
+          [
+            "Mis keeltes on FactNote saadaval?",
+            "98 keeles, samades mis see veebisait. PDF-i keele valid eraldi rakenduse keelest."
+          ]
+        ]
+      ],
+      [
+        "Tasuta proovimine ja täisversioon",
+        [
+          [
+            "Mida FactNote maksab?",
+            "Üks terve juhtum on tasuta, loomisest kuni allkirjastatud PDF-ini. Kuni esimene aruanne pole valmis, saad mustandist loobuda ja uuesti alustada. Järgmiste juhtumite jaoks ostad täisversiooni ühe korra. See pole tellimus. Pood näitab hinda enne ostu. Lõpetatud aruandeid saad alati vaadata, parandada ja jagada, ka ilma ostuta. Saksamaal maksab see ühekordselt 9,99 €. Teistes riikides ja valuutades võib hind erineda. Kehtib hind, mida pood enne ostu näitab."
+          ],
+          [
+            "Kas tagastuse jaoks on vaja täisversiooni?",
+            "Jah. Tagastus või järelkontroll on uus juhtum omaette aruandega. Ilma täisversioonita saad oma esimest juhtumit endiselt vaadata, parandada ja jagada."
+          ],
+          [
+            "Kas saan tagastamist enne proovida?",
+            "Jah, valikuga „Näide: tagastus“ tühjal avalehel või jaotises „Seaded“. Auto on välja mõeldud. Midagi ei salvestata ja sinu tasuta juhtum jääb alles."
+          ],
+          [
+            "Kas ost kehtib ka uues telefonis?",
+            "Jah, sama Apple’i või Google’i kontoga. Apple’ilt Google’ile ega vastupidi seda üle kanda ei saa. Juhtumid viid uude telefoni varukoopiaga. Kui täisversioon seal puudub, puuduta „Taasta ost“."
+          ],
+          [
+            "Kas saan raha tagasi?",
+            "Palun pöördu poe poole, kust ostsid. Kui sellest ei ole abi, kirjuta meile. Pärast tagasimakset võidakse täisversioon uuesti lukustada, kuid olemasolevad juhtumid jäävad kasutatavaks. Sinu õigused ostu puhul on kirjas kasutustingimustes."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Abi teemadel",
+      "kauf": "Ostmine",
+      "sicherung": "Varukoopia",
+      "kontakt": "Kontakt"
+    }
+  },
+  "ort": "et_EE",
+  "zumInhalt": "Liigu sisu juurde",
+  "sprache": "Keel",
+  "menue": "Lehed",
+  "nav": {
+    "start": "Avaleht",
+    "support": "Abi",
+    "datenschutz": "Privaatsus",
+    "impressum": "Väljaandja andmed",
+    "nutzung": "Tingimused"
+  },
+  "datenschutz": {
+    "titel": "FactNote’i privaatsusteade",
+    "beschreibung": "Rakenduse FactNote ja selle veebisaidi privaatsusteade.",
+    "h1": "Privaatsuspoliitika",
+    "lead": "See kehtib rakenduse FactNote ja selle veebisaidi kohta."
+  },
+  "impressum": {
+    "titel": "FactNote’i õigusteave",
+    "beschreibung": "Rakenduse FactNote ja selle veebisaidi õigusteave.",
+    "h1": "Väljaandja andmed",
+    "lead": "See kehtib rakenduse FactNote ja selle veebisaidi kohta."
+  },
+  "webDatenschutz": {
+    "titel": "See veebisait",
+    "absaetze": [
+      "Veebisaiti majutab GitHub Pages, ettevõtte GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA teenus. Kui avad lehe, töötleb GitHub logides tehniliselt vajalikke andmeid, sealhulgas sinu IP-aadressi, aega, avatud lehte, brauserit ja operatsioonisüsteemi.",
+      "See on vajalik, et veebisait oleks kättesaadav ja töötaks turvaliselt. Õiguslik alus on meie õigustatud huvi selle vastu (isikuandmete kaitse üldmääruse artikli 6 lõike 1 punkt f). Logide ulatust ja säilitamisaega me mõjutada ei saa. Seejuures võidakse andmeid edastada USA-sse. Lähemalt kirjutab sellest GitHubi privaatsusteade (docs.github.com/site-policy). GitHub on sertifitseeritud EU-US Data Privacy Frameworki alusel, mille kohta on olemas Euroopa Komisjoni kaitse piisavuse otsus (isikuandmete kaitse üldmääruse artikkel 45).",
+      "Veebisait ei kasuta küpsiseid, ei mõõda külastusi ega laadi teiste pakkujate fonte, pilte ega skripte. Alles siis, kui puudutad linki välisele lehele, kehtivad selle lehe tingimused."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Lingid",
+    "absaetze": [
+      "Sellel veebisaidil on linke teiste pakkujate lehtedele. Nende sisu eest vastutavad need pakkujad. Linkide lisamise ajal ei olnud õigusrikkumisi näha. Kui saame mõnest teada, eemaldame lingi."
+    ]
+  },
+  "fehlt": {
+    "titel": "Lehte ei leitud",
+    "text": "Seda lehte ei ole või ei ole seda enam.",
+    "link": "Avalehele"
+  },
+  "storeApple": "Laadi FactNote alla App Store’ist",
+  "storeGoogle": "Laadi FactNote alla Google Playst",
+  "nutzung": {
+    "titel": "FactNote: Kasutustingimused",
+    "beschreibung": "FactNote: Kasutustingimused.",
+    "h1": "Kasutustingimused",
+    "lead": "Need kehtivad rakenduse FactNote kohta."
+  }
+}

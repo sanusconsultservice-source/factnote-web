@@ -1,0 +1,281 @@
+{
+  "name": "Soomaali",
+  "untertitel": "Wareejinno iyo waxyeello PDF ah",
+  "start": {
+    "titel": "FactNote: wareejinno iyo waxyeello sawirro leh",
+    "beschreibung": "Guri, gaari ama waxyeello qodob qodob sawirro ugu diiwaangeli, taleefanka ku saxiix oo PDF ahaan u wadaag. Akoon la’aan, xogtuna qalabkaaga ayay ku haraysaa.",
+    "h1": "Diiwaangeli sidii ay ahayd wareejinta",
+    "lead": "Guriga ama gaariga taleefanka ula dhex mar, sawir waxa kuu muuqda oo qof walba ha saxiixo. Ugu dambayn waxaad haysataa warbixin PDF ah oo dhammaystiran.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "Qodobka “Dhulka” ee appka, oo loo calaamadeeyay inuu dhibaato leeyahay, oo leh hal wax oo la arkay iyo laba sawir",
+      "seite": "Bog ka mid ah warbixinta PDF oo leh isla sawirradii",
+      "unterschrift": "Saxiix farta lagu sameeyay oo appka ku jira",
+      "bericht": "Warbixin dhammaystiran oo appka ku jirta",
+      "vergleich": "Soo celin appka ku jirta: dildilaaca hore, maanta waxaa loo qoray inuusan isbeddelin",
+      "raum": "Qodobbada jikada ee appka, dhulka waxaa loo calaamadeeyay inuu dhibaato leeyahay"
+    },
+    "bilderHinweis": "Sawirro appka ka mid ah. Magacyada, goobaha iyo sawirrada oo dhan waa la male-awaalay.",
+    "wegTitel": "Laga bilaabo booqashada ilaa warbixinta",
+    "weg": [
+      [
+        "Sawir qaad",
+        "Qaybaha, qodobbada, mitirrada iyo furayaashu horay ayay u diyaarsan yihiin. Waxa hagaagsan waad taabataa, waxa dhibaato lehna waad sawirtaa."
+      ],
+      [
+        "Saxiixa",
+        "Qof walba warbixinta wuu arkaa ka hor inta uusan farta ku saxiixin. Kadib noocaas mar dambe isma beddelo."
+      ],
+      [
+        "Dirista",
+        "PDF-ka ku wadaag iimayl ama fariin. Sixitaanku wuxuu noqdaa nooc cusub, kii horena wuu sii jirayaa. Haddii faylku iimaylkaaga ka weyn yahay, wadaag nooca yar ee leh sawirro la yareeyay."
+      ]
+    ],
+    "vorlagenTitel": "Saddex qaab-diyaarsan, bilowga diyaar ah",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Guriga",
+        "Qol qol, oo leh akhrisyada mitirrada iyo furayaasha. Waa guri-galka, guri-bixitaanka iyo maamulka guryaha."
+      ],
+      [
+        "fahrzeug",
+        "Gaariga",
+        "Dibadda, gudaha, kiiloomitirka, haanta ama batariga iyo qalabka la socda. Waa kirada, iibka iyo gaadiidka shirkadda."
+      ],
+      [
+        "schaden",
+        "Waxyeello",
+        "Maxaa la arkay, yaa maxaa yidhi, maxaase la qabtay? Gelin kasta waxay leedahay wakhtigeeda iyo sawirradeeda."
+      ]
+    ],
+    "vergleichTitel": "Soo celinta waxaad ku arkaysaa hore iyo hadda",
+    "vergleichText": "Soo celinta ka bilow wareejintii hore. Qodob kasta, FactNote wuxuu ku tusayaa waxa markaas la qoray iyo sawirrada. Qor waxa sidii ahaa iyo waxa isbeddelay, warbixintuna labada way isbarbar dhigaysaa. Sawirka hore agtiisa isla markiiba mid cusub oo isla meeshaas ah ayaad ka qaadi kartaa.",
+    "kannTitel": "Waxa kale ee aad helayso",
+    "kann": [
+      [
+        "Soo-saarid dayactir",
+        "Garaashka waxaad siinaysaa oo keliya qodobbada iyo sawirrada uu u baahan yahay, saxiixyo la’aan."
+      ],
+      [
+        "Hawlaha iyo waqtiyada",
+        "Samee hawlo leh qofka lala xiriiro iyo waqti, mar dambena hubi waxa la qabtay. Haddii aad rabto, taleefanku wuu ku xusuusinayaa. Shay kasta waxaad ku arkaysaa kiisaska oo dhan iyo waxa weli furan."
+      ],
+      [
+        "Qaab-diyaarsanyadayda",
+        "Qaybaha iyo qodobbada aad badanaa u baahan tahay u kaydi qaab-diyaarsan ahaan kiiska xiga."
+      ],
+      [
+        "Nuqulka kaydka iyo qufulka",
+        "Kiisaskaaga ku kaydi fayl lagu siray furahaaga sirta ah, appkana ku xir Face ID, far ama koodhka qalabka."
+      ],
+      [
+        "98 luqadood",
+        "Appka iyo warbixintu waxay noqon karaan luqado kala duwan. Sidaas ayuu dhinaca kale ku helayaa warbixin uu akhrin karo."
+      ],
+      [
+        "Hadal dhexdhexaad ah",
+        "FactNote wuxuu qoraa waxa muuqda iyo cidda waxa sheegtay. Appku ma qiimeeyo sababta, eedda ama mas’uuliyadda."
+      ]
+    ],
+    "datenTitel": "Kiisaskaagu qalabkaaga ayay ku harayaan",
+    "datenText": "Akoon ma jiro, server annagu leenahay ma jiro, xayaysiis ma jiro, dabagalna ma jiro. Xogtaada ma arki karno. Appku wuxuu gudbiyaa oo keliya waxa aad adigu wadaagto ama nuqul ka kaydiso.",
+    "datenLink": "Akhri siyaasadda asturnaanta",
+    "gruenderTitel": "Cidda ka dambaysa",
+    "mehr": "Su’aalaha badanaa la weydiiyo iyo xiriirka",
+    "preisZeile": "Kiiska koowaad waa bilaash. Nooca buuxa waa 9,99 € hal mar, rukun la’aan.",
+    "preis": {
+      "titel": "Marka hore tijaabi, kadib hal mar iibso",
+      "karten": [
+        [
+          "Kiiska koowaad",
+          "bilaash",
+          [
+            "Laga bilaabo faahfaahinta ilaa PDF-ka la saxiixay",
+            "Oo leh sawirro, hawlo iyo sixitaanno",
+            "Warbixinnada dhammaystiran mar walba waa la heli karaa",
+            "Waxaa la tiriyaa oo keliya marka warbixinta koowaad dhammaato"
+          ]
+        ],
+        [
+          "Nooca buuxa",
+          "9,99 € hal mar",
+          [
+            "Kiisas tiro kasta ah",
+            "Soo celinno iyo hubinno dabagal ah",
+            "Rukun la’aan"
+          ]
+        ]
+      ],
+      "hinweis": "Waddamada iyo lacagaha kale qiimuhu wuu ka duwanaan karaa. Waxaa khuseeya qiimaha dukaanku ku tuso ka hor inta aadan iibsan."
+    },
+    "preisOrt": "Waddamada kale waxaa khuseeya qiimaha dukaankaagu muujiyo."
+  },
+  "support": {
+    "titel": "Caawimada FactNote",
+    "beschreibung": "Caawimada FactNote: su’aalaha badanaa la weydiiyo iyo xiriirka.",
+    "h1": "Caawimo",
+    "lead": "Halkan waxaa ku yaal jawaabaha su’aalaha badanaa la weydiiyo. Haddii taadu maqan tahay, noo soo qor.",
+    "rolle": "Aasaasaha · Sanus Consult",
+    "motivation": "Waxaan rabaa inaan wareejinnada fududeeyo: xaaladda wada eega, sawirro ku diiwaangeliya, isla markiiba saxiixa oo PDF ahaan u gudbiya. Sidaas labada dhinacba mar dambe way hubin karaan sidii ay ahayd. Cadaalad ayaa bilowga ka jirta.",
+    "email": "Iimaylka",
+    "telefon": "Taleefanka",
+    "land": "Jarmalka",
+    "hinweis": "Haddii khalad jiro, waxaa na caawinaya nooca qalabka, nooca nidaamka iyo sharraxaad gaaban oo ah goorta uu dhaco. Fadlan ha noo soo dirin warbixinno ama sawirro ka mid ah kiisaskaaga.",
+    "faqTitel": "Su’aalaha badanaa la weydiiyo",
+    "faq": [
+      [
+        "Warbixinta iyo saxiixa",
+        [
+          [
+            "Ma weli beddeli karaa warbixin la saxiixay?",
+            "Nooca la saxiixay sidiisa ayuu ahaanayaa. Taabo “Sax” si aad u samayso nooc cusub, kaas oo qof walba mar kale saxiixo. Nooca hore weli waad furi kartaa."
+          ],
+          [
+            "Ka warran haddii qof uusan rabin inuu saxiixo?",
+            "Si kastaba warbixinta waad dhammaystiri kartaa. Appku marka hore wuxuu ku tusayaa saxiixa cidda maqan."
+          ],
+          [
+            "Warbixintu ma caddayn baa?",
+            "Taas ma ballanqaadi karno. FactNote wuxuu qoraa faahfaahin iyo sawirro, mana beddelo talo sharci ama warbixin khabiir. Saxiixa shaashaddu ma aha saxiix elektaroonig ah oo aqoonsan."
+          ],
+          [
+            "Warbixintu iimaylkayga way ka weyn tahay. Maxaan samayn karaa?",
+            "Fur warbixinta dhammaystiran oo dooro “La yareeyay”. Appku sawirrada wuu yareeyaa, qoraalka iyo saxiixyaduna sidoodii ayay ahaanayaan. Nooca kaydsan ee tayada buuxda leh isma beddelo. Doorashadani waxay ka muuqataa warbixinnada waaweyn."
+          ]
+        ]
+      ],
+      [
+        "Xogta",
+        [
+          [
+            "Xaggee ayay kiisaskaygu ku kaydsan yihiin?",
+            "Qalabkaaga. Akoon ma jiro, server annagu leenahayna ma jiro. iPhone-ka, nuqulka iCloud ee qalabkaagu wuxuu ka koobnaan karaa xogta appka."
+          ],
+          [
+            "Maxaa dhacaya haddii taleefanku iga lumo?",
+            "Nuqul kayd ah ayaad kiisaskaaga ugu rari kartaa qalab cusub. Si joogto ah uga samee “Dejinta”, faylkana ku hay meel aan taleefankaaga ahayn, tusaale ahaan kombiyuutar. La’aanta nuqul kayd ah, kiisaskaagu way lumi karaan."
+          ],
+          [
+            "Ka warran haddii aan ilaawo furaha sirta ah ee nuqulka kaydka?",
+            "Markaas faylka lama furi karo mar dambe. Appku ma kaydiyo furaha sirta ah, annaguna dib uma dejin karno. Haddii kiisaskaagu weli taleefanka ku jiraan, samee nuqul kayd ah oo cusub."
+          ],
+          [
+            "Maxay qufulka appku ilaalisaa?",
+            "Waxay dadka kale ka hor istaagtaa inay furaan FactNote, xitaa marka taleefankaagu furan yahay. Xogtaada ma sirayso. Sidaas darteed taleefankaagana koodh ku ilaali."
+          ],
+          [
+            "Sawirradu ma ka kooban yihiin goobta?",
+            "Waxa aad wadaagto kuma jirto. Warbixinta, soo-saaridda iyo doorashada sawirradu waxay ka kooban yihiin koobiyo dib loo sawiray oo aan lahayn. Kan asalka ah ee qalabkaaga ayaa ka koobnaan kara."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Qalabkee ayuu FactNote ku shaqeeyaa?",
+            "iPhone iyo iPad leh iOS 16 ama ka dambeeya iyo qalabka Android ee leh Android 8 ama ka dambeeya. Kiisaskaagu si toos ah iskuma waafajiyaan qalabka dhexdooda."
+          ],
+          [
+            "Qofka kalena ma u baahan yahay appka?",
+            "Maya. Taleefankaaga ayuu ku saxiixayaa, warbixintana PDF ahaan ayuu u helayaa, tusaale ahaan iimayl."
+          ],
+          [
+            "FactNote shaqo ma u isticmaali karaa?",
+            "Haa, tusaale ahaan kirada guryaha, maamulka guryaha ama kirada gaadiidka. Haddii aad shaqo u isticmaasho, waa inaad sidoo kale buuxisaa waajibaadkaaga sharciga ilaalinta xogta."
+          ],
+          [
+            "Ma u baahanahay internet?",
+            "Maya. Qorista, saxiixa iyo samaynta warbixintu waxay shaqeeyaan internet la’aan. Xiriir waxaad ugu baahan tahay diristeeda iyo iibsiga nooca buuxa."
+          ],
+          [
+            "Luqadahee ayuu FactNote ku jiraa?",
+            "98 luqadood, isla kuwa boggan internetka. Luqadda PDF-ka waxaad u dooranaysaa si ka gooni ah appka."
+          ]
+        ]
+      ],
+      [
+        "Tijaabo bilaash ah iyo nooca buuxa",
+        [
+          [
+            "Immisa ayuu FactNote ku kacaa?",
+            "Hal kiis oo dhammaystiran waa bilaash, laga bilaabo samayntiisa ilaa PDF-ka la saxiixay. Ilaa warbixinta ugu horreysa la dhammaystiro, qabyada waad iska tuuri kartaa oo dib u bilaabi kartaa. Kiisas kale, nooca buuxa mar ayaad iibsanaysaa. Ma aha rukun. Dukaanku wuxuu ku tusayaa qiimaha ka hor inta aadan iibsan. Warbixinnada la dhammaystiray mar walba waad eegi kartaa, sixi kartaa oo wadaagi kartaa adiga oo aan waxba iibsan. Jarmalka wuxuu ku kacaa 9,99 € hal mar. Waddamada iyo lacagaha kale qiimuhu wuu ka duwanaan karaa. Waxaa khuseeya qiimaha dukaanku ku tuso ka hor inta aadan iibsan."
+          ],
+          [
+            "Soo celinta ma ugu baahanahay nooca buuxa?",
+            "Haa. Soo celinta ama kormeerka dabagalku waa kiis cusub oo warbixintiisa leh. La’aanta nooca buuxa, weli waad eegi kartaa, sixi kartaa oo wadaagi kartaa kiiskaaga koowaad."
+          ],
+          [
+            "Soo celinta marka hore ma tijaabin karaa?",
+            "Haa, adiga oo isticmaalaya “Tusaale: soo celin” ee bogga hore ee madhan ama “Dejinta”. Gaarigu waa la male-awaalay. Waxba lama kaydiyo, kiiskaaga bilaashka ahina wuu sii jiraa."
+          ],
+          [
+            "Iibku taleefan cusubna ma ka shaqeeyaa?",
+            "Haa, isla akoonka Apple ama Google. Lagama wareejin karo Apple ilaa Google ama lidkeeda. Kiisaskaaga waxaad ugu rartaa taleefanka cusub nuqul kayd ah. Haddii nooca buuxa halkaas ka maqan yahay, taabo “Soo celi iibka”."
+          ],
+          [
+            "Lacagtayda ma heli karaa?",
+            "Fadlan la xiriir dukaanka aad ka iibsatay. Haddii aad halkaas ku xayirto, noo soo qor. Lacag-celin kadib, nooca buuxa mar kale ayaa la xiri karaa, laakiin kiisaskaaga jira weli waa la isticmaali karaa. Xuquuqdaada iibku waxay ku qoran tahay shuruudaha isticmaalka."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Mowduucyada caawimada",
+      "kauf": "Iibka",
+      "sicherung": "Nuqul kayd ah",
+      "kontakt": "Xiriirka"
+    }
+  },
+  "ort": "so_SO",
+  "zumInhalt": "U bood nuxurka",
+  "sprache": "Luqadda",
+  "menue": "Bogag",
+  "nav": {
+    "start": "Bogga hore",
+    "support": "Caawimo",
+    "datenschutz": "Asturnaanta",
+    "impressum": "Ogeysiis sharciyeed",
+    "nutzung": "Shuruudaha"
+  },
+  "datenschutz": {
+    "titel": "Siyaasadda asturnaanta ee FactNote",
+    "beschreibung": "Siyaasadda asturnaanta ee appka FactNote iyo boggan internetka.",
+    "h1": "Siyaasadda asturnaanta",
+    "lead": "Waxay khusaysaa appka FactNote iyo boggan internetka."
+  },
+  "impressum": {
+    "titel": "Ogeysiiska sharciga ah ee FactNote",
+    "beschreibung": "Ogeysiiska sharciga ah ee appka FactNote iyo boggan internetka.",
+    "h1": "Ogeysiis sharciyeed",
+    "lead": "Wuxuu khuseeyaa appka FactNote iyo boggan internetka."
+  },
+  "webDatenschutz": {
+    "titel": "Boggan internetka",
+    "absaetze": [
+      "Bogga internetka waxaa martigeliya GitHub Pages, oo ah adeeg ay leedahay GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Marka aad bog furto, GitHub waxay diiwaannadeeda ku habaysaa xogta farsamo ahaan lagama maarmaanka ah, oo ay ku jiraan cinwaankaaga IP, wakhtiga, bogga la furay, browser-ka iyo nidaamka.",
+      "Tani waa lagama maarmaan si bogga internetka loo heli karo oo uu ammaan u ahaado. Saldhigga sharcigu waa danta sharciga ah ee aan taas ka leenahay (Qod. 6 (1) (f) GDPR). Saamayn kuma lihin baaxadda iyo muddada diiwaannadan. Xogta waxaa loo wareejin karaa Maraykanka. Faahfaahin dheeraad ah waxay ku jirtaa siyaasadda asturnaanta ee GitHub (docs.github.com/site-policy). GitHub waxay shahaado ka haysataa Qaabka Asturnaanta Xogta ee EU-US, kaas oo uu u jiro go’aan ku filnaansho ah oo Guddiga Midowga Yurub (Qod. 45 GDPR).",
+      "Bogga internetku ma dhigo cookies, ma cabbiro booqashooyinka, kamana soo rogo xarfo, sawirro ama qoraallo barnaamij bixiyayaal kale. Marka aad taabato xiriiriye u socda bog dibadeed oo keliya ayaa xeerarka boggaas khuseeyaan."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Xiriiriyayaasha",
+    "absaetze": [
+      "Boggan internetku wuxuu ka kooban yahay xiriiriyayaal u socda bogag bixiyayaal kale. Bixiyayaashaas ayaa masuul ka ah nuxurkooda. Markii xiriiriyayaasha la dhigay, wax xadgudub ah lama arkin. Haddii aan mid ogaanno, xiriiriyaha waan ka saaraynaa."
+    ]
+  },
+  "fehlt": {
+    "titel": "Bogga lama helin",
+    "text": "Boggani ma jiro ama mar dambe ma jiro.",
+    "link": "Ku noqo bogga hore"
+  },
+  "storeApple": "Ka soo dejiso FactNote App Store",
+  "storeGoogle": "Ka soo dejiso FactNote Google Play",
+  "nutzung": {
+    "titel": "FactNote: Shuruudaha isticmaalka",
+    "beschreibung": "FactNote: Shuruudaha isticmaalka.",
+    "h1": "Shuruudaha isticmaalka",
+    "lead": "Waxay khuseeyaan appka FactNote."
+  }
+}

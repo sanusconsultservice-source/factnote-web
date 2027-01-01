@@ -1,0 +1,281 @@
+{
+  "name": "Esperanto",
+  "untertitel": "Transdonoj kaj damaĝoj en PDF",
+  "start": {
+    "titel": "FactNote: transdonoj kaj damaĝoj kun fotoj",
+    "beschreibung": "Registru loĝejon, veturilon aŭ damaĝon punkton post punkto kun fotoj, subskribigu sur la telefono kaj kunhavigu ĝin kiel PDF. Neniu konto, la datumoj restas sur via aparato.",
+    "h1": "Registru, kia ĝi estis ĉe la transdono",
+    "lead": "Trairu la loĝejon aŭ la aŭton kun la telefono, fotu, kion vi rimarkas, kaj subskribigu ĉiujn. Fine vi havas finitan raporton kiel PDF.",
+    "geraete": "iPhone · Android",
+    "bilder": {
+      "punkt": "La punkto “Planko” en la aplikaĵo, markita kun problemo, kun unu konstato kaj du fotoj",
+      "seite": "Paĝo de la PDF-raporto kun la samaj fotoj",
+      "unterschrift": "Subskribo per la fingro en la aplikaĵo",
+      "bericht": "Finita raporto en la aplikaĵo",
+      "vergleich": "Redono en la aplikaĵo: la fendo de lastfoje, hodiaŭ enskribita kiel neŝanĝita",
+      "raum": "La punktoj de la kuirejo en la aplikaĵo, la planko estas markita kun problemo"
+    },
+    "bilderHinweis": "Bildoj el la aplikaĵo. Ĉiuj nomoj, lokoj kaj fotoj estas inventitaj.",
+    "wegTitel": "De la trairo ĝis la raporto",
+    "weg": [
+      [
+        "Foti",
+        "Areoj, punktoj, mezuriloj kaj ŝlosiloj jam estas pretaj. Vi tuŝetas, kio estas en ordo, kaj fotas la problemojn."
+      ],
+      [
+        "Subskribigi",
+        "Ĉiuj vidas la raporton, antaŭ ol ili subskribas per la fingro. Poste ĉi tiu versio ne plu estas ŝanĝebla."
+      ],
+      [
+        "Sendi",
+        "Kunhavigu la PDF per retpoŝto aŭ mesaĝo. Korekto fariĝas nova versio, kaj la malnova restas konservita. Se la dosiero estas tro granda por via retpoŝto, kunhavigu kompaktan version kun pli malgrandaj fotoj."
+      ]
+    ],
+    "vorlagenTitel": "Tri ŝablonoj, pretaj de la komenco",
+    "vorlagen": [
+      [
+        "wohnung",
+        "Loĝejo",
+        "Ĉambron post ĉambro, kun mezurilstatoj kaj ŝlosiloj. Por enloĝiĝo, elloĝiĝo kaj administrado de loĝejoj."
+      ],
+      [
+        "fahrzeug",
+        "Veturilo",
+        "Ekstere, interne, kilometromezurilo, fuelujo aŭ baterio kaj akcesoraĵoj. Por luigo, vendo kaj firmaaj aŭtoj."
+      ],
+      [
+        "schaden",
+        "Damaĝo",
+        "Kio videblis, kiu diras kion kaj kio estis farita? Ĉiu enskribo havas sian propran tempon kaj siajn proprajn fotojn."
+      ]
+    ],
+    "vergleichTitel": "Ĉe la redono vi vidas antaŭe kaj nun",
+    "vergleichText": "Komencu redonon el la pli frua transdono. Ĉe ĉiu punkto FactNote montras, kio tiam estis enskribita, kaj la fotojn pri tio. Vi enskribas, kio estas sama kaj kio ŝanĝiĝis, kaj la raporto metas ambaŭ unu apud la alian. Apud la malnova foto vi tuj faras novan de la sama loko.",
+    "kannTitel": "Ankaŭ tio estas inkluzivita",
+    "kann": [
+      [
+        "Eltiraĵo por riparo",
+        "La riparejo ricevas nur la punktojn kaj fotojn, kiujn ĝi bezonas, sen subskriboj."
+      ],
+      [
+        "Taskoj kaj datoj",
+        "Kreu taskojn kun kontaktpersono kaj limdato kaj poste kontrolu, kio estas farita. Se vi volas, via telefono memorigas vin pri tio. Por ĉiu objekto vi vidas ĉiujn kazojn kaj kio ankoraŭ estas malferma."
+      ],
+      [
+        "Propraj ŝablonoj",
+        "Konservu areojn kaj punktojn, kiujn vi ofte uzas, kiel ŝablonon por la sekva kazo."
+      ],
+      [
+        "Sekurkopio kaj ŝloso",
+        "Konservu viajn kazojn en dosiero, kiu estas ĉifrita per via pasvorto, kaj ŝlosu la aplikaĵon per vizaĝo, fingrospuro aŭ kodo."
+      ],
+      [
+        "98 lingvoj",
+        "La aplikaĵo kaj la raporto povas havi malsamajn lingvojn. Tiel la alia flanko ricevas raporton, kiun ĝi povas legi."
+      ],
+      [
+        "Objektiva lingvaĵo",
+        "FactNote registras, kio estas videbla kaj kiu diras kion. La aplikaĵo taksas nek kaŭzon nek kulpon nek respondecon."
+      ]
+    ],
+    "datenTitel": "Viaj kazoj restas sur via aparato",
+    "datenText": "Neniu konto, neniu nia servilo, neniu reklamo, neniu spurado. Ni ne povas vidi viajn datumojn. La aplikaĵo pludonas nur tion, kion vi mem kunhavigas aŭ sekurkopias.",
+    "datenLink": "Legi la deklaron pri privateco",
+    "gruenderTitel": "Kiu staras malantaŭ ĝi",
+    "mehr": "Oftaj demandoj kaj kontakto",
+    "preisZeile": "La unua kazo estas senpaga. Plena versio 9,99 € unufoje, sen abono.",
+    "preis": {
+      "titel": "Unue provu, poste aĉetu unufoje",
+      "karten": [
+        [
+          "Unua kazo",
+          "senpaga",
+          [
+            "De la informoj ĝis la subskribita PDF",
+            "Kun fotoj, taskoj kaj korektoj",
+            "Finitaj raportoj ĉiam restas disponeblaj",
+            "Ĝi kalkuliĝas nur, kiam la unua raporto estas finita"
+          ]
+        ],
+        [
+          "Plena versio",
+          "9,99 € unufoje",
+          [
+            "Tiom da kazoj, kiom vi volas",
+            "Redonoj kaj postaj kontroloj",
+            "Sen abono"
+          ]
+        ]
+      ],
+      "hinweis": "En aliaj landoj kaj valutoj la prezo povas esti alia. Validas la prezo, kiun la vendejo montras al vi antaŭ la aĉeto."
+    },
+    "preisOrt": "En aliaj landoj validas la prezo, kiun montras via vendejo."
+  },
+  "support": {
+    "titel": "Helpo pri FactNote",
+    "beschreibung": "Helpo pri FactNote: oftaj demandoj kaj kontakto.",
+    "h1": "Helpo",
+    "lead": "Ĉi tie vi trovas respondojn al oftaj demandoj. Se via mankas, skribu al ni.",
+    "rolle": "Fondinto · Sanus Consult",
+    "motivation": "Mi volas faciligi transdonojn: kune rigardi la staton, registri ĝin per fotoj, tuj subskribi kaj pludoni ĝin kiel PDF. Tiel ambaŭ flankoj poste povas kontroli, kiel ĝi estis. Juste de la komenco.",
+    "email": "Retpoŝto",
+    "telefon": "Telefono",
+    "land": "Germanio",
+    "hinweis": "Ĉe eraroj helpas al ni la modelo de via aparato, la versio de la operaciumo kaj mallonga priskribo, kiam la eraro okazas. Bonvolu ne sendi al ni raportojn aŭ fotojn el viaj kazoj.",
+    "faqTitel": "Oftaj demandoj",
+    "faq": [
+      [
+        "Raporto kaj subskribo",
+        [
+          [
+            "Ĉu mi ankoraŭ povas ŝanĝi subskribitan raporton?",
+            "La subskribita versio restas, kiel ĝi estas. Per “Korekti” vi kreas novan version, kiun ĉiuj denove subskribas. La pli frua plu restas malfermebla."
+          ],
+          [
+            "Kion fari, se iu ne volas subskribi?",
+            "Vi tamen povas fini la raporton. La aplikaĵo unue montras al vi, kies subskribo mankas."
+          ],
+          [
+            "Ĉu la raporto validas kiel pruvo?",
+            "Tion ni ne povas promesi. FactNote registras informojn kaj fotojn kaj ne anstataŭas juran konsiladon aŭ fakulan ekspertizon. La subskribo sur la ekrano ne estas kvalifikita elektronika subskribo."
+          ],
+          [
+            "La raporto estas tro granda por mia retpoŝto. Kion mi povas fari?",
+            "Malfermu la finitan raporton kaj elektu “Kompakta”. La aplikaĵo malgrandigas la fotojn, dum teksto kaj subskriboj restas, kiel ili estas. La konservita versio en plena kvalito ne estas ŝanĝata. La elekto aperas ĉe grandaj raportoj."
+          ]
+        ]
+      ],
+      [
+        "Datumoj",
+        [
+          [
+            "Kie estas miaj kazoj?",
+            "Sur via aparato. Ne ekzistas konto kaj neniu nia servilo. Ĉe iPhone la iCloud-sekurkopio de via aparato povas inkluzivi la datumojn de la aplikaĵo."
+          ],
+          [
+            "Kio okazas, se mi perdas mian telefonon?",
+            "Per sekurkopio vi venigas viajn kazojn sur novan aparaton. Kreu ĝin regule sub “Agordoj” kaj konservu la dosieron aliloke ol sur la telefono, ekzemple sur komputilo. Sen sekurkopio viaj kazoj povas esti perditaj."
+          ],
+          [
+            "Kion fari, se mi forgesas la pasvorton de la sekurkopio?",
+            "Tiam la dosiero ne plu estas malfermebla. La aplikaĵo ne konservas la pasvorton, kaj ankaŭ ni ne povas restarigi ĝin. Se viaj kazoj ankoraŭ estas sur la telefono, kreu novan sekurkopion."
+          ],
+          [
+            "Kion protektas la ŝloso de la aplikaĵo?",
+            "Ĝi malhelpas, ke aliaj malfermu FactNote, eĉ se via telefono estas malŝlosita. Ĝi ne ĉifras viajn datumojn. Tial protektu ankaŭ vian telefonon per kodo."
+          ],
+          [
+            "Ĉu la fotoj enhavas la lokon?",
+            "Ne en tio, kion vi kunhavigas. La raporto, la eltiraĵo kaj la fotoelekto enhavas redesegnitajn kopiojn sen ĝi. La originalo sur via aparato povas enhavi ĝin."
+          ]
+        ]
+      ],
+      [
+        "App",
+        [
+          [
+            "Sur kiuj aparatoj funkcias FactNote?",
+            "Sur iPhone kaj iPad kun iOS 16 aŭ pli nova kaj sur Android-aparatoj kun Android 8 aŭ pli nova. Viaj kazoj ne estas aŭtomate sinkronigataj inter aparatoj."
+          ],
+          [
+            "Ĉu ankaŭ la alia persono bezonas la aplikaĵon?",
+            "Ne. Ĝi subskribas sur via telefono kaj ricevas la raporton kiel PDF, ekzemple per retpoŝto."
+          ],
+          [
+            "Ĉu mi povas uzi FactNote profesie?",
+            "Jes, ekzemple por luigo, administrado de loĝejoj aŭ luigo de veturiloj. Se vi uzas ĝin profesie, vi krome devas plenumi viajn devojn laŭ la leĝaro pri datumprotektado."
+          ],
+          [
+            "Ĉu mi bezonas interreton?",
+            "Ne. Registri, subskribi kaj krei la raporton funkcias sen konekto. Konekton vi bezonas por sendi kaj por aĉeti la plenan version."
+          ],
+          [
+            "En kiuj lingvoj ekzistas FactNote?",
+            "En 98 lingvoj, la samaj kiel sur ĉi tiu retejo. La lingvon de la PDF vi elektas sendepende de la lingvo de la aplikaĵo."
+          ]
+        ]
+      ],
+      [
+        "Senpaga provo kaj plena versio",
+        [
+          [
+            "Kiom kostas FactNote?",
+            "Unu kompleta kazo estas senpaga, de la kreo ĝis la subskribita PDF. Ĝis la unua raporto estas finita, vi povas forĵeti la skizon kaj rekomenci. Por pliaj kazoj vi aĉetas la plenan version unufoje. Ĝi ne estas abono. La vendejo montras al vi la prezon antaŭ la aĉeto. Finitajn raportojn vi ĉiam povas vidi, korekti kaj kunhavigi sen aĉeto. En Germanio ĝi kostas 9,99 € unufoje. En aliaj landoj kaj valutoj la prezo povas esti alia. Validas la prezo, kiun la vendejo montras al vi antaŭ la aĉeto."
+          ],
+          [
+            "Ĉu mi bezonas la plenan version por redono?",
+            "Jes. Redono aŭ posta kontrolo estas nova kazo kun propra raporto. Vian unuan kazon vi plu povas vidi, korekti kaj kunhavigi sen la plena versio."
+          ],
+          [
+            "Ĉu mi povas unue provi redonon?",
+            "Jes, per “Ekzemplo: redono” sur la malplena komenca paĝo aŭ en “Agordoj”. La aŭto estas inventita. Nenio estas konservata, kaj via senpaga kazo restas disponebla."
+          ],
+          [
+            "Ĉu la aĉeto validas ankaŭ sur nova telefono?",
+            "Jes, per la sama konto de Apple aŭ Google. Ĝi ne estas transigebla de Apple al Google aŭ inverse. Viajn kazojn vi transportas al la nova telefono per sekurkopio. Se la plena versio tie mankas, tuŝetu “Restaŭri aĉeton”."
+          ],
+          [
+            "Ĉu mi povas ricevi mian monon reen?",
+            "Bonvolu turni vin al la vendejo, en kiu vi aĉetis. Se vi tie ne progresas, skribu al ni. Post repago la plena versio povas denove esti ŝlosita, sed viaj ekzistantaj kazoj restas uzeblaj. Viaj rajtoj ĉe la aĉeto estas en la uzkondiĉoj."
+          ]
+        ]
+      ]
+    ],
+    "sprung": {
+      "titel": "Helptemoj",
+      "kauf": "Aĉeto",
+      "sicherung": "Sekurkopio",
+      "kontakt": "Kontakto"
+    }
+  },
+  "ort": "eo_PL",
+  "zumInhalt": "Iri al la enhavo",
+  "sprache": "Lingvo",
+  "menue": "Paĝoj",
+  "nav": {
+    "start": "Komenco",
+    "support": "Helpo",
+    "datenschutz": "Privateco",
+    "impressum": "Eldonaj informoj",
+    "nutzung": "Kondiĉoj"
+  },
+  "datenschutz": {
+    "titel": "Deklaro pri privateco de FactNote",
+    "beschreibung": "Deklaro pri privateco de la aplikaĵo FactNote kaj de ĉi tiu retejo.",
+    "h1": "Deklaro pri privateco",
+    "lead": "Validas por la aplikaĵo FactNote kaj por ĉi tiu retejo."
+  },
+  "impressum": {
+    "titel": "Eldonaj informoj de FactNote",
+    "beschreibung": "Eldonaj informoj de la aplikaĵo FactNote kaj de ĉi tiu retejo.",
+    "h1": "Eldonaj informoj",
+    "lead": "Validas por la aplikaĵo FactNote kaj por ĉi tiu retejo."
+  },
+  "webDatenschutz": {
+    "titel": "Ĉi tiu retejo",
+    "absaetze": [
+      "La retejo estas ĉe GitHub Pages, servo de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Kiam vi malfermas paĝon, GitHub traktas en siaj servilaj protokoloj teknike necesajn informojn, interalie vian IP-adreson, la tempon, la malfermitan paĝon, la retumilon kaj la operaciumon.",
+      "Tio necesas, por ke la retejo estu atingebla kaj sekura. La jura bazo estas nia legitima intereso pri tio (Art. 6 al. 1 lit. f GDPR). Ni havas neniun influon sur tio, kiom ampleksaj estas ĉi tiuj protokoloj kaj kiom longe ili estas konservataj. Datumoj povas esti transdonataj al Usono. Pli pri tio estas en la deklaro pri privateco de GitHub (docs.github.com/site-policy). GitHub estas atestita laŭ la EU-US Data Privacy Framework. La EU-Komisiono faris por tio decidon pri adekvateco (Art. 45 GDPR).",
+      "La retejo metas neniujn kuketojn, ne mezuras vizitojn kaj ŝargas neniujn tiparojn, bildojn aŭ skriptojn de aliaj provizantoj. Nur kiam vi tuŝetas ligilon al fremda retejo, validas la reguloj de tiu."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Ligiloj",
+    "absaetze": [
+      "Ĉi tiu retejo enhavas ligilojn al retejoj de aliaj provizantoj. Pri la tiea enhavo ili mem respondecas. Kiam la ligiloj estis metitaj, ne estis signoj de leĝrompoj. Se ni ekscias pri iu, ni forigas la ligilon."
+    ]
+  },
+  "fehlt": {
+    "titel": "Paĝo ne trovita",
+    "text": "Ĉi tiu paĝo ne ekzistas aŭ ne plu ekzistas.",
+    "link": "Al la komenca paĝo"
+  },
+  "storeApple": "Elŝuti FactNote el la App Store",
+  "storeGoogle": "Elŝuti FactNote el Google Play",
+  "nutzung": {
+    "titel": "FactNote: Uzkondiĉoj",
+    "beschreibung": "FactNote: Uzkondiĉoj.",
+    "h1": "Uzkondiĉoj",
+    "lead": "Validas por la aplikaĵo FactNote."
+  }
+}
